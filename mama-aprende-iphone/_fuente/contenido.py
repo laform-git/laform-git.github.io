@@ -49,7 +49,7 @@ dict(num=1, parte=1, titulo="Conoce tu iPhone",
  practica="Apaga la pantalla y préndela. Sube el volumen y bájalo. Abre tu iPhone con tu cara.",
  problemas=lista("<b>No prende:</b> cárgalo media hora y deja apretado el botón lateral.", "<b>Face ID no te reconoce:</b> escribe tu código; es normal de vez en cuando."),
  hija=f"Ella aprende las mismas partes con las manos en la {toca(3,'Conoce tu iPhone con las manos')}. Ve tú primero, así le puedes decir dónde está cada cosa sin tocarle las manos.",
- apple=[("Encender y configurar el iPhone", G % "iph1fd7e482f")]),
+ apple=[("Encender o apagar el iPhone", G % "iph841379c3d"), ("Encender y configurar el iPhone", G % "iph1fd7e482f")]),
 
 dict(num=2, parte=1, titulo="Tocar y deslizar",
  intro="Los movimientos del dedo que se usan en todo el iPhone.",

@@ -4,6 +4,9 @@
 import sys, os, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from contenido import LECCIONES, PARTES
+from parte3 import LECCIONES3, PARTE3
+LECCIONES = LECCIONES + LECCIONES3
+PARTES = PARTES + [PARTE3]
 
 OUT = sys.argv[1]
 SERIE = "Mamá aprende iPhone"
@@ -48,7 +51,7 @@ def index():
                         f'<a class="p" href="pdf/leccion-{L["num"]}.pdf" download>PDF para leer sin internet</a></li>\n' for L in LECCIONES if L['parte'] == k)
         partes += f'  <section class="lvl" aria-labelledby="p{k}">\n    <h2 id="p{k}">{html.escape(nombre)}</h2>\n    <p class="sub">{html.escape(sub)}</p>\n    <ol>\n{items}    </ol>\n  </section>\n'
     return (HEAD + f'<title>{SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="estilo.css">\n{THEME}\n</head><body>\n<main class="wrap home">\n'
-            f'  <h1>{SERIE}</h1>\n  <p class="intro">Clases de iPhone desde cero, para mamá. Primero tú aprendes a usar tu iPhone; después, cómo enseñarle a tu hija con la serie «Toca, escucha y aprende».</p>\n'
+            f'  <h1>{SERIE}</h1>\n  <p class="intro">Clases de iPhone para mamá. Primero lo básico; después, cómo enseñarle a tu hija con «Toca, escucha y aprende»; y al final, tu iPhone a fondo: Configuración, cuentas, Centro de control y más.</p>\n'
             '  <section class="how" aria-labelledby="como">\n    <h2 id="como">Cómo usar estas lecciones</h2>\n    <ul>\n'
             '      <li><b>Escuchar:</b> en cada lección, el botón amarillo «Escuchar todo» lee la lección en voz alta.</li>\n'
             '      <li><b>Sin internet:</b> cada lección tiene un PDF. Descárgalo con Wi-Fi y ábrelo después desde la app Archivos.</li>\n'
