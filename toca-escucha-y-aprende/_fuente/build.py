@@ -81,7 +81,7 @@ AYUDA_APPLE = ('  <section class="help" aria-labelledby="ap"><h2 id="ap">Ayuda d
 VO_BOX = ('  <a class="vo" href="voiceover.html"><span class="t">Encender y apagar VoiceOver</span>'
           '<span class="s">Tres clics al botón lateral, o «Oye Siri, activa VoiceOver». Aquí están todas las formas.</span></a>\n')
 
-MAMA_SERIE = '  <a class="apps" href="../mama-aprende-iphone/" style="margin-bottom:14px">iPhone y iOS<small>Para mamá: clases de iPhone desde cero, y cómo enseñarle a su hija.</small></a>\n'
+MAMA_SERIE = '  <a class="apps" href="../iphone-y-ios/" style="margin-bottom:14px">iPhone y iOS<small>Para mamá: clases de iPhone desde cero, y cómo enseñarle a su hija.</small></a>\n'
 
 def index():
     def lista(Ls):
