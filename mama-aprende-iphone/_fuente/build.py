@@ -1,4 +1,4 @@
-# Arma las páginas de «Mamá aprende iPhone».
+# Arma las páginas de «iPhone y iOS».
 #   python3 mama-aprende-iphone/_fuente/build.py mama-aprende-iphone
 # Los PDF para leer sin internet se generan aparte con pdf.js (Playwright).
 import sys, os, html
@@ -9,7 +9,7 @@ LECCIONES = LECCIONES + LECCIONES3
 PARTES = PARTES + [PARTE3]
 
 OUT = sys.argv[1]
-SERIE = "Mamá aprende iPhone"
+SERIE = "iPhone y iOS"
 N = len(LECCIONES)
 FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">'
 HEAD = '<!doctype html><html lang="es-MX"><head><meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'

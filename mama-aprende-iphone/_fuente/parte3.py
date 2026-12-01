@@ -1,4 +1,4 @@
-# Mamá aprende iPhone · Parte 3 · Domina tu iPhone (lecciones 19 a 28).
+# iPhone y iOS · Parte 3 · Domina tu iPhone (lecciones 19 a 28).
 # Más a fondo: Configuración, cuenta, Centro de control, notificaciones, inicio, compras,
 # contraseñas y privacidad, archivos, Tiempo en pantalla y solución de problemas.
 from contenido import G, toca, pasos, lista

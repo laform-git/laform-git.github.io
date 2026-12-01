@@ -1,4 +1,4 @@
-# Mamá aprende iPhone · contenido de las lecciones.
+# iPhone y iOS · contenido de las lecciones.
 # Español de México. Habla con mamá (tú). Sin nombres. Solo apps de Apple (nada de Meta).
 # Rutas de Configuración: cuando Apple las cambia seguido, se enseña a usar la búsqueda de Configuración.
 
