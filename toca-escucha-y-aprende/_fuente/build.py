@@ -2,6 +2,7 @@ import json, sys, html
 import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from contenido import LECCIONES as NIVEL1
 from nivel2 import LECCIONES2, APPS
+from lupa import LUPA_SECS, LUPA_APPLE, LUPA_SUM
 from nivel3 import LECCIONES3
 LECCIONES = NIVEL1 + LECCIONES2 + LECCIONES3
 NIVELES = [('Nivel 1 · Primeros pasos', NIVEL1), ('Nivel 2 · Apps, música y mensajes', LECCIONES2), ('Nivel 3 · Seguridad, llamadas, cámara y braille', LECCIONES3)]
@@ -74,12 +75,22 @@ def voiceover():
             f'  <p class="kicker">{SERIE} · Para empezar</p>\n  <h1>Encender y apagar VoiceOver</h1>\n  <p class="vo-sum"><b>Tres clics</b> al botón lateral, o di <b>«Oye Siri, activa VoiceOver»</b> o <b>«desactiva VoiceOver»</b>.</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             '\n  <nav class="end" aria-label="Más">\n    <a href="./"><small>Inicio</small>Todas las lecciones</a>\n    <a class="next" href="leccion-1.html"><small>Empezar</small>Lección 1</a>\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
+def lupa():
+    secs = [f'  <section class="sec say" style="--k:var(--c{k%6+1})">\n    <h2>{h}</h2>\n    ' + '\n    '.join(parts) + '\n  </section>\n' for k, (h, parts) in enumerate(LUPA_SECS)]
+    lis = ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(t)}</a></li>' for t, u in LUPA_APPLE)
+    secs.append(f'  <section class="sec say apple" style="--k:var(--sky)">\n    <h2>Aprende más con Apple</h2>\n    <ul>{lis}</ul>\n  </section>\n')
+    return (HEAD + f'<title>Cómo usar la Lupa · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+            f'  <p class="kicker">{SERIE} · Para ella y para mamá</p>\n  <h1>Cómo usar la Lupa</h1>\n  <p class="vo-sum">{LUPA_SUM}</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
+            '\n  <nav class="end" aria-label="Más">\n    <a href="./"><small>Inicio</small>Todas las lecciones</a>\n    <a class="next" href="apps.html"><small>Para mamá</small>Apps recomendadas</a>\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
+
 AYUDA_APPLE = ('  <section class="help" aria-labelledby="ap"><h2 id="ap">Ayuda de Apple</h2><p>Apple tiene guías en español y un equipo de soporte de accesibilidad por teléfono, chat o en tienda: '
                '<a href="https://support.apple.com/es-lamr/111749" target="_blank" rel="noopener">cómo pedir ayuda</a> · '
                '<a href="https://support.apple.com/es-lamr/guide/iphone/iph3e2e4367/ios" target="_blank" rel="noopener">guía de accesibilidad del iPhone</a>.</p></section>\n')
 
 VO_BOX = ('  <a class="vo" href="voiceover.html"><span class="t">Encender y apagar VoiceOver</span>'
-          '<span class="s">Tres clics al botón lateral, o «Oye Siri, activa VoiceOver». Aquí están todas las formas.</span></a>\n')
+          '<span class="s">Tres clics al botón lateral, o «Oye Siri, activa VoiceOver». Aquí están todas las formas.</span></a>\n'
+          '  <a class="vo" href="lupa.html" style="background:#7a3e0f"><span class="t">Cómo usar la Lupa</span>'
+          '<span class="s">Mantén presionado el botón de acción: lee etiquetas, encuentra puertas y personas. Para ella y para mamá.</span></a>\n')
 
 MAMA_SERIE = '  <a class="apps" href="../iphone-y-ios/" style="margin-bottom:14px">iPhone y iOS<small>Para mamá: clases de iPhone desde cero, y cómo enseñarle a su hija.</small></a>\n'
 
@@ -130,5 +141,6 @@ for L in LECCIONES:
 open(f'{OUT}/index.html', 'w').write(index())
 open(f'{OUT}/apps.html', 'w').write(apps())
 open(f'{OUT}/voiceover.html', 'w').write(voiceover())
+open(f'{OUT}/lupa.html', 'w').write(lupa())
 open(f'{OUT}/leccion-1-padres.html', 'w').write(redirect('leccion-1-mama.html'))
 print('ok')

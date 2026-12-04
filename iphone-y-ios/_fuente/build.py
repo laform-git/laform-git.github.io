@@ -58,6 +58,7 @@ def index():
             '      <li><b>Una por día:</b> lee una lección, haz la práctica, y sigue mañana.</li>\n    </ul>\n  </section>\n'
             + partes +
             '  <a class="toca" href="../toca-escucha-y-aprende/">Toca, escucha y aprende<small>La serie de ella: lecciones de iPhone con VoiceOver.</small></a>\n'
+            '  <a class="toca" href="../toca-escucha-y-aprende/lupa.html">Cómo usar la Lupa<small>Para enseñarle: abrirla con el botón de acción, leer texto, encontrar puertas y personas.</small></a>\n'
             '  <p class="help">¿Necesitas ayuda? Apple tiene soporte en español por teléfono, chat o en tienda: <a href="https://support.apple.com/es-lamr/111749" target="_blank" rel="noopener">cómo pedir ayuda</a>.</p>\n'
             '</main>\n</body></html>\n')
 

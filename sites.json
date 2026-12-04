@@ -313,7 +313,7 @@
   },
   {
     "name": "Toca, escucha y aprende",
-    "section": "Family",
+    "section": "Noemi",
     "path": "toca-escucha-y-aprende/",
     "blurb": "Lecciones para aprender a usar el iPhone con VoiceOver y Siri, desde cero.",
     "langs": "Español",
@@ -324,7 +324,7 @@
   },
   {
     "name": "iPhone y iOS",
-    "section": "Family",
+    "section": "Noemi",
     "path": "iphone-y-ios/",
     "label": "Para mamá",
     "blurb": "Clases de iPhone desde cero para mamá, y cómo enseñarle a su hija con «Toca, escucha y aprende».",

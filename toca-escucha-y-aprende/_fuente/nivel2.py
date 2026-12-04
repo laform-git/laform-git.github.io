@@ -304,7 +304,7 @@ APPS = dict(
    f"<li>✅ <b>VoiceOver.</b> El lector de pantalla. Todo el curso se basa en él. {a(APPLE_GESTOS, 'Lista de gestos de Apple')}.</li>"
    "<li>✅ <b>Siri.</b> Para pedir cosas con la voz: llamar, poner música, alarmas, mensajes.</li>"
    "<li>✅ <b>Reconocimiento en tiempo real.</b> Con VoiceOver encendido, tocar tres veces con cuatro dedos lo empieza o lo detiene: el iPhone va diciendo lo que ve la cámara. 🟡 Lo que reconoce depende del modelo de iPhone.</li>"
-   "<li>✅ <b>Lupa.</b> Una app de Apple que agranda con la cámara y también describe lo que ve.</li>"
+   "<li>✅ <b>Lupa.</b> Una app de Apple que agranda con la cámara y también describe lo que ve. Ya viene en el iPhone. <a href='lupa.html'>Cómo usarla paso a paso</a>.</li>"
    f"<li>🟡 <b>Descripciones de imágenes con inteligencia artificial.</b> El sistema más reciente (iOS 27) agregó al rotor opciones para describir una imagen o la pantalla completa y hacerle preguntas. Según {a(AFB27, 'la American Foundation for the Blind')}, varias de estas funciones necesitan un iPhone 15 Pro o más nuevo. No pude confirmar si ya funcionan en español.</li>"
    "</ul>"]),
   ("Para leer y reconocer cosas", [
