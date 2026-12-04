@@ -477,5 +477,15 @@
     "sym": "Sv",
     "num": 31,
     "icon": "<path d=\"M32 8l20 40H12z\"/><path d=\"M32 22v14M26 30h12\"/>"
+  },
+  {
+    "name": "Mi librería",
+    "section": "Noemi",
+    "path": "https://laform-git.github.io/noemi/",
+    "blurb": "Audiolibros, cuentos, podcasts y videos en español, con un reproductor sencillo para VoiceOver.",
+    "langs": "Español",
+    "status": "Live",
+    "sym": "Ml",
+    "num": 32
   }
 ]
