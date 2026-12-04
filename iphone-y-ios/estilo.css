@@ -79,3 +79,4 @@ a.toca small{display:block;font-size:16px;font-weight:400}
   a{color:#14213d!important;text-decoration:none}
   .apple a::after{content:" (" attr(href) ")";font-size:12px;font-weight:400;word-break:break-all}
 }
+@media print{.atras{display:none!important}}

@@ -135,12 +135,20 @@ def redirect(t):
             f'<title>{SERIE}</title>\n<meta http-equiv="refresh" content="0; url={t}">\n<link rel="canonical" href="{t}">\n'
             f'<script>location.replace("{t}"+location.hash)</script>\n</head><body><p><a href="{t}">{SERIE}</a></p></body></html>\n')
 
+def atras(s, href, label):
+    """Barra de arriba con un botón grande «‹ Atrás» que siempre lleva un nivel arriba."""
+    bar = ('<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px">'
+           f'<a href="{href}" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){{history.back();return false}}" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;'
+           'border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 \'Atkinson Hyperlegible\',Verdana,system-ui,sans-serif;text-decoration:none">'
+           f'‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: {label}</span></a></nav>\n')
+    return s.replace('<body>\n', '<body>\n' + bar, 1)
+
 for L in LECCIONES:
     open(f'{OUT}/leccion-{L["num"]}.html', 'w').write(leccion(L))
-    open(f'{OUT}/leccion-{L["num"]}-mama.html', 'w').write(mama(L))
-open(f'{OUT}/index.html', 'w').write(index())
-open(f'{OUT}/apps.html', 'w').write(apps())
-open(f'{OUT}/voiceover.html', 'w').write(voiceover())
-open(f'{OUT}/lupa.html', 'w').write(lupa())
+    open(f'{OUT}/leccion-{L["num"]}-mama.html', 'w').write(atras(mama(L), './', 'todas las lecciones'))
+open(f'{OUT}/index.html', 'w').write(atras(index(), '../#noemi', 'biblioteca de Noemi'))
+open(f'{OUT}/apps.html', 'w').write(atras(apps(), './', 'todas las lecciones'))
+open(f'{OUT}/voiceover.html', 'w').write(atras(voiceover(), './', 'todas las lecciones'))
+open(f'{OUT}/lupa.html', 'w').write(atras(lupa(), './', 'todas las lecciones'))
 open(f'{OUT}/leccion-1-padres.html', 'w').write(redirect('leccion-1-mama.html'))
 print('ok')

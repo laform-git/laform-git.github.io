@@ -62,7 +62,15 @@ def index():
             '  <p class="help">¿Necesitas ayuda? Apple tiene soporte en español por teléfono, chat o en tienda: <a href="https://support.apple.com/es-lamr/111749" target="_blank" rel="noopener">cómo pedir ayuda</a>.</p>\n'
             '</main>\n</body></html>\n')
 
+def atras(s, href, label):
+    """Barra de arriba con un botón grande «‹ Atrás» que siempre lleva un nivel arriba."""
+    bar = ('<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px">'
+           f'<a href="{href}" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){{history.back();return false}}" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;'
+           'border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 \'Atkinson Hyperlegible\',Verdana,system-ui,sans-serif;text-decoration:none">'
+           f'‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: {label}</span></a></nav>\n')
+    return s.replace('<body>\n', '<body>\n' + bar, 1)
+
 for L in LECCIONES:
-    open(f'{OUT}/leccion-{L["num"]}.html', 'w').write(leccion(L))
-open(f'{OUT}/index.html', 'w').write(index())
+    open(f'{OUT}/leccion-{L["num"]}.html', 'w').write(atras(leccion(L), './', 'todas las lecciones'))
+open(f'{OUT}/index.html', 'w').write(atras(index(), '../#noemi', 'biblioteca de Noemi'))
 print('ok', N)
