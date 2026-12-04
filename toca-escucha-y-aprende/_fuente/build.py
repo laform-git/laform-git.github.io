@@ -22,7 +22,7 @@ def leccion(L):
     js = json.dumps(data, ensure_ascii=False, indent=1).replace('</', '<\\/')
     # Texto de respaldo si el script no carga
     nos = ''.join(f'<p>{html.escape(p["text"])}</p>' for s in L['secciones'] for p in s['pantallas'])
-    return (HEAD + f'<title>Lección {n} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="estilo.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n'
+    return (HEAD + f'<title>Lección {n} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="estilo.css">\n<script src="../lib/tech-theme.js" data-toggle="bottom" data-lang="es"></script>\n</head><body>\n'
             f'<main id="app"></main>\n<noscript><div style="padding:20px;font-size:24px"><h1>Lección {n}: {html.escape(L["titulo"])}</h1>{nos}</div></noscript>\n'
             f'<script>window.LECCION={js};</script>\n<script src="leccion.js"></script>\n</body></html>\n')
 

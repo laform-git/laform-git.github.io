@@ -85,3 +85,10 @@ h2.salud::before{content:"";display:inline-block;width:.55em;height:.55em;border
 .bubbles:has(.bubble:nth-child(4)){gap:10px}
 .bubbles:has(.bubble:nth-child(4)) .bubble{min-height:clamp(56px,10.5vh,90px);font-size:clamp(23px,6.4vw,30px)}
 @media (max-height:620px){.bubbles:has(.bubble:nth-child(4)){gap:8px}.bubbles:has(.bubble:nth-child(4)) .bubble{min-height:52px;font-size:23px}.bubbles:has(.bubble:nth-child(4)) .bubble .n{width:36px;height:36px;font-size:19px}}
+
+/* barra de arriba: Atrás y Lecciones, siempre visible */
+.topnav{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:720px;width:100%;margin:0 auto 10px}
+.topnav .tn{display:inline-flex;align-items:center;min-height:52px;padding:8px 18px;border-radius:999px;border:3px solid var(--line);background:#fff;color:var(--fg);font-family:var(--font);font-size:21px;font-weight:700;text-decoration:none}
+.topnav .tn-sp{flex:1}
+/* sus lecciones: sin botón de tema, para no tapar la barra de arriba */
+.tt-bar{display:none!important}

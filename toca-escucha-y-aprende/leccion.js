@@ -33,7 +33,9 @@
   function render(route){
     app.innerHTML='';
     var screen=el('section',{'class':'screen'}), top=el('p',{'class':'top'}), body=el('div',{'class':'body'}), bar=el('div',{'class':'bar'});
-    screen.appendChild(top); screen.appendChild(body); screen.appendChild(bar); app.appendChild(screen);
+    var nav=el('nav',{'class':'topnav','aria-label':'Navegación'});
+    screen.appendChild(nav); screen.appendChild(top); screen.appendChild(body); screen.appendChild(bar); app.appendChild(screen);
+    var navBack=el('span',{'class':'tn-sp'}); nav.appendChild(navBack); nav.appendChild(link('Lecciones ☰','./','tn'));
     var focusEl=null;
 
     // Menú de burbujas (solo nivel c)
@@ -55,6 +57,7 @@
     if(isNaN(i)||i<0||i>=list.length) i=0;
     if(C && i===0 && route!=='p0'){ return render('menu'); }
     var p=list[i];
+    if(i>0){ var tb=btn('‹ Atrás','tn',function(){ go(C&&i===first(p.sec)?'menu':(p.t==='fin'&&C?'menu':'p'+(i-1))); }); nav.replaceChild(tb,navBack); }
 
     // Texto de arriba: dónde va
     if(p.t==='pregunta'||p.t==='busca') top.textContent='Pregunta '+p.qn+' de '+p.qt;
