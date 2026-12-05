@@ -92,3 +92,17 @@ h2.salud::before{content:"";display:inline-block;width:.55em;height:.55em;border
 .topnav .tn-sp{flex:1}
 /* sus lecciones: sin botón de tema, para no tapar la barra de arriba */
 .tt-bar{display:none!important}
+
+/* Aviso solo para VoiceOver */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Botones extra: escuchar mi sonido, mensaje de voz */
+.extra{display:flex;align-items:center;justify-content:center;width:100%;min-height:64px;margin-top:16px;border-radius:18px;border:3px solid var(--pur);background:#f5efff;color:var(--pur);font-size:clamp(20px,5.4vw,24px);font-weight:700}
+/* Práctica del rotor: el tesoro escondido debajo de un encabezado */
+.tesoro{margin-top:14px;display:grid;gap:4px}
+.tesoro h3{font-size:clamp(22px,6vw,26px);margin:12px 0 0;color:var(--pur)}
+.tesoro p{font-size:clamp(20px,5.4vw,24px);margin:0}
+.tesoro .found-btn{min-height:68px;border-radius:18px;border:3px solid var(--ok);background:var(--ok-bg);color:var(--ok);font-size:clamp(22px,6vw,26px);font-weight:700;margin-top:6px}
+.body:has(.tesoro){justify-content:flex-start}
+
+/* Nivel a: un solo botón por pantalla, también al final (el sonido suena solo) */
+.nivel-a .extra{display:none!important}

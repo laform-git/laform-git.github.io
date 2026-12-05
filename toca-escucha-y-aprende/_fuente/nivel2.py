@@ -88,12 +88,27 @@ dict(num=8, apple=[('Controlar VoiceOver con el rotor', 'https://support.apple.c
    dict(t="pregunta", text="Deslizar tres dedos hacia arriba pasa la página.", ok=True, fb="¡Cierto! Lo aprendiste en la lección 7."),
    dict(t="pregunta", text="Para regresar a la pantalla anterior aprietas tres veces el botón lateral.", ok=False, fb="¡Bien! Es falso. Mueves dos dedos de un lado a otro. Los tres clics apagan VoiceOver."),
   ]),
+  dict(nombre="Práctica", pantallas=[
+   dict(t="texto", titulo="Práctica: el tesoro escondido", text="Ahora usas el rotor de verdad. Gira dos dedos hasta oír «Encabezados». Luego desliza un dedo hacia abajo: saltas de un encabezado al siguiente."),
+   dict(t="tesoro", titulo="Busca el tesoro", text="En esta pantalla hay cinco cuartos de un castillo. El tesoro está en uno. Con el rotor en Encabezados, desliza hacia abajo y escucha cada cuarto.",
+    partes=[dict(h="La cocina", text="Huele a pan caliente. Aquí no hay tesoro."),
+            dict(h="La biblioteca", text="Se oyen páginas que pasan. Aquí tampoco."),
+            dict(h="El jardín", text="Cantan los pájaros y sopla el viento. Sigue buscando."),
+            dict(h="La torre", text="¡Aquí está! Toca dos veces el botón que sigue."),
+            dict(h="El sótano", text="Hace frío y gotea el agua. Aquí no hay nada.")],
+    tesoro=3, fb="¡Lo encontraste! Estaba en la torre. Usaste el rotor como una experta."),
+   dict(t="busca", titulo="Letra por letra", text="Gira el rotor hasta «Caracteres». Luego toca esta palabra y desliza hacia abajo para oírla letra por letra: hormiga. ¿Con qué letra empieza?", opciones=["o","h","a","m"], correcta="h"),
+   dict(t="busca", titulo="Letra por letra", text="Ahora esta: vaca. Con el rotor en Caracteres, ¿con qué letra empieza?", opciones=["b","v","f","p"], correcta="v"),
+  ]),
   dict(nombre="Reto", pantallas=[
    dict(t="texto", titulo="Tu reto de hoy", text="Gira el rotor hasta oír «Velocidad de habla». Sube la velocidad dos veces y bájala una. Luego gira hasta «Caracteres», toca una app en la pantalla de inicio y pídele a VoiceOver que te deletree su nombre."),
   ]),
  ],
  despedida="Ya tienes el rotor. En la próxima lección tu iPhone se vuelve tu radio.",
  mama=[
+  ("Práctica: el tesoro escondido", [
+   "<p>Esta lección trae una práctica real con el rotor. La pantalla tiene cinco encabezados, los cuartos de un castillo, y el tesoro está debajo de uno. Ella gira el rotor hasta «Encabezados» y desliza un dedo hacia abajo para saltar de cuarto en cuarto. Si se atora, revisa que el rotor diga «Encabezados» y no «Caracteres».</p>",
+   "<p>Después lee dos palabras letra por letra con el rotor en «Caracteres», para saber con qué letra empiezan (hormiga con h, vaca con v). Así el rotor también le ayuda con la ortografía.</p>"]),
   ("Su salud: agua", ["<p>Un vaso de agua cerca durante la lección. Es un hábito fácil de pegar a algo que ya hace todos los días.</p>"]),
   ("De qué trata esta lección", [
    f"<p>El rotor es un menú que se abre girando dos dedos sobre la pantalla, «como si estuvieras dándole vuelta a un dial», dice {a(APPLE_ROTOR, 'el manual de Apple')}. Girar elige una opción; deslizar un dedo hacia arriba o hacia abajo la usa.</p>",
