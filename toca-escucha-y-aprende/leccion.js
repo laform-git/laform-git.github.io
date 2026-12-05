@@ -1,6 +1,6 @@
 /* Toca, escucha y aprende: motor de las lecciones de ella.
    Cada lección define window.LECCION (ver leccion-N.html). Se muestra una pantalla a la vez;
-   al cambiar de pantalla el foco va al texto, para que VoiceOver lo lea solo.
+   al cambiar de pantalla el foco va a un solo bloque (título y texto juntos), para que VoiceOver lo lea completo de una vez.
    Nivel a: un botón gigante. Nivel b: Atrás y Siguiente. Nivel c: menú de burbujas, Atrás, Siguiente y Menú.
    El progreso (dónde se quedó, estrellas, terminada) se guarda en el iPhone con toca.js, y cada acierto suena. */
 (function(){
@@ -36,6 +36,8 @@
   function link(label,href,cls){ return el('a',{href:href,'class':cls||''},label); }
   function first(si){ for(var i=0;i<list.length;i++) if(list[i].sec===si) return i; return 1; }
   function lastOf(si){ var r=-1; for(var i=0;i<list.length;i++) if(list[i].sec===si) r=i; return r; }
+  // Un bloque para VoiceOver: título y texto juntos, se leen completos de una vez (role="text" une los párrafos).
+  function bloque(parent){ var b=el('div',{'class':'bloque',role:'text',tabindex:'-1'}); parent.appendChild(b); return b; }
   function voz(src,label){ var a=null; return btn(label,'extra',function(){ if(!a) a=new Audio(src); if(a.paused){ a.currentTime=0; a.play().catch(function(){}); } else a.pause(); }); }
 
   function go(route){ var h='#'+route; if(location.hash===h) render(route); else location.hash=route; }
@@ -51,8 +53,8 @@
 
     // Menú de burbujas (solo nivel c)
     if(C && (route==='menu' || route==='')){
-      var h=el('h1',{tabindex:'-1'},ROT+': '+L.titulo); body.appendChild(h);
-      body.appendChild(el('p',{'class':'txt',style:'font-size:clamp(20px,5vw,24px);color:var(--muted);margin-bottom:8px'},L.intro));
+      var h=bloque(body); h.appendChild(el('h1',{},ROT+': '+L.titulo));
+      h.appendChild(el('p',{'class':'txt',style:'font-size:clamp(20px,5vw,24px);color:var(--muted);margin-bottom:8px'},L.intro));
       if(L.voz && L.voz.hola) body.appendChild(voz(L.voz.hola,'▶ Un mensaje para ti'));
       var bub=el('div',{'class':'bubbles'});
       L.secciones.forEach(function(s,si){
@@ -80,26 +82,27 @@
     else top.textContent=ROT;
 
     if(p.t==='inicio'){
-      var h1=el('h1',{tabindex:'-1'},ROT+': '+L.titulo); body.appendChild(h1);
-      body.appendChild(el('p',{'class':'txt'},p.text));
+      var h1=bloque(body); h1.appendChild(el('h1',{},ROT+': '+L.titulo));
+      h1.appendChild(el('p',{'class':'txt'},p.text));
       if(L.voz && L.voz.hola) body.appendChild(voz(L.voz.hola,'▶ Un mensaje para ti'));
       focusEl=h1;
     } else if(p.t==='fin'){
       var prev=T.get(KEY), nuevo=!prev.fin && L.num && !L.clave;
       var best=Math.max(prev.est||0,stars);
       save('p'+FIN,{fin:1,est:best});
-      var hf=el('h2',{},'¡Terminaste!'); body.appendChild(hf);
+      var bf=bloque(body); bf.appendChild(el('h2',{},'¡Terminaste!'));
       var msg='Terminaste '+(L.clave?'el ':'la ')+ROT.toLowerCase()+'. '+(stars?'Ganaste '+stars+(stars===1?' estrella':' estrellas')+' de '+MAXST+'. ':'');
       if(nuevo) msg+='¡Y ganaste un sonido nuevo para tu colección: '+T.colName(L.num)+'! ';
       msg+=(L.despedida||'');
-      var ft=el('p',{'class':'txt',tabindex:'-1'},msg); body.appendChild(ft); focusEl=ft;
+      bf.appendChild(el('p',{'class':'txt'},msg)); focusEl=bf;
       if(L.num && !L.clave) body.appendChild(btn('Escuchar mi sonido: '+T.colName(L.num),'extra',function(){ T.playCol(L.num); }));
       if(L.voz && L.voz.fin) body.appendChild(voz(L.voz.fin,'▶ Un mensaje para ti'));
       T.play('fin');
       if(nuevo) setTimeout(function(){ T.playCol(L.num); },1500);
     } else {
-      if(p.k===1 || p.t!=='texto') body.appendChild(el('h2',p.t==='salud'?{'class':'salud'}:{},p.titulo||p.secName));
-      var t=el('p',{'class':'txt',tabindex:'-1'},p.text); body.appendChild(t); focusEl=t;
+      var bt=bloque(body);
+      if(p.k===1 || p.t!=='texto') bt.appendChild(el('h2',p.t==='salud'?{'class':'salud'}:{},p.titulo||p.secName));
+      bt.appendChild(el('p',{'class':'txt'},p.text)); focusEl=bt;
     }
 
     // Preguntas y juegos

@@ -106,3 +106,4 @@ h2.salud::before{content:"";display:inline-block;width:.55em;height:.55em;border
 
 /* Nivel a: un solo botón por pantalla, también al final (el sonido suena solo) */
 .nivel-a .extra{display:none!important}
+.bloque:focus{outline:none}
