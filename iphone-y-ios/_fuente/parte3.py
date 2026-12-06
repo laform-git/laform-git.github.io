@@ -1,7 +1,7 @@
-# iPhone y iOS · Parte 3 · Domina tu iPhone (lecciones 19 a 28).
+# iPhone y iOS · Parte 3 · Domina tu iPhone (lecciones 19 a 29).
 # Más a fondo: Configuración, cuenta, Centro de control, notificaciones, inicio, compras,
 # contraseñas y privacidad, archivos, Tiempo en pantalla y solución de problemas.
-from contenido import G, toca, pasos, lista
+from contenido import G, R, toca, pasos, lista
 
 PARTE3 = ("Parte 3 · Domina tu iPhone", "Cuando ya te sientas cómoda: Configuración, cuentas y más, a fondo.")
 
@@ -217,4 +217,21 @@ dict(num=28, parte=3, titulo="Cuando algo falla",
  problemas=lista("<b>Nada funcionó:</b> pide ayuda a Apple (lección 17) con el modelo y la versión de iOS a la mano (lección 19).",),
  hija=f"Si su iPhone se traba con VoiceOver, primero tres clics al botón lateral; si no responde, forzar reinicio. Ten a la mano <a href=\"../toca-escucha-y-aprende/voiceover.html\">Encender y apagar VoiceOver</a>.",
  apple=[("Actualizar iOS", G % "iph3e504502"), ("Forzar el reinicio del iPhone", G % "iph8903c3ee6"), ("Encender o apagar el iPhone", G % "iph841379c3d")]),
+dict(num=29, parte=3, titulo="Usa cables y cargadores certificados",
+ intro="Un cable o cargador certificado protege tu iPhone, tu casa y a ti.",
+ secciones=[
+  ("Por fuera iguales, por dentro no", ['<div style="background:#FEE2E2;border:3px solid #DC2626;border-radius:16px;padding:14px 16px;margin:12px 0;color:#7F1D1D"><div style="font-size:28px;font-weight:700;line-height:1">No certificado</div><div style="font-size:18px;margin:4px 0 8px">Barato, falso o sin marca</div><svg viewBox="0 0 300 80" width="100%" aria-hidden="true"><path d="M10 50 C 80 15, 160 85, 230 45" fill="none" stroke="#9CA3AF" stroke-width="4"/><rect x="230" y="33" width="34" height="24" rx="4" fill="#D1D5DB" stroke="#6B7280"/><rect x="264" y="39" width="14" height="12" rx="2" fill="#9CA3AF"/><path d="M120 22 l9 -16 l9 16 l-6 0 l0 10 l-6 0 l0 -10z" fill="#F97316"/></svg><ul style="list-style:none;padding:0;margin:8px 0 0;font-size:18px"><li style="margin:4px 0">✕ Cable delgado, pocos hilos</li><li style="margin:4px 0">✕ Sin chip de protección</li><li style="margin:4px 0">✕ Aislante débil: riesgo de calor, chispa o descarga</li><li style="margin:4px 0">✕ Se rompe en semanas</li></ul></div><div style="background:#DCFCE7;border:3px solid #16A34A;border-radius:16px;padding:14px 16px;margin:12px 0;color:#14532D"><div style="font-size:28px;font-weight:700;line-height:1">Certificado</div><div style="font-size:18px;margin:4px 0 8px">De Apple o de marca, con sello</div><svg viewBox="0 0 300 80" width="100%" aria-hidden="true"><path d="M10 50 C 80 15, 160 85, 222 45" fill="none" stroke="#1F2937" stroke-width="11" stroke-linecap="round"/><rect x="216" y="28" width="46" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="2"/><rect x="262" y="37" width="18" height="16" rx="3" fill="#6B7280"/><rect x="226" y="36" width="20" height="18" rx="3" fill="#15803D"/><text x="236" y="49" font-size="9" text-anchor="middle" fill="#fff" font-family="system-ui">chip</text></svg><ul style="list-style:none;padding:0;margin:8px 0 0;font-size:18px"><li style="margin:4px 0">✓ Cable grueso y protegido</li><li style="margin:4px 0">✓ Chip que controla la carga</li><li style="margin:4px 0">✓ Probado y certificado</li><li style="margin:4px 0">✓ Puntas reforzadas, dura años</li></ul></div><p>Por fuera se ven iguales. Lo que te protege está adentro.</p>']),
+  ("Por qué", [lista(
+    "<b>Seguridad:</b> los falsos casi nunca pasan las pruebas de seguridad. Pueden calentarse, hacer chispa o dar una descarga.",
+    "<b>Tu iPhone:</b> pueden dañar el puerto de carga o la batería, y la garantía no cubre ese daño.")]),
+  ("Qué comprar", [lista(
+    "<b>iPhone con USB-C</b> (iPhone 15 y más nuevos): un cable USB-C certificado, como el que traía tu iPhone.",
+    "<b>iPhone con Lightning</b> (anteriores): busca en la caja el sello «Made for iPhone» (MFi).",
+    "<b>Cargador de pared:</b> de Apple o de marca conocida, con sello de seguridad UL o ETL.",
+    "Cómpralos en Apple o en una tienda conocida.")]),
+ ],
+ practica="Revisa los cables y cargadores de la casa. Tira los pelados, flojos o que se calientan, y cámbialos por certificados.",
+ problemas=lista("<b>Sale «Este accesorio puede no ser compatible» o se calienta:</b> desconéctalo y usa un cable certificado.",),
+ hija="Ella no puede ver si un cable está pelado. Revisa tú sus cables cada mes y deja uno bueno siempre en el mismo lugar.",
+ apple=[("Información importante de seguridad del iPhone", G % "iph301fc905"), ("Cargar y conectar con el puerto USB-C", "https://support.apple.com/es-mx/105099")]),
 ]
