@@ -286,16 +286,16 @@
     "icon": "<path d=\"M32 20c-6-4-20-4-20 12c0 14 10 24 16 24c2 0 3-1 4-1s2 1 4 1c6 0 16-10 16-24c0-16-14-16-20-12z\"/><path d=\"M32 20c0-6 2-10 6-12\"/><path d=\"M34 14c4-6 10-6 12-4c-2 4-8 6-12 4z\"/>"
   },
   {
-    "name": "Claude Tips",
+    "name": "Claude School",
     "section": "Tech",
-    "path": "claude-tips/",
-    "blurb": "Simple guides for getting started with Claude, from the basics to advanced use.",
+    "path": "claude-school/",
+    "blurb": "Practical, step-by-step lessons: from your first question to a setup that never forgets. Basics, your setup and why, and advanced.",
     "langs": "English · Español",
     "status": "Live",
-    "name_es": "Claude Tips",
-    "blurb_es": "Guías sencillas para empezar a usar Claude, de lo básico a lo avanzado.",
-    "path_es": "claude-tips/index-es.html",
-    "sym": "Ct",
+    "name_es": "Escuela Claude",
+    "blurb_es": "Lecciones prácticas, paso a paso: de tu primera pregunta a un sistema que nunca olvida. Lo básico, tu configuración y lo avanzado.",
+    "path_es": "claude-school/index-es.html",
+    "sym": "Cs",
     "num": 15,
     "icon": "<path d=\"M8 12h40v28H24l-10 9v-9H8z\"/><path d=\"M48 34l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2z\" fill=\"currentColor\"/><path d=\"M16 22h22M16 30h14\"/>"
   },

@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 Connect Claude to Your Apps · Claude School</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index.html'>← All lessons</a><span>Lesson 13</span><a class='lang' href='school-13-es.html'>Español</a></div>
+<div class="hdr"><div><div class="lvl">CLAUDE SCHOOL · 13 · ADVANCED</div><h1>Connect Claude to Your Apps</h1><p>Connectors let Claude read and update your email, calendar, notes and files. You approve anything that sends or changes.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">What you'll have</div><div class="cb">
+<p class="goal">One app connected, one useful job done in it, and the habit of approving before anything is sent.</p>
+</div></div>
+<div class="card"><div class="ch green">Checklist: step by step</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Step</th><th>Where / what to do</th><th>What you'll see</th></tr><tr><td>☐ 1 · Open connectors</td><td>Claude settings → <b>Connectors</b></td><td>A list of apps</td></tr><tr><td>☐ 2 · Pick one app</td><td>Start with Calendar or Notion; click <b>Connect</b></td><td>A sign-in window</td></tr><tr><td>☐ 3 · Sign in and allow</td><td>Sign in to that app; allow access</td><td>The app shows as connected</td></tr><tr><td>☐ 4 · Try it</td><td>Use one line below</td><td>Claude reads from the app</td></tr><tr><td>☐ 5 · Approve sends</td><td>Read every draft or event before you say yes</td><td>Nothing sent without you</td></tr></table></div><div class="qlab">Calendar</div>
+<div class="quote">Look at my calendar for next week. Which days are overloaded? Suggest two 90-minute blocks for focused work.</div><div class="qlab">Email</div>
+<div class="quote">Find emails from [name] this week and list what they need from me. Draft a reply, don&#x27;t send.</div><div class="qlab">Files to notes</div>
+<div class="quote">In Dropbox, find the latest file with &quot;invoice&quot; in the name. Summarize it in five bullets and save the summary as a new page in my Notion Finance page.</div>
+</div></div>
+<div class="card"><div class="ch orange">Three ways in</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Way</th><th>Best for</th><th>Works from</th></tr><tr><td>🔌 Connector</td><td>Email, calendar, notes, files online</td><td>Any chat, phone too</td></tr><tr><td>💻 Folder</td><td>Big file jobs on your computer</td><td>That computer only (<a href='school-08.html'>lesson 08</a>)</td></tr><tr><td>🌐 Browser</td><td>Websites with no connector</td><td>Claude clicks for you; you sign in</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Quick fixes</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problem</th><th>Fix</th></tr><tr><td>"Check my email" gave junk</td><td>Say who, which days, what you need</td></tr><tr><td>Something was sent you didn't mean</td><td>Always read drafts before approving</td></tr><tr><td>Chat is slow and noisy</td><td>Turn on only the connectors that chat needs</td></tr><tr><td>Connector stopped working</td><td>Disconnect and reconnect it in settings</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">REMEMBER</div><div class="m">Connect only what you need. Approve before it sends.</div></div>
+<div class="pn"><a href='school-12.html'><small>← Previous</small>Claude Can Do More Than You Think</a><a class='next' href='school-14.html'><small>Next →</small>Let Claude Work While You&#x27;re Away</a></div>
+<div class="foot">Claude School · Lesson 13</div></div></body></html>

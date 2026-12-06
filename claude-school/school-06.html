@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 Why Every Chat Needs a Log · Claude School</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index.html'>← All lessons</a><span>Lesson 6</span><a class='lang' href='school-06-es.html'>Español</a></div>
+<div class="hdr"><div><div class="lvl">CLAUDE SCHOOL · 06 · SETUP</div><h1>Why Every Chat Needs a Log</h1><p>A chat has a limit. When it fills up, the next one starts blank, unless the important things were saved somewhere else.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">What you'll have</div><div class="cb">
+<p class="goal">A log that every chat reads at the start and adds one line to at the end, so nothing is lost when a chat fills up.</p>
+</div></div>
+<div class="card"><div class="ch navy">A chat fills up</div><div class="cb">
+<svg viewBox="0 0 640 150" width="100%" role="img" aria-label="A chat fills up from empty to full. Early on Claude is sharp, in the middle details start to fade, near the end the chat is full and a new one starts blank.">
+<defs><linearGradient id="fill" x1="0" x2="1"><stop offset="0" stop-color="#22C55E"/><stop offset=".55" stop-color="#EAB308"/><stop offset="1" stop-color="#EF4444"/></linearGradient></defs>
+<rect x="20" y="30" width="600" height="34" rx="17" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="22" y="32" width="596" height="30" rx="15" fill="url(#fill)" opacity=".85"/>
+<g font-family="system-ui,sans-serif" font-size="13" fill="currentColor">
+<text x="20" y="20">Start</text><text x="300" y="20" text-anchor="middle">About half full</text><text x="620" y="20" text-anchor="end">Full</text>
+<text x="20" y="90" font-weight="700">Sharp</text><text x="20" y="108">Remembers everything</text><text x="20" y="126">you said</text>
+<text x="300" y="90" text-anchor="middle" font-weight="700">Details fade</text><text x="300" y="108" text-anchor="middle">Early points get shortened</text><text x="300" y="126" text-anchor="middle">or missed</text>
+<text x="620" y="90" text-anchor="end" font-weight="700">Chat is full</text><text x="620" y="108" text-anchor="end">You must start a new chat,</text><text x="620" y="126" text-anchor="end">and it starts blank</text>
+</g></svg><p class="cap">Every message, file and answer takes room. Long files fill it fastest. It happens on every plan.</p>
+</div></div>
+<div class="card"><div class="ch orange">A log carries the story</div><div class="cb">
+<svg viewBox="0 0 640 170" width="100%" role="img" aria-label="Chat 1, Chat 2 and Chat 3 each read the log when they open and add a line when they close. The log runs underneath all of them and carries the story forward.">
+<g font-family="system-ui,sans-serif" font-size="14" fill="currentColor" text-anchor="middle">
+<rect x="20" y="10" width="160" height="50" rx="10" fill="#3B82F6" opacity=".15" stroke="#3B82F6"/><text x="100" y="40" font-weight="700">Chat 1 · full</text>
+<rect x="240" y="10" width="160" height="50" rx="10" fill="#3B82F6" opacity=".15" stroke="#3B82F6"/><text x="320" y="40" font-weight="700">Chat 2 · full</text>
+<rect x="460" y="10" width="160" height="50" rx="10" fill="#3B82F6" opacity=".15" stroke="#3B82F6"/><text x="540" y="40" font-weight="700">Chat 3 · today</text>
+<rect x="20" y="110" width="600" height="50" rx="10" fill="#22C55E" opacity=".15" stroke="#22C55E"/><text x="320" y="140" font-weight="700">LOG · one dated line per event · lasts forever</text>
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#ah)">
+<path d="M80 60 V106"/><path d="M120 106 V64"/><path d="M300 60 V106"/><path d="M340 106 V64"/><path d="M520 60 V106"/><path d="M560 106 V64"/></g>
+<text x="100" y="88" font-size="11">close ↓  open ↑</text><text x="320" y="88" font-size="11">close ↓  open ↑</text><text x="540" y="88" font-size="11">close ↓  open ↑</text>
+</g>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker></defs>
+</svg><p class="cap">Start of a chat: Claude reads the log. End: it adds one line. Chats come and go; the log stays.</p>
+</div></div>
+<div class="card"><div class="ch green">Checklist: step by step</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Step</th><th>Where / what to do</th><th>What you'll see</th></tr><tr><td>☐ 1 · Make the log</td><td>A Notion page or a document named <b>Log</b> (<a href='school-07.html'>lesson 07</a> helps you choose)</td><td>An empty page</td></tr><tr><td>☐ 2 · Connect it</td><td>Turn on the connector for that app in Claude's settings</td><td>Claude can open the page</td></tr><tr><td>☐ 3 · End a session</td><td>Say the CLOSE line below</td><td>One new dated line on the log</td></tr><tr><td>☐ 4 · Start the next chat</td><td>Say the OPEN line below</td><td>Claude tells you where things stand</td></tr><tr><td>☐ 5 · Check it</td><td>Open the log yourself</td><td>Short dated lines, newest last</td></tr></table></div><div class="qlab">CLOSE</div>
+<div class="quote">CLOSE. Add one line to my Log page: date — what happened today #topic.</div><div class="qlab">OPEN</div>
+<div class="quote">OPEN. Read my Log page and tell me the last three things that happened.</div><div class="qlab">A good log line</div>
+<div class="quote">261202 — Chose Notion for notes, Dropbox for files #setup</div>
+</div></div>
+<div class="card"><div class="ch orange">Chat vs. memory vs. log</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th></th><th>💬 Chat</th><th>🧠 Memory</th><th>🗒️ Log</th></tr><tr><td>Lasts</td><td>Until the chat fills or is deleted</td><td>Claude's choice, a summary</td><td>Forever, until you delete it</td></tr><tr><td>You can see it</td><td>Only in that chat</td><td>In settings</td><td>Any time, any device</td></tr><tr><td>You can fix it</td><td>No</td><td>Partly</td><td>Yes, any line</td></tr><tr><td>Dated events</td><td>No</td><td>No</td><td>Yes, every one</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Quick fixes</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problem</th><th>Fix</th></tr><tr><td>The new chat didn't know</td><td>You skipped CLOSE in the old chat, or OPEN in the new one</td></tr><tr><td>The log got long and messy</td><td>One line per event. No paragraphs</td></tr><tr><td>Two logs</td><td>Keep one. Delete or merge the other</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">REMEMBER</div><div class="m">Chats fill up. The log doesn't. CLOSE writes, OPEN reads.</div></div>
+<div class="pn"><a href='school-05.html'><small>← Previous</small>Claude Code in Plain Words</a><a class='next' href='school-07.html'><small>Next →</small>Where Your Files, Instructions and Log Live</a></div>
+<div class="foot">Claude School · Lesson 06</div></div></body></html>

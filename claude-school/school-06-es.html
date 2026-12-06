@@ -1,0 +1,80 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 Por qué cada chat necesita una bitácora · Escuela Claude</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index-es.html'>← Todas las lecciones</a><span>Lección 6</span><a class='lang' href='school-06.html'>English</a></div>
+<div class="hdr"><div><div class="lvl">ESCUELA CLAUDE · 06 · CONFIGURACIÓN</div><h1>Por qué cada chat necesita una bitácora</h1><p>Un chat tiene límite. Cuando se llena, el siguiente empieza en blanco, a menos que lo importante se haya guardado en otro lado.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">Lo que tendrás</div><div class="cb">
+<p class="goal">Una bitácora que cada chat lee al empezar y a la que agrega una línea al terminar, para que nada se pierda cuando un chat se llena.</p>
+</div></div>
+<div class="card"><div class="ch navy">Un chat se llena</div><div class="cb">
+<svg viewBox="0 0 640 150" width="100%" role="img" aria-label="Un chat se llena de vacío a lleno. Al principio Claude es preciso, a la mitad se borran detalles, al final el chat se llena y uno nuevo empieza en blanco.">
+<defs><linearGradient id="fill" x1="0" x2="1"><stop offset="0" stop-color="#22C55E"/><stop offset=".55" stop-color="#EAB308"/><stop offset="1" stop-color="#EF4444"/></linearGradient></defs>
+<rect x="20" y="30" width="600" height="34" rx="17" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<rect x="22" y="32" width="596" height="30" rx="15" fill="url(#fill)" opacity=".85"/>
+<g font-family="system-ui,sans-serif" font-size="13" fill="currentColor">
+<text x="20" y="20">Inicio</text><text x="300" y="20" text-anchor="middle">A la mitad</text><text x="620" y="20" text-anchor="end">Lleno</text>
+<text x="20" y="90" font-weight="700">Preciso</text><text x="20" y="108">Recuerda todo</text><text x="20" y="126">lo que dijiste</text>
+<text x="300" y="90" text-anchor="middle" font-weight="700">Se borran detalles</text><text x="300" y="108" text-anchor="middle">Lo del principio se resume</text><text x="300" y="126" text-anchor="middle">o se pierde</text>
+<text x="620" y="90" text-anchor="end" font-weight="700">El chat se llenó</text><text x="620" y="108" text-anchor="end">Tienes que abrir otro chat,</text><text x="620" y="126" text-anchor="end">y empieza en blanco</text>
+</g></svg><p class="cap">Cada mensaje, archivo y respuesta ocupa espacio. Los archivos largos lo llenan más rápido. Pasa en todos los planes.</p>
+</div></div>
+<div class="card"><div class="ch orange">La bitácora lleva la historia</div><div class="cb">
+<svg viewBox="0 0 640 170" width="100%" role="img" aria-label="Chat 1, 2 y 3 leen la bitácora al abrir y agregan una línea al cerrar. La bitácora corre debajo de todos y lleva la historia.">
+<g font-family="system-ui,sans-serif" font-size="14" fill="currentColor" text-anchor="middle">
+<rect x="20" y="10" width="160" height="50" rx="10" fill="#3B82F6" opacity=".15" stroke="#3B82F6"/><text x="100" y="40" font-weight="700">Chat 1 · lleno</text>
+<rect x="240" y="10" width="160" height="50" rx="10" fill="#3B82F6" opacity=".15" stroke="#3B82F6"/><text x="320" y="40" font-weight="700">Chat 2 · lleno</text>
+<rect x="460" y="10" width="160" height="50" rx="10" fill="#3B82F6" opacity=".15" stroke="#3B82F6"/><text x="540" y="40" font-weight="700">Chat 3 · hoy</text>
+<rect x="20" y="110" width="600" height="50" rx="10" fill="#22C55E" opacity=".15" stroke="#22C55E"/><text x="320" y="140" font-weight="700">BITÁCORA · una línea con fecha por evento · para siempre</text>
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#ah)">
+<path d="M80 60 V106"/><path d="M120 106 V64"/><path d="M300 60 V106"/><path d="M340 106 V64"/><path d="M520 60 V106"/><path d="M560 106 V64"/></g>
+<text x="100" y="88" font-size="11">cerrar ↓  abrir ↑</text><text x="320" y="88" font-size="11">cerrar ↓  abrir ↑</text><text x="540" y="88" font-size="11">cerrar ↓  abrir ↑</text>
+</g>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker></defs>
+</svg><p class="cap">Al empezar un chat: Claude lee la bitácora. Al terminar: agrega una línea. Los chats van y vienen; la bitácora se queda.</p>
+</div></div>
+<div class="card"><div class="ch green">Lista: paso a paso</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Paso</th><th>Dónde / qué hacer</th><th>Lo que verás</th></tr><tr><td>☐ 1 · Crea la bitácora</td><td>Una página de Notion o un documento llamado <b>Bitácora</b> (la <a href='school-07-es.html'>lección 07</a> te ayuda a elegir)</td><td>Una página vacía</td></tr><tr><td>☐ 2 · Conéctala</td><td>Enciende el conector de esa app en la configuración de Claude</td><td>Claude puede abrir la página</td></tr><tr><td>☐ 3 · Termina una sesión</td><td>Di la línea CERRAR de abajo</td><td>Una línea nueva con fecha en la bitácora</td></tr><tr><td>☐ 4 · Abre el siguiente chat</td><td>Di la línea ABRIR de abajo</td><td>Claude te dice cómo van las cosas</td></tr><tr><td>☐ 5 · Revisa</td><td>Abre tú la bitácora</td><td>Líneas cortas con fecha, la más nueva al final</td></tr></table></div><div class="qlab">CERRAR</div>
+<div class="quote">CERRAR. Agrega una línea a mi página Bitácora: fecha — lo que pasó hoy #tema.</div><div class="qlab">ABRIR</div>
+<div class="quote">ABRIR. Lee mi página Bitácora y dime las últimas tres cosas que pasaron.</div><div class="qlab">Una buena línea</div>
+<div class="quote">261202 — Elegí Notion para notas y Dropbox para archivos #config</div>
+</div></div>
+<div class="card"><div class="ch orange">Chat vs. memoria vs. bitácora</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th></th><th>💬 Chat</th><th>🧠 Memoria</th><th>🗒️ Bitácora</th></tr><tr><td>Dura</td><td>Hasta que se llena o se borra</td><td>Lo que Claude elija, resumido</td><td>Para siempre, hasta que la borres</td></tr><tr><td>La puedes ver</td><td>Solo en ese chat</td><td>En configuración</td><td>Cuando quieras, en cualquier aparato</td></tr><tr><td>La puedes corregir</td><td>No</td><td>En parte</td><td>Sí, cualquier línea</td></tr><tr><td>Eventos con fecha</td><td>No</td><td>No</td><td>Sí, todos</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Arreglos rápidos</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problema</th><th>Arreglo</th></tr><tr><td>El chat nuevo no sabía nada</td><td>Faltó CERRAR en el viejo o ABRIR en el nuevo</td></tr><tr><td>La bitácora quedó larga y revuelta</td><td>Una línea por evento. Nada de párrafos</td></tr><tr><td>Dos bitácoras</td><td>Deja una. Borra o junta la otra</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">RECUERDA</div><div class="m">Los chats se llenan. La bitácora no. CERRAR escribe, ABRIR lee.</div></div>
+<div class="pn"><a href='school-05-es.html'><small>← Anterior</small>Claude Code en palabras sencillas</a><a class='next' href='school-07-es.html'><small>Siguiente →</small>Dónde viven tus archivos, instrucciones y bitácora</a></div>
+<div class="foot">Escuela Claude · Lección 06</div></div></body></html>

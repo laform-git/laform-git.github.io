@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>09 Project Instructions: The Router · Claude School</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index.html'>← All lessons</a><span>Lesson 9</span><a class='lang' href='school-09-es.html'>Español</a></div>
+<div class="hdr"><div><div class="lvl">CLAUDE SCHOOL · 09 · SETUP</div><h1>Project Instructions: The Router</h1><p>Short instructions that point each chat to its own page, plus four words that run the whole system.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">What you'll have</div><div class="cb">
+<p class="goal">Project instructions that tell every chat where its page is, and how to open, save and close.</p>
+</div></div>
+<div class="card"><div class="ch green">Checklist: step by step</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Step</th><th>Where / what to do</th><th>What you'll see</th></tr><tr><td>☐ 1 · List your chats</td><td>Write the chats this project needs: Budget, Repairs, Garden…</td><td>A short list</td></tr><tr><td>☐ 2 · Make a page each</td><td>One Notion page per chat, same name (<a href='school-10.html'>lesson 10</a>)</td><td>Pages ready</td></tr><tr><td>☐ 3 · Paste the router</td><td>Project → <b>Instructions</b> → paste the box below, with your links</td><td>Instructions saved</td></tr><tr><td>☐ 4 · Name chats to match</td><td>Start each chat and name it exactly like its page</td><td>Chat names = page names</td></tr><tr><td>☐ 5 · Test</td><td>In the Budget chat, type <b>OPEN</b></td><td>Claude reads the Budget page and reports</td></tr></table></div><div class="qlab">Copy this into Instructions</div>
+<div class="quote">ROUTER — each chat&#x27;s name matches its page.
+Budget → [link to Budget page]
+Repairs → [link to Repairs page]
+Garden → [link to Garden page]
+Log → [link to Log page]
+
+OPEN — Read this chat&#x27;s page. Tell me what&#x27;s in progress and ask what we&#x27;re working on.
+TUNE — When I say &quot;remember&quot; or &quot;from now on&quot;, update this chat&#x27;s page now and show me the change.
+CLOSE — Update &quot;Now&quot; on the page with what&#x27;s current, and add one line to the Log: date — what happened.
+CHAT FULL — When this chat is getting long, tell me once, then run CLOSE.
+
+RULES
+- Short, plain answers.
+- If you&#x27;re not sure of a fact, say so.
+- Never write passwords or account numbers on a page; only where they&#x27;re kept.
+- Ask before deleting or sending anything.</div>
+</div></div>
+<div class="card"><div class="ch orange">The four words</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Say</th><th>When</th><th>Claude does</th></tr><tr><td>OPEN</td><td>Start of every chat</td><td>Reads the page, tells you where things stand</td></tr><tr><td>TUNE</td><td>"Remember…", "From now on…"</td><td>Writes the rule on the page right away</td></tr><tr><td>CLOSE</td><td>End of a session</td><td>Saves what's current, one line in the log</td></tr><tr><td>CHAT FULL</td><td>Claude warns you</td><td>Saves; you start a new chat with the same name</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Quick fixes</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problem</th><th>Fix</th></tr><tr><td>Claude opens the wrong page</td><td>The chat name doesn't match the page name. Rename the chat</td></tr><tr><td>Instructions keep growing</td><td>Move details to the chat's page; keep only the list and rules</td></tr><tr><td>A rule in two places</td><td>Keep it on one page only</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">REMEMBER</div><div class="m">Instructions point the way. Pages hold the details.</div></div>
+<div class="pn"><a href='school-08.html'><small>← Previous</small>When Your Computer Is Connected</a><a class='next' href='school-10.html'><small>Next →</small>One Notion Page per Chat</a></div>
+<div class="foot">Claude School · Lesson 09</div></div></body></html>

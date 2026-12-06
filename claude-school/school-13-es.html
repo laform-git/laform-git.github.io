@@ -1,0 +1,54 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13 Conecta Claude a tus apps · Escuela Claude</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index-es.html'>← Todas las lecciones</a><span>Lección 13</span><a class='lang' href='school-13.html'>English</a></div>
+<div class="hdr"><div><div class="lvl">ESCUELA CLAUDE · 13 · AVANZADO</div><h1>Conecta Claude a tus apps</h1><p>Los conectores dejan que Claude lea y actualice tu correo, calendario, notas y archivos. Tú apruebas lo que envía o cambia.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">Lo que tendrás</div><div class="cb">
+<p class="goal">Una app conectada, un trabajo útil hecho en ella, y el hábito de aprobar antes de que se envíe algo.</p>
+</div></div>
+<div class="card"><div class="ch green">Lista: paso a paso</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Paso</th><th>Dónde / qué hacer</th><th>Lo que verás</th></tr><tr><td>☐ 1 · Abre los conectores</td><td>Configuración de Claude → <b>Conectores</b></td><td>Una lista de apps</td></tr><tr><td>☐ 2 · Escoge una app</td><td>Empieza con Calendar o Notion; toca <b>Conectar</b></td><td>Una ventana para iniciar sesión</td></tr><tr><td>☐ 3 · Inicia sesión y permite</td><td>Entra a esa app; da permiso</td><td>La app aparece conectada</td></tr><tr><td>☐ 4 · Pruébalo</td><td>Usa una frase de abajo</td><td>Claude lee de la app</td></tr><tr><td>☐ 5 · Aprueba los envíos</td><td>Lee cada borrador o evento antes de decir sí</td><td>Nada se envía sin ti</td></tr></table></div><div class="qlab">Calendario</div>
+<div class="quote">Revisa mi calendario de la próxima semana. ¿Qué días están saturados? Sugiere dos bloques de 90 minutos para trabajo concentrado.</div><div class="qlab">Correo</div>
+<div class="quote">Busca los correos de [nombre] de esta semana y enlista lo que necesita de mí. Redacta una respuesta, no la envíes.</div><div class="qlab">Archivos a notas</div>
+<div class="quote">En Dropbox, busca el archivo más reciente con &quot;factura&quot; en el nombre. Resúmelo en cinco puntos y guarda el resumen como página nueva en mi página Finanzas de Notion.</div>
+</div></div>
+<div class="card"><div class="ch orange">Tres formas de entrar</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Forma</th><th>Ideal para</th><th>Funciona desde</th></tr><tr><td>🔌 Conector</td><td>Correo, calendario, notas, archivos en línea</td><td>Cualquier chat, también el celular</td></tr><tr><td>💻 Carpeta</td><td>Trabajos grandes con archivos de tu computadora</td><td>Solo esa computadora (<a href='school-08-es.html'>lección 08</a>)</td></tr><tr><td>🌐 Navegador</td><td>Sitios sin conector</td><td>Claude da clics por ti; tú inicias sesión</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Arreglos rápidos</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problema</th><th>Arreglo</th></tr><tr><td>"Revisa mi correo" dio basura</td><td>Di de quién, qué días y qué necesitas</td></tr><tr><td>Se envió algo que no querías</td><td>Lee siempre los borradores antes de aprobar</td></tr><tr><td>El chat va lento y con ruido</td><td>Enciende solo los conectores que ese chat necesita</td></tr><tr><td>El conector dejó de funcionar</td><td>Desconéctalo y vuelve a conectarlo en configuración</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">RECUERDA</div><div class="m">Conecta solo lo que necesitas. Aprueba antes de que envíe.</div></div>
+<div class="pn"><a href='school-12-es.html'><small>← Anterior</small>Claude puede hacer más de lo que crees</a><a class='next' href='school-14-es.html'><small>Siguiente →</small>Deja que Claude trabaje mientras no estás</a></div>
+<div class="foot">Escuela Claude · Lección 13</div></div></body></html>

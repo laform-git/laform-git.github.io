@@ -1,0 +1,62 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 Una página de Notion por chat · Escuela Claude</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index-es.html'>← Todas las lecciones</a><span>Lección 10</span><a class='lang' href='school-10.html'>English</a></div>
+<div class="hdr"><div><div class="lvl">ESCUELA CLAUDE · 10 · CONFIGURACIÓN</div><h1>Una página de Notion por chat</h1><p>Cada chat tiene una página: qué cubre, cómo trabaja, qué pasa ahora. Más una bitácora, un buzón y un perfil.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">Lo que tendrás</div><div class="cb">
+<p class="goal">Una página para cada chat, más Bitácora, Buzón y Perfil, todo funcionando con ABRIR y CERRAR.</p>
+</div></div>
+<div class="card"><div class="ch green">Lista: paso a paso</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Paso</th><th>Dónde / qué hacer</th><th>Lo que verás</th></tr><tr><td>☐ 1 · Conecta Notion</td><td>Configuración de Claude → <b>Conectores</b> → Notion</td><td>Notion conectado</td></tr><tr><td>☐ 2 · Crea una página de chat</td><td>Página nueva en Notion con tres títulos: ALCANCE, CÓMO TRABAJA, AHORA</td><td>Una página como el cuadro de abajo</td></tr><tr><td>☐ 3 · Crea la Bitácora</td><td>Una página llamada Bitácora, una línea con fecha por evento</td><td>Una bitácora vacía</td></tr><tr><td>☐ 4 · Crea el Buzón</td><td>Una tabla de Notion con columnas: Asunto, Para chat, Hecho</td><td>Una tabla vacía</td></tr><tr><td>☐ 5 · Crea el Perfil</td><td>Una página con datos que cualquier chat puede necesitar: aparatos, apps, preferencias</td><td>Una página corta</td></tr><tr><td>☐ 6 · Prueba</td><td>En el chat: ABRIR, una tarea chica, CERRAR. Chat nuevo: ABRIR</td><td>El chat nuevo sabe lo que pasó</td></tr></table></div><div class="qlab">Copia esto como página de chat</div>
+<div class="quote">ALCANCE
+Qué cubre este chat: [reparaciones de la casa]. No: [cuentas].
+
+CÓMO TRABAJA
+- [Siempre da un costo aproximado]
+- [Pregunta antes de llamar a alguien]
+
+AHORA
+- [Calentador: cotización pedida, esperando]
+- Siguiente paso: [comparar dos cotizaciones]</div><div class="qlab">Mandar una nota a otro chat</div>
+<div class="quote">Manda esto a Jardín: comprar mantillo antes del sábado.</div>
+</div></div>
+<div class="card"><div class="ch orange">Qué va dónde</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Parte</th><th>Cambia</th><th>Guarda</th></tr><tr><td>ALCANCE</td><td>Casi nunca</td><td>Qué cubre este chat y qué no</td></tr><tr><td>CÓMO TRABAJA</td><td>Cuando dices "recuerda"</td><td>Las reglas de este chat</td></tr><tr><td>AHORA</td><td>En cada CERRAR</td><td>Solo lo vigente hoy</td></tr><tr><td>Bitácora</td><td>En cada CERRAR, una línea</td><td>Lo que pasó, con fecha</td></tr><tr><td>Buzón</td><td>"Manda esto a…"</td><td>Notas esperando a otro chat</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Arreglos rápidos</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problema</th><th>Arreglo</th></tr><tr><td>Historia acumulándose en AHORA</td><td>Lo pasado son líneas de bitácora; AHORA es solo hoy</td></tr><tr><td>El chat siguiente empezó con una página vieja</td><td>Se te olvidó CERRAR</td></tr><tr><td>La página quedó enorme</td><td>Recórtala. Una página corta y al día se lee mejor</td></tr><tr><td>Se perdió un chat</td><td>Abre uno nuevo con el mismo nombre y di ABRIR. No se pierde nada</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">RECUERDA</div><div class="m">ABRIR lee. CERRAR guarda. La página lo lleva todo.</div></div>
+<div class="pn"><a href='school-09-es.html'><small>← Anterior</small>Instrucciones del proyecto: el directorio</a><a class='next' href='school-11-es.html'><small>Siguiente →</small>Por qué esta es la forma correcta</a></div>
+<div class="foot">Escuela Claude · Lección 10</div></div></body></html>

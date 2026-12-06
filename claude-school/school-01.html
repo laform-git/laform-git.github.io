@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>01 What AI Is and How Chats Work · Claude School</title><link rel="stylesheet" href="style.css?v=3"><link rel="stylesheet" href="theme.css?v=3"><script src="theme.js?v=3"></script>
+<style>
+.quote{font-family:Menlo,Consolas,monospace;font-size:15px;background:#F1F5F9;border-left:6px solid #7C3AED;border-radius:8px;padding:12px 14px;margin:10px 0 0;color:#1F2937;white-space:pre-wrap}
+.qlab{font-size:13px;font-weight:700;letter-spacing:.06em;color:#6D28D9;margin-top:14px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:8px 8px;border-top:1px solid #E5E7EB}
+.tbl th{font-size:13px;letter-spacing:.05em;color:#6B7280;border-top:none}
+.tbl td:first-child{font-weight:700;width:30%}
+.tw{overflow-x:auto}
+.goal{font-size:17px;margin:0}
+.goal li{margin:4px 0}
+details.q{border:2px solid #CBD5E1;border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+details.q summary{font-weight:700;cursor:pointer}
+details.q p{margin:8px 0 0}
+.practice li{margin:8px 0;font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mini .box h3{font-size:17px}
+.mini.two{grid-template-columns:repeat(2,1fr)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:center}
+.flow .chip{background:#fff;border:2px solid #CBD5E1;border-radius:10px;padding:6px 10px;font-size:15px;font-weight:600}
+.flow .ar{font-size:20px;color:#64748B;font-weight:700}
+@media (max-width:640px){.mini,.mini.two{grid-template-columns:1fr}.tbl td:first-child{width:36%}}
+html.dark .quote{background:#23272e;color:#e6e7e9}
+html.dark .tbl th,html.dark .tbl td{border-top-color:#3a3d42}
+html.dark details.q,html.dark .flow .chip{background:#26282b;border-color:#3a3d42;color:#e6e7e9}
+@media print{details.q{break-inside:avoid}details.q p{display:block}}
+.ch.pur{background:#7C3AED}.ch.gry2{background:#64748B}
+.lv{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;background:#7C3AED;color:#fff;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.steps>div{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.steps .n{flex:none}
+</style></head><body><div class="wrap">
+<div class="top"><a href='index.html'>← All lessons</a><span>Lesson 1</span><a class='lang' href='school-01-es.html'>Español</a></div>
+<div class="hdr"><div><div class="lvl">CLAUDE SCHOOL · 01 · BASICS</div><h1>What AI Is and How Chats Work</h1><p>Claude writes answers from patterns it learned by reading a huge amount of text. Here&#x27;s how to use its three kinds of conversation.</p></div><svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#F97316" stroke-width="3.4" stroke-linecap="round"><line x1="20" y1="4" x2="20" y2="15"/><line x1="20" y1="25" x2="20" y2="36"/><line x1="4" y1="20" x2="15" y2="20"/><line x1="25" y1="20" x2="36" y2="20"/><line x1="8.7" y1="8.7" x2="16.5" y2="16.5"/><line x1="23.5" y1="23.5" x2="31.3" y2="31.3"/><line x1="31.3" y1="8.7" x2="23.5" y2="16.5"/><line x1="16.5" y1="23.5" x2="8.7" y2="31.3"/></g></svg></div>
+<div class="card"><div class="ch navy">What you'll have</div><div class="cb">
+<p class="goal">You'll know which of the three ways to talk to Claude fits what you need, and you'll have tried each one.</p>
+</div></div>
+<div class="card"><div class="ch green">Checklist: step by step</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Step</th><th>Where / what to do</th><th>What you'll see</th></tr><tr><td>☐ 1 · Open Claude</td><td>claude.ai on the computer, or the Claude app on your phone</td><td>An empty message box</td></tr><tr><td>☐ 2 · Ask a quick question</td><td>Click <b>New chat</b> and type one question</td><td>An answer in a few seconds</td></tr><tr><td>☐ 3 · Keep the chat going</td><td>Reply in the same chat: "shorter", "give me an example"</td><td>Claude builds on what it already said</td></tr><tr><td>☐ 4 · Find your chats</td><td>Left sidebar, or <b>Chats</b></td><td>Every chat you've had, with a name</td></tr><tr><td>☐ 5 · See a project</td><td>Left sidebar → <b>Projects</b> (<a href='school-04.html'>lesson 04</a>)</td><td>Folders that hold several chats</td></tr></table></div><div class="qlab">Try this first</div>
+<div class="quote">Explain what a GFCI outlet is in three short sentences, like I&#x27;m new to it.</div>
+</div></div>
+<div class="card"><div class="ch orange">Which kind of conversation</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>You need</th><th>Use</th></tr><tr><td>A one-time question</td><td>New chat</td></tr><tr><td>A topic you'll come back to</td><td>Keep using the same chat</td></tr><tr><td>A whole area of life or work</td><td>A project (<a href='school-04.html'>lesson 04</a>)</td></tr><tr><td>The answer is too long</td><td>Reply "shorter, 3 bullets"</td></tr></table></div>
+</div></div>
+<div class="card"><div class="ch red">Quick fixes</div><div class="cb">
+<div class="tw"><table class="tbl"><tr><th>Problem</th><th>Fix</th></tr><tr><td>Claude said something that sounds wrong</td><td>Ask "How sure are you? Where is that from?" and check it (<a href='school-02.html'>lesson 02</a>)</td></tr><tr><td>It forgot what you said earlier</td><td>The chat is long. Start a new chat and paste a short summary</td></tr><tr><td>You can't find an old chat</td><td>Search box in the sidebar, or name chats by topic</td></tr></table></div>
+</div></div>
+<div class="rem"><div class="k">REMEMBER</div><div class="m">Quick question: new chat. Ongoing topic: same chat. Whole area: project.</div></div>
+<div class="pn"><a href='index.html'><small>← Back</small>All lessons</a><a class='next' href='school-02.html'><small>Next →</small>Ask Well, Check, Stay Safe</a></div>
+<div class="foot">Claude School · Lesson 01</div></div></body></html>
