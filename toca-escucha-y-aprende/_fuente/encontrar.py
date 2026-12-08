@@ -5,6 +5,10 @@ def ol(*x): return '<ol>' + ''.join(f'<li>{i}</li>' for i in x) + '</ol>'
 
 LIB = 'https://laform-git.github.io/noemi/'
 
+def P(t, i, siri, adulto=False):
+    return (f'<a href="https://podcasts.apple.com/mx/podcast/id{i}">{t}</a>' + (' ⚠' if adulto else '') +
+            f'<br><small>Siri: «Oye Siri, pon el podcast {siri}»</small>')
+
 # (archivo, título, resumen, secciones)
 PAGINAS = [
  ('encontrar.html', 'Cómo encontrar contenido para Noemi',
@@ -47,20 +51,28 @@ PAGINAS = [
   'Para ella: <b>Podcasts → Biblioteca</b>. Para buscar nuevos: <b>Buscar → «cuentos para niños»</b> → Seguir.',
   [("El camino de Noemi", [
      ol('Abre <b>Podcasts</b>.', 'Toca <b>Biblioteca</b> (abajo).', 'Ahí están los programas que sigue. Toca uno y luego un episodio.'),
-     '<p>O con Siri: «<b>Oye Siri, pon el podcast Cráneo</b>».</p>']),
+     '<p><b>Con Siri:</b> «Oye Siri, pon el podcast …» y el nombre. Para seguir: «<b>Oye Siri, siguiente episodio</b>», «<b>pausa</b>», «<b>adelanta 30 segundos</b>».</p>']),
    ("Buscar podcasts nuevos (mamá)", [
      ol('Abre <b>Podcasts</b> y toca <b>Buscar</b> (la lupa, abajo a la derecha).',
         'Escribe o dicta, por ejemplo: «cuentos para niños», «ciencia para niños», «historia de México para niños».',
         'También puedes entrar a la categoría <b>Niños y familia</b>.',
         'Toca un programa y <b>escucha un episodio tú primero</b>.',
         'Si te gusta, toca <b>Seguir</b> (o el «+»). Ya aparece en la Biblioteca de ella.')]),
-   ("Los que ya elegimos", [
-     f'<p>Estos están en <a href="{LIB}">Mi librería</a> → Podcasts. Búscalos por nombre y tócales <b>Seguir</b>:</p>',
-     ul('Niños católicos', 'El Evangelio del domingo para niños', 'Cráneo: ciencia para niños curiosos', 'Cuentos de buenas noches para niñas rebeldes',
-        'Cuentos para niños y niñas', 'Cuentopía', 'Mitología griega y romana', 'Dioses, héroes y monstruos',
-        'Historiografía mexicana', 'Astrobitácora', 'Descubrimientos (Radio Educación)')]),
+   ("Guardarlos en su iPhone (una sola vez)", [
+     ol('Abre esta página <b>en el iPhone de Noemi</b>.', 'Toca el nombre de un podcast: se abre la app <b>Podcasts</b>.', 'Toca <b>Seguir</b> (o «+»).', 'Regresa aquí y sigue con el próximo.'),
+     '<p>Después todos aparecen en <b>Podcasts → Biblioteca</b>. Debajo de cada uno va lo que ella le dice a Siri.</p>']),
+   ("Fe", [
+     ul(P('Niños católicos', '1541675848', 'Niños católicos'), P('El Evangelio del domingo para niños', '1593731761', 'El Evangelio del domingo para niños'))]),
+   ("Ciencia", [
+     ul(P('Cráneo: ciencia para niños curiosos', '1701287435', 'Cráneo'), P('Descubrimientos: ciencia de Radio Educación', '1697954589', 'Descubrimientos'), P('Astrobitácora: astronomía', '1476802627', 'Astrobitácora', True), P('Cometa Colín (nuevo)', '1484845220', 'Cometa Colín'))]),
+   ("Cuentos", [
+     ul(P('Cuentos de buenas noches para niñas rebeldes', '1643740029', 'Cuentos de buenas noches para niñas rebeldes'), P('Cuentos para niños y niñas', '1504016736', 'Cuentos para niños y niñas'), P('Cuentopía', '801041888', 'Cuentopía'), P('Buenas noches, Cráneo (nuevo)', '1715070171', 'Buenas noches Cráneo'), P('Cuentos Increíbles (nuevo)', '1578971025', 'Cuentos Increíbles'), P('Había una vez, de Naran Xadul (nuevo)', '1555761441', 'Había una vez'))]),
+   ("Historia, leyendas y mitología", [
+     ul(P('Historiografía mexicana: historia de México', '1415566127', 'Historiografía mexicana', True), P('Mitología griega y romana', '1597487657', 'Mitología griega y romana', True), P('Dioses, héroes y monstruos', '1753054511', 'Dioses, héroes y monstruos', True), P('Tres Cuentos: leyendas de Latinoamérica (nuevo)', '1352098030', 'Tres Cuentos', True))]),
+   ("Ojo", [
+     '<p>Los marcados con <b>⚠</b> están hechos para adultos o para todo público: <b>escuchen un episodio antes</b>. Si Siri no encuentra uno, díganle el nombre más despacio o ábranlo desde la Biblioteca.</p>']),
    ("Para escuchar sin señal", [
-     ul('Abre <span class="path">Configuración → Apps → Podcasts</span> y activa <b>Descargas automáticas</b>. Los episodios nuevos de lo que sigue se bajan solos.',
+     ul('En Podcasts: <b>Configuración → Descargas</b>, activa <b>Descargar automáticamente</b> para los programas que sigue.',
         'Para uno solo: en el episodio, toca «…» → <b>Descargar episodio</b>.')]),
   ]),
 
