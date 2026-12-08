@@ -1,6 +1,6 @@
 # BRIEF — ¿Cómo encontrar contenido para Noemi?
 
-Estado: BRIEF (no publicado). Cuando Oscar diga, se convierte en lecciones de «Toca, escucha y aprende».
+Estado: PUBLICADO 261208 → encontrar*.html (fuente: _fuente/encontrar.py). Editar encontrar.py, no este brief.
 Público: MAMÁ (Cynthia). Ella sí puede ver la pantalla, así que aquí se permiten palabras visuales.
 Reglas de la serie: español de México, una parte por pantalla, botón Atrás, sin contenido personal, sin apps de Meta.
 

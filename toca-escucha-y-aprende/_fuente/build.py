@@ -3,6 +3,7 @@ import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from contenido import LECCIONES as NIVEL1
 from nivel2 import LECCIONES2, APPS
 from lupa import LUPA_SECS, LUPA_APPLE, LUPA_SUM
+from encontrar import PAGINAS as ENC
 from nivel3 import LECCIONES3
 from nivel4 import LECCIONES4, REPASO_INTRO
 LECCIONES = NIVEL1 + LECCIONES2 + LECCIONES3 + LECCIONES4
@@ -122,6 +123,16 @@ def lupa():
             f'  <p class="kicker">{SERIE} · Para ella y para mamá</p>\n  <h1>Cómo usar la Lupa</h1>\n  <p class="vo-sum">{LUPA_SUM}</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
             '\n  <nav class="end" aria-label="Más">\n    <a href="./"><small>Inicio</small>Todas las lecciones</a>\n    <a class="next" href="apps.html"><small>Para mamá</small>Apps recomendadas</a>\n  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
 
+def encontrar(i):
+    f, t, suma, S = ENC[i]
+    secs = [f'  <section class="sec say" style="--k:var(--c{k%6+1})">\n    <h2>{h}</h2>\n    ' + '\n    '.join(parts) + '\n  </section>\n' for k, (h, parts) in enumerate(S)]
+    sig = ENC[i+1] if i+1 < len(ENC) else None
+    nxt = f'    <a class="next" href="{sig[0]}"><small>Siguiente</small>{sig[1]}</a>\n' if sig else '    <a class="next" href="para-mama.html"><small>Para mamá</small>Todo para mamá</a>\n'
+    ini = '' if i == 0 else '    <a href="encontrar.html"><small>Inicio</small>Cómo encontrar contenido</a>\n'
+    return (HEAD + f'<title>{t} · {SERIE}</title>\n{FONT}\n<link rel="stylesheet" href="mama.css">\n<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>\n</head><body>\n<main class="wrap">\n'
+            f'  <p class="kicker">{SERIE} · Para mamá · Encontrar contenido</p>\n  <h1>{t}</h1>\n  <p class="vo-sum">{suma}</p>\n\n' + VOICE + '\n' + '\n'.join(secs) +
+            '\n  <nav class="end" aria-label="Más">\n' + ini + nxt + '  </nav>\n</main>\n<script src="mama.js"></script>\n</body></html>\n')
+
 AYUDA_APPLE = ('  <section class="help" aria-labelledby="ap"><h2 id="ap">Ayuda de Apple</h2><p>Apple tiene guías en español y un equipo de soporte de accesibilidad por teléfono, chat o en tienda: '
                '<a href="https://support.apple.com/es-lamr/111749" target="_blank" rel="noopener">cómo pedir ayuda</a> · '
                '<a href="https://support.apple.com/es-lamr/guide/iphone/iph3e2e4367/ios" target="_blank" rel="noopener">guía de accesibilidad del iPhone</a>.</p></section>\n')
@@ -130,6 +141,9 @@ VO_BOX = ('  <a class="vo" href="voiceover.html"><span class="t">Encender y apag
           '<span class="s">Tres clics al botón lateral, o «Oye Siri, activa VoiceOver». Aquí están todas las formas.</span></a>\n'
           '  <a class="vo" href="lupa.html" style="background:#7a3e0f"><span class="t">Cómo usar la Lupa</span>'
           '<span class="s">Mantén presionado el botón de acción: lee etiquetas, encuentra puertas y personas. Para ella y para mamá.</span></a>\n')
+
+ENC_BOX = ('  <a class="vo" href="encontrar.html" style="background:#1d4ed8"><span class="t">Cómo encontrar contenido para Noemi</span>'
+           '<span class="s">Audible, Podcasts, Spotify, YouTube y audiolibros gratis: una página por app.</span></a>\n')
 
 MAMA_SERIE = '  <a class="apps" href="../iphone-y-ios/" style="margin-bottom:14px">iPhone y iOS<small>Para mamá: clases de iPhone desde cero, y cómo enseñarle a su hija.</small></a>\n'
 
@@ -222,7 +236,7 @@ def para_mama():
     niveles = ''.join(f'  <section class="lvl" aria-labelledby="n{k}">\n    <h2 id="n{k}">{html.escape(nombre)}</h2>\n    <ol>\n{lista(Ls)}\n    </ol>\n  </section>\n'
                       for k, (nombre, Ls) in enumerate(NIVELES, 1))
     cuerpo = (f'  <h1>Para mamá</h1>\n  <p class="lede">{SERIE}: notas de cada lección y todo lo que necesitas para acompañarla. La página de ella quedó solo con sus lecciones, para que con VoiceOver llegue rápido.</p>\n'
-              + VO_BOX + niveles + AYUDA_APPLE + MAMA_SERIE +
+              + VO_BOX + ENC_BOX + niveles + AYUDA_APPLE + MAMA_SERIE +
               '  <a class="apps" href="apps.html">Apps recomendadas<small>Las mejores apps para personas con discapacidad visual, y cómo elegir una nueva.</small></a>\n'
               '  <section class="help" aria-labelledby="pr"><h2 id="pr">Su progreso y sus premios</h2>'
               '<p>Cada lección guarda en su iPhone dónde se quedó, cuántas estrellas ganó y si la terminó. Al terminar una lección gana un sonido para «Mis sonidos». Al terminar todo, su diploma. Las lecciones suenan al acertar y al terminar; ella puede apagar esos sonidos en «Mis sonidos». Si el iPhone está en silencio, quizá no se oigan.</p>'
@@ -316,4 +330,6 @@ open(f'{OUT}/apps.html', 'w').write(atras(apps(), './', 'todas las lecciones'))
 open(f'{OUT}/voiceover.html', 'w').write(atras(voiceover(), './', 'todas las lecciones'))
 open(f'{OUT}/lupa.html', 'w').write(atras(lupa(), './', 'todas las lecciones'))
 open(f'{OUT}/leccion-1-padres.html', 'w').write(redirect('leccion-1-mama.html'))
+for i, P in enumerate(ENC):
+    open(f'{OUT}/{P[0]}', 'w').write(atras(encontrar(i), 'para-mama.html' if i == 0 else 'encontrar.html', 'para mamá' if i == 0 else 'cómo encontrar contenido'))
 print('ok')

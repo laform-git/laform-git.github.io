@@ -1,0 +1,50 @@
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Podcasts de Apple · Toca, escucha y aprende</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="mama.css">
+<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>
+</head><body>
+<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px"><a href="encontrar.html" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 'Atkinson Hyperlegible',Verdana,system-ui,sans-serif;text-decoration:none">‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: cómo encontrar contenido</span></a></nav>
+<main class="wrap">
+  <p class="kicker">Toca, escucha y aprende · Para mamá · Encontrar contenido</p>
+  <h1>Podcasts de Apple</h1>
+  <p class="vo-sum">Para ella: <b>Podcasts → Biblioteca</b>. Para buscar nuevos: <b>Buscar → «cuentos para niños»</b> → Seguir.</p>
+
+  <button type="button" class="all" id="all"><span id="all-i" aria-hidden="true">▶</span><span id="all-t">Escuchar todo</span></button>
+  <div class="voice">
+    <label for="voz">Voz</label>
+    <select id="voz"><option value="">Automática</option></select>
+    <button type="button" id="probar">Probar</button>
+    <p class="hint">¿No aparece la voz que quieres? En Configuración busca «Voces», descarga una en español, cierra Safari por completo y vuelve a abrir esta página.</p>
+  </div>
+
+  <section class="sec say" style="--k:var(--c1)">
+    <h2>El camino de Noemi</h2>
+    <ol><li>Abre <b>Podcasts</b>.</li><li>Toca <b>Biblioteca</b> (abajo).</li><li>Ahí están los programas que sigue. Toca uno y luego un episodio.</li></ol>
+    <p>O con Siri: «<b>Oye Siri, pon el podcast Cráneo</b>».</p>
+  </section>
+
+  <section class="sec say" style="--k:var(--c2)">
+    <h2>Buscar podcasts nuevos (mamá)</h2>
+    <ol><li>Abre <b>Podcasts</b> y toca <b>Buscar</b> (la lupa, abajo a la derecha).</li><li>Escribe o dicta, por ejemplo: «cuentos para niños», «ciencia para niños», «historia de México para niños».</li><li>También puedes entrar a la categoría <b>Niños y familia</b>.</li><li>Toca un programa y <b>escucha un episodio tú primero</b>.</li><li>Si te gusta, toca <b>Seguir</b> (o el «+»). Ya aparece en la Biblioteca de ella.</li></ol>
+  </section>
+
+  <section class="sec say" style="--k:var(--c3)">
+    <h2>Los que ya elegimos</h2>
+    <p>Estos están en <a href="https://laform-git.github.io/noemi/">Mi librería</a> → Podcasts. Búscalos por nombre y tócales <b>Seguir</b>:</p>
+    <ul><li>Niños católicos</li><li>El Evangelio del domingo para niños</li><li>Cráneo: ciencia para niños curiosos</li><li>Cuentos de buenas noches para niñas rebeldes</li><li>Cuentos para niños y niñas</li><li>Cuentopía</li><li>Mitología griega y romana</li><li>Dioses, héroes y monstruos</li><li>Historiografía mexicana</li><li>Astrobitácora</li><li>Descubrimientos (Radio Educación)</li></ul>
+  </section>
+
+  <section class="sec say" style="--k:var(--c4)">
+    <h2>Para escuchar sin señal</h2>
+    <ul><li>Abre <span class="path">Configuración → Apps → Podcasts</span> y activa <b>Descargas automáticas</b>. Los episodios nuevos de lo que sigue se bajan solos.</li><li>Para uno solo: en el episodio, toca «…» → <b>Descargar episodio</b>.</li></ul>
+  </section>
+
+  <nav class="end" aria-label="Más">
+    <a href="encontrar.html"><small>Inicio</small>Cómo encontrar contenido</a>
+    <a class="next" href="encontrar-spotify.html"><small>Siguiente</small>Spotify</a>
+  </nav>
+</main>
+<script src="mama.js"></script>
+</body></html>
