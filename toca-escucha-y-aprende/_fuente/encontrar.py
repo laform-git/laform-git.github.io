@@ -36,11 +36,11 @@ PAGINAS = [
   ]),
 
  ('encontrar-audible.html', 'Audible: audiolibros',
-  'Para ella, siempre el mismo camino: <b>Audible → Biblioteca → Listas → Noemi → toca el libro → Reproducir</b>.',
+  'Para ella, siempre el mismo camino: <b>Audible → Librería → Listas → Noemi → toca el libro → Reproducir</b>.',
   [("El camino de Noemi, paso a paso", [
      ol('Abre <b>Audible</b>. Con Siri: «<b>Oye Siri, abre Audible</b>».',
-        'Abajo hay una fila de botones. Toca <b>Biblioteca</b>. Con VoiceOver: toca la parte de abajo de la pantalla y desliza a la derecha hasta oír «Biblioteca», luego toca dos veces.',
-        'Arriba, debajo de «Biblioteca», hay otra fila: Todo, Podcasts, <b>Listas</b>… Toca <b>Listas</b>. (En algunos iPhone dice <b>Colecciones</b>; es lo mismo.)',
+        'Abajo hay una fila de botones. Toca <b>Librería</b>. Con VoiceOver: toca la parte de abajo de la pantalla y desliza a la derecha hasta oír «Librería», luego toca dos veces.',
+        'Arriba, debajo de «Librería», hay otra fila: Todo, Podcasts, <b>Listas</b>… Toca <b>Listas</b>.',
         'Toca <b>Noemi</b>. Ahí están solo sus libros.',
         'Toca el libro que quiere. Empieza a sonar, o toca <b>Reproducir</b>.'),
      '<p>Para regresar: el botón <b>Atrás</b> arriba a la izquierda, o con VoiceOver, frota dos dedos en forma de «Z».</p>']),
@@ -50,9 +50,9 @@ PAGINAS = [
         '<b>Adelantar 30 segundos:</b> botón a la derecha de Reproducir.',
         'Audible <b>recuerda dónde se quedó</b>. La próxima vez sigue solo.')]),
    ("Hacer la lista «Noemi» (mamá, una sola vez)", [
-     ol('Abre Audible → <b>Biblioteca</b> → <b>Listas</b>.', 'Toca <b>Crear</b> (o «+»).', 'Escribe <b>Noemi</b> y toca <b>Guardar</b>.')]),
+     ol('Abre Audible → <b>Librería</b> → <b>Listas</b>.', 'Toca <b>Crear</b> (o «+»).', 'Escribe <b>Noemi</b> y toca <b>Guardar</b>.')]),
    ("Agregar un libro a su lista (mamá)", [
-     ol('En la Biblioteca, busca el libro.', 'Toca los <b>tres puntos «…»</b> junto al libro.', 'Toca <b>Agregar a lista</b> (o «Añadir a colección»).', 'Elige <b>Noemi</b>.'),
+     ol('En la Librería, busca el libro.', 'Toca los <b>tres puntos «…»</b> junto al libro.', 'Toca <b>Agregar a lista</b>.', 'Elige <b>Noemi</b>.'),
      '<p>Pon pocos libros a la vez, y los nuevos arriba: así ella encuentra rápido el que está escuchando.</p>']),
    ("Para escuchar sin señal", [
      ul('Toca el libro una vez con internet para <b>descargarlo</b>. Cuando termina de bajar, se escucha sin señal (en el coche, de viaje).',
