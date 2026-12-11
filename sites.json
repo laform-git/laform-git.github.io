@@ -314,7 +314,7 @@
   {
     "name": "Toca, escucha y aprende",
     "section": "Noemi",
-    "path": "toca-escucha-y-aprende/",
+    "path": "https://laform-git.github.io/noemi/toca-escucha-y-aprende/",
     "blurb": "Lecciones para aprender a usar el iPhone con VoiceOver y Siri, desde cero.",
     "langs": "Español",
     "status": "Live",
@@ -325,7 +325,7 @@
   {
     "name": "iPhone y iOS",
     "section": "Noemi",
-    "path": "iphone-y-ios/",
+    "path": "https://laform-git.github.io/noemi/iphone-y-ios/",
     "label": "Para mamá",
     "blurb": "Clases de iPhone desde cero para mamá, y cómo enseñarle a su hija con «Toca, escucha y aprende».",
     "langs": "Español",
@@ -481,7 +481,7 @@
   {
     "name": "Mi librería",
     "section": "Noemi",
-    "path": "https://laform-git.github.io/noemi/",
+    "path": "https://laform-git.github.io/noemi/libreria.html",
     "blurb": "Audiolibros, cuentos, podcasts y videos en español, con un reproductor sencillo para VoiceOver.",
     "langs": "Español",
     "status": "Live",
