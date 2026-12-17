@@ -2,13 +2,13 @@
   {
     "name": "Christianity and Islam",
     "section": "Faith",
-    "path": "christianity-and-islam/",
+    "path": "books/christianity-and-islam/",
     "blurb": "What Muslims believe, the Crusades, the hard questions, and the Catholic response.",
     "status": "Live",
     "langs": "English · Español",
     "name_es": "Cristianismo e Islam",
     "blurb_es": "Lo que creen los musulmanes, las Cruzadas, las preguntas difíciles y la respuesta católica.",
-    "path_es": "christianity-and-islam/#es/",
+    "path_es": "books/christianity-and-islam/#es/",
     "sym": "Ci",
     "num": 1,
     "icon": "<path d=\"M20 14v36M12 24h16\"/><path d=\"M50 20a13 13 0 1 0 0 24a10 10 0 1 1 0-24z\"/>"
@@ -16,7 +16,7 @@
   {
     "name": "The Church",
     "section": "Faith",
-    "path": "the-church/",
+    "path": "books/the-church/",
     "label": "Apologetics",
     "blurb": "A study series for the honest skeptic: what the Church built, tested against the evidence, and why.",
     "langs": "English · Español",
@@ -24,7 +24,7 @@
     "name_es": "La Iglesia",
     "label_es": "Apologética",
     "blurb_es": "Una serie de estudio para el escéptico honesto: lo que la Iglesia construyó, puesto a prueba frente a la evidencia, y por qué.",
-    "path_es": "the-church/#es/",
+    "path_es": "books/the-church/#es/",
     "sym": "Ch",
     "num": 2,
     "icon": "<path d=\"M32 6v10M28 10h8\"/><path d=\"M14 54V30l18-14l18 14v24z\"/><path d=\"M27 54V42a5 5 0 0 1 10 0v12\"/>"
@@ -32,7 +32,7 @@
   {
     "name": "Apologetics Q&A",
     "section": "Faith",
-    "path": "apologetics-qa/",
+    "path": "books/apologetics-qa/",
     "label": "Apologetics",
     "blurb": "163 questions about God, Christ, the Church, history and morality, each with a short answer, Catechism references and a question for class.",
     "langs": "English · Español",
@@ -40,7 +40,7 @@
     "name_es": "Apologética: preguntas y respuestas",
     "label_es": "Apologética",
     "blurb_es": "163 preguntas sobre Dios, Cristo, la Iglesia, la historia y la moral, cada una con una respuesta breve, referencias al Catecismo y una pregunta para la clase.",
-    "path_es": "apologetics-qa/#es/",
+    "path_es": "books/apologetics-qa/#es/",
     "sym": "Qa",
     "num": 19,
     "icon": "<path d=\"M8 10h48v32H30l-12 10v-10H8z\"/><path d=\"M27 21a5 5 0 1 1 7 4.6c-1.4.7-2 1.6-2 3.4\"/><circle cx=\"32\" cy=\"35\" r=\"1.6\" fill=\"currentColor\"/>"
@@ -48,7 +48,7 @@
   {
     "name": "John Paul II: Jesus Christ",
     "section": "Faith",
-    "path": "jp2-jesus-christ/",
+    "path": "books/jp2-jesus-christ/",
     "label": "Wednesday audiences",
     "blurb": "John Paul II's catechesis on Christ, beginning with sin, the Fall and the promise of a Redeemer.",
     "langs": "English · Español",
@@ -56,7 +56,7 @@
     "name_es": "Juan Pablo II: Jesucristo",
     "label_es": "Audiencias de los miércoles",
     "blurb_es": "La catequesis de Juan Pablo II sobre Cristo, empezando por el pecado, la caída y la promesa del Redentor.",
-    "path_es": "jp2-jesus-christ/#es/",
+    "path_es": "books/jp2-jesus-christ/#es/",
     "sym": "Jp",
     "num": 21,
     "icon": "<circle cx=\"22\" cy=\"24\" r=\"9\"/><circle cx=\"42\" cy=\"24\" r=\"9\"/><circle cx=\"32\" cy=\"15\" r=\"9\"/><path d=\"M32 30v26M24 56h16\"/><path d=\"M38 34c-6 0-6 6 0 6s6 6 0 6-6 4-2 6\"/>"
@@ -64,7 +64,7 @@
   {
     "name": "Thomas Aquinas",
     "section": "Faith",
-    "path": "aquinas/",
+    "path": "books/aquinas/",
     "label": "Bishop Robert Barron",
     "blurb": "God, creation, providence, the soul and happiness in the Angelic Doctor.",
     "langs": "English · Español",
@@ -72,7 +72,7 @@
     "name_es": "Tomás de Aquino",
     "label_es": "Obispo Robert Barron",
     "blurb_es": "Dios, la creación, la providencia, el alma y la felicidad en el Doctor Angélico.",
-    "path_es": "aquinas/#es/",
+    "path_es": "books/aquinas/#es/",
     "sym": "Aq",
     "num": 3,
     "icon": "<path d=\"M8 48c8-4 16-4 24 0c8-4 16-4 24 0V22c-8-4-16-4-24 0c-8-4-16-4-24 0z\"/><path d=\"M32 22v26\"/><circle cx=\"32\" cy=\"10\" r=\"4\"/><path d=\"M32 2v1M24 6l1 1M40 6l-1 1\"/>"
@@ -80,7 +80,7 @@
   {
     "name": "Jehovah's Witnesses",
     "section": "Faith",
-    "path": "jehovahs-witnesses/",
+    "path": "books/jehovahs-witnesses/",
     "label": "Apologetics",
     "blurb": "Their 10 main errors and how to answer them at the door.",
     "langs": "English · Español",
@@ -88,7 +88,7 @@
     "name_es": "Testigos de Jehová",
     "label_es": "Apologética",
     "blurb_es": "Sus 10 errores principales y cómo responderles en la puerta.",
-    "path_es": "jehovahs-witnesses/#es/",
+    "path_es": "books/jehovahs-witnesses/#es/",
     "sym": "Jw",
     "num": 4,
     "icon": "<path d=\"M18 56V10h28v46\"/><path d=\"M10 56h44\"/><circle cx=\"39\" cy=\"34\" r=\"2\" fill=\"currentColor\"/><path d=\"M52 22l6-3M52 30h7M52 38l6 3\"/>"
@@ -96,7 +96,7 @@
   {
     "name": "Latter-day Saints (Mormons)",
     "section": "Faith",
-    "path": "mormonism/",
+    "path": "books/mormonism/",
     "label": "Apologetics",
     "blurb": "Their 10 main errors and how to answer the missionaries at the door.",
     "langs": "English · Español",
@@ -104,7 +104,7 @@
     "name_es": "Santos de los Últimos Días (mormones)",
     "label_es": "Apologética",
     "blurb_es": "Sus 10 errores principales y cómo responder a los misioneros en la puerta.",
-    "path_es": "mormonism/#es/",
+    "path_es": "books/mormonism/#es/",
     "sym": "Ld",
     "num": 5,
     "icon": "<circle cx=\"16\" cy=\"42\" r=\"10\"/><circle cx=\"48\" cy=\"42\" r=\"10\"/><path d=\"M16 42l10-16h16l6 16M26 26l8 16h14M30 20h8M42 26l-3-8h6\"/>"
@@ -120,7 +120,7 @@
   {
     "name": "Basics of Biology",
     "section": "Health",
-    "path": "bikman-biology/",
+    "path": "books/bikman-biology/",
     "label": "Dr. Benjamin Bikman",
     "blurb": "A ground-floor tour of the cell: what life is, how molecules cross the membrane, what cells are built from, how genes become proteins, how cells divide, and how they turn food into energy.",
     "status": "Live",
@@ -128,7 +128,7 @@
     "name_es": "Fundamentos de Biología",
     "label_es": "Dr. Benjamin Bikman",
     "blurb_es": "Un recorrido desde lo más básico por la célula: qué es la vida, cómo cruzan las moléculas la membrana, de qué están hechas las células, cómo los genes se vuelven proteínas, cómo se dividen y cómo convierten la comida en energía.",
-    "path_es": "bikman-biology/#es/",
+    "path_es": "books/bikman-biology/#es/",
     "sym": "Bi",
     "num": 6,
     "icon": "<ellipse cx=\"32\" cy=\"32\" rx=\"24\" ry=\"20\"/><circle cx=\"30\" cy=\"30\" r=\"8\"/><circle cx=\"46\" cy=\"40\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"18\" cy=\"40\" r=\"2\" fill=\"currentColor\"/><path d=\"M42 20q4 2 6 6\"/>"
@@ -136,7 +136,7 @@
   {
     "name": "Fundamentals of Physiology",
     "section": "Health",
-    "path": "bikman-physiology/",
+    "path": "books/bikman-physiology/",
     "label": "Dr. Benjamin Bikman",
     "blurb": "A tour of how the body works, built up from the single cell to nerves, muscle, heart and lungs, gut, hormones, and fat.",
     "status": "Live",
@@ -144,7 +144,7 @@
     "name_es": "Fundamentos de Fisiología",
     "label_es": "Dr. Benjamin Bikman",
     "blurb_es": "Cómo funciona el cuerpo, desde la célula hasta los nervios, el músculo, el corazón y los pulmones, el intestino, las hormonas y la grasa.",
-    "path_es": "bikman-physiology/#es/",
+    "path_es": "books/bikman-physiology/#es/",
     "sym": "Ph",
     "num": 7,
     "icon": "<path d=\"M32 54C14 40 8 32 8 22a12 12 0 0 1 24-4a12 12 0 0 1 24 4c0 10-6 18-24 32z\"/><path d=\"M12 32h10l4-8l6 14l4-6h14\"/>"
@@ -152,7 +152,7 @@
   {
     "name": "Essentials of Endocrinology",
     "section": "Health",
-    "path": "bikman-endocrinology/",
+    "path": "books/bikman-endocrinology/",
     "label": "Dr. Benjamin Bikman",
     "blurb": "How hormones are built, sent, controlled, and read, from the brain's control axes to the thyroid, adrenals, gonads, pancreas, and fat.",
     "status": "Live",
@@ -160,7 +160,7 @@
     "name_es": "Esenciales de Endocrinología",
     "label_es": "Dr. Benjamin Bikman",
     "blurb_es": "Cómo se fabrican, envían, controlan y leen las hormonas: de los ejes de control del cerebro a la tiroides, las suprarrenales, las gónadas, el páncreas y la grasa.",
-    "path_es": "bikman-endocrinology/#es/",
+    "path_es": "books/bikman-endocrinology/#es/",
     "sym": "En",
     "num": 8,
     "icon": "<path d=\"M32 18v32\"/><path d=\"M32 26C24 10 8 12 10 26c2 10 14 10 22 4\"/><path d=\"M32 26c8-16 24-14 22 0c-2 10-14 10-22 4\"/><path d=\"M32 34c-8 2-16 8-12 16c4 4 10 0 12-8M32 34c8 2 16 8 12 16c-4 4-10 0-12-8\"/>"
@@ -168,7 +168,7 @@
   {
     "name": "Why We Get Sick",
     "section": "Health",
-    "path": "bikman-why-we-get-sick/",
+    "path": "books/bikman-why-we-get-sick/",
     "label": "Dr. Benjamin Bikman",
     "blurb": "Insulin resistance: what it is, the diseases it drives, and how to reverse it.",
     "status": "Live",
@@ -176,7 +176,7 @@
     "name_es": "Por qué nos enfermamos",
     "label_es": "Dr. Benjamin Bikman",
     "blurb_es": "La resistencia a la insulina: qué es, las enfermedades que provoca y cómo revertirla.",
-    "path_es": "bikman-why-we-get-sick/#es/",
+    "path_es": "books/bikman-why-we-get-sick/#es/",
     "sym": "Ws",
     "num": 9,
     "icon": "<path d=\"M44 8l12 12M50 14L22 42l-6-6l28-28M16 36l-8 8M22 42l6 6\"/><path d=\"M30 26l4 4M36 20l4 4\"/>"
@@ -184,13 +184,13 @@
   {
     "name": "Insulin & Glucose",
     "section": "Health",
-    "path": "insulin-resistance/",
+    "path": "books/insulin-resistance/",
     "blurb": "What insulin resistance is, how it develops in the cell, where it travels in the body, and how to reverse it. 7 notes.",
     "langs": "English · Español",
     "status": "Live",
     "name_es": "Insulina y Glucosa",
     "blurb_es": "Qué es la resistencia a la insulina, cómo se desarrolla en la célula, por dónde viaja en el cuerpo y cómo revertirla. 7 notas.",
-    "path_es": "insulin-resistance/#es/",
+    "path_es": "books/insulin-resistance/#es/",
     "sym": "Ig",
     "num": 10,
     "icon": "<path d=\"M32 6C24 20 16 28 16 38a16 16 0 0 0 32 0C48 28 40 20 32 6z\"/><path d=\"M24 40a8 8 0 0 0 8 8\"/>"
@@ -198,13 +198,13 @@
   {
     "name": "Sugars & Carbs",
     "section": "Health",
-    "path": "sugars-and-carbs/",
+    "path": "books/sugars-and-carbs/",
     "blurb": "Carbs, every sugar and sweetener, the glycemic index, what too much sugar does to the body, and wheat. 6 notes.",
     "langs": "English · Español",
     "status": "Live",
     "name_es": "Azúcares y Carbohidratos",
     "blurb_es": "Carbohidratos, cada azúcar y endulzante, el índice glucémico, lo que el exceso de azúcar le hace al cuerpo y el trigo. 6 notas.",
-    "path_es": "sugars-and-carbs/#es/",
+    "path_es": "books/sugars-and-carbs/#es/",
     "sym": "Sg",
     "num": 30,
     "icon": "<rect x=\"14\" y=\"26\" width=\"16\" height=\"16\" rx=\"2\"/><rect x=\"34\" y=\"22\" width=\"16\" height=\"16\" rx=\"2\"/><rect x=\"24\" y=\"40\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M44 8v8M40 12h8\"/>"
@@ -212,13 +212,13 @@
   {
     "name": "Perfect Sleep",
     "section": "Health",
-    "path": "perfect-sleep/",
+    "path": "books/perfect-sleep/",
     "blurb": "What sleep is made of, why it breaks at night, and every factor that acts on it. 23 notes.",
     "langs": "English · Español",
     "status": "Live",
     "name_es": "Sueño Perfecto",
     "blurb_es": "De qué está hecho el sueño, por qué se rompe en la noche y cada factor que lo afecta. 23 notas.",
-    "path_es": "perfect-sleep/#es/",
+    "path_es": "books/perfect-sleep/#es/",
     "sym": "Ps",
     "num": 11,
     "icon": "<path d=\"M40 10a22 22 0 1 0 14 34A18 18 0 0 1 40 10z\"/><path d=\"M48 14v6M45 17h6M54 26v4M52 28h4\"/>"
@@ -226,13 +226,13 @@
   {
     "name": "Depression",
     "section": "Health",
-    "path": "depression/",
+    "path": "books/depression/",
     "blurb": "What depression is and is not, the systems behind it, grief, sleep and an honest comparison of treatments. 14 notes.",
     "langs": "English · Español",
     "status": "Live",
     "name_es": "Depresión",
     "blurb_es": "Qué es y qué no es la depresión, los sistemas detrás de ella, el duelo, el sueño y una comparación honesta de tratamientos. 14 notas.",
-    "path_es": "depression/#es/",
+    "path_es": "books/depression/#es/",
     "sym": "Dp",
     "num": 12,
     "icon": "<circle cx=\"42\" cy=\"22\" r=\"8\"/><path d=\"M42 6v4M54 10l-3 3M58 22h-4\"/><path d=\"M14 48h28a9 9 0 0 0 0-18a12 12 0 0 0-23 4a7 7 0 0 0-5 14z\"/>"
@@ -240,7 +240,7 @@
   {
     "name": "Abnormal Psychology",
     "section": "Health",
-    "path": "abnormal-psychology/",
+    "path": "books/abnormal-psychology/",
     "label": "Dr. Robert Pihl",
     "blurb": "Mental illness, depression, risk and addiction, plus the real dangers of alcohol, cannabis and psilocybin, especially from unregulated sources.",
     "langs": "English · Español",
@@ -251,12 +251,12 @@
     "sym": "Ap",
     "num": 20,
     "icon": "<path d=\"M24 14a9 9 0 0 0-9 9 8 8 0 0 0-3 14 9 9 0 0 0 9 11h3V14z\"/><path d=\"M40 14a9 9 0 0 1 9 9 8 8 0 0 1 3 14 9 9 0 0 1-9 11h-3V14z\"/><path d=\"M32 12v40\"/><path d=\"M24 26h-4M44 26h-4M24 38h-5M45 38h-5\"/>",
-    "path_es": "abnormal-psychology/#es/"
+    "path_es": "books/abnormal-psychology/#es/"
   },
   {
     "name": "The Pharmaceutical Industry",
     "section": "Health",
-    "path": "pharma-industry/",
+    "path": "books/pharma-industry/",
     "label": "Gerald Posner",
     "blurb": "Snake oil to pandemic profits: how drugs are sold, regulated and priced.",
     "langs": "English · Español",
@@ -264,7 +264,7 @@
     "name_es": "La industria farmacéutica",
     "label_es": "Gerald Posner",
     "blurb_es": "Del aceite de serpiente a las ganancias de la pandemia: cómo se venden, regulan y ponen precio a los medicamentos.",
-    "path_es": "pharma-industry/#es/",
+    "path_es": "books/pharma-industry/#es/",
     "sym": "Rx",
     "num": 13,
     "icon": "<rect x=\"8\" y=\"22\" width=\"48\" height=\"20\" rx=\"10\" transform=\"rotate(-35 32 32)\"/><path d=\"M26 22l12 20\" /><path d=\"M48 50h8M52 46v8\"/>"
@@ -272,7 +272,7 @@
   {
     "name": "Introduction to Nutrition",
     "section": "Health",
-    "path": "nutrition/",
+    "path": "books/nutrition/",
     "label": "Max Lugavere",
     "blurb": "Macros, satiety, timing, controversies, genius foods and the microbiome.",
     "langs": "English · Español",
@@ -280,7 +280,7 @@
     "name_es": "Introducción a la nutrición",
     "label_es": "Max Lugavere",
     "blurb_es": "Macronutrientes, saciedad, horarios, controversias, alimentos para el cerebro y la microbiota.",
-    "path_es": "nutrition/#es/",
+    "path_es": "books/nutrition/#es/",
     "sym": "Nu",
     "num": 14,
     "icon": "<path d=\"M32 20c-6-4-20-4-20 12c0 14 10 24 16 24c2 0 3-1 4-1s2 1 4 1c6 0 16-10 16-24c0-16-14-16-20-12z\"/><path d=\"M32 20c0-6 2-10 6-12\"/><path d=\"M34 14c4-6 10-6 12-4c-2 4-8 6-12 4z\"/>"
@@ -337,7 +337,7 @@
   {
     "name": "Architects of the Culture of Death",
     "section": "Mindforge",
-    "path": "architects/",
+    "path": "books/architects/",
     "label": "DeMarco & Wiker",
     "blurb": "Twenty-three thinkers in seven categories behind the culture of death.",
     "langs": "English · Español",
@@ -345,7 +345,7 @@
     "name_es": "Arquitectos de la Cultura de la Muerte",
     "label_es": "DeMarco y Wiker",
     "blurb_es": "Veintitrés pensadores en siete categorías detrás de la cultura de la muerte.",
-    "path_es": "architects/#es/",
+    "path_es": "books/architects/#es/",
     "sym": "Ac",
     "num": 18,
     "icon": "<path d=\"M12 12h40M14 18h36M12 56h40M16 50h32\"/><path d=\"M20 18v32M28 18v32M36 18v14l-4 6l4 4v8M44 18v32\"/>"
@@ -353,7 +353,7 @@
   {
     "name": "How the Catholic Church Built Western Civilization",
     "section": "Mindforge",
-    "path": "western-civilization/",
+    "path": "books/western-civilization/",
     "label": "Thomas E. Woods, Jr.",
     "blurb": "Universities, science, law, economics, charity, art and morality: what the Church built, chapter by chapter.",
     "langs": "English · Español",
@@ -361,7 +361,7 @@
     "name_es": "Cómo la Iglesia construyó la civilización occidental",
     "label_es": "Thomas E. Woods, Jr.",
     "blurb_es": "Universidades, ciencia, derecho, economía, caridad, arte y moral: lo que la Iglesia construyó, capítulo por capítulo.",
-    "path_es": "western-civilization/#es/",
+    "path_es": "books/western-civilization/#es/",
     "sym": "Wc",
     "num": 22,
     "icon": "<path d=\"M10 54h44M14 54V30M24 54V30M40 54V30M50 54V30M8 30h48L32 12z\"/><path d=\"M32 4v6M29 7h6\"/>"
@@ -369,7 +369,7 @@
   {
     "name": "Mere Christianity",
     "section": "Faith",
-    "path": "mere-christianity/",
+    "path": "books/mere-christianity/",
     "label": "C. S. Lewis",
     "blurb": "From the moral law to the new kind of life God offers: one study note for each of the 33 chapters.",
     "langs": "English · Español",
@@ -377,7 +377,7 @@
     "name_es": "Mero cristianismo",
     "label_es": "C. S. Lewis",
     "blurb_es": "De la ley moral a la nueva clase de vida que Dios ofrece: una nota de estudio por cada uno de los 33 capítulos.",
-    "path_es": "mere-christianity/#es/",
+    "path_es": "books/mere-christianity/#es/",
     "sym": "Mc",
     "num": 23,
     "icon": "<path d=\"M32 8v48M18 22h28\"/><path d=\"M12 56c6-8 14-12 20-12s14 4 20 12\"/>"
@@ -385,7 +385,7 @@
   {
     "name": "Scientific Evidence for a Creator",
     "section": "Faith",
-    "path": "creator-evidence/",
+    "path": "books/creator-evidence/",
     "label": "Stephen C. Meyer",
     "blurb": "DNA's information and the universe's fine-tuning: Meyer's case that design is detectable and points to God. With diagrams.",
     "langs": "English · Español",
@@ -393,7 +393,7 @@
     "name_es": "Evidencia científica de un Creador",
     "label_es": "Stephen C. Meyer",
     "blurb_es": "La información del ADN y el ajuste fino del universo: el argumento de Meyer de que el diseño es detectable y apunta a Dios. Con diagramas.",
-    "path_es": "creator-evidence/#es/",
+    "path_es": "books/creator-evidence/#es/",
     "sym": "Sc",
     "num": 24,
     "icon": "<path d=\"M22 8c0 10 20 14 20 24s-20 14-20 24\"/><path d=\"M42 8c0 10-20 14-20 24s20 14 20 24\"/><path d=\"M25 18h14M24 32h16M25 46h14\"/>"
@@ -401,7 +401,7 @@
   {
     "name": "How to Plan Your Life",
     "section": "Mindforge",
-    "path": "plan-your-life/",
+    "path": "books/plan-your-life/",
     "label": "Jordan Peterson",
     "blurb": "Six sessions on building a vision for your life and turning it into a plan, from order and chaos to faith.",
     "langs": "English · Español",
@@ -409,7 +409,7 @@
     "name_es": "Cómo planear tu vida",
     "label_es": "Jordan Peterson",
     "blurb_es": "Seis sesiones para construir una visión de tu vida y convertirla en un plan, del orden y el caos hasta la fe.",
-    "path_es": "plan-your-life/#es/",
+    "path_es": "books/plan-your-life/#es/",
     "sym": "Pl",
     "num": 25,
     "icon": "<path d=\"M10 54h12V42h12V30h12V18h8\"/><path d=\"M46 10l8 8l-8 8\"/>"
@@ -417,7 +417,7 @@
   {
     "name": "On Narcissism",
     "section": "Mindforge",
-    "path": "on-narcissism/",
+    "path": "books/on-narcissism/",
     "label": "W. Keith Campbell",
     "blurb": "What narcissism is, its grandiose and vulnerable faces, the clinical disorder, and what it does in love and at work.",
     "langs": "English · Español",
@@ -425,7 +425,7 @@
     "name_es": "Sobre el narcisismo",
     "label_es": "W. Keith Campbell",
     "blurb_es": "Qué es el narcisismo, sus caras grandiosa y vulnerable, el trastorno clínico, y lo que hace en el amor y en el trabajo.",
-    "path_es": "on-narcissism/#es/",
+    "path_es": "books/on-narcissism/#es/",
     "sym": "Na",
     "num": 26,
     "icon": "<ellipse cx=\"32\" cy=\"48\" rx=\"20\" ry=\"6\"/><circle cx=\"32\" cy=\"22\" r=\"10\"/><path d=\"M24 46c2-3 5-4 8-4s6 1 8 4\"/>"
@@ -433,7 +433,7 @@
   {
     "name": "God, the Bible and Humanity",
     "section": "Faith",
-    "path": "god-bible-humanity/",
+    "path": "books/god-bible-humanity/",
     "label": "Bishop Robert Barron",
     "blurb": "From the burning bush to the empty tomb: who God is, the biblical story, and how we are rightly related to him.",
     "langs": "English · Español",
@@ -441,7 +441,7 @@
     "name_es": "Dios, la Biblia y la humanidad",
     "label_es": "Obispo Robert Barron",
     "blurb_es": "De la zarza ardiente al sepulcro vacío: quién es Dios, la historia de la Biblia y cómo nos relacionamos bien con él.",
-    "path_es": "god-bible-humanity/#es/",
+    "path_es": "books/god-bible-humanity/#es/",
     "sym": "Gb",
     "num": 27,
     "icon": "<path d=\"M32 56c-10 0-14-8-10-16c2 4 5 5 7 4c-4-8 0-18 6-24c0 8 6 10 6 18c2-2 3-4 3-7c5 7 4 25-12 25z\"/>"
@@ -449,7 +449,7 @@
   {
     "name": "The Mass, Return Home",
     "section": "Faith",
-    "path": "mass-step-by-step/",
+    "path": "books/mass-step-by-step/",
     "label": "A guide for coming home",
     "blurb": "What happens at Mass, from the door to the dismissal, and why it matters, in plain words for anyone finding the way back.",
     "langs": "English · Español",
@@ -457,7 +457,7 @@
     "name_es": "La Misa, regreso a casa",
     "label_es": "Una guía para volver a casa",
     "blurb_es": "Qué pasa en la Misa, desde la puerta hasta la despedida, y por qué importa, en palabras sencillas para quien busca el camino de regreso.",
-    "path_es": "mass-step-by-step/#es/",
+    "path_es": "books/mass-step-by-step/#es/",
     "sym": "Ms",
     "num": 28,
     "icon": "<path d=\"M20 10h24c0 14-5 22-12 22s-12-8-12-22z\"/><path d=\"M32 32v14\"/><path d=\"M22 54h20\"/><path d=\"M26 48h12\"/><circle cx=\"32\" cy=\"18\" r=\"4\"/>"
@@ -465,7 +465,7 @@
   {
     "name": "Sins & Virtues",
     "section": "Faith",
-    "path": "sins-and-virtues/",
+    "path": "books/sins-and-virtues/",
     "label": "Bishop Robert Barron",
     "blurb": "The seven deadly sins and the lively virtues that heal them, with Bishop Barron, the Catechism and the saints. 7 notes.",
     "langs": "English · Español",
@@ -473,7 +473,7 @@
     "name_es": "Pecados y Virtudes",
     "label_es": "Obispo Robert Barron",
     "blurb_es": "Los siete pecados capitales y las virtudes vivas que los sanan, con el obispo Barron, el Catecismo y los santos. 7 notas.",
-    "path_es": "sins-and-virtues/#es/",
+    "path_es": "books/sins-and-virtues/#es/",
     "sym": "Sv",
     "num": 31,
     "icon": "<path d=\"M32 8l20 40H12z\"/><path d=\"M32 22v14M26 30h12\"/>"

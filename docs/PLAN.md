@@ -1,6 +1,6 @@
 # Study Library: template refactor plan
 
-Status: **waiting for approval.** Nothing below has been built. Facts come from `docs/AUDIT.md`.
+Status: **waiting for approval.** Nothing below has been built, except the move to `books/` (you asked for it on 2026-12-17; done in its own commit, see §4). Facts come from `docs/AUDIT.md`.
 Branch: `template-refactor`. Small commits, one concern each. Nothing is pushed or merged without your say.
 
 ---
@@ -34,8 +34,9 @@ Branch: `template-refactor`. Small commits, one concern each. Nothing is pushed 
 
 ```
 index.html                   library shell (small; inline styles move to lib/library.css)
-<book>/index.html            identical shell (D2), loads /lib/app.js
-<book>/book.json, notes/, media/, video/     unchanged (no moves)
+books/<book>/index.html      identical shell (D2), loads /lib/app.js
+books/<book>/book.json, notes/, media/, video/   moved here as-is on 2026-12-17 (git renames, content unchanged)
+<book>/index.html            redirect to books/<book>/ that keeps ?query and #hash (old addresses)
 lib/
   app.js         boot: read registry, start router, render first view
   router.js      parse/format routes, intercept links, history, view transitions
@@ -80,14 +81,15 @@ sw.js            versioned cache, BYPASS list, purge, precache list
 | library | `/` | language from `localStorage.lang` (as today) |
 | library + language | `/#es`, `/#en` | new; sets and stores the language |
 | section | `/#faith`, `/#es/faith` | `#faith` = today's shared section links, unchanged |
-| book | `/<book>/`, `/<book>/#es/`, `/<book>/#en/` | as today |
-| note | `/<book>/#es/<note>` | as today |
-| note + section | `/<book>/#es/<note>/<section>` | as today; slugs computed exactly as today |
-| legacy note | `/<book>/#<note>` | as today: opens in the book's first language |
+| book | `/books/<book>/`, `/books/<book>/#es/`, `/books/<book>/#en/` | as today |
+| note | `/books/<book>/#es/<note>` | as today |
+| note + section | `/books/<book>/#es/<note>/<section>` | as today; slugs computed exactly as today |
+| legacy note | `/books/<book>/#<note>` | as today: opens in the book's first language |
+| old book address | `/<book>/…` (any hash) | redirect stub → `/books/<book>/…`, hash kept; the router also rewrites such links in place so a click never takes the extra hop |
 | link-out | `/claude-school/…`, `/elle-bakehouse/…`, `/claude-tips/…`, `/bikman/` | full navigation, never intercepted |
 | Noemi | `/noemi/…` and the 4 stub folders | full navigation, never intercepted, never cached |
 
-**How it feels like a single-page app:** a click on a link to `/`, `/#section` or `/<book>/…` (only `kind: "book"` folders) is intercepted. The router changes the URL with `history.pushState` (path changes) or the hash (in-book), then swaps `#view` inside `document.startViewTransition()` with a 250 ms cross-fade. Back/forward use `popstate`. A reload or a shared deep link loads the shell at that URL, and the same router renders it. Because the document URL really becomes `/<book>/`, relative paths in notes (`media/x.png`, `video/x.mp4`) keep resolving with no rewriting.
+**How it feels like a single-page app:** a click on a link to `/`, `/#section` or `/books/<book>/…` (only `kind: "book"` folders) is intercepted. The router changes the URL with `history.pushState` (path changes) or the hash (in-book), then swaps `#view` inside `document.startViewTransition()` with a 250 ms cross-fade. Back/forward use `popstate`. A reload or a shared deep link loads the shell at that URL, and the same router renders it. Because the document URL really becomes `/books/<book>/`, relative paths in notes (`media/x.png`, `video/x.mp4`) keep resolving with no rewriting.
 - No View Transitions support: the swap happens instantly; everything still works.
 - `prefers-reduced-motion: reduce`: the router skips `startViewTransition`, and CSS disables all transition animations and smooth scrolling.
 - Cross-document navigations (e.g. into claude-school) get `@view-transition { navigation: auto; }` from the library CSS. Noemi pages never opt in, so they are unaffected.
@@ -95,13 +97,13 @@ sw.js            versioned cache, BYPASS list, purge, precache list
 
 ## 4. Old URLs keep working
 
-No folder moves. Every `/<book>/` keeps an `index.html`. All hash forms are parsed as today (above). `claude-tips/*`, `bikman/`, and the Noemi stubs are not touched. The section slug function is copied verbatim, and a snapshot test compares all section ids in all 884 notes before and after (see §6). Old `lib/book.js` and `lib/library.js` stay as shims, so pages already cached by the old service worker still boot.
+The 27 booklets now live in `books/<book>/` (moved on your request, 2026-12-17). Each old root folder keeps only an `index.html` redirect that carries `?query` and `#lang/note/section` to the new address, so every shared link still works. Not redirected: direct links to raw files at the old address (e.g. `/<book>/media/x.png`, `/<book>/notes/…md`), which now 404. Nothing in the repo used them. `notes/`, `media/` and `video/` moved together with their book, so relative paths inside notes are unchanged. All hash forms are parsed as today (above). `claude-tips/*`, `bikman/`, and the Noemi stubs are not touched. The section slug function is copied verbatim, and a snapshot test compares all section ids in all 884 notes before and after (see §6). Old `lib/book.js` and `lib/library.js` stay as shims, so pages already cached by the old service worker still boot.
 
 ## 5. Front page
 
 - **Level 1:** one large card per section in `data/sections.json` order (Faith, Health, Mindforge, Tech, Noemi; Mirabilia only once it has a live book). Each card shows one master image (Noemi: gradient), the section name, and a short summary over a dark scrim (contrast ≥ 4.5:1). Hover or focus reveals the summary and the section-colour accent. On touch devices the whole card is a link; nothing depends on hover.
 - **Level 2** (`/#faith`): a grid of the section's books, one image each, title + one-line blurb over the image, in the section's palette. Link-outs (claude-school, elle-bakehouse) appear in their section with a small "opens site" marker.
-- **Search** stays at the top. It matches books (as today) **and note titles**. The note index loads lazily on first focus by fetching the 27 `book.json` files (284 KB in total, cached offline). Results link straight to `/<book>/#lang/<note>`.
+- **Search** stays at the top. It matches books (as today) **and note titles**. The note index loads lazily on first focus by fetching the 27 `book.json` files (284 KB in total, cached offline). Results link straight to `/books/<book>/#lang/<note>`.
 - Language toggle, skin button, reader tools and the Save-for-offline bar stay.
 - Images: hotlinked only, recorded in `data/images.json`, rendered with `loading="lazy"`, explicit `width`/`height`, and an `onerror` fallback to the section gradient. 4 section images (Faith, Health, Mindforge, Tech; Mirabilia gets one when it has a book) + 29 book images (27 books + the 2 link-outs; none for Noemi). Sources: Wikimedia Commons and Unsplash. For religious and mental-health topics: architecture, art or nature only, with no identifiable people or branded imagery. `scripts/check-images.mjs` requires HTTP 200 and `content-type: image/*`. This machine has network access, so they will be verified, not marked UNVERIFIED.
 

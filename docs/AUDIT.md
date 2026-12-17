@@ -1,6 +1,7 @@
 # Study Library: audit before the template refactor
 
 Date: 2026-12-17 · Branch: `template-refactor` · Base commit: `9d9a570`
+Note (2026-12-17, after the audit): the 27 booklets were moved to `books/<name>/`; the old root folders are now redirects. Paths below describe the repo as audited.
 Scope: read-only. No site code was changed for this audit. The only new files are this document and `docs/noemi-checksums.txt`.
 
 How the numbers were produced: a Node script read every `book.json`, every listed note (884 files), and `sites.json`. It checked file existence and orphans, frontmatter, raw HTML, wiki links, images, emoji and syntax features. Noemi was checked against the live site and a fresh clone of `laform-git/noemi`.
