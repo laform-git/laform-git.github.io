@@ -295,11 +295,11 @@
     "name": "Claude School",
     "section": "Tech",
     "path": "books/claude-school/",
-    "blurb": "Practical, step-by-step lessons: from your first question to a setup that never forgets. Basics, your setup and why, and advanced.",
+    "blurb": "Nine short, practical lessons: asking well, projects, your apps, which Claude to use, Duet, scheduled tasks, what Claude makes, and Claude Code.",
     "langs": "English · Español",
     "status": "Live",
     "name_es": "Escuela Claude",
-    "blurb_es": "Lecciones prácticas, paso a paso: de tu primera pregunta a un sistema que nunca olvida. Lo básico, tu configuración y lo avanzado.",
+    "blurb_es": "Nueve lecciones cortas y prácticas: pedir bien, proyectos, tus apps, qué Claude usar, Duet, tareas programadas, lo que Claude hace y Claude Code.",
     "sym": "Cs",
     "num": 15,
     "icon": "<path d=\"M8 12h40v28H24l-10 9v-9H8z\"/><path d=\"M48 34l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2z\" fill=\"currentColor\"/><path d=\"M16 22h22M16 30h14\"/>"

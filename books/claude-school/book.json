@@ -8,12 +8,12 @@
   "es": "Escuela <span>Claude</span>"
  },
  "eyebrow": {
-  "en": "Practical lessons, step by step · 17 lessons",
-  "es": "Lecciones prácticas, paso a paso · 17 lecciones"
+  "en": "Practical lessons, step by step · 9 lessons",
+  "es": "Lecciones prácticas, paso a paso · 9 lecciones"
  },
  "lede": {
-  "en": "Practical lessons, step by step: from your first question to a setup that never forgets.",
-  "es": "Lecciones prácticas, paso a paso: de tu primera pregunta a un sistema que nunca olvida."
+  "en": "Nine short, practical lessons: from your first question to Claude working for you while you're away. Updated December 2026.",
+  "es": "Nueve lecciones cortas y prácticas: de tu primera pregunta a Claude trabajando para ti mientras no estás. Actualizado en diciembre de 2026."
  },
  "langs": [
   "en",
@@ -31,112 +31,133 @@
     "es": "Lo básico"
    },
    "summary": {
-    "en": "Start here. What Claude is, how to ask, projects and chats, and a first look at Claude Code.",
-    "es": "Empieza aquí. Qué es Claude, cómo pedir, proyectos y chats, y un primer vistazo a Claude Code."
+    "en": "Ask well, set up a project, and make Claude yours.",
+    "es": "Pide bien, arma un proyecto y haz tuyo a Claude."
    },
    "notes": [
     {
      "id": "l01",
      "en": {
-      "title": "What AI Is and How Chats Work",
-      "blurb": "What AI does, and the difference between a quick question, an ongoing chat and a project.",
+      "title": "Start Here: Ask Well, Check, Stay Safe",
+      "blurb": "How to ask, how to check answers, and what never to share.",
       "file": "en/l01.md",
       "aka": [
-       "Lesson 01",
-       "school-01"
+       "Lesson 01"
       ]
      },
      "es": {
-      "title": "Qué es la IA y cómo funcionan los chats",
-      "blurb": "Qué hace la IA, y la diferencia entre una pregunta rápida, un chat que sigue y un proyecto.",
+      "title": "Empieza aquí: pide bien, revisa y cuídate",
+      "blurb": "Cómo pedir, cómo revisar respuestas y qué nunca compartir.",
       "file": "es/l01.md",
       "aka": [
-       "Lección 01",
-       "school-01-es"
+       "Lección 01"
       ]
      }
     },
     {
      "id": "l02",
      "en": {
-      "title": "Ask Well, Check, Stay Safe",
-      "blurb": "How to ask, the traffic light of what's safe, and how to check answers.",
+      "title": "Projects: One Folder per Part of Your Life",
+      "blurb": "One folder per area of life, five lines of instructions, and a note that carries the story.",
       "file": "en/l02.md",
       "aka": [
-       "Lesson 02",
-       "school-02"
+       "Lesson 02"
       ]
      },
      "es": {
-      "title": "Pide bien, revisa y cuídate",
-      "blurb": "Cómo pedir, el semáforo de lo que es seguro, y cómo revisar respuestas.",
+      "title": "Proyectos: una carpeta para cada parte de tu vida",
+      "blurb": "Una carpeta por área de tu vida, cinco líneas de instrucciones y una nota que lleva la historia.",
       "file": "es/l02.md",
       "aka": [
-       "Lección 02",
-       "school-02-es"
+       "Lección 02"
       ]
      }
     },
     {
      "id": "l03",
      "en": {
-      "title": "Using Claude Well",
-      "blurb": "The ladder from one question to tasks, and why long chats get worse.",
+      "title": "Make Claude Yours: Memory, Rules and Skills",
+      "blurb": "Memory, rules and skills: say it once, in the right place.",
       "file": "en/l03.md",
       "aka": [
-       "Lesson 03",
-       "school-03"
+       "Lesson 03"
       ]
      },
      "es": {
-      "title": "Cómo usar bien a Claude",
-      "blurb": "La escalera de una pregunta a tareas, y por qué los chats largos empeoran.",
+      "title": "Haz tuyo a Claude: memoria, reglas y habilidades",
+      "blurb": "Memoria, reglas y habilidades: dilo una vez, en el lugar correcto.",
       "file": "es/l03.md",
       "aka": [
-       "Lección 03",
-       "school-03-es"
+       "Lección 03"
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Connect and Choose",
+    "es": "Conecta y escoge"
+   },
+   "summary": {
+    "en": "Your apps, which Claude to use, and Duet.",
+    "es": "Tus apps, qué Claude usar y Duet."
+   },
+   "notes": [
     {
      "id": "l04",
      "en": {
-      "title": "Projects and Chats: Your First Project",
-      "blurb": "What a project is, how to set up your first one tap by tap, and how to use it.",
+      "title": "Connect Your Apps and Your Computer",
+      "blurb": "Email, calendar, notes, files and your computer, with you approving every send.",
       "file": "en/l04.md",
       "aka": [
-       "Lesson 04",
-       "school-04"
+       "Lesson 04"
       ]
      },
      "es": {
-      "title": "Proyectos y chats: tu primer proyecto",
-      "blurb": "Qué es un proyecto, cómo armar el primero toque por toque, y cómo usarlo.",
+      "title": "Conecta tus apps y tu computadora",
+      "blurb": "Correo, calendario, notas, archivos y tu computadora, con tu aprobación en cada envío.",
       "file": "es/l04.md",
       "aka": [
-       "Lección 04",
-       "school-04-es"
+       "Lección 04"
       ]
      }
     },
     {
      "id": "l05",
      "en": {
-      "title": "Claude Code in Plain Words",
-      "blurb": "Talking vs. doing, what it's good for, and a very first job.",
+      "title": "Which Claude Do I Use?",
+      "blurb": "A chat, a project, a task, Duet or Claude Code: pick by the job.",
       "file": "en/l05.md",
       "aka": [
-       "Lesson 05",
-       "school-05"
+       "Lesson 05"
       ]
      },
      "es": {
-      "title": "Claude Code en palabras sencillas",
-      "blurb": "Hablar vs. hacer, para qué sirve, y un primer trabajo.",
+      "title": "¿Qué Claude uso?",
+      "blurb": "Un chat, un proyecto, una tarea, Duet o Claude Code: escoge según el trabajo.",
       "file": "es/l05.md",
       "aka": [
-       "Lección 05",
-       "school-05-es"
+       "Lección 05"
+      ]
+     }
+    },
+    {
+     "id": "l06",
+     "en": {
+      "title": "Claude Duet: A Helper That Works Ahead of You",
+      "blurb": "The Claude app that checks your day, sends a morning brief and starts work.",
+      "file": "en/l06.md",
+      "aka": [
+       "Lesson 06"
+      ]
+     },
+     "es": {
+      "title": "Claude Duet: un ayudante que se adelanta",
+      "blurb": "La app de Claude que revisa tu día, te manda un resumen en la mañana y empieza trabajos.",
+      "file": "es/l06.md",
+      "aka": [
+       "Lección 06"
       ]
      }
     }
@@ -144,275 +165,68 @@
   },
   {
    "title": {
-    "en": "Your Setup, and Why",
-    "es": "Tu configuración, y por qué"
+    "en": "Hand Over Work",
+    "es": "Entrega trabajo"
    },
    "summary": {
-    "en": "Why chats need a log, where to keep files and notes, and a setup that keeps every chat in step.",
-    "es": "Por qué los chats necesitan una bitácora, dónde guardar archivos y notas, y un sistema que mantiene a todos los chats al día."
+    "en": "Scheduled tasks, what Claude makes, and Claude Code.",
+    "es": "Tareas programadas, lo que Claude hace y Claude Code."
    },
    "notes": [
     {
-     "id": "l06",
-     "en": {
-      "title": "Why Every Chat Needs a Log",
-      "blurb": "Chats fill up and end. A log keeps what happened, permanent and visible.",
-      "file": "en/l06.md",
-      "aka": [
-       "Lesson 06",
-       "school-06"
-      ]
-     },
-     "es": {
-      "title": "Por qué cada chat necesita una bitácora",
-      "blurb": "Los chats se llenan y terminan. Una bitácora guarda lo que pasó, permanente y a la vista.",
-      "file": "es/l06.md",
-      "aka": [
-       "Lección 06",
-       "school-06-es"
-      ]
-     }
-    },
-    {
      "id": "l07",
      "en": {
-      "title": "Where Your Files, Instructions and Log Live",
-      "blurb": "Everything in Dropbox, or files in Dropbox and notes in Notion: good and bad of each.",
+      "title": "Let Claude Work While You're Away",
+      "blurb": "Scheduled tasks: a short brief, a schedule, and a result saved where you'll see it.",
       "file": "en/l07.md",
       "aka": [
-       "Lesson 07",
-       "school-07"
+       "Lesson 07"
       ]
      },
      "es": {
-      "title": "Dónde viven tus archivos, instrucciones y bitácora",
-      "blurb": "Todo en Dropbox, o archivos en Dropbox y notas en Notion: lo bueno y lo malo de cada uno.",
+      "title": "Deja que Claude trabaje mientras no estás",
+      "blurb": "Tareas programadas: una instrucción corta, un horario y el resultado donde lo vas a ver.",
       "file": "es/l07.md",
       "aka": [
-       "Lección 07",
-       "school-07-es"
+       "Lección 07"
       ]
      }
     },
     {
      "id": "l08",
      "en": {
-      "title": "When Your Computer Is Connected",
-      "blurb": "Connector or computer: what each can do, and how to let Claude edit files in place.",
+      "title": "What Claude Makes: Docs, Sheets, Designs and Widgets",
+      "blurb": "Docs, sheets, slides, designs and phone widgets you can edit, share and download.",
       "file": "en/l08.md",
       "aka": [
-       "Lesson 08",
-       "school-08"
+       "Lesson 08"
       ]
      },
      "es": {
-      "title": "Cuando tu computadora está conectada",
-      "blurb": "Conector o computadora: qué puede cada uno, y cómo dejar que Claude edite archivos ahí mismo.",
+      "title": "Lo que Claude hace: documentos, hojas, diseños y widgets",
+      "blurb": "Documentos, hojas, presentaciones, diseños y widgets que puedes editar, compartir y descargar.",
       "file": "es/l08.md",
       "aka": [
-       "Lección 08",
-       "school-08-es"
+       "Lección 08"
       ]
      }
     },
     {
      "id": "l09",
      "en": {
-      "title": "Project Instructions: The Router",
-      "blurb": "Short instructions that point each chat to its page, and a full set to copy.",
+      "title": "Claude Code in Plain Words",
+      "blurb": "Real work on your files, site and apps, approved step by step.",
       "file": "en/l09.md",
       "aka": [
-       "Lesson 09",
-       "school-09"
+       "Lesson 09"
       ]
      },
      "es": {
-      "title": "Instrucciones del proyecto: el directorio",
-      "blurb": "Instrucciones cortas que mandan a cada chat a su página, y un juego completo para copiar.",
+      "title": "Claude Code en palabras sencillas",
+      "blurb": "Trabajo real en tus archivos, tu sitio y tus apps, aprobado paso a paso.",
       "file": "es/l09.md",
       "aka": [
-       "Lección 09",
-       "school-09-es"
-      ]
-     }
-    },
-    {
-     "id": "l10",
-     "en": {
-      "title": "One Notion Page per Chat",
-      "blurb": "The three-part page, the log, the inbox and the profile, step by step.",
-      "file": "en/l10.md",
-      "aka": [
-       "Lesson 10",
-       "school-10"
-      ]
-     },
-     "es": {
-      "title": "Una página de Notion por chat",
-      "blurb": "La página de tres partes, la bitácora, el buzón y el perfil, paso a paso.",
-      "file": "es/l10.md",
-      "aka": [
-       "Lección 10",
-       "school-10-es"
-      ]
-     }
-    },
-    {
-     "id": "l11",
-     "en": {
-      "title": "Why This Is the Right Way",
-      "blurb": "Six reasons it works, a self-check, and what it costs.",
-      "file": "en/l11.md",
-      "aka": [
-       "Lesson 11",
-       "school-11"
-      ]
-     },
-     "es": {
-      "title": "Por qué esta es la forma correcta",
-      "blurb": "Seis razones por las que funciona, una autoevaluación y lo que cuesta.",
-      "file": "es/l11.md",
-      "aka": [
-       "Lección 11",
-       "school-11-es"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "title": {
-    "en": "Advanced",
-    "es": "Avanzado"
-   },
-   "summary": {
-    "en": "Everything else: every feature, your apps, work while you are away, your own rules and skills, Claude Code in full, and artifacts.",
-    "es": "Todo lo demás: cada función, tus apps, trabajo mientras no estás, tus reglas y habilidades, Claude Code completo y artefactos."
-   },
-   "notes": [
-    {
-     "id": "l12",
-     "en": {
-      "title": "Claude Can Do More Than You Think",
-      "blurb": "Every feature on one page, each with one line to try today.",
-      "file": "en/l12.md",
-      "aka": [
-       "Lesson 12",
-       "school-12"
-      ]
-     },
-     "es": {
-      "title": "Claude puede hacer más de lo que crees",
-      "blurb": "Todas las funciones en una página, cada una con una frase para probar hoy.",
-      "file": "es/l12.md",
-      "aka": [
-       "Lección 12",
-       "school-12-es"
-      ]
-     }
-    },
-    {
-     "id": "l13",
-     "en": {
-      "title": "Connect Claude to Your Apps",
-      "blurb": "Connectors, folders and the browser: let Claude work with your email, calendar, notes and files.",
-      "file": "en/l13.md",
-      "aka": [
-       "Lesson 13",
-       "school-13"
-      ]
-     },
-     "es": {
-      "title": "Conecta Claude a tus apps",
-      "blurb": "Conectores, carpetas y el navegador: deja que Claude trabaje con tu correo, calendario, notas y archivos.",
-      "file": "es/l13.md",
-      "aka": [
-       "Lección 13",
-       "school-13-es"
-      ]
-     }
-    },
-    {
-     "id": "l14",
-     "en": {
-      "title": "Let Claude Work While You're Away",
-      "blurb": "Hand over a whole job, or one that repeats, with a five-part brief.",
-      "file": "en/l14.md",
-      "aka": [
-       "Lesson 14",
-       "school-14"
-      ]
-     },
-     "es": {
-      "title": "Deja que Claude trabaje mientras no estás",
-      "blurb": "Encarga un trabajo completo, o uno que se repite, con un encargo de cinco partes.",
-      "file": "es/l14.md",
-      "aka": [
-       "Lección 14",
-       "school-14-es"
-      ]
-     }
-    },
-    {
-     "id": "l15",
-     "en": {
-      "title": "Make Claude Yours",
-      "blurb": "Memory, project rules, skills, and how to make Claude teach you.",
-      "file": "en/l15.md",
-      "aka": [
-       "Lesson 15",
-       "school-15"
-      ]
-     },
-     "es": {
-      "title": "Haz tuyo a Claude",
-      "blurb": "Memoria, reglas del proyecto, habilidades, y cómo hacer que Claude te enseñe.",
-      "file": "es/l15.md",
-      "aka": [
-       "Lección 15",
-       "school-15-es"
-      ]
-     }
-    },
-    {
-     "id": "l16",
-     "en": {
-      "title": "Claude Code: From Talking to Doing",
-      "blurb": "Where Claude Code runs, everything it can do, and how to use it safely.",
-      "file": "en/l16.md",
-      "aka": [
-       "Lesson 16",
-       "school-16"
-      ]
-     },
-     "es": {
-      "title": "Claude Code: de hablar a hacer",
-      "blurb": "Dónde funciona Claude Code, todo lo que puede hacer y cómo usarlo con seguridad.",
-      "file": "es/l16.md",
-      "aka": [
-       "Lección 16",
-       "school-16-es"
-      ]
-     }
-    },
-    {
-     "id": "l17",
-     "en": {
-      "title": "Artifacts: What Claude Makes, and Which One to Use",
-      "blurb": "Docs, Sheets, Slides, Design and more: which to ask for, how to change, share and download.",
-      "file": "en/l17.md",
-      "aka": [
-       "Lesson 17",
-       "school-17"
-      ]
-     },
-     "es": {
-      "title": "Artefactos: qué hace Claude y cuál usar",
-      "blurb": "Documentos, hojas, presentaciones, diseños y más: cuál pedir, cómo cambiarlo, compartirlo y descargarlo.",
-      "file": "es/l17.md",
-      "aka": [
-       "Lección 17",
-       "school-17-es"
+       "Lección 09"
       ]
      }
     }
