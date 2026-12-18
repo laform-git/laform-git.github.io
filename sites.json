@@ -493,5 +493,21 @@
     "sym": "Sv",
     "num": 31,
     "icon": "<path d=\"M32 8l20 40H12z\"/><path d=\"M32 22v14M26 30h12\"/>"
+  },
+  {
+    "name": "Dei Verbum: God's Word",
+    "section": "Faith",
+    "path": "books/dei-verbum/",
+    "label": "Second Vatican Council",
+    "blurb": "How God speaks to us, in plain words: revelation, Scripture and Tradition, how the Bible was written, and how to read it. 5 notes.",
+    "langs": "English · Español",
+    "status": "Live",
+    "name_es": "Dei Verbum: la Palabra de Dios",
+    "label_es": "Concilio Vaticano II",
+    "blurb_es": "Cómo Dios nos habla, en palabras sencillas: la revelación, la Escritura y la Tradición, cómo se escribió la Biblia y cómo leerla. 5 notas.",
+    "path_es": "books/dei-verbum/#es/",
+    "sym": "Dv",
+    "num": 34,
+    "icon": "<path d=\"M12 14h18v36H12zM34 14h18v36H34z\"/><path d=\"M32 8v6\"/>"
   }
 ]

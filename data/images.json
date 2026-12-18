@@ -517,6 +517,19 @@
    "creditUrl": "https://unsplash.com/@simonfromengland",
    "license": "Unsplash License",
    "sourcePage": "https://unsplash.com/photos/M2FYipeswN8"
+  },
+  {
+   "key": "book/dei-verbum",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1514902915413-c58ad04fd61e",
+   "alt": {
+    "en": "Open Bible at the Gospel of John beside a lit candle",
+    "es": "Biblia abierta en el Evangelio de Juan junto a una vela encendida"
+   },
+   "credit": "Anthony Garand",
+   "creditUrl": "https://unsplash.com/@garand",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/70HRUm5TKj0"
   }
  ]
 }

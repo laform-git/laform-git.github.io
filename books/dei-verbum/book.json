@@ -1,0 +1,147 @@
+{
+ "title": {
+  "en": "Dei Verbum: God's Word",
+  "es": "Dei Verbum: la Palabra de Dios"
+ },
+ "titleHtml": {
+  "en": "Dei Verbum: <span>God's Word</span>",
+  "es": "Dei Verbum: <span>la Palabra de Dios</span>"
+ },
+ "eyebrow": {
+  "en": "Vatican II · 5 notes",
+  "es": "Vaticano II · 5 notas"
+ },
+ "lede": {
+  "en": "The Second Vatican Council's document on how God speaks to us, in plain words: revelation, Scripture and Tradition, how the Bible was written, and how to read it today.",
+  "es": "El documento del Concilio Vaticano II sobre cómo Dios nos habla, en palabras sencillas: la revelación, la Escritura y la Tradición, cómo se escribió la Biblia y cómo leerla hoy."
+ },
+ "langs": [
+  "en",
+  "es"
+ ],
+ "sections": [
+  {
+   "title": {
+    "en": "Divine Revelation",
+    "es": "La revelación divina"
+   },
+   "notes": [
+    {
+     "id": "v1",
+     "en": {
+      "title": "God Speaks First",
+      "h1": "God Speaks First",
+      "file": "en/v1.md",
+      "aka": [
+       "DV 1"
+      ]
+     },
+     "es": {
+      "title": "Dios habla primero",
+      "h1": "Dios habla primero",
+      "file": "es/v1.md",
+      "aka": [
+       "DV 1"
+      ]
+     },
+     "blurb": {
+      "en": "How Augustine's 'take up and read' shows what revelation really is.",
+      "es": "Cómo el «toma y lee» de Agustín muestra qué es de verdad la revelación."
+     }
+    },
+    {
+     "id": "v2",
+     "en": {
+      "title": "How God's Word Reaches Us",
+      "h1": "How God's Word Reaches Us",
+      "file": "en/v2.md",
+      "aka": [
+       "DV 2"
+      ]
+     },
+     "es": {
+      "title": "Cómo nos llega la Palabra de Dios",
+      "h1": "Cómo nos llega la Palabra de Dios",
+      "file": "es/v2.md",
+      "aka": [
+       "DV 2"
+      ]
+     },
+     "blurb": {
+      "en": "Scripture, Tradition and the Church's teachers: one source, three helpers.",
+      "es": "Escritura, Tradición y Magisterio: una fuente, tres ayudas."
+     }
+    },
+    {
+     "id": "v3",
+     "en": {
+      "title": "A Book With Two Authors",
+      "h1": "A Book With Two Authors",
+      "file": "en/v3.md",
+      "aka": [
+       "DV 3"
+      ]
+     },
+     "es": {
+      "title": "Un libro con dos autores",
+      "h1": "Un libro con dos autores",
+      "file": "es/v3.md",
+      "aka": [
+       "DV 3"
+      ]
+     },
+     "blurb": {
+      "en": "God and the human writers: inspiration, truth, and how to read it.",
+      "es": "Dios y los escritores humanos: inspiración, verdad y cómo leerla."
+     }
+    },
+    {
+     "id": "v4",
+     "en": {
+      "title": "Two Testaments, One Story",
+      "h1": "Two Testaments, One Story",
+      "file": "en/v4.md",
+      "aka": [
+       "DV 4"
+      ]
+     },
+     "es": {
+      "title": "Dos Testamentos, una sola historia",
+      "h1": "Dos Testamentos, una sola historia",
+      "file": "es/v4.md",
+      "aka": [
+       "DV 4"
+      ]
+     },
+     "blurb": {
+      "en": "From Emmaus: the Old Testament points to Jesus; the Gospels tell it true.",
+      "es": "Desde Emaús: el Antiguo Testamento apunta a Jesús; los Evangelios cuentan la verdad."
+     }
+    },
+    {
+     "id": "v5",
+     "en": {
+      "title": "The Word in Your Hands",
+      "h1": "The Word in Your Hands",
+      "file": "en/v5.md",
+      "aka": [
+       "DV 5"
+      ]
+     },
+     "es": {
+      "title": "La Palabra en tus manos",
+      "h1": "La Palabra en tus manos",
+      "file": "es/v5.md",
+      "aka": [
+       "DV 5"
+      ]
+     },
+     "blurb": {
+      "en": "Two tables at Mass, a Bible for everyone, and holy reading in four steps.",
+      "es": "Dos mesas en la Misa, una Biblia para todos y la lectura orante en cuatro pasos."
+     }
+    }
+   ]
+  }
+ ]
+}
