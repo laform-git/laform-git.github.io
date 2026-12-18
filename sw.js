@@ -2,9 +2,9 @@
    - Same-site files: network first (always fresh when online), saved copy when offline.
    - Any app address (/, /books/<id>/…) works offline: the app shell renders it from the saved data.
    - Fonts, CDN scripts and hotlinked photos: saved copy first, refreshed in the background.
-   - NOEMI: requests under FROZEN are never intercepted and never saved (they belong to the laform-git/noemi site).
+   - NOEMI: requests under FROZEN are never intercepted and never saved (noemi/ is Noemi's own app: always fresh from the network, never cached by the library).
      FROZEN must match "frozen" in data/sections.json. */
-const VERSION = "2026-12-17.4";
+const VERSION = "2026-12-17.5";
 const RUNTIME = "study-library-" + VERSION;
 const OFFLINE = "study-library-offline"; /* filled by the "Save for offline" button (lib/offline.js) */
 const FROZEN = ["/noemi/"];
