@@ -61,6 +61,8 @@ function ahora(){ return decodeURIComponent(location.hash.slice(1)) || 'inicio';
 function show(ruta, de){
   cur = ruta; var t = ++turno, a = ruta.split('/'), f = PANTALLAS[a[0]] || PANTALLAS.inicio;
   sfx.pause();
+  // Al salir del reproductor, el audio o video se detiene (Oscar 261218); queda guardado dónde iba.
+  if(a[0] !== 'reproductor'){ aud.pause(); vid.pause(); }
   vid.hidden = true;
   Promise.resolve().then(function(){ return f.apply(null, a.slice(1)); }).then(function(titulo){
     if(t !== turno) return;
