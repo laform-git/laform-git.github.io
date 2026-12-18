@@ -2,12 +2,12 @@
  "title": "Noemi",
  "titleHtml": "Noemi",
  "eyebrow": {
-  "en": "Noemi's space",
-  "es": "El espacio de Noemi"
+  "en": "Noemi's space · for VoiceOver · in Spanish",
+  "es": "El espacio de Noemi · para VoiceOver"
  },
  "lede": {
-  "en": "Her own app, for touch and sound with VoiceOver. In Spanish.",
-  "es": "Su propia app, para el tacto y el oído con VoiceOver."
+  "en": "Her own app, made to be explored by touch and sound, with Apple's VoiceOver: her iPhone lessons, «Toca, escucha y aprende», and her library of stories, books, music and readings. In Spanish, dark mode only.",
+  "es": "Su propia app, hecha para recorrerse con el tacto y el oído, con VoiceOver: sus lecciones de iPhone, «Toca, escucha y aprende», y su librería de cuentos, libros, música y lecturas. Solo en español y en modo oscuro."
  },
  "langs": [
   "en",
@@ -46,7 +46,11 @@
      "es": "Cuentos, libros, lecturas, música y podcasts."
     }
    }
-  ]
+  ],
+  "note": {
+   "en": "Inside, «Atrás» at the top always goes back one step, and from either section back to this page.",
+   "es": "Adentro, «Atrás» arriba siempre regresa un paso, y desde cualquiera de las dos secciones regresa a esta página."
+  }
  },
  "sections": []
 }

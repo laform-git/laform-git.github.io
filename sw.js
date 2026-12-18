@@ -4,7 +4,7 @@
    - Fonts, CDN scripts and hotlinked photos: saved copy first, refreshed in the background.
    - NOEMI: requests under FROZEN are never intercepted and never saved (noemi/ is Noemi's own app: always fresh from the network, never cached by the library).
      FROZEN must match "frozen" in data/sections.json. */
-const VERSION = "2026-12-18.3";
+const VERSION = "2026-12-18.5";
 const RUNTIME = "study-library-" + VERSION;
 const OFFLINE = "study-library-offline"; /* filled by the "Save for offline" button (lib/offline.js) */
 const FROZEN = ["/noemi/"];

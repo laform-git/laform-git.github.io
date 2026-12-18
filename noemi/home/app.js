@@ -84,6 +84,8 @@ function limpia(){ app.innerHTML = ''; app.className = ''; }
 var PANTALLAS = {};
 PANTALLAS.inicio = function(){
   limpia(); app.className = 'casa'; // los dos botones llenan la pantalla: arriba lecciones, abajo librería
+  // Si entró desde la portada de la biblioteca, Atrás regresa a esa portada (Oscar 261218). En la app instalada no aparece.
+  if(dePortada()) boton('Atrás', function(){ location.href = PORTADA; }, 'atras');
   bloque('Hola, Noemi.\n\nEsta es tu casa. Aquí están tus lecciones de iPhone y tu librería.');
   ir('Toca, escucha y aprende', 'toca', 'go');
   ir('Mi librería', 'libreria', 'go');
