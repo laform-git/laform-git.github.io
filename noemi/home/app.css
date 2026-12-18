@@ -29,7 +29,7 @@ button:focus-visible,a:focus-visible{outline:5px solid var(--sky);outline-offset
 
 /* Inicio: los dos botones llenan la pantalla (arriba lecciones, abajo librería), fáciles de encontrar sin mirar. */
 main.casa{min-height:100vh;min-height:100dvh}
-main.casa button{flex:1;min-height:30vh;font-size:34px;text-align:center}
+main.casa button{flex:none;min-height:21vh;font-size:34px;text-align:center} /* 30% más bajos (Oscar 261218) */
 main.casa button.atras{flex:none;min-height:72px;font-size:24px;text-align:center}
 
 /* Práctica del rotor: aquí sí hay encabezados de verdad. */
