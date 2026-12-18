@@ -26,7 +26,31 @@
   "note": {
    "en": "Once you go in, there is no way back to this library from inside: use the browser's Back button or type the address again.",
    "es": "Una vez que entras, no hay forma de volver a esta biblioteca desde adentro: usa el botón Atrás del navegador o vuelve a escribir la dirección."
-  }
+  },
+  "links": [
+   {
+    "href": "noemi/home/#toca",
+    "label": {
+     "en": "Toca, escucha y aprende",
+     "es": "Toca, escucha y aprende"
+    },
+    "blurb": {
+     "en": "Her iPhone lessons with VoiceOver and Siri, step by step.",
+     "es": "Sus lecciones de iPhone con VoiceOver y Siri, paso a paso."
+    }
+   },
+   {
+    "href": "noemi/home/#libreria",
+    "label": {
+     "en": "Mi librería",
+     "es": "Mi librería"
+    },
+    "blurb": {
+     "en": "Stories, books, readings, music and podcasts.",
+     "es": "Cuentos, libros, lecturas, música y podcasts."
+    }
+   }
+  ]
  },
  "sections": []
 }

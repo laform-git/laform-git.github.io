@@ -337,7 +337,7 @@
   {
     "name": "Noemi",
     "section": "Noemi",
-    "path": "noemi/home/",
+    "path": "books/noemi/",
     "label": "For VoiceOver",
     "blurb": "Noemi's space, made to be explored by touch and sound, with VoiceOver: her iPhone lessons and her library, in Spanish.",
     "langs": "English · Español",
@@ -345,11 +345,10 @@
     "name_es": "Noemi",
     "label_es": "Para VoiceOver",
     "blurb_es": "El espacio de Noemi, hecho para recorrerse con el tacto y el oído, con VoiceOver: sus lecciones de iPhone y su librería.",
-    "path_es": "noemi/home/",
+    "path_es": "books/noemi/#es/",
     "sym": "No",
     "num": 17,
-    "icon": "<path d=\"M10 24h10l14-12v40L20 40H10z\"/><path d=\"M42 22a14 14 0 0 1 0 20M48 16a22 22 0 0 1 0 32\"/>",
-    "kind": "site"
+    "icon": "<path d=\"M10 24h10l14-12v40L20 40H10z\"/><path d=\"M42 22a14 14 0 0 1 0 20M48 16a22 22 0 0 1 0 32\"/>"
   },
   {
     "name": "Architects of the Culture of Death",
