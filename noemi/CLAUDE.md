@@ -3,7 +3,7 @@
 - Two parts, nothing else:
   - `index.html` (/noemi/): only sends visitors to the intro page, which lives in the Study Library (../books/noemi/, same look as the rest of the site) and has the button «Ir a Noemi Home».
   - `home/` (/noemi/home/): her app. Spanish (es-MX) only, dark mode only, no link out of it (only media links that open another app). It is installable: `home/manifest.json` has start_url and scope `./`, so the home-screen app stays inside /noemi/home/.
-- The old pages (iphone-y-ios/, toca-escucha-y-aprende/ with the mom notes, libreria.html, lecturas/*.html, juegos/, lib/) were deleted on 2026-12-17 with no redirects, as Oscar asked. Do not bring them back. The iPhone lessons for adults live in the Study Library (books/iphone/).
+- The old pages (iphone-y-ios/, toca-escucha-y-aprende/ with the mom notes, libreria.html, lecturas/*.html, juegos/, lib/) were deleted on 2026-12-17 with no redirects, as Oscar asked. Do not bring them back. A read-only copy is kept in ../archive/noemi-2026-12-17/ (not linked, not to be edited). The iPhone lessons for adults live in the Study Library (books/iphone/).
 - Test locally from the repo root: `node scripts/serve.mjs` (add `--lan` for the iPhone), then open http://127.0.0.1:8765/noemi/home/. Then test with VoiceOver on a real iPhone: the browser cannot tell you how it sounds.
 - Shared editing: other AI sessions (e.g. Grok) may push to this repo. Always git pull before editing and before pushing; follow every rule in this file.
 

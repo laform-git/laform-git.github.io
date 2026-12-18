@@ -1,0 +1,44 @@
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spotify · Toca, escucha y aprende</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="mama.css">
+<script src="../lib/tech-theme.js" data-toggle="top" data-lang="es"></script>
+</head><body>
+<nav class="atras" aria-label="Regresar" style="max-width:760px;margin:0 auto;padding:max(12px,env(safe-area-inset-top,0px)) 16px 4px"><a href="encontrar.html" onclick="if(document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}" style="display:inline-flex;align-items:center;min-height:56px;padding:8px 22px;border-radius:999px;border:3px solid #cbd5e1;background:#fff;color:#14213d;font:700 22px/1.1 'Atkinson Hyperlegible',Verdana,system-ui,sans-serif;text-decoration:none">‹ Atrás<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">: cómo encontrar contenido</span></a></nav>
+<main class="wrap">
+  <p class="kicker">Toca, escucha y aprende · Para mamá · Encontrar contenido</p>
+  <h1>Spotify</h1>
+  <p class="vo-sum">Ruta fija para ella: <b>Spotify → Tu biblioteca → Noemi</b>.</p>
+
+  <button type="button" class="all" id="all"><span id="all-i" aria-hidden="true">▶</span><span id="all-t">Escuchar todo</span></button>
+  <div class="voice">
+    <label for="voz">Voz</label>
+    <select id="voz"><option value="">Automática</option></select>
+    <button type="button" id="probar">Probar</button>
+    <p class="hint">¿No aparece la voz que quieres? En Configuración busca «Voces», descarga una en español, cierra Safari por completo y vuelve a abrir esta página.</p>
+  </div>
+
+  <section class="sec say" style="--k:var(--c1)">
+    <h2>El camino de Noemi</h2>
+    <ol><li>Abre <b>Spotify</b>.</li><li>Toca <b>Tu biblioteca</b> (abajo a la derecha).</li><li>Toca la lista <b>Noemi</b>.</li></ol>
+    <p>O con Siri: «<b>Oye Siri, abre Spotify</b>».</p>
+  </section>
+
+  <section class="sec say" style="--k:var(--c2)">
+    <h2>Agregar algo a su lista (mamá)</h2>
+    <ol><li>Toca <b>Buscar</b> y escribe, por ejemplo, «cuentos infantiles» o «podcast para niños».</li><li>Escúchalo tú primero.</li><li>Para un <b>podcast</b>: toca <b>Seguir</b>. Aparece en Tu biblioteca.</li><li>Para una <b>canción o episodio</b>: toca «…» → <b>Agregar a lista</b> → <b>Noemi</b>.</li></ol>
+  </section>
+
+  <section class="sec say" style="--k:var(--c3)">
+    <h2>Para escuchar sin señal</h2>
+    <ul><li>Los <b>podcasts</b> se pueden descargar con la cuenta gratis: toca la flecha <b>↓</b> del episodio.</li><li>Descargar <b>música</b> y listas completas necesita <b>Spotify Premium</b>.</li></ul>
+  </section>
+
+  <nav class="end" aria-label="Más">
+    <a href="encontrar.html"><small>Inicio</small>Cómo encontrar contenido</a>
+    <a class="next" href="encontrar-youtube.html"><small>Siguiente</small>YouTube</a>
+  </nav>
+</main>
+<script src="mama.js"></script>
+</body></html>
