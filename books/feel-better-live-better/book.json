@@ -1,0 +1,260 @@
+{
+ "title": {
+  "en": "Feel Better, Live Better",
+  "es": "Siéntete Mejor, Vive Mejor"
+ },
+ "titleHtml": {
+  "en": "<span>Feel Better,</span> <span>Live Better</span>",
+  "es": "<span>Siéntete Mejor,</span> <span>Vive Mejor</span>"
+ },
+ "eyebrow": {
+  "en": "Study series · 11 notes",
+  "es": "Serie de estudio · 11 notas"
+ },
+ "lede": {
+  "en": "Simple daily habits for less stress, more happiness and closer relationships, in plain words, with the science behind each one and every source linked. Educational, not medical advice.",
+  "es": "Hábitos diarios sencillos para menos estrés, más felicidad y relaciones más cercanas, en palabras claras, con la ciencia detrás de cada uno y todas las fuentes enlazadas. Educativo, no es consejo médico."
+ },
+ "langs": [
+  "en",
+  "es"
+ ],
+ "layout": "visual",
+ "sections": [
+  {
+   "title": {
+    "en": "Start",
+    "es": "Empieza"
+   },
+   "summary": {
+    "en": "How to use the booklet, and the evidence labels.",
+    "es": "Cómo usar el folleto y las etiquetas de evidencia."
+   },
+   "notes": [
+    {
+     "id": "00",
+     "en": {
+      "title": "Start Here",
+      "h1": "Start Here",
+      "file": "en/00.md",
+      "aka": [],
+      "blurb": "The big idea, the ten notes and how sure each claim is."
+     },
+     "es": {
+      "title": "Empieza Aquí",
+      "h1": "Empieza Aquí",
+      "file": "es/00.md",
+      "aka": [],
+      "blurb": "La idea central, las diez notas y qué tan segura es cada afirmación."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Calm the Stress",
+    "es": "Calma el estrés"
+   },
+   "summary": {
+    "en": "What stress does to body and brain, and how to turn it down.",
+    "es": "Qué le hace el estrés al cuerpo y al cerebro, y cómo bajarlo."
+   },
+   "notes": [
+    {
+     "id": "01",
+     "en": {
+      "title": "Cortisol, the Stress Hormone",
+      "h1": "Cortisol, the Stress Hormone",
+      "file": "en/01.md",
+      "aka": [],
+      "blurb": "Useful in short bursts, harmful when it never stops."
+     },
+     "es": {
+      "title": "El Cortisol, la Hormona del Estrés",
+      "h1": "El Cortisol, la Hormona del Estrés",
+      "file": "es/01.md",
+      "aka": [],
+      "blurb": "Útil en ratos cortos, dañino cuando nunca se apaga."
+     }
+    },
+    {
+     "id": "02",
+     "en": {
+      "title": "How Stress Changes the Brain",
+      "h1": "How Stress Changes the Brain",
+      "file": "en/02.md",
+      "aka": [],
+      "blurb": "Long stress weakens the brain's brake. Catch it early."
+     },
+     "es": {
+      "title": "Cómo el Estrés Cambia el Cerebro",
+      "h1": "Cómo el Estrés Cambia el Cerebro",
+      "file": "es/02.md",
+      "aka": [],
+      "blurb": "El estrés largo debilita el freno del cerebro. Atrápalo a tiempo."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Build Happiness",
+    "es": "Construye felicidad"
+   },
+   "summary": {
+    "en": "Daily inputs, gratitude, writing and exercise.",
+    "es": "Ingredientes diarios, gratitud, escritura y ejercicio."
+   },
+   "notes": [
+    {
+     "id": "03",
+     "en": {
+      "title": "What Really Makes Us Happy",
+      "h1": "What Really Makes Us Happy",
+      "file": "en/03.md",
+      "aka": [],
+      "blurb": "Five daily inputs for steady happiness."
+     },
+     "es": {
+      "title": "Lo Que de Verdad Nos Hace Felices",
+      "h1": "Lo Que de Verdad Nos Hace Felices",
+      "file": "es/03.md",
+      "aka": [],
+      "blurb": "Cinco ingredientes diarios para una felicidad estable."
+     }
+    },
+    {
+     "id": "04",
+     "en": {
+      "title": "Gratitude",
+      "h1": "Gratitude",
+      "file": "en/04.md",
+      "aka": [],
+      "blurb": "Write it, say it, let it in, and sleep better."
+     },
+     "es": {
+      "title": "La Gratitud",
+      "h1": "La Gratitud",
+      "file": "es/04.md",
+      "aka": [],
+      "blurb": "Escríbela, dila, déjala entrar, y duerme mejor."
+     }
+    },
+    {
+     "id": "05",
+     "en": {
+      "title": "Write It Down",
+      "h1": "Write It Down",
+      "file": "en/05.md",
+      "aka": [],
+      "blurb": "Writing about feelings lowers stress and can help healing."
+     },
+     "es": {
+      "title": "Escríbelo",
+      "h1": "Escríbelo",
+      "file": "es/05.md",
+      "aka": [],
+      "blurb": "Escribir lo que sientes baja el estrés y puede ayudar a sanar."
+     }
+    },
+    {
+     "id": "06",
+     "en": {
+      "title": "Move Your Body, Build Your Confidence",
+      "h1": "Move Your Body, Build Your Confidence",
+      "file": "en/06.md",
+      "aka": [],
+      "blurb": "Confidence is built from proof, not phrases."
+     },
+     "es": {
+      "title": "Mueve el Cuerpo, Construye tu Confianza",
+      "h1": "Mueve el Cuerpo, Construye tu Confianza",
+      "file": "es/06.md",
+      "aka": [],
+      "blurb": "La confianza se construye con pruebas, no con frases."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Get Closer to People",
+    "es": "Acércate a la gente"
+   },
+   "summary": {
+    "en": "Why connection matters and how to build it.",
+    "es": "Por qué importa la conexión y cómo construirla."
+   },
+   "notes": [
+    {
+     "id": "07",
+     "en": {
+      "title": "We Are Built for People",
+      "h1": "We Are Built for People",
+      "file": "en/07.md",
+      "aka": [],
+      "blurb": "Connection is a basic need, like food and sleep."
+     },
+     "es": {
+      "title": "Hechos para la Gente",
+      "h1": "Hechos para la Gente",
+      "file": "es/07.md",
+      "aka": [],
+      "blurb": "La conexión es una necesidad básica, como comer y dormir."
+     }
+    },
+    {
+     "id": "08",
+     "en": {
+      "title": "Oxytocin, the Connection Hormone",
+      "h1": "Oxytocin, the Connection Hormone",
+      "file": "en/08.md",
+      "aka": [],
+      "blurb": "What the connection hormone does, and what the hype gets wrong."
+     },
+     "es": {
+      "title": "La Oxitocina, la Hormona de la Conexión",
+      "h1": "La Oxitocina, la Hormona de la Conexión",
+      "file": "es/08.md",
+      "aka": [],
+      "blurb": "Qué hace la hormona de la conexión, y qué exagera la moda."
+     }
+    },
+    {
+     "id": "09",
+     "en": {
+      "title": "Family Stories",
+      "h1": "Family Stories",
+      "file": "en/09.md",
+      "aka": [],
+      "blurb": "Children who know their family story cope better."
+     },
+     "es": {
+      "title": "Historias de Familia",
+      "h1": "Historias de Familia",
+      "file": "es/09.md",
+      "aka": [],
+      "blurb": "Los niños que conocen la historia de su familia afrontan mejor la vida."
+     }
+    },
+    {
+     "id": "10",
+     "en": {
+      "title": "Five Ways to Feel Closer",
+      "h1": "Five Ways to Feel Closer",
+      "file": "en/10.md",
+      "aka": [],
+      "blurb": "A simple weekly plan."
+     },
+     "es": {
+      "title": "Cinco Maneras de Sentirse Más Cerca",
+      "h1": "Cinco Maneras de Sentirse Más Cerca",
+      "file": "es/10.md",
+      "aka": [],
+      "blurb": "Un plan semanal sencillo."
+     }
+    }
+   ]
+  }
+ ]
+}

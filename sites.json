@@ -230,6 +230,20 @@
     "icon": "<circle cx=\"42\" cy=\"22\" r=\"8\"/><path d=\"M42 6v4M54 10l-3 3M58 22h-4\"/><path d=\"M14 48h28a9 9 0 0 0 0-18a12 12 0 0 0-23 4a7 7 0 0 0-5 14z\"/>"
   },
   {
+    "name": "Feel Better, Live Better",
+    "section": "Health",
+    "path": "books/feel-better-live-better/",
+    "blurb": "Simple daily habits for less stress, more happiness and closer relationships, with the science and sources. 11 notes.",
+    "langs": "English · Español",
+    "status": "Live",
+    "name_es": "Siéntete Mejor, Vive Mejor",
+    "blurb_es": "Hábitos diarios sencillos para menos estrés, más felicidad y relaciones más cercanas, con la ciencia y las fuentes. 11 notas.",
+    "path_es": "books/feel-better-live-better/#es/",
+    "sym": "Fb",
+    "num": 33,
+    "icon": "<circle cx=\"32\" cy=\"20\" r=\"9\"/><path d=\"M32 4v3M46 8l-2 2M18 8l2 2\"/><path d=\"M14 56c4-10 10-15 18-15s14 5 18 15\"/><path d=\"M24 50l8-6 8 6\"/>"
+  },
+  {
     "name": "Abnormal Psychology",
     "section": "Health",
     "path": "books/abnormal-psychology/",
