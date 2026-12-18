@@ -1,3 +1,0 @@
-# One site per line: folder name, then the address to copy from.
-# The copy script brings each one into its folder on this site.
-# (Empty: all sites now live directly in this repo.)

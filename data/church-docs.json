@@ -1,0 +1,218 @@
+{
+ "_doc": "Church documents cited in the notes (italic title) \u2192 their vatican.va page. Built by scripts/church-docs.mjs; add a missing one by hand if needed.",
+ "docs": {
+  "acerbaanimi": {
+   "title": "Acerba Animi",
+   "en": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_29091932_acerba-animi.html"
+  },
+  "amorislaetitia": {
+   "title": "Amoris Laetitia",
+   "en": "https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html",
+   "es": "https://www.vatican.va/content/francesco/es/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html"
+  },
+  "casticonnubii": {
+   "title": "Casti Connubii",
+   "en": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html",
+   "es": "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19301231_casti-connubii.html"
+  },
+  "centesimusannus": {
+   "title": "Centesimus Annus",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_01051991_centesimus-annus.html"
+  },
+  "deiverbum": {
+   "title": "Dei Verbum",
+   "en": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html",
+   "es": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+  },
+  "deuscaritasest": {
+   "title": "Deus Caritas Est",
+   "en": "https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html",
+   "es": "https://www.vatican.va/content/benedict-xvi/es/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html"
+  },
+  "dignitasinfinita": {
+   "title": "Dignitas Infinita",
+   "en": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_en.html",
+   "es": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_sp.html"
+  },
+  "dignitaspersonae": {
+   "title": "Dignitas Personae",
+   "en": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20081208_dignitas-personae_en.html",
+   "es": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20081208_dignitas-personae_sp.html"
+  },
+  "dignitatishumanae": {
+   "title": "Dignitatis Humanae",
+   "en": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html",
+   "es": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_sp.html"
+  },
+  "diviniredemptoris": {
+   "title": "Divini Redemptoris",
+   "en": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html",
+   "es": "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19370319_divini-redemptoris.html"
+  },
+  "divinoafflantespiritu": {
+   "title": "Divino Afflante Spiritu",
+   "en": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_30091943_divino-afflante-spiritu.html",
+   "es": "https://www.vatican.va/content/pius-xii/es/encyclicals/documents/hf_p-xii_enc_30091943_divino-afflante-spiritu.html"
+  },
+  "divinumilludmunus": {
+   "title": "Divinum Illud Munus",
+   "en": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html",
+   "es": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_09051897_divinum-illud-munus.html"
+  },
+  "dominumetvivificantem": {
+   "title": "Dominum et Vivificantem",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_18051986_dominum-et-vivificantem.html"
+  },
+  "dominusiesus": {
+   "title": "Dominus Iesus",
+   "en": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000806_dominus-iesus_en.html",
+   "es": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20000806_dominus-iesus_sp.html"
+  },
+  "ecclesiadeeucharistia": {
+   "title": "Ecclesia de Eucharistia",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html"
+  },
+  "evangeliumvitae": {
+   "title": "Evangelium Vitae",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html"
+  },
+  "familiarisconsortio": {
+   "title": "Familiaris Consortio",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html"
+  },
+  "fidesetratio": {
+   "title": "Fides et Ratio",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html"
+  },
+  "firmissimamconstantiam": {
+   "title": "Firmissimam Constantiam",
+   "en": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html",
+   "es": "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_19370328_firmissimam-constantiam.html"
+  },
+  "gaudiumetspes": {
+   "title": "Gaudium et Spes",
+   "en": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html",
+   "es": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_sp.html"
+  },
+  "humanaevitae": {
+   "title": "Humanae Vitae",
+   "en": "https://www.vatican.va/content/paul-vi/en/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html",
+   "es": "https://www.vatican.va/content/paul-vi/es/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html"
+  },
+  "humanigeneris": {
+   "title": "Humani Generis",
+   "en": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html",
+   "es": "https://www.vatican.va/content/pius-xii/es/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html"
+  },
+  "iniquisafflictisque": {
+   "title": "Iniquis Afflictisque",
+   "en": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18111926_iniquis-afflictisque.html"
+  },
+  "inplurimis": {
+   "title": "In Plurimis",
+   "en": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_05051888_in-plurimis.html",
+   "es": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_05051888_in-plurimis.html"
+  },
+  "lumengentium": {
+   "title": "Lumen Gentium",
+   "en": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
+   "es": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_sp.html"
+  },
+  "mitbrennendersorge": {
+   "title": "Mit brennender Sorge",
+   "en": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html",
+   "es": "https://www.vatican.va/content/pius-xi/es/encyclicals/documents/hf_p-xi_enc_14031937_mit-brennender-sorge.html"
+  },
+  "mulierisdignitatem": {
+   "title": "Mulieris Dignitatem",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1988/documents/hf_jp-ii_apl_15081988_mulieris-dignitatem.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_letters/1988/documents/hf_jp-ii_apl_15081988_mulieris-dignitatem.html"
+  },
+  "munificentissimusdeus": {
+   "title": "Munificentissimus Deus",
+   "en": "https://www.vatican.va/content/pius-xii/en/apost_constitutions/documents/hf_p-xii_apc_19501101_munificentissimus-deus.html",
+   "es": "https://www.vatican.va/content/pius-xii/es/apost_constitutions/documents/hf_p-xii_apc_19501101_munificentissimus-deus.html"
+  },
+  "nostraaetate": {
+   "title": "Nostra Aetate",
+   "en": "https://www.vatican.va/content/benedict-xvi/en/letters/2005/documents/hf_ben-xvi_let_20051026_nostra-aetate.html",
+   "es": "https://www.vatican.va/content/benedict-xvi/es/letters/2005/documents/hf_ben-xvi_let_20051026_nostra-aetate.html"
+  },
+  "ordinatiosacerdotalis": {
+   "title": "Ordinatio Sacerdotalis",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1994/documents/hf_jp-ii_apl_19940522_ordinatio-sacerdotalis.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_letters/1994/documents/hf_jp-ii_apl_19940522_ordinatio-sacerdotalis.html"
+  },
+  "personahumana": {
+   "title": "Persona Humana",
+   "en": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19751229_persona-humana_en.html",
+   "es": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19751229_persona-humana_sp.html"
+  },
+  "providentissimusdeus": {
+   "title": "Providentissimus Deus",
+   "en": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_18111893_providentissimus-deus.html",
+   "es": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_18111893_providentissimus-deus.html"
+  },
+  "quodapostolicimuneris": {
+   "title": "Quod Apostolici Muneris",
+   "en": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_28121878_quod-apostolici-muneris.html",
+   "es": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_28121878_quod-apostolici-muneris.html"
+  },
+  "reconciliatioetpaenitentia": {
+   "title": "Reconciliatio et paenitentia",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html"
+  },
+  "rerumnovarum": {
+   "title": "Rerum Novarum",
+   "en": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html",
+   "es": "https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+  },
+  "rosariumvirginismariae": {
+   "title": "Rosarium Virginis Mariae",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html"
+  },
+  "sacramentumcaritatis": {
+   "title": "Sacramentum Caritatis",
+   "en": "https://www.vatican.va/content/benedict-xvi/en/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html",
+   "es": "https://www.vatican.va/content/benedict-xvi/es/apost_exhortations/documents/hf_ben-xvi_exh_20070222_sacramentum-caritatis.html"
+  },
+  "sacrosanctumconcilium": {
+   "title": "Sacrosanctum Concilium",
+   "en": "https://www.vatican.va/content/benedict-xvi/en/letters/2006/documents/hf_ben-xvi_let_20061127_sacrosanctum-concilium.html",
+   "es": "https://www.vatican.va/content/benedict-xvi/es/letters/2006/documents/hf_ben-xvi_let_20061127_sacrosanctum-concilium.html"
+  },
+  "salvificidoloris": {
+   "title": "Salvifici Doloris",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html"
+  },
+  "samaritanusbonus": {
+   "title": "Samaritanus Bonus",
+   "en": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_en.html",
+   "es": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_sp.html"
+  },
+  "unitatisredintegratio": {
+   "title": "Unitatis Redintegratio",
+   "en": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+   "es": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_sp.html"
+  },
+  "universidominicigregis": {
+   "title": "Universi Dominici Gregis",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/apost_constitutions/documents/hf_jp-ii_apc_22021996_universi-dominici-gregis.html"
+  },
+  "veritatissplendor": {
+   "title": "Veritatis Splendor",
+   "en": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html",
+   "es": "https://www.vatican.va/content/john-paul-ii/es/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html"
+  }
+ }
+}

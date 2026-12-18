@@ -1,6 +1,6 @@
 # Study Library: template refactor plan
 
-Status: **waiting for approval.** Nothing below has been built, except the move to `books/` (you asked for it on 2026-12-17; done in its own commit, see §4). Facts come from `docs/AUDIT.md`.
+Status: **waiting for approval.** Nothing below has been built, except the move to `books/` (you asked for it on 2026-12-17: the 27 booklets, then claude-school and elle-bakehouse; see §4). Facts come from `docs/AUDIT.md`.
 Branch: `template-refactor`. Small commits, one concern each. Nothing is pushed or merged without your say.
 
 ---
@@ -36,7 +36,7 @@ Branch: `template-refactor`. Small commits, one concern each. Nothing is pushed 
 index.html                   library shell (small; inline styles move to lib/library.css)
 books/<book>/index.html      identical shell (D2), loads /lib/app.js
 books/<book>/book.json, notes/, media/, video/   moved here as-is on 2026-12-17 (git renames, content unchanged)
-<book>/index.html            redirect to books/<book>/ that keeps ?query and #hash (old addresses)
+books/claude-school/, books/elle-bakehouse/   standalone sites (not template books), moved as-is
 lib/
   app.js         boot: read registry, start router, render first view
   router.js      parse/format routes, intercept links, history, view transitions
@@ -85,8 +85,8 @@ sw.js            versioned cache, BYPASS list, purge, precache list
 | note | `/books/<book>/#es/<note>` | as today |
 | note + section | `/books/<book>/#es/<note>/<section>` | as today; slugs computed exactly as today |
 | legacy note | `/books/<book>/#<note>` | as today: opens in the book's first language |
-| old book address | `/<book>/…` (any hash) | redirect stub → `/books/<book>/…`, hash kept; the router also rewrites such links in place so a click never takes the extra hop |
-| link-out | `/claude-school/…`, `/elle-bakehouse/…`, `/claude-tips/…`, `/bikman/` | full navigation, never intercepted |
+| old book address | `/<book>/…` | **404**: the old root folders were deleted on your request (2026-12-17) |
+| link-out | `/books/claude-school/…`, `/books/elle-bakehouse/…` (old addresses deleted) | full navigation, never intercepted |
 | Noemi | `/noemi/…` and the 4 stub folders | full navigation, never intercepted, never cached |
 
 **How it feels like a single-page app:** a click on a link to `/`, `/#section` or `/books/<book>/…` (only `kind: "book"` folders) is intercepted. The router changes the URL with `history.pushState` (path changes) or the hash (in-book), then swaps `#view` inside `document.startViewTransition()` with a 250 ms cross-fade. Back/forward use `popstate`. A reload or a shared deep link loads the shell at that URL, and the same router renders it. Because the document URL really becomes `/books/<book>/`, relative paths in notes (`media/x.png`, `video/x.mp4`) keep resolving with no rewriting.
@@ -97,7 +97,7 @@ sw.js            versioned cache, BYPASS list, purge, precache list
 
 ## 4. Old URLs keep working
 
-The 27 booklets now live in `books/<book>/` (moved on your request, 2026-12-17). Each old root folder keeps only an `index.html` redirect that carries `?query` and `#lang/note/section` to the new address, so every shared link still works. Not redirected: direct links to raw files at the old address (e.g. `/<book>/media/x.png`, `/<book>/notes/…md`), which now 404. Nothing in the repo used them. `notes/`, `media/` and `video/` moved together with their book, so relative paths inside notes are unchanged. All hash forms are parsed as today (above). `claude-tips/*`, `bikman/`, and the Noemi stubs are not touched. The section slug function is copied verbatim, and a snapshot test compares all section ids in all 884 notes before and after (see §6). Old `lib/book.js` and `lib/library.js` stay as shims, so pages already cached by the old service worker still boot.
+All booklets and the two standalone sites now live in `books/` (moved on your request, 2026-12-17). **On your request the old root folders were then deleted, including the redirects, `claude-tips/` and `bikman/`. Old `/<name>/…` links (including shared `#lang/note/section` links) now return 404.** Inside `books/`, `notes/`, `media/` and `video/` moved together with their book, so relative paths inside notes are unchanged. The Noemi redirect folders stay (rule b).
 
 ## 5. Front page
 

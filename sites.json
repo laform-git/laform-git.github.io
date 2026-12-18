@@ -110,14 +110,6 @@
     "icon": "<circle cx=\"16\" cy=\"42\" r=\"10\"/><circle cx=\"48\" cy=\"42\" r=\"10\"/><path d=\"M16 42l10-16h16l6 16M26 26l8 16h14M30 20h8M42 26l-3-8h6\"/>"
   },
   {
-    "name": "Bikman Study Hub",
-    "section": "Health",
-    "path": "bikman/",
-    "blurb": "Dr. Benjamin Bikman's four Peterson Academy courses: biology, physiology, endocrinology, Why We Get Sick.",
-    "status": "Pulled",
-    "note": "Replaced by the four Bikman booklets (2026-10-20)"
-  },
-  {
     "name": "Basics of Biology",
     "section": "Health",
     "path": "books/bikman-biology/",
@@ -288,13 +280,12 @@
   {
     "name": "Claude School",
     "section": "Tech",
-    "path": "claude-school/",
+    "path": "books/claude-school/",
     "blurb": "Practical, step-by-step lessons: from your first question to a setup that never forgets. Basics, your setup and why, and advanced.",
     "langs": "English · Español",
     "status": "Live",
     "name_es": "Escuela Claude",
     "blurb_es": "Lecciones prácticas, paso a paso: de tu primera pregunta a un sistema que nunca olvida. Lo básico, tu configuración y lo avanzado.",
-    "path_es": "claude-school/index-es.html",
     "sym": "Cs",
     "num": 15,
     "icon": "<path d=\"M8 12h40v28H24l-10 9v-9H8z\"/><path d=\"M48 34l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2z\" fill=\"currentColor\"/><path d=\"M16 22h22M16 30h14\"/>"
@@ -302,14 +293,32 @@
   {
     "name": "Elle Bakehouse",
     "section": "Tech",
-    "path": "elle-bakehouse/",
-    "label": "Proyecto con Claude",
-    "blurb": "Una repostería que vende por Instagram, organizada con Claude, Trello, Notion y Google Drive, en dos fases.",
+    "path": "books/elle-bakehouse/",
+    "label": "A project with Claude",
+    "blurb": "A home bakery that sells on Instagram, organised with Claude, Trello, Notion and Google Drive, in three phases (in Spanish).",
     "langs": "Español",
     "status": "Live",
     "sym": "Eb",
     "num": 16,
-    "icon": "<path d=\"M16 34h32l-5 22H21z\"/><path d=\"M14 34c-4-12 6-18 12-14c2-8 14-8 16 0c6-4 16 2 12 14z\"/><path d=\"M26 34l2 22M38 34l-2 22\"/><circle cx=\"32\" cy=\"12\" r=\"3\" fill=\"currentColor\"/>"
+    "icon": "<path d=\"M16 34h32l-5 22H21z\"/><path d=\"M14 34c-4-12 6-18 12-14c2-8 14-8 16 0c6-4 16 2 12 14z\"/><path d=\"M26 34l2 22M38 34l-2 22\"/><circle cx=\"32\" cy=\"12\" r=\"3\" fill=\"currentColor\"/>",
+    "label_es": "Proyecto con Claude",
+    "blurb_es": "Una repostería que vende por Instagram, organizada con Claude, Trello, Notion y Google Drive, en tres fases.",
+    "name_es": "Elle Bakehouse"
+  },
+  {
+    "name": "iPhone and iOS",
+    "section": "Tech",
+    "path": "books/iphone/",
+    "label": "From scratch",
+    "blurb": "iPhone lessons from scratch, in Spanish: the basics first, then Settings, your Apple Account, Control Center and more, in depth.",
+    "langs": "Español",
+    "status": "Live",
+    "name_es": "iPhone y iOS",
+    "label_es": "Desde cero",
+    "blurb_es": "Clases de iPhone desde cero: primero lo básico y después Configuración, tu Cuenta de Apple, el Centro de control y más, a fondo.",
+    "sym": "Ip",
+    "num": 29,
+    "icon": "<rect x=\"18\" y=\"6\" width=\"28\" height=\"52\" rx=\"6\"/><path d=\"M28 12h8\"/><circle cx=\"32\" cy=\"34\" r=\"7\"/><path d=\"M24 50c2-4 5-6 8-6s6 2 8 6\"/>"
   },
   {
     "name": "Toca, escucha y aprende",
@@ -321,18 +330,6 @@
     "sym": "Te",
     "num": 17,
     "icon": "<path d=\"M10 24h10l14-12v40L20 40H10z\"/><path d=\"M42 22a14 14 0 0 1 0 20M48 16a22 22 0 0 1 0 32\"/>"
-  },
-  {
-    "name": "iPhone y iOS",
-    "section": "Noemi",
-    "path": "https://laform-git.github.io/noemi/iphone-y-ios/",
-    "label": "Para mamá",
-    "blurb": "Clases de iPhone desde cero para mamá, y cómo enseñarle a su hija con «Toca, escucha y aprende».",
-    "langs": "Español",
-    "status": "Live",
-    "sym": "Ma",
-    "num": 29,
-    "icon": "<rect x=\"18\" y=\"6\" width=\"28\" height=\"52\" rx=\"6\"/><path d=\"M28 12h8\"/><circle cx=\"32\" cy=\"34\" r=\"7\"/><path d=\"M24 50c2-4 5-6 8-6s6 2 8 6\"/>"
   },
   {
     "name": "Architects of the Culture of Death",

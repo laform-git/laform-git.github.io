@@ -1,0 +1,90 @@
+{
+  "_doc": "Library sections, in display order. 'match' is the section name used in sites.json. Colours live in lib/app.css ([data-sec=<id>]). A section with no live book is hidden. 'frozen' lists paths the app and the service worker must never touch (Noemi pages and their redirects).",
+  "sections": [
+    {
+      "id": "faith",
+      "match": "Faith",
+      "image": "sec/faith",
+      "name": {
+        "en": "Faith",
+        "es": "Fe"
+      },
+      "summary": {
+        "en": "Catholic teaching, apologetics and the great questions, studied from the sources.",
+        "es": "Enseñanza católica, apologética y las grandes preguntas, estudiadas desde las fuentes."
+      }
+    },
+    {
+      "id": "health",
+      "match": "Health",
+      "image": "sec/health",
+      "name": {
+        "en": "Health",
+        "es": "Salud"
+      },
+      "summary": {
+        "en": "How the body works — insulin, sleep, nutrition, the mind and medicine — with the evidence graded.",
+        "es": "Cómo funciona el cuerpo — insulina, sueño, nutrición, la mente y la medicina — con la evidencia calificada."
+      }
+    },
+    {
+      "id": "mindforge",
+      "match": "Mindforge",
+      "image": "sec/mindforge",
+      "name": {
+        "en": "Mindforge",
+        "es": "Ideas y cultura"
+      },
+      "summary": {
+        "en": "History, ideas and character: how the West was built, and how to build a life.",
+        "es": "Historia, ideas y carácter: cómo se construyó Occidente y cómo construir una vida."
+      }
+    },
+    {
+      "id": "mirabilia",
+      "match": "Mirabilia",
+      "image": "sec/mirabilia",
+      "name": {
+        "en": "Mirabilia",
+        "es": "Mirabilia"
+      },
+      "summary": {
+        "en": "Wonders worth knowing.",
+        "es": "Maravillas que vale la pena conocer."
+      }
+    },
+    {
+      "id": "tech",
+      "match": "Tech",
+      "image": "sec/tech",
+      "name": {
+        "en": "Tech",
+        "es": "Tecnología"
+      },
+      "summary": {
+        "en": "Practical lessons for working with Claude, a real small business organized step by step, and the iPhone from scratch.",
+        "es": "Lecciones prácticas para trabajar con Claude, un pequeño negocio real organizado paso a paso, y el iPhone desde cero."
+      }
+    },
+    {
+      "id": "noemi",
+      "match": "Noemi",
+      "image": "sec/noemi",
+      "name": {
+        "en": "Noemi",
+        "es": "Noemi"
+      },
+      "summary": {
+        "en": "Touch, listen and learn: lessons and an audio library made for Noemi, and iPhone lessons for her mom.",
+        "es": "Toca, escucha y aprende: lecciones y una librería de audio para Noemi, y lecciones de iPhone para su mamá."
+      }
+    }
+  ],
+  "frozen": [
+    "/noemi/",
+    "/iphone-y-ios/",
+    "/toca-escucha-y-aprende/",
+    "/mama-aprende-iphone/",
+    "/el-mundo-en-voz-alta/"
+  ]
+}

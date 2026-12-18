@@ -1,0 +1,310 @@
+{
+ "title": "iPhone y iOS",
+ "titleHtml": "iPhone <span>y iOS</span>",
+ "eyebrow": {
+  "en": "iPhone lessons from scratch · in Spanish · 24 lessons",
+  "es": "Clases de iPhone desde cero · 24 lecciones"
+ },
+ "lede": {
+  "en": "From the buttons and the first swipe to Settings, your Apple Account and Control Center. One lesson a day: read it, do the practice, and carry on tomorrow.",
+  "es": "De los botones y el primer deslizar a Configuración, tu Cuenta de Apple y el Centro de control. Una lección por día: léela, haz la práctica y sigue mañana."
+ },
+ "langs": [
+  "es"
+ ],
+ "layout": "visual",
+ "footer": {
+  "en": "iPhone y iOS · each lesson ends with links to Apple's own guide",
+  "es": "iPhone y iOS · cada lección termina con enlaces a la guía oficial de Apple"
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Part 1 · Your iPhone, step by step",
+    "es": "Parte 1 · Tu iPhone, paso a paso"
+   },
+   "summary": {
+    "en": "The basics, to use your iPhone with confidence.",
+    "es": "Lo básico, para usar tu iPhone con confianza."
+   },
+   "notes": [
+    {
+     "id": "l01",
+     "es": {
+      "title": "Conoce tu iPhone",
+      "blurb": "Las partes de tu iPhone, cómo encenderlo, cargarlo y abrirlo.",
+      "file": "es/l01.md",
+      "aka": [
+       "Lección 1"
+      ]
+     }
+    },
+    {
+     "id": "l02",
+     "es": {
+      "title": "Tocar y deslizar",
+      "blurb": "Los movimientos del dedo que se usan en todo el iPhone.",
+      "file": "es/l02.md",
+      "aka": [
+       "Lección 2"
+      ]
+     }
+    },
+    {
+     "id": "l03",
+     "es": {
+      "title": "Configuración: tu iPhone a tu gusto",
+      "blurb": "La app de los engranes, donde se cambia todo. Y el truco para encontrar cualquier ajuste.",
+      "file": "es/l03.md",
+      "aka": [
+       "Lección 3"
+      ]
+     }
+    },
+    {
+     "id": "l04",
+     "es": {
+      "title": "Señal, Wi-Fi y datos",
+      "blurb": "Cómo saber si tienes señal e internet, y cómo cuidar tus datos.",
+      "file": "es/l04.md",
+      "aka": [
+       "Lección 4"
+      ]
+     }
+    },
+    {
+     "id": "l05",
+     "es": {
+      "title": "Contactos",
+      "blurb": "Guardar los números de tu familia con su nombre.",
+      "file": "es/l05.md",
+      "aka": [
+       "Lección 5"
+      ]
+     }
+    },
+    {
+     "id": "l06",
+     "es": {
+      "title": "Llamadas y FaceTime",
+      "blurb": "Llamar, contestar, colgar y hacer videollamadas.",
+      "file": "es/l06.md",
+      "aka": [
+       "Lección 6"
+      ]
+     }
+    },
+    {
+     "id": "l07",
+     "es": {
+      "title": "Mensajes",
+      "blurb": "Escribir, mandar notas de voz y fotos con la app Mensajes.",
+      "file": "es/l07.md",
+      "aka": [
+       "Lección 7"
+      ]
+     }
+    },
+    {
+     "id": "l08",
+     "es": {
+      "title": "Correo",
+      "blurb": "Poner tu correo en el iPhone y leer, escribir y responder.",
+      "file": "es/l08.md",
+      "aka": [
+       "Lección 8"
+      ]
+     }
+    },
+    {
+     "id": "l09",
+     "es": {
+      "title": "Cámara y fotos",
+      "blurb": "Tomar fotos y videos, verlos y mandarlos.",
+      "file": "es/l09.md",
+      "aka": [
+       "Lección 9"
+      ]
+     }
+    },
+    {
+     "id": "l10",
+     "es": {
+      "title": "Siri y dictado",
+      "blurb": "Hablarle al iPhone para que haga cosas por ti.",
+      "file": "es/l10.md",
+      "aka": [
+       "Lección 10"
+      ]
+     }
+    },
+    {
+     "id": "l11",
+     "es": {
+      "title": "Encontrar: tu iPhone y los de tu familia",
+      "blurb": "La app Encontrar sirve para hacer sonar un iPhone perdido y para ver dónde están las personas de tu familia que comparten su ubicación contigo.",
+      "file": "es/l11.md",
+      "aka": [
+       "Lección 11"
+      ]
+     }
+    },
+    {
+     "id": "l12",
+     "es": {
+      "title": "Seguridad y tu Cuenta de Apple",
+      "blurb": "Cuidar tu código, tu cuenta y no caer en estafas.",
+      "file": "es/l12.md",
+      "aka": [
+       "Lección 12"
+      ]
+     }
+    },
+    {
+     "id": "l13",
+     "es": {
+      "title": "Cuidar tu iPhone",
+      "blurb": "Batería, espacio y protección para que dure muchos años.",
+      "file": "es/l13.md",
+      "aka": [
+       "Lección 13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Part 2 · Master your iPhone",
+    "es": "Parte 2 · Domina tu iPhone"
+   },
+   "summary": {
+    "en": "Once you feel at ease: Settings, accounts and more, in depth.",
+    "es": "Cuando ya tengas confianza: Configuración, cuentas y más, a fondo."
+   },
+   "notes": [
+    {
+     "id": "l14",
+     "es": {
+      "title": "Configuración a fondo",
+      "blurb": "Un recorrido por las secciones principales de Configuración, para saber dónde vive cada cosa.",
+      "file": "es/l14.md",
+      "aka": [
+       "Lección 14"
+      ]
+     }
+    },
+    {
+     "id": "l15",
+     "es": {
+      "title": "Tu Cuenta de Apple e iCloud",
+      "blurb": "Qué es tu cuenta, qué guarda iCloud y cómo no perder nada.",
+      "file": "es/l15.md",
+      "aka": [
+       "Lección 15"
+      ]
+     }
+    },
+    {
+     "id": "l16",
+     "es": {
+      "title": "Centro de control a fondo",
+      "blurb": "Todos los botones rápidos, y cómo acomodarlos a tu gusto.",
+      "file": "es/l16.md",
+      "aka": [
+       "Lección 16"
+      ]
+     }
+    },
+    {
+     "id": "l17",
+     "es": {
+      "title": "Notificaciones y Concentración",
+      "blurb": "Controlar qué te avisa el iPhone y cuándo.",
+      "file": "es/l17.md",
+      "aka": [
+       "Lección 17"
+      ]
+     }
+    },
+    {
+     "id": "l18",
+     "es": {
+      "title": "Tu pantalla de inicio",
+      "blurb": "Acomodar apps, hacer carpetas, usar widgets y encontrar cualquier app.",
+      "file": "es/l18.md",
+      "aka": [
+       "Lección 18"
+      ]
+     }
+    },
+    {
+     "id": "l19",
+     "es": {
+      "title": "App Store, compras y familia",
+      "blurb": "Bajar apps con seguridad, controlar lo que se paga y unir a tu familia.",
+      "file": "es/l19.md",
+      "aka": [
+       "Lección 19"
+      ]
+     }
+    },
+    {
+     "id": "l20",
+     "es": {
+      "title": "Contraseñas y privacidad",
+      "blurb": "La app Contraseñas, y qué pueden ver tus apps.",
+      "file": "es/l20.md",
+      "aka": [
+       "Lección 20"
+      ]
+     }
+    },
+    {
+     "id": "l21",
+     "es": {
+      "title": "Archivos, Safari y documentos",
+      "blurb": "Guardar páginas y documentos para leerlos sin internet.",
+      "file": "es/l21.md",
+      "aka": [
+       "Lección 21"
+      ]
+     }
+    },
+    {
+     "id": "l22",
+     "es": {
+      "title": "Tiempo en pantalla para tu familia",
+      "blurb": "Poner horarios y límites en el iPhone de un niño (o en el tuyo), sin quitarle lo que necesita.",
+      "file": "es/l22.md",
+      "aka": [
+       "Lección 22"
+      ]
+     }
+    },
+    {
+     "id": "l23",
+     "es": {
+      "title": "Cuando algo falla",
+      "blurb": "Actualizar, reiniciar y resolver los problemas más comunes sin ayuda.",
+      "file": "es/l23.md",
+      "aka": [
+       "Lección 23"
+      ]
+     }
+    },
+    {
+     "id": "l24",
+     "es": {
+      "title": "Usa cables y cargadores certificados",
+      "blurb": "Un cable o cargador certificado protege tu iPhone, tu casa y a ti.",
+      "file": "es/l24.md",
+      "aka": [
+       "Lección 24"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+# Study Library: files that never belong in this public repo.
+# CLAUDE.md is tracked on purpose (notes for Claude): never ignore it.
+!CLAUDE.md
+
+# macOS / Windows / editors
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dropbox conflict copies and temp files
+*conflicted copy*
+*.tmp
+
+# Secrets and local settings (this repo is public)
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Tools (the site has no build step; these only appear if a tool is run here)
+node_modules/
+__pycache__/
+*.pyc
+*.log

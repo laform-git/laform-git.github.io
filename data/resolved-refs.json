@@ -1,0 +1,2351 @@
+{
+ "_doc": "Reference entries written without a link, looked up once by scripts/citations.mjs --resolve (Crossref, then Open Library). url null = no trustworthy match. Delete an entry to look it up again; fix a wrong one by putting the right url.",
+ "entries": {
+  "007386c4ebbb": {
+   "entry": "Noetel M et al. (2024). Effect of exercise for depression: systematic review and network meta-analysis. BMJ.",
+   "url": null
+  },
+  "009660482a67": {
+   "entry": "Toth B et al. (2019). The efficacy of saffron in depression: meta-analysis. Planta Medica.",
+   "url": null
+  },
+  "0182e8eadce4": {
+   "entry": "Raichle ME, Gusnard DA (2002). Appraising the brain's energy budget. PNAS.",
+   "url": "https://doi.org/10.1073/pnas.172399499",
+   "via": "crossref",
+   "matched": "Appraising the brain's energy budget"
+  },
+  "02bb10c77019": {
+   "entry": "Sapolsky RM (2004). Why Zebras Don't Get Ulcers (¿Por qué las cebras no tienen úlcera?), 3.ª ed.",
+   "url": null
+  },
+  "03212bf93bab": {
+   "entry": "Casarotto PC et al. (2021). Antidepressant drugs act by directly binding to TRKB neurotrophin receptors. Cell.",
+   "url": null
+  },
+  "0387d213a29f": {
+   "entry": "Kessler RC et al. (2003). The epidemiology of major depressive disorder (NCS-R comorbidity). JAMA.",
+   "url": "https://doi.org/10.1001/jama.289.23.3095",
+   "via": "crossref",
+   "matched": "The Epidemiology of Major Depressive Disorder"
+  },
+  "041b0db338c2": {
+   "entry": "Szegedi A et al. (2009). La mejoría en las 2 primeras semanas como predictor del resultado. Journal of Clinical Psychiatry.",
+   "url": null
+  },
+  "0441975c5f21": {
+   "entry": "Pietiä J et al. (2018). Efecto agudo del alcohol sobre la regulación autonómica cardiovascular en las primeras horas de sueño. JMIR Mental Health.",
+   "url": null
+  },
+  "044b28519059": {
+   "entry": "Shear MK et al. (2016). Optimización del tratamiento del duelo complicado (citalopram y terapia). JAMA Psychiatry.",
+   "url": null
+  },
+  "054349a637b8": {
+   "entry": "Gooley JJ et al. (2011). La luz de la habitación antes de dormir suprime el inicio de la melatonina y acorta su duración. Journal of Clinical Endocrinology & Metabolism.",
+   "url": null
+  },
+  "057e510edc74": {
+   "entry": "Lembke A (2021). Dopamine Nation.",
+   "url": "https://openlibrary.org/works/OL24868953W",
+   "via": "openlibrary",
+   "matched": "Dopamine Nation"
+  },
+  "05d99099fa68": {
+   "entry": "Szegedi A et al. (2009). Early improvement in the first 2 weeks as a predictor of treatment outcome. Journal of Clinical Psychiatry.",
+   "url": null
+  },
+  "06fa11d94a90": {
+   "entry": "Kious BM et al. (2019). Creatine for the treatment of depression. Biomolecules.",
+   "url": "https://doi.org/10.3390/biom9090406",
+   "via": "crossref",
+   "matched": "Creatine for the Treatment of Depression"
+  },
+  "0724a32a7538": {
+   "entry": "World Health Organization (2019). Burn-out an \"occupational phenomenon\": ICD-11.",
+   "url": null
+  },
+  "07c79f255ed2": {
+   "entry": "Ekers D et al. (2014). Behavioural activation for depression: meta-analysis. PLoS ONE.",
+   "url": null
+  },
+  "081fcd57cabd": {
+   "entry": "Musselman DL et al. (2001). Paroxetina para prevenir la depresión inducida por interferón alfa. New England Journal of Medicine.",
+   "url": null
+  },
+  "08540dff5a8a": {
+   "entry": "Merikangas KR et al. (2011). Prevalence of bipolar spectrum disorder in the World Mental Health Survey. Archives of General Psychiatry.",
+   "url": "https://doi.org/10.1001/archgenpsychiatry.2011.12",
+   "via": "crossref",
+   "matched": "Prevalence and Correlates of Bipolar Spectrum Disorder in the World Mental Health Survey Initiative"
+  },
+  "0892676bb3da": {
+   "entry": "Moon JR et al. (2011). Viudez y mortalidad: metaanálisis. PLoS ONE.",
+   "url": null
+  },
+  "0916b7a593f5": {
+   "entry": "Lewy AJ et al. (2006). The circadian basis of winter depression. PNAS.",
+   "url": "https://doi.org/10.1073/pnas.0602425103",
+   "via": "crossref",
+   "matched": "The circadian basis of winter depression"
+  },
+  "0972937e1784": {
+   "entry": "Atkinson FS, Foster-Powell K, Brand-Miller JC (2008). International tables of glycemic index and glycemic load values. Diabetes Care 31:2281–2283.",
+   "url": "https://doi.org/10.2337/dc08-1239",
+   "via": "crossref",
+   "matched": "International Tables of Glycemic Index and Glycemic Load Values: 2008"
+  },
+  "09c77b8d78b3": {
+   "entry": "Cipriani A et al. (2018). Comparative efficacy and acceptability of 21 antidepressant drugs: network meta-analysis. The Lancet.",
+   "url": null
+  },
+  "0a2e108f57f7": {
+   "entry": "Textos papales: todas las citas de Juan Pablo II proceden del texto oficial español de las doce audiencias (vatican.va y la biblioteca de EWTN, © Libreria Editrice Vaticana), verificado el 3 de noviem",
+   "url": null
+  },
+  "0a4d99d11188": {
+   "entry": "Sorrells SF et al. (2018) and Boldrini M et al. (2018). Opposing findings on adult human hippocampal neurogenesis. Nature; Cell Stem Cell.",
+   "url": null
+  },
+  "0ab2d10a8c9d": {
+   "entry": "Erickson KI et al. (2011). El ejercicio aumenta el tamaño del hipocampo y mejora la memoria. PNAS.",
+   "url": null
+  },
+  "0ad68e2d61ad": {
+   "entry": "Schiffman SS et al. (2023). Toxicological and pharmacokinetic properties of sucralose-6-acetate. J Toxicol Environ Health B.",
+   "url": null
+  },
+  "0ad917cdf35b": {
+   "entry": "Henry Kamen, The Spanish Inquisition: A Historical Revision, 4th ed. (Yale UP, 2014)",
+   "url": null
+  },
+  "0ae46f26a629": {
+   "entry": "Vujović N et al. (2022). Comer tarde con las mismas calorías aumenta el hambre, reduce el gasto energético y modifica vías metabólicas. Cell Metabolism.",
+   "url": null
+  },
+  "0b13a29af909": {
+   "entry": "Sapolsky RM (2017). Behave.",
+   "url": null
+  },
+  "0badc6fe7cf0": {
+   "entry": "Fournier JC et al. (2010). Efecto de los antidepresivos y gravedad de la depresión. JAMA.",
+   "url": null
+  },
+  "0c8c95bf36d6": {
+   "entry": "Balban MY et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Reports Medicine.",
+   "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+   "via": "crossref",
+   "matched": "Brief structured respiration practices enhance mood and reduce physiological arousal"
+  },
+  "0d941a18d8b1": {
+   "entry": "Sánchez-Villegas A et al. (2013). Patrón mediterráneo y depresión: ensayo PREDIMED. BMC Medicine.",
+   "url": null
+  },
+  "0da9af329854": {
+   "entry": "Hari J (2018). Lost Connections (Conexiones perdidas).",
+   "url": null
+  },
+  "0de9b8049061": {
+   "entry": "Gobbi G et al. (2019). Consumo de cannabis en la adolescencia y depresión en la adultez joven: metaanálisis. JAMA Psychiatry.",
+   "url": null
+  },
+  "0e69a359e071": {
+   "entry": "Rodney Stark, The Rise of Christianity (Princeton UP, 1996), ch. 5",
+   "url": null
+  },
+  "0ea708d45aa1": {
+   "entry": "Irwin MR et al. (2022). Prevention of incident and recurrent major depression in older adults with insomnia: RCT. JAMA Psychiatry.",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2021.3422",
+   "via": "crossref",
+   "matched": "Prevention of Incident and Recurrent Major Depression in Older Adults With Insomnia"
+  },
+  "0ed6c91b5a79": {
+   "entry": "Fried EI, Nesse RM (2015). Depression is not a consistent syndrome: 1,030 unique symptom profiles in the STARD study. Journal of Affective Disorders.",
+   "url": null
+  },
+  "11a809d4d19d": {
+   "entry": "Witkowski M et al. (2024). Xilitol y eventos cardiovasculares. Eur Heart J.",
+   "url": null
+  },
+  "11f6f3b477cf": {
+   "entry": "Dowlati Y et al. (2010). Metaanálisis de citocinas en la depresión mayor. Biological Psychiatry.",
+   "url": null
+  },
+  "1330eec54c36": {
+   "entry": "Kessler RC et al. (2003). Epidemiología del trastorno depresivo mayor (comorbilidad NCS-R). JAMA.",
+   "url": null
+  },
+  "1356f3bd2f72": {
+   "entry": "O'Connor MF (2022). The Grieving Brain (El cerebro en duelo).",
+   "url": null
+  },
+  "136c412045e2": {
+   "entry": "Watkins LE et al. (2018). Treating PTSD: a review of evidence-based psychotherapy interventions. Frontiers in Behavioral Neuroscience.",
+   "url": "https://doi.org/10.3389/fnbeh.2018.00258",
+   "via": "crossref",
+   "matched": "Treating PTSD: A Review of Evidence-Based Psychotherapy Interventions"
+  },
+  "138b9bdcd075": {
+   "entry": "Qaseem A et al. (2016). Manejo del trastorno de insomnio crónico en adultos: guía del ACP. Annals of Internal Medicine.",
+   "url": null
+  },
+  "13fc17b447bc": {
+   "entry": "Arana GW et al. (1985). La prueba de supresión con dexametasona en psiquiatría. Archives of General Psychiatry.",
+   "url": null
+  },
+  "140460a97783": {
+   "entry": "Rapaport MH et al. (2016). Inflammation as a predictive biomarker for response to omega-3 fatty acids. Molecular Psychiatry.",
+   "url": null
+  },
+  "143ca4d2feaf": {
+   "entry": "Yoo SS et al. (2007). El cerebro emocional humano sin sueño: desconexión prefrontal–amígdala. Current Biology.",
+   "url": null
+  },
+  "1561d04b9103": {
+   "entry": "Hermida RC et al. (2013). Patrones de presión arterial en condiciones normales y patológicas (no descendedores y riesgo cardiovascular). Chronobiology International.",
+   "url": null
+  },
+  "15b6ff174102": {
+   "entry": "Germain A (2013). Sleep disturbances as the hallmark of PTSD. American Journal of Psychiatry.",
+   "url": "https://doi.org/10.1176/appi.ajp.2012.12040432",
+   "via": "crossref",
+   "matched": "Sleep Disturbances as the Hallmark of PTSD: Where Are We Now?"
+  },
+  "15f11c567c8f": {
+   "entry": "Palmer CM (2022). Brain Energy (Energía cerebral).",
+   "url": null
+  },
+  "16cd3fd01368": {
+   "entry": "Baran B et al. (2012). Procesamiento de la reactividad y la memoria emocional durante el sueño. Journal of Neuroscience.",
+   "url": null
+  },
+  "1705b114b101": {
+   "entry": "Kroenke K, Spitzer RL, Williams JB (2001). The PHQ-9: validez de una medida breve de gravedad de la depresión. Journal of General Internal Medicine.",
+   "url": null
+  },
+  "1726504c0ac4": {
+   "entry": "Livesey G (2003). Health potential of polyols as sugar replacers [El potencial de los polialcoholes como sustitutos del azúcar]. Nutr Res Rev 16:163–191.",
+   "url": null
+  },
+  "17d2a41eb5ad": {
+   "entry": "Vos MB et al. (2017). Added sugars and cardiovascular disease risk in children. Circulation 135:e1017–e1034.",
+   "url": null
+  },
+  "18e2a532a9d2": {
+   "entry": "Rosenthal NE et al. (1984). Seasonal affective disorder: description and preliminary findings with light therapy. Archives of General Psychiatry.",
+   "url": "https://doi.org/10.1001/archpsyc.1984.01790120076010",
+   "via": "crossref",
+   "matched": "Seasonal Affective Disorder"
+  },
+  "1950063ffa0d": {
+   "entry": "Ly C et al. (2018). Psychedelics promote structural and functional neural plasticity. Cell Reports.",
+   "url": "https://doi.org/10.1016/j.celrep.2018.05.022",
+   "via": "crossref",
+   "matched": "Psychedelics Promote Structural and Functional Neural Plasticity"
+  },
+  "19e1a19f1cf7": {
+   "entry": "Maciejewski PK et al. (2007). An empirical examination of the stage theory of grief. JAMA.",
+   "url": "https://doi.org/10.1001/jama.297.7.716",
+   "via": "crossref",
+   "matched": "An Empirical Examination of the Stage Theory of Grief"
+  },
+  "19e670649e1e": {
+   "entry": "Sapolsky RM (2017). Behave (Compórtate).",
+   "url": null
+  },
+  "1a112e69cadf": {
+   "entry": "Norbert Finzsch & Robert Jütte (eds.), Institutions of Confinement (Cambridge UP, 1997), ch. 16, \"Surveillance and Redemption: The Casa di Correzione of San Michele a Ripa in Rome\"",
+   "url": null
+  },
+  "1af5d873a575": {
+   "entry": "Horowitz MA, Taylor D (2019). Reducción gradual de ISRS para mitigar la abstinencia. The Lancet Psychiatry.",
+   "url": null
+  },
+  "1b6b037437c2": {
+   "entry": "Trauer JM et al. (2015). CBT for chronic insomnia: systematic review and meta-analysis. Annals of Internal Medicine.",
+   "url": null
+  },
+  "1c44ee58544b": {
+   "entry": "Walther A et al. (2019). Tratamiento con testosterona y alivio de síntomas depresivos en hombres: metaanálisis. JAMA Psychiatry.",
+   "url": null
+  },
+  "1cbcc13635aa": {
+   "entry": "Henry Kamen, The Spanish Inquisition: A Historical Revision, 4.ª ed. (Yale UP, 2014)",
+   "url": null
+  },
+  "1d99c3dc83b4": {
+   "entry": "Salles GF et al. (2016). Efecto pronóstico del descenso nocturno de la presión arterial: metaanálisis ABC-H. Hypertension.",
+   "url": null
+  },
+  "1f27c6c6c257": {
+   "entry": "Moncrieff J et al. (2022). The serotonin theory of depression: a systematic umbrella review. Molecular Psychiatry.",
+   "url": "https://doi.org/10.1038/s41380-022-01661-0",
+   "via": "crossref",
+   "matched": "The serotonin theory of depression: a systematic umbrella review of the evidence"
+  },
+  "1f50eee3bcd2": {
+   "entry": "Shear K et al. (2005). Tratamiento del duelo complicado: ensayo aleatorizado. JAMA.",
+   "url": null
+  },
+  "202e87319fcf": {
+   "entry": "Madsen IEH et al. (2017). Job strain as a risk factor for clinical depression. Psychological Medicine.",
+   "url": null
+  },
+  "207cbcb0a88a": {
+   "entry": "Linde K et al. (2008). St John's wort for major depression. Cochrane Database of Systematic Reviews.",
+   "url": "https://doi.org/10.1002/14651858.cd000448.pub3",
+   "via": "crossref",
+   "matched": "St John's wort for major depression"
+  },
+  "20d5bb8fc844": {
+   "entry": "Pariante CM, Lightman SL (2008). The HPA axis in major depression: classical theories and new developments. Trends in Neurosciences.",
+   "url": "https://doi.org/10.1016/j.tins.2008.06.006",
+   "via": "crossref",
+   "matched": "The HPA axis in major depression: classical theories and new developments"
+  },
+  "21b7c3d04bad": {
+   "entry": "Weaver ICG et al. (2004). Epigenetic programming by maternal behavior. Nature Neuroscience.",
+   "url": "https://doi.org/10.1038/nn1276",
+   "via": "crossref",
+   "matched": "Epigenetic programming by maternal behavior"
+  },
+  "21b9fca0d3dd": {
+   "entry": "Siegmann EM et al. (2018). Association of depression and anxiety disorders with autoimmune thyroiditis: meta-analysis. JAMA Psychiatry.",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2018.0190",
+   "via": "crossref",
+   "matched": "Association of Depression and Anxiety Disorders With Autoimmune Thyroiditis"
+  },
+  "23093192a630": {
+   "entry": "Jonathan Riley-Smith, The Crusades: A History, 3.ª ed. (Bloomsbury, 2014)",
+   "url": null
+  },
+  "2314b66d7db1": {
+   "entry": "Cajochen C (2007). Alerting effects of light. Sleep Medicine Reviews.",
+   "url": "https://doi.org/10.1016/j.smrv.2007.07.009",
+   "via": "crossref",
+   "matched": "Alerting effects of light"
+  },
+  "2346a9d2d2e0": {
+   "entry": "Lustig RH. Fat Chance (2012); Metabolical (2021).",
+   "url": null
+  },
+  "23530c287682": {
+   "entry": "David C. Lindberg, The Beginnings of Western Science, 2nd ed. (U. Chicago Press, 2007)",
+   "url": null
+  },
+  "239a2c48bb0d": {
+   "entry": "Teede H et al. (2026). Consenso del cambio de nombre a PMOS. The Lancet. Comunicado de la Endocrine Society, 12 de mayo de 2026; materiales en español de MCHRI (Monash).",
+   "url": null
+  },
+  "23c678662813": {
+   "entry": "Vogel GW (1975). A review of REM sleep deprivation. Archives of General Psychiatry.",
+   "url": "https://doi.org/10.1001/archpsyc.1975.01760240077006",
+   "via": "crossref",
+   "matched": "A Review of REM Sleep Deprivation"
+  },
+  "250191d7f8d2": {
+   "entry": "Duman RS, Aghajanian GK (2012). Disfunción sináptica en la depresión. Science.",
+   "url": null
+  },
+  "2503e59f1233": {
+   "entry": "McEwen BS (2007). Fisiología y neurobiología del estrés y la adaptación. Physiological Reviews.",
+   "url": null
+  },
+  "252dd6952ba7": {
+   "entry": "Knüppel A et al. (2017). Sugar intake from sweet food and beverages, common mental disorder and depression: Whitehall II. Sci Rep 7:6287.",
+   "url": "https://doi.org/10.1038/s41598-017-05649-7",
+   "via": "crossref",
+   "matched": "Sugar intake from sweet food and beverages, common mental disorder and depression: prospective findings from the Whitehall II study"
+  },
+  "254af8d75596": {
+   "entry": "Sullivan PF, Neale MC, Kendler KS (2000). Genetic epidemiology of major depression: review and meta-analysis. American Journal of Psychiatry.",
+   "url": "https://doi.org/10.1176/appi.ajp.157.10.1552",
+   "via": "crossref",
+   "matched": "Genetic Epidemiology of Major Depression: Review and Meta-Analysis"
+  },
+  "25a72bdfec6a": {
+   "entry": "Baniassadi A et al. (2023). Nighttime ambient temperature and sleep in community-dwelling older adults. Science of the Total Environment.",
+   "url": "https://doi.org/10.1016/j.scitotenv.2023.165623",
+   "via": "crossref",
+   "matched": "Nighttime ambient temperature and sleep in community-dwelling older adults"
+  },
+  "25a9ced8d257": {
+   "entry": "Brown TM et al. (2022). Recommendations for daytime, evening, and nighttime indoor light exposure. PLoS Biology.",
+   "url": null
+  },
+  "25ac51a1e0d5": {
+   "entry": "Brian Levack, The Witch-Hunt in Early Modern Europe, 4th ed. (Routledge, 2016)",
+   "url": "https://doi.org/10.4324/9781315685526",
+   "via": "crossref",
+   "matched": "The Witch-Hunt in Early Modern Europe"
+  },
+  "25dd6573c7d0": {
+   "entry": "Watson KT et al. (2021). Depresión mayor incidente predicha por tres medidas de resistencia a la insulina. American Journal of Psychiatry.",
+   "url": null
+  },
+  "268bf0541a4d": {
+   "entry": "Mukai T et al. (2014). Metaanálisis del inositol en depresión y ansiedad. Human Psychopharmacology.",
+   "url": null
+  },
+  "26bb02d8342c": {
+   "entry": "Golden RN et al. (2005). The efficacy of light therapy in mood disorders: meta-analysis. American Journal of Psychiatry.",
+   "url": null
+  },
+  "270a11eb5f94": {
+   "entry": "Lane MM et al. (2024). Exposición a ultraprocesados y resultados adversos de salud: revisión paraguas. BMJ.",
+   "url": null
+  },
+  "284ee432d7f0": {
+   "entry": "Taylor G et al. (2014). Change in mental health after smoking cessation: meta-analysis. BMJ.",
+   "url": "https://doi.org/10.1136/bmj.g2216",
+   "via": "crossref",
+   "matched": "Change in mental health after smoking cessation: systematic review and meta-analysis"
+  },
+  "288fc760f814": {
+   "entry": "John W. O'Malley, The First Jesuits (Harvard UP, 1993)",
+   "url": null
+  },
+  "28a82fb0057d": {
+   "entry": "Mukai T et al. (2014). A meta-analysis of inositol for depression and anxiety disorders. Human Psychopharmacology.",
+   "url": "https://doi.org/10.1002/hup.2369",
+   "via": "crossref",
+   "matched": "A meta‐analysis of inositol for depression and anxiety disorders"
+  },
+  "28b8ecc0884d": {
+   "entry": "Gudala K et al. (2013). Diabetes y riesgo de demencia: metaanálisis. J Diabetes Investig.",
+   "url": null
+  },
+  "291def7996d2": {
+   "entry": "Wichniak A et al. (2017). Efectos de los antidepresivos sobre el sueño. Current Psychiatry Reports.",
+   "url": null
+  },
+  "29435eb35a19": {
+   "entry": "Lewis G et al. (2021). Maintenance or discontinuation of antidepressants in primary care (ANTLER). New England Journal of Medicine.",
+   "url": "https://doi.org/10.1056/nejmc2117168",
+   "via": "crossref",
+   "matched": "Maintenance or Discontinuation of Antidepressants in Primary Care"
+  },
+  "298dfa1b2383": {
+   "entry": "Henssler J et al. (2024). Incidencia de síntomas de discontinuación de antidepresivos: metaanálisis. The Lancet Psychiatry.",
+   "url": null
+  },
+  "29b5926f620f": {
+   "entry": "Jacka FN et al. (2017). A randomised controlled trial of dietary improvement for adults with major depression (SMILES). BMC Medicine.",
+   "url": "https://doi.org/10.1186/s12916-017-0791-y",
+   "via": "crossref",
+   "matched": "A randomised controlled trial of dietary improvement for adults with major depression (the ‘SMILES’ trial)"
+  },
+  "29bcbb9128e5": {
+   "entry": "IARC & JECFA (2023). Aspartame hazard and risk assessment results.",
+   "url": null
+  },
+  "2ae9b027007d": {
+   "entry": "Hage MP, Azar ST (2012). The link between thyroid function and depression. Journal of Thyroid Research.",
+   "url": "https://doi.org/10.1155/2012/590648",
+   "via": "crossref",
+   "matched": "The Link between Thyroid Function and Depression"
+  },
+  "2b01484136d2": {
+   "entry": "Raichle ME, Gusnard DA (2002). Evaluación del presupuesto energético del cerebro. PNAS.",
+   "url": null
+  },
+  "2c91899ae5cb": {
+   "entry": "Sapolsky RM (2004). Why Zebras Don't Get Ulcers.",
+   "url": "https://openlibrary.org/works/OL1816386W",
+   "via": "openlibrary",
+   "matched": "Why Zebras Don't Get Ulcers"
+  },
+  "2ce888048fed": {
+   "entry": "Kendler KS, Thornton LM, Gardner CO (2000). Acontecimientos vitales y episodios previos en la depresión mayor. American Journal of Psychiatry.",
+   "url": null
+  },
+  "2d4974478077": {
+   "entry": "Lewis G et al. (2021). Mantener o suspender antidepresivos en atención primaria (ANTLER). New England Journal of Medicine.",
+   "url": null
+  },
+  "2d7c0c593da8": {
+   "entry": "Yang Q et al. (2014). Ingesta de azúcar añadida y mortalidad cardiovascular en adultos de EE. UU. JAMA Intern Med 174:516–524.",
+   "url": null
+  },
+  "2e034b1b9f59": {
+   "entry": "Guu TW et al. (2019). Guía de la ISNPR sobre omega-3 en el trastorno depresivo mayor. Psychotherapy and Psychosomatics.",
+   "url": null
+  },
+  "2f5f2bdc9664": {
+   "entry": "Sethi S et al. (2024). Ketogenic diet intervention on metabolic and psychiatric health in bipolar and schizophrenia: a pilot trial. Psychiatry Research.",
+   "url": "https://doi.org/10.1016/j.psychres.2024.115866",
+   "via": "crossref",
+   "matched": "Ketogenic Diet Intervention on Metabolic and Psychiatric Health in Bipolar and Schizophrenia: A Pilot Trial"
+  },
+  "2f86aeaf7542": {
+   "entry": "Wirz-Justice A, Benedetti F (2020). Relojes y sueño en los trastornos afectivos. European Journal of Neuroscience.",
+   "url": null
+  },
+  "2fb1cdbe9ee9": {
+   "entry": "Eisenberger NI et al. (2010). Anhedonia inducida por inflamación: la endotoxina reduce la respuesta del estriado ventral a la recompensa. Biological Psychiatry.",
+   "url": null
+  },
+  "2fdbf0cf579c": {
+   "entry": "Solomon RL, Corbit JD (1974). An opponent-process theory of motivation. Psychological Review.",
+   "url": "https://doi.org/10.1037/h0036128",
+   "via": "crossref",
+   "matched": "An opponent-process theory of motivation: I. Temporal dynamics of affect."
+  },
+  "2ff86fd3d267": {
+   "entry": "Sonnentag S (2012). Desconexión psicológica del trabajo en el tiempo libre. Current Directions in Psychological Science.",
+   "url": null
+  },
+  "305b69968adf": {
+   "entry": "Bikman B (2026). Metabolic Classroom 171: cómo la fructosa puede impulsar la resistencia a la insulina.",
+   "url": null
+  },
+  "3074a2841dd9": {
+   "entry": "Sorrells SF et al. (2018) y Boldrini M et al. (2018). Hallazgos opuestos sobre la neurogénesis adulta en el hipocampo humano. Nature; Cell Stem Cell.",
+   "url": null
+  },
+  "308d312159ea": {
+   "entry": "Gobbi G et al. (2019). Adolescent cannabis use and risk of depression in young adulthood: meta-analysis. JAMA Psychiatry.",
+   "url": null
+  },
+  "3120feb1060d": {
+   "entry": "Dantzer R et al. (2008). De la inflamación a la enfermedad y la depresión. Nature Reviews Neuroscience.",
+   "url": null
+  },
+  "31458c039873": {
+   "entry": "Arana GW et al. (1985). The dexamethasone suppression test for diagnosis and prognosis in psychiatry. Archives of General Psychiatry.",
+   "url": "https://doi.org/10.1001/archpsyc.1985.01790350067012",
+   "via": "crossref",
+   "matched": "The Dexamethasone Suppression Test for Diagnosis and Prognosis in Psychiatry"
+  },
+  "31460748d71b": {
+   "entry": "John Farrell, The Day Without Yesterday: Lemaître, Einstein, and the Birth of Modern Cosmology (2005)",
+   "url": "https://doi.org/10.5860/choice.43-5271",
+   "via": "crossref",
+   "matched": "The day without yesterday: Lemaitre, Einstein, and the birth of modern cosmology"
+  },
+  "315bcbc95484": {
+   "entry": "Foster-Powell K, Holt SH, Brand-Miller JC (2002). Tabla internacional de índice y carga glucémica: 2002. Am J Clin Nutr 76:5–56.",
+   "url": null
+  },
+  "3230ed069b7b": {
+   "entry": "American Psychiatric Association (2022). DSM-5-TR. Criterios de episodio depresivo mayor y de trastorno de duelo prolongado.",
+   "url": null
+  },
+  "32e2edb30d5f": {
+   "entry": "Knüppel A et al. (2017). Azúcar de dulces y bebidas, trastorno mental común y depresión: Whitehall II. Sci Rep 7:6287.",
+   "url": null
+  },
+  "334a4832bb27": {
+   "entry": "Bianchi R et al. (2015). Burnout–depression overlap: a review. Clinical Psychology Review.",
+   "url": "https://doi.org/10.1016/j.cpr.2015.01.004",
+   "via": "crossref",
+   "matched": "Burnout–depression overlap: A review"
+  },
+  "33de41b46bb2": {
+   "entry": "Liam Matthew Brockey, Journey to the East: The Jesuit Mission to China, 1579–1724 (Harvard UP, 2007)",
+   "url": "https://doi.org/10.4159/9780674028814",
+   "via": "crossref",
+   "matched": "Journey to the East"
+  },
+  "33fd6a981daa": {
+   "entry": "Bonanno GA (2009). The Other Side of Sadness.",
+   "url": "https://openlibrary.org/works/OL13783907W",
+   "via": "openlibrary",
+   "matched": "The other side of sadness"
+  },
+  "3422f5b7cfd3": {
+   "entry": "Wehr TA et al. (1987). Sleep reduction as a final common pathway in the genesis of mania. American Journal of Psychiatry.",
+   "url": null
+  },
+  "3429a648705c": {
+   "entry": "Cipriani A et al. (2013). El litio en la prevención del suicidio en los trastornos del ánimo. BMJ.",
+   "url": null
+  },
+  "346c520f27e3": {
+   "entry": "Organización Mundial de la Salud (2019). El burnout como \"fenómeno ocupacional\": CIE-11.",
+   "url": null
+  },
+  "3551a2532f22": {
+   "entry": "Siegmann EM et al. (2018). Depresión, ansiedad y tiroiditis autoinmune: metaanálisis. JAMA Psychiatry.",
+   "url": null
+  },
+  "35c4abbc9d6a": {
+   "entry": "Felger JC (2018). Imagen del papel de la inflamación en los trastornos del ánimo y la ansiedad. Current Neuropharmacology.",
+   "url": null
+  },
+  "368d8e038f35": {
+   "entry": "Adams MJ et al. (2025). Estudio genómico multiancestral de la depresión. Cell.",
+   "url": null
+  },
+  "37cf018562e3": {
+   "entry": "Raison CL et al. (2013). A randomized controlled trial of infliximab for treatment-resistant depression. JAMA Psychiatry.",
+   "url": null
+  },
+  "37f8ebe6621e": {
+   "entry": "Merikangas KR et al. (2011). Prevalencia del espectro bipolar en la Encuesta Mundial de Salud Mental. Archives of General Psychiatry.",
+   "url": null
+  },
+  "3838a6ca54a4": {
+   "entry": "Atkinson FS et al. (2008). Tablas internacionales de índice y carga glucémica. Diabetes Care 31:2281–3.",
+   "url": null
+  },
+  "383b0ad21402": {
+   "entry": "Berson DM, Dunn FA, Takao M (2002). Phototransduction by retinal ganglion cells that set the circadian clock. Science.",
+   "url": "https://doi.org/10.1126/science.1067262",
+   "via": "crossref",
+   "matched": "Phototransduction by Retinal Ganglion Cells That Set the Circadian Clock"
+  },
+  "38b7f5091b44": {
+   "entry": "Lam RW et al. (2016). Efficacy of bright light treatment, fluoxetine and the combination in non-seasonal MDD. JAMA Psychiatry.",
+   "url": null
+  },
+  "38ba95aba114": {
+   "entry": "Steven W. Hackel, Junípero Serra: California's Founding Father (Hill & Wang, 2013)",
+   "url": null
+  },
+  "3929ae41cf5f": {
+   "entry": "Khalsa SBS et al. (2003). Curva de respuesta de fase a pulsos únicos de luz brillante en humanos. Journal of Physiology.",
+   "url": null
+  },
+  "3958ea11b832": {
+   "entry": "Raison CL et al. (2013). Ensayo aleatorizado de infliximab en depresión resistente. JAMA Psychiatry.",
+   "url": null
+  },
+  "39e385d5e64a": {
+   "entry": "UK ECT Review Group (2003). Efficacy and safety of ECT in depressive disorders. The Lancet.",
+   "url": null
+  },
+  "39f44db783d0": {
+   "entry": "Border R et al. (2019). Sin apoyo para las hipótesis históricas de genes candidatos en depresión. American Journal of Psychiatry.",
+   "url": null
+  },
+  "3a6a3e70d2da": {
+   "entry": "Palmer CM (2022). Brain Energy.",
+   "url": "https://openlibrary.org/works/OL28447327W",
+   "via": "openlibrary",
+   "matched": "Brain Energy"
+  },
+  "3b5bac5627fe": {
+   "entry": "Deligiannidis KM et al. (2023). Zuranolone for postpartum depression. American Journal of Psychiatry.",
+   "url": null
+  },
+  "3d3f3bbac80a": {
+   "entry": "Pigott HE et al. (2023). What are the treatment remission rates in STARD? Reanalysis. BMJ Open.",
+   "url": null
+  },
+  "3da64df19779": {
+   "entry": "Okereke OI et al. (2020). Vitamina D3 a largo plazo vs placebo y riesgo de depresión (VITAL-DEP). JAMA.",
+   "url": null
+  },
+  "3e2ca414a0c7": {
+   "entry": "O'Connor MF et al. (2008). Craving love? Enduring grief activates brain's reward center. NeuroImage.",
+   "url": "https://doi.org/10.1016/j.neuroimage.2008.04.256",
+   "via": "crossref",
+   "matched": "Craving love? Enduring grief activates brain's reward center"
+  },
+  "3e42bbac1797": {
+   "entry": "Hasin DS et al. (2018). Epidemiology of adult DSM-5 major depressive disorder. JAMA Psychiatry.",
+   "url": null
+  },
+  "3ee46ff9a682": {
+   "entry": "Wehr TA et al. (1987). La reducción del sueño como vía final común de la manía. American Journal of Psychiatry.",
+   "url": null
+  },
+  "3f5accd137a0": {
+   "entry": "Phillips AJK et al. (2019). Alta sensibilidad y variabilidad individual en la respuesta circadiana humana a la luz nocturna. PNAS.",
+   "url": null
+  },
+  "3f8c9f68b166": {
+   "entry": "Henriksen TE et al. (2016). Gafas bloqueadoras de luz azul como tratamiento complementario de la manía. Bipolar Disorders.",
+   "url": null
+  },
+  "406069d3313e": {
+   "entry": "Xiong J et al. (2024). Consumo de azúcar y riesgo de depresión y ansiedad. Front Nutr 11:1472612.",
+   "url": null
+  },
+  "40d78c16e91b": {
+   "entry": "Brown SA, Schuckit MA (1988). Changes in depression among abstinent alcoholics. Journal of Studies on Alcohol.",
+   "url": "https://doi.org/10.15288/jsa.1988.49.412",
+   "via": "crossref",
+   "matched": "Changes in depression among abstinent alcoholics."
+  },
+  "410034094344": {
+   "entry": "Cheng P et al. (2019). Prevención de la depresión mediante TCC-I digital. Psychological Medicine.",
+   "url": null
+  },
+  "41cdd7fdc805": {
+   "entry": "Kious BM et al. (2019). Creatina para el tratamiento de la depresión. Biomolecules.",
+   "url": null
+  },
+  "41f03d865a98": {
+   "entry": "Raskind MA et al. (2018). Trial of prazosin for post-traumatic stress disorder in military veterans. New England Journal of Medicine.",
+   "url": "https://doi.org/10.1056/nejmc1803171",
+   "via": "crossref",
+   "matched": "Prazosin for Post-Traumatic Stress Disorder"
+  },
+  "4234efd328e5": {
+   "entry": "Tondo L et al. (2010). Rates and predictors of switching to mania with antidepressants. Acta Psychiatrica Scandinavica.",
+   "url": null
+  },
+  "423adaa47e80": {
+   "entry": "Klass D, Silverman PR, Nickman S (1996). Continuing Bonds.",
+   "url": "https://openlibrary.org/works/OL19377044W",
+   "via": "openlibrary",
+   "matched": "Continuing bonds"
+  },
+  "427d7151fbcc": {
+   "entry": "Ebrahim IO et al. (2013). Alcohol y sueño I: efectos sobre el sueño normal. Alcoholism: Clinical and Experimental Research.",
+   "url": null
+  },
+  "429223f4b372": {
+   "entry": "Rohan KJ et al. (2016). Resultados uno y dos inviernos tras TCC o terapia de luz para el TAE. American Journal of Psychiatry.",
+   "url": null
+  },
+  "42dc0983236c": {
+   "entry": "Brown TM et al. (2022). Recomendaciones de exposición a la luz interior de día, por la tarde-noche y por la noche. PLoS Biology.",
+   "url": null
+  },
+  "43f24c745f29": {
+   "entry": "Rosen LN et al. (1990). Prevalence of SAD at four latitudes. Psychiatry Research.",
+   "url": null
+  },
+  "44c5e94b8f92": {
+   "entry": "Raskind MA et al. (2018). Ensayo de prazosina para el TEPT en veteranos. New England Journal of Medicine.",
+   "url": null
+  },
+  "45d071988241": {
+   "entry": "IARC (2025). Alcohol: Evidence Summary Brief 6.",
+   "url": null
+  },
+  "45f23fc96080": {
+   "entry": "Mostofsky E et al. (2012). Riesgo de infarto tras la muerte de una persona significativa. Circulation.",
+   "url": null
+  },
+  "464c46dc6de4": {
+   "entry": "Poggiogalle E, Jamshed H, Peterson CM (2018). Regulación circadiana del metabolismo de la glucosa, los lípidos y la energía. Metabolism.",
+   "url": null
+  },
+  "467dfdf241d6": {
+   "entry": "Davis M et al. (2010). Phasic vs sustained fear: the role of the BNST. Neuropsychopharmacology.",
+   "url": null
+  },
+  "46be8a1e68b7": {
+   "entry": "Casarotto PC et al. (2021). Los antidepresivos actúan uniéndose directamente a los receptores TRKB. Cell.",
+   "url": null
+  },
+  "47c4cb004546": {
+   "entry": "Maslach C, Leiter MP (2016). Comprender la experiencia del burnout. World Psychiatry.",
+   "url": null
+  },
+  "48aa9ee8f54e": {
+   "entry": "Orben A, Przybylski AK (2019). Bienestar adolescente y uso de tecnología digital. Nature Human Behaviour.",
+   "url": null
+  },
+  "48b850ffddec": {
+   "entry": "Jayalath VH et al. (2015). Sugar-sweetened beverage consumption and incident hypertension. Am J Clin Nutr 102:914–921.",
+   "url": null
+  },
+  "48c001b7ca43": {
+   "entry": "Hilde de Ridder-Symoens & Walter Rüegg (eds.), A History of the University in Europe, vol. 1 (Cambridge UP, 1992)",
+   "url": null
+  },
+  "4977bd177628": {
+   "entry": "Stroebe M, Schut H (1999). El modelo de proceso dual de afrontamiento del duelo. Death Studies.",
+   "url": null
+  },
+  "4a6ca2c616bc": {
+   "entry": "Boden JM, Fergusson DM (2011). Alcohol y depresión. Addiction.",
+   "url": null
+  },
+  "4a9f4ee0656b": {
+   "entry": "Yang Q et al. (2014). Added sugar intake and cardiovascular diseases mortality among US adults. JAMA Intern Med 174:516–524.",
+   "url": "https://doi.org/10.1001/jamainternmed.2013.13563",
+   "via": "crossref",
+   "matched": "Added Sugar Intake and Cardiovascular Diseases Mortality Among US Adults"
+  },
+  "4aa628a195eb": {
+   "entry": "Pablo VI sobre el poligenismo (AAS 58 [1966] 654) y Pío XII («el pecado del siglo», Discorsi e Radiomessaggi VIII, 288) se citan como los cita Juan Pablo II.",
+   "url": null
+  },
+  "4afa60b61552": {
+   "entry": "Walker MP, van der Helm E (2009). Overnight therapy? The role of sleep in emotional brain processing. Psychological Bulletin.",
+   "url": "https://doi.org/10.1037/a0016570",
+   "via": "crossref",
+   "matched": "Overnight therapy? The role of sleep in emotional brain processing."
+  },
+  "4bacb28eb03c": {
+   "entry": "Berridge KC, Robinson TE (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist.",
+   "url": "https://doi.org/10.1037/amp0000059",
+   "via": "crossref",
+   "matched": "Liking, wanting, and the incentive-sensitization theory of addiction."
+  },
+  "4bc4f0f723fe": {
+   "entry": "Lam RW et al. (2016). Luz brillante, fluoxetina y combinación en depresión no estacional. JAMA Psychiatry.",
+   "url": null
+  },
+  "4cf6ccf46520": {
+   "entry": "Okamoto-Mizuno K, Mizuno K (2012). Efectos del ambiente térmico sobre el sueño y el ritmo circadiano. Journal of Physiological Anthropology.",
+   "url": null
+  },
+  "4dc5ec0fd0e8": {
+   "entry": "Leproult R, Van Cauter E (2011). Efecto de una semana de restricción de sueño sobre la testosterona en hombres jóvenes. JAMA.",
+   "url": null
+  },
+  "4e8777d2c05c": {
+   "entry": "Huang Y et al. (2023). Consumo de azúcar en la dieta y salud: revisión paraguas. BMJ 381:e071609.",
+   "url": null
+  },
+  "4f00c542763b": {
+   "entry": "Cuijpers P et al. (2014). Adding psychotherapy to antidepressant medication: meta-analysis. World Psychiatry.",
+   "url": null
+  },
+  "4fba6a5d7447": {
+   "entry": "Obayashi K et al. (2018). Bedroom light exposure at night and incidence of depressive symptoms. American Journal of Epidemiology.",
+   "url": null
+  },
+  "50c519e05eef": {
+   "entry": "Thomas Cahill, How the Irish Saved Civilization (1995) — popular, use with caution",
+   "url": null
+  },
+  "514224d9e4d3": {
+   "entry": "Jonathan Riley-Smith, The Crusades: A History, 3rd ed. (Bloomsbury, 2014)",
+   "url": null
+  },
+  "518f014a6d5c": {
+   "entry": "Norbert Finzsch y Robert Jütte (eds.), Institutions of Confinement (Cambridge UP, 1997), cap. 16, \"Surveillance and Redemption: The Casa di Correzione of San Michele a Ripa in Rome\"",
+   "url": null
+  },
+  "51d97a0903f7": {
+   "entry": "Linde K et al. (2008). Hipérico para la depresión mayor. Cochrane Database of Systematic Reviews.",
+   "url": null
+  },
+  "5282c7f8b5f2": {
+   "entry": "Jang C et al. (2018). The small intestine converts dietary fructose into glucose and organic acids. Cell Metab 27:351–361.",
+   "url": "https://doi.org/10.1016/j.cmet.2017.12.016",
+   "via": "crossref",
+   "matched": "The Small Intestine Converts Dietary Fructose into Glucose and Organic Acids"
+  },
+  "53384f1b4fe5": {
+   "entry": "Guzey A (2019). Matthew Walker's \"Why We Sleep\" is riddled with scientific and factual errors (critique).",
+   "url": null
+  },
+  "533ad877a4bc": {
+   "entry": "Witkowski M et al. (2024). Tomar eritritol aumenta la reactividad de las plaquetas en voluntarios sanos. Arterioscler Thromb Vasc Biol.",
+   "url": null
+  },
+  "5507ec32a613": {
+   "entry": "Atkinson FS et al. (2008). International tables of glycemic index and glycemic load values. Diabetes Care 31:2281–3.",
+   "url": "https://doi.org/10.2337/dc08-1239",
+   "via": "crossref",
+   "matched": "International Tables of Glycemic Index and Glycemic Load Values: 2008"
+  },
+  "563a4ccd80d0": {
+   "entry": "Felitti VJ et al. (1998). Estudio de Experiencias Adversas en la Infancia. American Journal of Preventive Medicine.",
+   "url": null
+  },
+  "569a1a17cddd": {
+   "entry": "Timothy S. Miller, The Birth of the Hospital in the Byzantine Empire (Johns Hopkins UP, 1985; rev. 1997)",
+   "url": null
+  },
+  "56acb0b92b9c": {
+   "entry": "Schmaal L et al. (2016). Alteraciones subcorticales en el trastorno depresivo mayor: ENIGMA. Molecular Psychiatry.",
+   "url": null
+  },
+  "5723e1e902e2": {
+   "entry": "Juan Pablo II, palabras tras visitar a Mehmet Ali Ağca en la cárcel de Rebibbia (27 de diciembre de 1983), según la prensa",
+   "url": null
+  },
+  "58d52ad5f35e": {
+   "entry": "Pietiä J et al. (2018). Acute effect of alcohol intake on cardiovascular autonomic regulation during the first hours of sleep. JMIR Mental Health.",
+   "url": null
+  },
+  "58f90d47cc53": {
+   "entry": "Kessler RC et al. (2005). Lifetime prevalence of DSM-IV disorders (NCS-R). Archives of General Psychiatry.",
+   "url": null
+  },
+  "58ff09bf3e68": {
+   "entry": "Spielman AJ, Caruso LS, Glovinsky PB (1987). Una perspectiva conductual del tratamiento del insomnio. Psychiatric Clinics of North America.",
+   "url": null
+  },
+  "594028845349": {
+   "entry": "Schiffman SS et al. (2023). Propiedades toxicológicas y farmacocinéticas de la sucralosa-6-acetato. J Toxicol Environ Health B.",
+   "url": null
+  },
+  "59c95111de7b": {
+   "entry": "Qaseem A et al. (2016). Management of chronic insomnia disorder in adults: ACP clinical practice guideline. Annals of Internal Medicine.",
+   "url": null
+  },
+  "5a4426ed87d7": {
+   "entry": "Rodney Stark, The Rise of Christianity (Princeton UP, 1996)",
+   "url": null
+  },
+  "5a57149b6899": {
+   "entry": "Garaulet M et al. (2022). Horario de la cena, variante MTNR1B, tolerancia a la glucosa y secreción de insulina. Diabetes Care.",
+   "url": null
+  },
+  "5a8eb32a28aa": {
+   "entry": "Catecismo de la Iglesia Católica 1866, 2094, 2733.",
+   "url": null
+  },
+  "5ab160d47a05": {
+   "entry": "Brown SA, Schuckit MA (1988). Cambios en la depresión en alcohólicos abstinentes. Journal of Studies on Alcohol.",
+   "url": null
+  },
+  "5abe320247f0": {
+   "entry": "Davies J, Read J (2019). Incidence, severity and duration of antidepressant withdrawal effects. Addictive Behaviors.",
+   "url": "https://doi.org/10.1016/j.addbeh.2018.08.027",
+   "via": "crossref",
+   "matched": "A systematic review into the incidence, severity and duration of antidepressant withdrawal effects: Are guidelines evidence-based?"
+  },
+  "5b03b7b09493": {
+   "entry": "Juan Pablo II, Discurso a la Academia Pontificia de las Ciencias (31 oct. 1992)",
+   "url": null
+  },
+  "5b89a4cf552f": {
+   "entry": "Imamura F et al. (2015). Sugar sweetened beverages, artificially sweetened beverages, fruit juice and type 2 diabetes. BMJ 351:h3576.",
+   "url": null
+  },
+  "5c10b785f2a1": {
+   "entry": "Modell JG et al. (2005). Prevención del trastorno afectivo estacional con bupropión XL. Biological Psychiatry.",
+   "url": null
+  },
+  "5c3626c38017": {
+   "entry": "Catechism of the Catholic Church 1866, 2094, 2733.",
+   "url": null
+  },
+  "5caf36f5205f": {
+   "entry": "Shalev A, Liberzon I, Marmar C (2017). Trastorno de estrés postraumático. New England Journal of Medicine.",
+   "url": null
+  },
+  "5dec54fcf291": {
+   "entry": "Beatificación de Carlos de Austria (3 de octubre de 2004), biografía del Vaticano; testimonio de la emperatriz Zita",
+   "url": null
+  },
+  "5e0f7bd59898": {
+   "entry": "Obayashi K et al. (2018). Luz en el dormitorio por la noche y síntomas depresivos. American Journal of Epidemiology.",
+   "url": null
+  },
+  "5ef7d5bdcb06": {
+   "entry": "Okereke OI et al. (2020). Effect of long-term vitamin D3 supplementation vs placebo on risk of depression (VITAL-DEP). JAMA.",
+   "url": null
+  },
+  "5efcbad74c36": {
+   "entry": "Anderson RJ et al. (2001). Prevalencia de depresión comórbida en adultos con diabetes: metaanálisis. Diabetes Care.",
+   "url": null
+  },
+  "5fe109216783": {
+   "entry": "Bonanno GA, Keltner D (1997). Expresiones faciales de emoción y curso del duelo conyugal. Journal of Abnormal Psychology.",
+   "url": null
+  },
+  "6105def1a124": {
+   "entry": "Lundorff M et al. (2017). Prevalence of prolonged grief disorder in adult bereavement: meta-analysis. Journal of Affective Disorders.",
+   "url": "https://doi.org/10.1016/j.jad.2017.01.030",
+   "via": "crossref",
+   "matched": "Prevalence of prolonged grief disorder in adult bereavement: A systematic review and meta-analysis"
+  },
+  "61963bc91bad": {
+   "entry": "Orben A, Przybylski AK (2019). The association between adolescent well-being and digital technology use. Nature Human Behaviour.",
+   "url": "https://doi.org/10.1038/s41562-018-0506-1",
+   "via": "crossref",
+   "matched": "The association between adolescent well-being and digital technology use"
+  },
+  "61d4db45b663": {
+   "entry": "Hage MP, Azar ST (2012). El vínculo entre función tiroidea y depresión. Journal of Thyroid Research.",
+   "url": null
+  },
+  "61dce23885f3": {
+   "entry": "Gooley JJ et al. (2011). Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans. Journal of Clinical Endocrinology & Metabolism.",
+   "url": "https://doi.org/10.1210/jc.2010-2098",
+   "via": "crossref",
+   "matched": "Exposure to Room Light before Bedtime Suppresses Melatonin Onset and Shortens Melatonin Duration in Humans"
+  },
+  "6272209f3095": {
+   "entry": "UK ECT Review Group (2003). Eficacia y seguridad de la TEC en la depresión. The Lancet.",
+   "url": null
+  },
+  "62bca70a512f": {
+   "entry": "Trauer JM et al. (2015). TCC para el insomnio crónico: revisión sistemática y metaanálisis. Annals of Internal Medicine.",
+   "url": null
+  },
+  "62d0bb8438ce": {
+   "entry": "Cajochen C (2007). Efectos de alerta de la luz. Sleep Medicine Reviews.",
+   "url": null
+  },
+  "63112b174078": {
+   "entry": "McEwen BS (2007). Physiology and neurobiology of stress and adaptation. Physiological Reviews.",
+   "url": "https://doi.org/10.1152/physrev.00041.2006",
+   "via": "crossref",
+   "matched": "Physiology and Neurobiology of Stress and Adaptation: Central Role of the Brain"
+  },
+  "63d38ae12289": {
+   "entry": "Cuijpers P et al. (2020). Psychotherapies for depression: a network meta-analysis. World Psychiatry.",
+   "url": null
+  },
+  "63e788ec925f": {
+   "entry": "Joseph Henrich, The WEIRDest People in the World (Farrar, Straus and Giroux, 2020)",
+   "url": null
+  },
+  "645f9e964f12": {
+   "entry": "Atkinson FS, Foster-Powell K, Brand-Miller JC (2008). Tablas internacionales de índice y carga glucémica: 2008. Diabetes Care 31:2281–3. Valores según el Linus Pauling Institute, Universidad Estatal d",
+   "url": null
+  },
+  "64ad49b06d55": {
+   "entry": "Wirz-Justice A, Benedetti F (2020). Perspectives in affective disorders: clocks and sleep. European Journal of Neuroscience.",
+   "url": "https://doi.org/10.1111/ejn.14362",
+   "via": "crossref",
+   "matched": "Perspectives in affective disorders: Clocks and sleep"
+  },
+  "64dbf3eea131": {
+   "entry": "Erickson KI et al. (2011). Exercise training increases size of hippocampus and improves memory. PNAS.",
+   "url": null
+  },
+  "65ce0e222714": {
+   "entry": "Bikman B (2020). Why We Get Sick (Por qué enfermamos).",
+   "url": null
+  },
+  "6679133fb872": {
+   "entry": "Weaver ICG et al. (2004). Programación epigenética por la conducta materna. Nature Neuroscience.",
+   "url": null
+  },
+  "67cc12b7a126": {
+   "entry": "Parletta N et al. (2019). A Mediterranean-style dietary intervention supplemented with fish oil improves diet quality and mental health (HELFIMED). Nutritional Neuroscience.",
+   "url": null
+  },
+  "67f7634b6eef": {
+   "entry": "Dantzer R et al. (2008). From inflammation to sickness and depression. Nature Reviews Neuroscience.",
+   "url": null
+  },
+  "683a839406fe": {
+   "entry": "Cuijpers P et al. (2014). Añadir psicoterapia a la medicación antidepresiva: metaanálisis. World Psychiatry.",
+   "url": null
+  },
+  "68b12b440e96": {
+   "entry": "Geddes JR et al. (2003). Prevención de recaídas con antidepresivos: revisión sistemática. The Lancet.",
+   "url": null
+  },
+  "697a7f999448": {
+   "entry": "Vos MB et al. (2017). Azúcares añadidos y riesgo cardiovascular en niños. Circulation 135:e1017–e1034.",
+   "url": null
+  },
+  "69914d2b4faa": {
+   "entry": "Eisenhofer G, Johnson RH (1982). Effect of ethanol ingestion on plasma vasopressin and water balance in humans. American Journal of Physiology.",
+   "url": "https://doi.org/10.1152/ajpregu.1982.242.5.r522",
+   "via": "crossref",
+   "matched": "Effect of ethanol ingestion on plasma vasopressin and water balance in humans"
+  },
+  "69bd8205083f": {
+   "entry": "Holt-Lunstad J et al. (2015). Loneliness and social isolation as risk factors for mortality. Perspectives on Psychological Science.",
+   "url": "https://doi.org/10.1177/1745691614568352",
+   "via": "crossref",
+   "matched": "Loneliness and Social Isolation as Risk Factors for Mortality"
+  },
+  "6a64b001ce33": {
+   "entry": "Gudala K et al. (2013). Diabetes mellitus and risk of dementia: a meta-analysis. J Diabetes Investig.",
+   "url": null
+  },
+  "6b1e2bf61934": {
+   "entry": "Spielman AJ, Caruso LS, Glovinsky PB (1987). A behavioral perspective on insomnia treatment. Psychiatric Clinics of North America.",
+   "url": "https://doi.org/10.1016/s0193-953x(18)30532-x",
+   "via": "crossref",
+   "matched": "A Behavioral Perspective on Insomnia Treatment"
+  },
+  "6b8647c4b8a1": {
+   "entry": "Baglioni C et al. (2011). El insomnio como predictor de depresión: evaluación metaanalítica. Journal of Affective Disorders.",
+   "url": null
+  },
+  "6b9a7935a427": {
+   "entry": "Lopez-Minguez J et al. (2018). Late dinner impairs glucose tolerance in MTNR1B risk allele carriers. Clinical Nutrition.",
+   "url": null
+  },
+  "6bd7a12aeca7": {
+   "entry": "Felitti VJ et al. (1998). Adverse Childhood Experiences study. American Journal of Preventive Medicine.",
+   "url": null
+  },
+  "6becca897baf": {
+   "entry": "Imamura F et al. (2015). Bebidas azucaradas, endulzadas artificialmente, jugo de fruta y diabetes tipo 2. BMJ 351:h3576.",
+   "url": null
+  },
+  "6cf5f16c09df": {
+   "entry": "Praschak-Rieder N et al. (2008). Variación estacional del transportador de serotonina cerebral. Archives of General Psychiatry.",
+   "url": null
+  },
+  "6d81b1d18329": {
+   "entry": "Castrén E (2005). ¿Es el ánimo química? Nature Reviews Neuroscience.",
+   "url": null
+  },
+  "6e02be0fd398": {
+   "entry": "Eisenhofer G, Johnson RH (1982). Efecto del etanol sobre la vasopresina plasmática y el balance hídrico. American Journal of Physiology.",
+   "url": null
+  },
+  "6f2b061be0ff": {
+   "entry": "Santarelli L et al. (2003). La neurogénesis del hipocampo es necesaria para los efectos de los antidepresivos. Science.",
+   "url": null
+  },
+  "7006ace559b5": {
+   "entry": "Thomas Head & Richard Landes (eds.), The Peace of God: Social Violence and Religious Response in France around the Year 1000 (Cornell UP, 1992)",
+   "url": null
+  },
+  "71f0da670d0e": {
+   "entry": "Report of the Inter-Departmental Committee to establish the facts of State involvement with the Magdalen Laundries (Informe McAleese, Irlanda, 2013)",
+   "url": null
+  },
+  "7212adeb5b25": {
+   "entry": "Joseph Pérez, The Spanish Inquisition: A History (Yale UP, 2005)",
+   "url": null
+  },
+  "72961b34ff4a": {
+   "entry": "Stroebe M, Schut H (1999). The dual process model of coping with bereavement. Death Studies.",
+   "url": null
+  },
+  "72a813b39bef": {
+   "entry": "Hari J (2018). Lost Connections.",
+   "url": "https://openlibrary.org/works/OL19729600W",
+   "via": "openlibrary",
+   "matched": "Lost connections"
+  },
+  "7321777ef0ab": {
+   "entry": "IARC (2025). Alcohol: a major preventable cause of cancer (Evidence Summary Brief 6). WHO (2023). No level of alcohol consumption is safe for our health.",
+   "url": null
+  },
+  "73de81ff78f1": {
+   "entry": "Gu C et al. (2020). Metabolic effects of late dinner in healthy volunteers: a randomized crossover clinical trial. Journal of Clinical Endocrinology & Metabolism.",
+   "url": "https://doi.org/10.1210/clinem/dgaa354",
+   "via": "crossref",
+   "matched": "Metabolic Effects of Late Dinner in Healthy Volunteers—A Randomized Crossover Clinical Trial"
+  },
+  "73e53a583603": {
+   "entry": "Pariante CM, Lightman SL (2008). El eje HPA en la depresión mayor. Trends in Neurosciences.",
+   "url": null
+  },
+  "74e35c0159ba": {
+   "entry": "Moon JR et al. (2011). Widowhood and mortality: a meta-analysis. PLoS ONE.",
+   "url": "https://doi.org/10.1371/journal.pone.0023465",
+   "via": "crossref",
+   "matched": "Widowhood and Mortality: A Meta-Analysis"
+  },
+  "74f2899d1440": {
+   "entry": "Rosenthal NE et al. (1984). Trastorno afectivo estacional: descripción y primeros resultados con terapia de luz. Archives of General Psychiatry.",
+   "url": null
+  },
+  "75618d567f7d": {
+   "entry": "Noetel M et al. (2024). Efecto del ejercicio en la depresión: metaanálisis en red. BMJ.",
+   "url": null
+  },
+  "758f958ea9e9": {
+   "entry": "Schmaal L et al. (2016). Subcortical brain alterations in major depressive disorder: ENIGMA. Molecular Psychiatry.",
+   "url": null
+  },
+  "7591d5be02de": {
+   "entry": "Duman RS, Aghajanian GK (2012). Synaptic dysfunction in depression: potential therapeutic targets. Science.",
+   "url": "https://doi.org/10.1126/science.1222939",
+   "via": "crossref",
+   "matched": "Synaptic Dysfunction in Depression: Potential Therapeutic Targets"
+  },
+  "75ed52f718a5": {
+   "entry": "Hilde de Ridder-Symoens y Walter Rüegg (eds.), A History of the University in Europe, vol. 1 (Cambridge UP, 1992)",
+   "url": null
+  },
+  "76251885a8f2": {
+   "entry": "Jacka FN et al. (2017). SMILES trial. BMC Medicine.",
+   "url": null
+  },
+  "7695ab0dac6d": {
+   "entry": "Francis Dvornik, Byzantine Missions among the Slavs (Rutgers UP, 1970)",
+   "url": null
+  },
+  "76e821ad25e6": {
+   "entry": "Mason IC et al. (2022). Light exposure during sleep impairs cardiometabolic function. PNAS.",
+   "url": "https://doi.org/10.1073/pnas.2113290119",
+   "via": "crossref",
+   "matched": "Light exposure during sleep impairs cardiometabolic function"
+  },
+  "7712dee7402d": {
+   "entry": "Benedicto XVI, Carta apostólica que proclama a santa Hildegarda Doctora de la Iglesia (7 oct. 2012)",
+   "url": null
+  },
+  "78a0fed9966a": {
+   "entry": "Bhasin S et al. (2023). Testosterone treatment in hypogonadal men with depressive symptoms: TRAVERSE depression sub-study. JAMA Network Open.",
+   "url": null
+  },
+  "793df0ccf4cf": {
+   "entry": "John Paul II, remarks after visiting Mehmet Ali Ağca at Rebibbia prison (27 December 1983), as reported in the press",
+   "url": null
+  },
+  "79afb6792430": {
+   "entry": "Livesey G (2003). Health potential of polyols as sugar replacers. Nutr Res Rev 16:163–191.",
+   "url": "https://doi.org/10.1079/nrr200371",
+   "via": "crossref",
+   "matched": "Health potential of polyols as sugar replacers, with emphasis on low glycaemic properties"
+  },
+  "79e9c2f6bd93": {
+   "entry": "Haghayegh S et al. (2019). Before-bedtime passive body heating by warm shower or bath to improve sleep: systematic review and meta-analysis. Sleep Medicine Reviews.",
+   "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+   "via": "crossref",
+   "matched": "Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis"
+  },
+  "7a105a636b99": {
+   "entry": "Skovlund CW et al. (2016). Anticoncepción hormonal y depresión. JAMA Psychiatry.",
+   "url": null
+  },
+  "7a22910dbf13": {
+   "entry": "Witkowski M et al. (2023). El endulzante eritritol y el riesgo de eventos cardiovasculares. Nat Med 29:710–718.",
+   "url": null
+  },
+  "7a2ed6f03a6a": {
+   "entry": "Adams MJ et al. (2025). Trans-ancestry genome-wide study of depression. Cell.",
+   "url": null
+  },
+  "7ae00de7e055": {
+   "entry": "Bishop Robert Barron, Seven Deadly Sins, Seven Lively Virtues (Word on Fire), talk 2 \"Pride & Humility\"; free audio: The Word on Fire Show, episode 188 (2019).",
+   "url": null
+  },
+  "7b2467409ac2": {
+   "entry": "Musselman DL et al. (2001). Paroxetine for the prevention of interferon-alpha-induced depression. New England Journal of Medicine.",
+   "url": "https://doi.org/10.1056/nejm200108023450514",
+   "via": "crossref",
+   "matched": "Paroxetine for the Prevention of Depression Induced by Interferon Alfa"
+  },
+  "7b78b08a6a2f": {
+   "entry": "Choi HK, Curhan G (2008). Soft drinks, fructose consumption, and the risk of gout in men. BMJ 336:309–312.",
+   "url": "https://doi.org/10.1136/bmj.39449.819271.be",
+   "via": "crossref",
+   "matched": "Soft drinks, fructose consumption, and the risk of gout in men: prospective cohort study"
+  },
+  "7c4aa1cec9a5": {
+   "entry": "Eisenberger NI et al. (2010). Inflammation-induced anhedonia: endotoxin reduces ventral striatum responses to reward. Biological Psychiatry.",
+   "url": "https://doi.org/10.1016/j.biopsych.2010.06.010",
+   "via": "crossref",
+   "matched": "Inflammation-Induced Anhedonia: Endotoxin Reduces Ventral Striatum Responses to Reward"
+  },
+  "7c677d03805a": {
+   "entry": "Teede H et al. (2026). PMOS name-change consensus. The Lancet. Endocrine Society press release, 12 May 2026; AAFP, June 2026.",
+   "url": null
+  },
+  "7c8b9c1714ad": {
+   "entry": "Fujiwara Y et al. (2005). Relación entre el tiempo cena–cama y la enfermedad por reflujo gastroesofágico. American Journal of Gastroenterology.",
+   "url": null
+  },
+  "80794e5ab8a5": {
+   "entry": "Riemann D et al. (2023). Guía Europea del Insomnio 2023. Journal of Sleep Research.",
+   "url": null
+  },
+  "80cf052e7020": {
+   "entry": "Gustav Henningsen, The Witches' Advocate (U. Nevada Press, 1980)",
+   "url": null
+  },
+  "8170a9282617": {
+   "entry": "Pope HG et al. (2000). Efectos de dosis suprafisiológicas de testosterona sobre el ánimo y la agresividad. Archives of General Psychiatry.",
+   "url": null
+  },
+  "82acd2b7e5de": {
+   "entry": "Hermida RC et al. (2013). Blood pressure patterns in normal and pathological conditions (non-dipping and cardiovascular risk). Chronobiology International.",
+   "url": null
+  },
+  "83c046ccef9b": {
+   "entry": "Rodney Stark, The Rise of Christianity (1996)",
+   "url": "https://doi.org/10.1515/9780691214290",
+   "via": "crossref",
+   "matched": "The Rise of Christianity"
+  },
+  "83dcacf9738f": {
+   "entry": "Kim M et al. (2022). La luz nocturna en la vejez se asocia con obesidad, diabetes e hipertensión. Sleep.",
+   "url": null
+  },
+  "8403e56928a2": {
+   "entry": "Bullmore E (2018). The Inflamed Mind (La mente inflamada).",
+   "url": null
+  },
+  "84c8db16d941": {
+   "entry": "Kräuchi K et al. (1999). Los pies calientes favorecen un inicio rápido del sueño. Nature.",
+   "url": null
+  },
+  "84f53bf74b94": {
+   "entry": "Frank E et al. (2005). Terapia interpersonal y de ritmo social en el trastorno bipolar I. Archives of General Psychiatry.",
+   "url": null
+  },
+  "8510f89d32d8": {
+   "entry": "Kuyken W et al. (2016). Efficacy of mindfulness-based cognitive therapy in prevention of relapse. JAMA Psychiatry.",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2016.0076",
+   "via": "crossref",
+   "matched": "Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse"
+  },
+  "8547478a08ff": {
+   "entry": "Shear MK et al. (2016). Optimizing treatment of complicated grief (citalopram and CGT). JAMA Psychiatry.",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2016.0892",
+   "via": "crossref",
+   "matched": "Optimizing Treatment of Complicated Grief"
+  },
+  "85795e0cde8f": {
+   "entry": "David C. Lindberg, The Beginnings of Western Science, 2.ª ed. (U. Chicago Press, 2007)",
+   "url": null
+  },
+  "857977071af3": {
+   "entry": "Charles Donahue Jr., Law, Marriage, and Society in the Later Middle Ages (Cambridge UP, 2007)",
+   "url": null
+  },
+  "8663fabc2285": {
+   "entry": "Cuijpers P et al. (2020). Psicoterapias para la depresión: metaanálisis en red. World Psychiatry.",
+   "url": null
+  },
+  "87b39b7ac95e": {
+   "entry": "Wichniak A et al. (2017). Effects of antidepressants on sleep. Current Psychiatry Reports.",
+   "url": "https://doi.org/10.1007/s11920-017-0816-4",
+   "via": "crossref",
+   "matched": "Effects of Antidepressants on Sleep"
+  },
+  "883f8b4d391f": {
+   "entry": "Goodwin GM et al. (2017). Emotional blunting with antidepressant treatments: a survey. Journal of Affective Disorders.",
+   "url": null
+  },
+  "888a9a76ce20": {
+   "entry": "Xiong J et al. (2024). Association of sugar consumption with risk of depression and anxiety. Front Nutr 11:1472612.",
+   "url": null
+  },
+  "897579756280": {
+   "entry": "Shalev A, Liberzon I, Marmar C (2017). Post-traumatic stress disorder. New England Journal of Medicine.",
+   "url": "https://doi.org/10.1056/nejmra1612499",
+   "via": "crossref",
+   "matched": "Post-Traumatic Stress Disorder"
+  },
+  "89d7008459eb": {
+   "entry": "Spiegel K et al. (2004). Dormir poco se asocia con menos leptina, más grelina y más hambre. Annals of Internal Medicine.",
+   "url": null
+  },
+  "8aeb5406f8ac": {
+   "entry": "Cipriani A et al. (2018). Eficacia y aceptabilidad comparadas de 21 antidepresivos: metaanálisis en red. The Lancet.",
+   "url": null
+  },
+  "8b561bb17f7e": {
+   "entry": "Huang Y et al. (2023). Dietary sugar consumption and health: umbrella review. BMJ 381:e071609.",
+   "url": "https://doi.org/10.1136/bmj-2022-071609",
+   "via": "crossref",
+   "matched": "Dietary sugar consumption and health: umbrella review"
+  },
+  "8b8e85fff6bf": {
+   "entry": "Rodney Stark, For the Glory of God (Princeton UP, 2003), ch. 4",
+   "url": null
+  },
+  "8bd2087a089f": {
+   "entry": "Bonanno GA, Keltner D (1997). Facial expressions of emotion and the course of conjugal bereavement. Journal of Abnormal Psychology.",
+   "url": "https://doi.org/10.1037/0021-843x.106.1.126",
+   "via": "crossref",
+   "matched": "Facial expressions of emotion and the course of conjugal bereavement."
+  },
+  "8c84ecacae47": {
+   "entry": "Lewy AJ et al. (2006). La base circadiana de la depresión invernal. PNAS.",
+   "url": null
+  },
+  "8db9749393f6": {
+   "entry": "Kemp JJ, Lickel JJ, Deacon BJ (2014). Effects of a chemical imbalance causal explanation on perceptions of depressive symptoms. Behaviour Research and Therapy.",
+   "url": null
+  },
+  "8ec968f01942": {
+   "entry": "Mostofsky E et al. (2012). Riesgo de infarto agudo tras la muerte de una persona significativa. Circulation.",
+   "url": null
+  },
+  "8f9c4914d651": {
+   "entry": "FDA de EE. UU. (2022). Actualización de la ficha técnica de Proscar (finasterida): depresión e ideación suicida.",
+   "url": null
+  },
+  "8fcbd35dd824": {
+   "entry": "Bonanno GA et al. (2002). Resilience to loss and chronic grief: a prospective study from preloss to 18 months postloss. Journal of Personality and Social Psychology.",
+   "url": null
+  },
+  "903ebb89908b": {
+   "entry": "Rodney Stark, For the Glory of God (Princeton UP, 2003), cap. 4",
+   "url": null
+  },
+  "9177d314109b": {
+   "entry": "Boden JM, Fergusson DM (2011). Alcohol and depression. Addiction.",
+   "url": "https://doi.org/10.1111/j.1360-0443.2010.03351.x",
+   "via": "crossref",
+   "matched": "Alcohol and depression"
+  },
+  "92145e56a15d": {
+   "entry": "Rodney Stark, The Rise of Christianity (Princeton UP, 1996), cap. 5",
+   "url": null
+  },
+  "92f9dd3cfb24": {
+   "entry": "Borkovec TD et al. (2004). La función evitativa de la preocupación. En Generalized Anxiety Disorder.",
+   "url": null
+  },
+  "93b19ed3732d": {
+   "entry": "Ebrahim IO et al. (2013). Alcohol and sleep I: effects on normal sleep. Alcoholism: Clinical and Experimental Research.",
+   "url": "https://doi.org/10.1111/acer.12006",
+   "via": "crossref",
+   "matched": "Alcohol and Sleep I: Effects on Normal Sleep"
+  },
+  "93bc142f9330": {
+   "entry": "Skodje GI et al. (2018). Fructan, rather than gluten, induces symptoms in patients with self-reported non-celiac gluten sensitivity. Gastroenterology 154:529–539.",
+   "url": "https://doi.org/10.1053/j.gastro.2018.01.040",
+   "via": "crossref",
+   "matched": "Exam 3: Fructan, Rather Than Gluten, Induces Symptoms in Patients With Self-Reported Non-Celiac Gluten Sensitivity"
+  },
+  "93ecf004758d": {
+   "entry": "John Jay College, The Nature and Scope of Sexual Abuse of Minors by Catholic Priests and Deacons in the United States, 1950–2002 (USCCB, 2004)",
+   "url": null
+  },
+  "9415c9d8711f": {
+   "entry": "Vogel GW (1975). Revisión de la privación de sueño REM. Archives of General Psychiatry.",
+   "url": null
+  },
+  "94545cfd9f76": {
+   "entry": "Jackson BP et al. (2012). Arsenic, organic foods, and brown rice syrup. Environ Health Perspect.",
+   "url": "https://doi.org/10.1289/ehp.1104619",
+   "via": "crossref",
+   "matched": "Arsenic, Organic Foods, and Brown Rice Syrup"
+  },
+  "9563dd28cf71": {
+   "entry": "Bhasin S et al. (2023). Testosterona en hombres hipogonádicos con síntomas depresivos: subestudio TRAVERSE. JAMA Network Open.",
+   "url": null
+  },
+  "95697abf0659": {
+   "entry": "Rush AJ et al. (2006). Acute and longer-term outcomes in depressed outpatients requiring one or several treatment steps: STARD. American Journal of Psychiatry.",
+   "url": "https://doi.org/10.1176/ajp.2006.163.11.1905",
+   "via": "crossref",
+   "matched": "Acute and Longer-Term Outcomes in Depressed Outpatients Requiring One or Several Treatment Steps: A STAR*D Report"
+  },
+  "9615f9c374f0": {
+   "entry": "Goncalves MD et al. (2019). High-fructose corn syrup enhances intestinal tumor growth in mice. Science 363:1345–1349.",
+   "url": "https://doi.org/10.1126/science.aat8515",
+   "via": "crossref",
+   "matched": "High-fructose corn syrup enhances intestinal tumor growth in mice"
+  },
+  "9699d47df12e": {
+   "entry": "Bianchi R et al. (2015). Solapamiento burnout–depresión: revisión. Clinical Psychology Review.",
+   "url": null
+  },
+  "96d72d248478": {
+   "entry": "Berridge KC, Robinson TE (2016). Disfrutar, desear y la teoría de la sensibilización al incentivo. American Psychologist.",
+   "url": null
+  },
+  "98316f5b7fd1": {
+   "entry": "Henssler J et al. (2024). Incidence of antidepressant discontinuation symptoms: meta-analysis. The Lancet Psychiatry.",
+   "url": null
+  },
+  "98317dc43fb6": {
+   "entry": "Gu C et al. (2020). Efectos metabólicos de la cena tardía en voluntarios sanos: ensayo cruzado aleatorizado. Journal of Clinical Endocrinology & Metabolism.",
+   "url": null
+  },
+  "9883831126b8": {
+   "entry": "Parletta N et al. (2019). Intervención de tipo mediterráneo con aceite de pescado (HELFIMED). Nutritional Neuroscience.",
+   "url": null
+  },
+  "98e6892e5e8d": {
+   "entry": "Fournier JC et al. (2010). Antidepressant drug effects and depression severity: patient-level meta-analysis. JAMA.",
+   "url": "https://doi.org/10.1001/jama.2009.1943",
+   "via": "crossref",
+   "matched": "Antidepressant Drug Effects and Depression Severity"
+  },
+  "9932770fc547": {
+   "entry": "IARC (2025). El alcohol: una causa prevenible importante de cáncer. OMS (2023). Ningún nivel de consumo de alcohol es seguro para la salud.",
+   "url": null
+  },
+  "9932a7f40dda": {
+   "entry": "Thomas Head y Richard Landes (eds.), The Peace of God: Social Violence and Religious Response in France around the Year 1000 (Cornell UP, 1992)",
+   "url": null
+  },
+  "997f6c217484": {
+   "entry": "Ruhé HG, Mason NS, Schene AH (2007). Mood is indirectly related to serotonin, norepinephrine and dopamine levels: a meta-analysis of monoamine depletion studies. Molecular Psychiatry.",
+   "url": "https://doi.org/10.1038/sj.mp.4001949",
+   "via": "crossref",
+   "matched": "Mood is indirectly related to serotonin, norepinephrine and dopamine levels in humans: a meta-analysis of monoamine depletion studies"
+  },
+  "9a52b3d165b5": {
+   "entry": "McEwen BS (1998). Protective and damaging effects of stress mediators. New England Journal of Medicine.",
+   "url": "https://doi.org/10.1056/nejm199801153380307",
+   "via": "crossref",
+   "matched": "Protective and Damaging Effects of Stress Mediators"
+  },
+  "9ac4934595ed": {
+   "entry": "Baran B et al. (2012). Processing of emotional reactivity and emotional memory over sleep. Journal of Neuroscience.",
+   "url": "https://doi.org/10.1523/jneurosci.2532-11.2012",
+   "via": "crossref",
+   "matched": "Processing of Emotional Reactivity and Emotional Memory over Sleep"
+  },
+  "9c3de8759e6c": {
+   "entry": "Reynolds AN et al. (2016). Caminar después de comer reduce más la glucemia posprandial. Diabetologia.",
+   "url": null
+  },
+  "9d023c16d485": {
+   "entry": "Harmer CJ, Goodwin GM, Cowen PJ (2009). Why do antidepressants take so long to work? British Journal of Psychiatry.",
+   "url": null
+  },
+  "9d9276cae6c6": {
+   "entry": "Sonnentag S (2012). Psychological detachment from work during leisure time. Current Directions in Psychological Science.",
+   "url": "https://doi.org/10.1177/0963721411434979",
+   "via": "crossref",
+   "matched": "Psychological Detachment From Work During Leisure Time"
+  },
+  "9da9cd988af5": {
+   "entry": "Shear K et al. (2005). Treatment of complicated grief: a randomized controlled trial. JAMA.",
+   "url": "https://doi.org/10.1001/jama.293.21.2601",
+   "via": "crossref",
+   "matched": "Treatment of Complicated Grief"
+  },
+  "9e17da4d5544": {
+   "entry": "Baglioni C et al. (2011). Insomnia as a predictor of depression: meta-analytic evaluation. Journal of Affective Disorders.",
+   "url": null
+  },
+  "9f5959d8a1d8": {
+   "entry": "Kroenke K, Spitzer RL, Williams JB (2001). The PHQ-9: validity of a brief depression severity measure. Journal of General Internal Medicine.",
+   "url": null
+  },
+  "a0059619ca7a": {
+   "entry": "Okamoto-Mizuno K, Mizuno K (2012). Effects of thermal environment on sleep and circadian rhythm. Journal of Physiological Anthropology.",
+   "url": "https://doi.org/10.1186/1880-6805-31-14",
+   "via": "crossref",
+   "matched": "Effects of thermal environment on sleep and circadian rhythm"
+  },
+  "a01e930b4584": {
+   "entry": "Riemann D et al. (2020). Sueño, insomnio y depresión. Neuropsychopharmacology.",
+   "url": null
+  },
+  "a11d8eb76a54": {
+   "entry": "Lane MM et al. (2024). Ultra-processed food exposure and adverse health outcomes: umbrella review. BMJ.",
+   "url": null
+  },
+  "a11f3c3d23b5": {
+   "entry": "Sit DK et al. (2018). Adjunctive bright light therapy for bipolar depression. American Journal of Psychiatry.",
+   "url": null
+  },
+  "a21ae50b691d": {
+   "entry": "Rosen LN et al. (1990). Prevalencia del TAE en cuatro latitudes. Psychiatry Research.",
+   "url": null
+  },
+  "a27a7b3f4e62": {
+   "entry": "Kim M et al. (2022). Light at night in older age is associated with obesity, diabetes, and hypertension. Sleep.",
+   "url": "https://doi.org/10.1093/sleep/zsac130",
+   "via": "crossref",
+   "matched": "Light at night in older age is associated with obesity, diabetes, and hypertension"
+  },
+  "a28189315ad7": {
+   "entry": "Ruhé HG, Mason NS, Schene AH (2007). Metaanálisis de estudios de depleción de monoaminas. Molecular Psychiatry.",
+   "url": null
+  },
+  "a2941f331c5b": {
+   "entry": "Vujović N et al. (2022). Late isocaloric eating increases hunger, decreases energy expenditure, and modifies metabolic pathways. Cell Metabolism.",
+   "url": null
+  },
+  "a2ba91db6ddc": {
+   "entry": "Picard M, McEwen BS (2018). Psychological stress and mitochondria: a systematic review. Psychosomatic Medicine.",
+   "url": "https://doi.org/10.1097/psy.0000000000000545",
+   "via": "crossref",
+   "matched": "Psychological Stress and Mitochondria: A Systematic Review"
+  },
+  "a303c970bb9f": {
+   "entry": "Benedict XVI, Apostolic Letter proclaiming St. Hildegard a Doctor of the Church (7 Oct 2012)",
+   "url": null
+  },
+  "a31d2e5dcf2c": {
+   "entry": "Carpenter JK et al. (2018). CBT for anxiety and related disorders: meta-analysis of placebo-controlled trials. Depression and Anxiety.",
+   "url": null
+  },
+  "a3fd4818f3b2": {
+   "entry": "Witkowski M et al. (2024). Xylitol and cardiovascular events. Eur Heart J.",
+   "url": null
+  },
+  "a4ad569901d7": {
+   "entry": "Garaulet M et al. (2013). Timing of food intake predicts weight loss effectiveness. International Journal of Obesity.",
+   "url": "https://doi.org/10.1038/ijo.2012.229",
+   "via": "crossref",
+   "matched": "Timing of food intake predicts weight loss effectiveness"
+  },
+  "a4d30f16d3e2": {
+   "entry": "Sit DK et al. (2018). Luz brillante complementaria para la depresión bipolar. American Journal of Psychiatry.",
+   "url": null
+  },
+  "a5ccc85ade9f": {
+   "entry": "Hunt MG et al. (2018). No more FOMO: limiting social media decreases loneliness and depression. Journal of Social and Clinical Psychology.",
+   "url": "https://doi.org/10.1521/jscp.2018.37.10.751",
+   "via": "crossref",
+   "matched": "No More FOMO: Limiting Social Media Decreases Loneliness and Depression"
+  },
+  "a5ce3a94118f": {
+   "entry": "Rush AJ et al. (2006). Resultados en pacientes que requieren uno o varios pasos de tratamiento: STARD. American Journal of Psychiatry.",
+   "url": null
+  },
+  "a5eed38fc401": {
+   "entry": "Kendler KS, Thornton LM, Gardner CO (2000). Stressful life events and previous episodes in the etiology of major depression. American Journal of Psychiatry.",
+   "url": "https://doi.org/10.1176/appi.ajp.157.8.1243",
+   "via": "crossref",
+   "matched": "Stressful Life Events and Previous Episodes in the Etiology of Major Depression in Women: An Evaluation of the “Kindling” Hypothesis"
+  },
+  "a69a63bf3cdd": {
+   "entry": "Jacka FN et al. (2017). Ensayo SMILES. BMC Medicine.",
+   "url": null
+  },
+  "a69e94c9d505": {
+   "entry": "Gary B. Ferngren, Medicine and Health Care in Early Christianity (Johns Hopkins UP, 2009)",
+   "url": null
+  },
+  "a6af37c6d9b7": {
+   "entry": "Lundorff M et al. (2017). Prevalence of prolonged grief disorder in adult bereavement: systematic review and meta-analysis. Journal of Affective Disorders.",
+   "url": "https://doi.org/10.1016/j.jad.2017.01.030",
+   "via": "crossref",
+   "matched": "Prevalence of prolonged grief disorder in adult bereavement: A systematic review and meta-analysis"
+  },
+  "a6e6beaf8625": {
+   "entry": "Hunt MG et al. (2018). Limitar las redes sociales reduce la soledad y la depresión. Journal of Social and Clinical Psychology.",
+   "url": null
+  },
+  "a70695632076": {
+   "entry": "O'Connor MF et al. (2008). ¿Ansia de amor? El duelo persistente activa el centro de recompensa del cerebro. NeuroImage.",
+   "url": null
+  },
+  "a82f27c13828": {
+   "entry": "Haghayegh S et al. (2019). Calentamiento corporal pasivo antes de dormir con ducha o baño caliente: revisión sistemática y metaanálisis. Sleep Medicine Reviews.",
+   "url": null
+  },
+  "a85634c122e2": {
+   "entry": "Rohan KJ et al. (2016). Outcomes one and two winters following CBT or light therapy for SAD. American Journal of Psychiatry.",
+   "url": null
+  },
+  "a88b922902a5": {
+   "entry": "Rapaport MH et al. (2016). La inflamación como biomarcador predictivo de respuesta a los omega-3. Molecular Psychiatry.",
+   "url": null
+  },
+  "a92d4a138680": {
+   "entry": "Kräuchi K et al. (1999). Warm feet promote the rapid onset of sleep. Nature.",
+   "url": "https://doi.org/10.1038/43366",
+   "via": "crossref",
+   "matched": "Warm feet promote the rapid onset of sleep"
+  },
+  "a99d44fe1f68": {
+   "entry": "Alboni S et al. (2017). Los efectos de la fluoxetina dependen del entorno. Molecular Psychiatry.",
+   "url": null
+  },
+  "a9ae719f02e3": {
+   "entry": "Krystal JH et al. (2019). Ketamina: un cambio de paradigma en la depresión. Neuron.",
+   "url": null
+  },
+  "a9b49f9bd8fd": {
+   "entry": "Brian Levack, The Witch-Hunt in Early Modern Europe, 4.ª ed. (Routledge, 2016)",
+   "url": "https://doi.org/10.4324/9781315685526",
+   "via": "crossref",
+   "matched": "The Witch-Hunt in Early Modern Europe"
+  },
+  "aad3c79c6ecf": {
+   "entry": "Beatification of Karl of Austria (3 October 2004), Vatican biography; testimony of Empress Zita",
+   "url": null
+  },
+  "ab92e714a9c9": {
+   "entry": "Horowitz MA, Taylor D (2019). Tapering of SSRI treatment to mitigate withdrawal symptoms. The Lancet Psychiatry.",
+   "url": "https://doi.org/10.1016/s2215-0366(19)30032-x",
+   "via": "crossref",
+   "matched": "Tapering of SSRI treatment to mitigate withdrawal symptoms"
+  },
+  "acb2f584b7cd": {
+   "entry": "Kearns CE, Schmidt LA, Glantz SA (2016). Sugar industry and coronary heart disease research. JAMA Intern Med 176:1680–1685.",
+   "url": null
+  },
+  "acb55de2750f": {
+   "entry": "American Psychiatric Association (2022). DSM-5-TR. Criteria for major depressive episode and prolonged grief disorder.",
+   "url": null
+  },
+  "ae505772e1a1": {
+   "entry": "Kupfer DJ (1976). La latencia REM como marcador psicobiológico de la depresión. Biological Psychiatry.",
+   "url": null
+  },
+  "ae9e8dfe220c": {
+   "entry": "Chang AM et al. (2015). El uso nocturno de lectores electrónicos luminosos perjudica el sueño, el ritmo circadiano y la alerta matinal. PNAS.",
+   "url": null
+  },
+  "af6954bbfa43": {
+   "entry": "Pope HG et al. (2000). Effects of supraphysiologic doses of testosterone on mood and aggression. Archives of General Psychiatry.",
+   "url": "https://doi.org/10.1001/archpsyc.57.2.133",
+   "via": "crossref",
+   "matched": "Effects of Supraphysiologic Doses of Testosterone on Mood and Aggression in Normal Men"
+  },
+  "b072aa4425b5": {
+   "entry": "Santarelli L et al. (2003). Requirement of hippocampal neurogenesis for the behavioral effects of antidepressants. Science.",
+   "url": "https://doi.org/10.1126/science.1083328",
+   "via": "crossref",
+   "matched": "Requirement of Hippocampal Neurogenesis for the Behavioral Effects of Antidepressants"
+  },
+  "b16f3970171e": {
+   "entry": "Walker MP, van der Helm E (2009). ¿Terapia nocturna? El papel del sueño en el procesamiento emocional. Psychological Bulletin.",
+   "url": null
+  },
+  "b1ba29dd2904": {
+   "entry": "Border R et al. (2019). No support for historical candidate gene hypotheses for depression. American Journal of Psychiatry.",
+   "url": null
+  },
+  "b1c5d7d40766": {
+   "entry": "Kemp JJ, Lickel JJ, Deacon BJ (2014). Efectos de la explicación por desequilibrio químico en la percepción de los síntomas depresivos. Behaviour Research and Therapy.",
+   "url": null
+  },
+  "b2d807ae10d0": {
+   "entry": "Alboni S et al. (2017). Fluoxetine effects on molecular, cellular and behavioral endophenotypes depend on the environment. Molecular Psychiatry.",
+   "url": null
+  },
+  "b2ed8f161719": {
+   "entry": "Henriksen TE et al. (2016). Blue-blocking glasses as additive treatment for mania. Bipolar Disorders.",
+   "url": null
+  },
+  "b308511e9b59": {
+   "entry": "Lundorff M et al. (2017). Prevalencia del trastorno de duelo prolongado: revisión sistemática y metaanálisis. Journal of Affective Disorders.",
+   "url": null
+  },
+  "b34a8b6049a0": {
+   "entry": "Goodwin GM et al. (2017). Embotamiento emocional con antidepresivos: encuesta. Journal of Affective Disorders.",
+   "url": null
+  },
+  "b37df37fb4af": {
+   "entry": "Bhasin S et al. (2018). Terapia con testosterona en hombres con hipogonadismo: guía de la Endocrine Society. Journal of Clinical Endocrinology & Metabolism.",
+   "url": null
+  },
+  "b3fcfe6afe78": {
+   "entry": "Unión Astronómica Internacional, resolución sobre la ley de Hubble–Lemaître (2018)",
+   "url": null
+  },
+  "b44ee3210ce7": {
+   "entry": "Irwin MR et al. (2022). Prevención de depresión mayor nueva y recurrente en adultos mayores con insomnio: ensayo aleatorizado. JAMA Psychiatry.",
+   "url": null
+  },
+  "b5d437e6c5b0": {
+   "entry": "Hu D, Cheng L, Jiang W (2019). Bebidas azucaradas y riesgo de depresión. J Affect Disord 245.",
+   "url": null
+  },
+  "b7ed4beab7e9": {
+   "entry": "Jayalath VH et al. (2015). Consumo de bebidas azucaradas e hipertensión. Am J Clin Nutr 102:914–921.",
+   "url": null
+  },
+  "b8190c9273f3": {
+   "entry": "Walker M (2017). Why We Sleep.",
+   "url": null
+  },
+  "b8aec77897c6": {
+   "entry": "Maslach C, Leiter MP (2016). Understanding the burnout experience. World Psychiatry.",
+   "url": "https://doi.org/10.1002/wps.20311",
+   "via": "crossref",
+   "matched": "Understanding the burnout experience: recent research and its implications for psychiatry"
+  },
+  "b9643fe5cbe2": {
+   "entry": "IARC y JECFA (2023). Resultados de la evaluación de peligro y riesgo del aspartame.",
+   "url": null
+  },
+  "b96aff43a442": {
+   "entry": "Guzey A (2019). Crítica: los errores científicos y factuales de \"Why We Sleep\".",
+   "url": null
+  },
+  "b9dc654856b0": {
+   "entry": "Geddes JR et al. (2003). Relapse prevention with antidepressant drug treatment: systematic review. The Lancet.",
+   "url": "https://doi.org/10.1016/s0140-6736(03)12599-8",
+   "via": "crossref",
+   "matched": "Relapse prevention with antidepressant drug treatment in depressive disorders: a systematic review"
+  },
+  "b9e13c126aa5": {
+   "entry": "Riemann D et al. (2023). European Insomnia Guideline 2023. Journal of Sleep Research.",
+   "url": null
+  },
+  "baa0e98637f8": {
+   "entry": "Anderson RJ et al. (2001). The prevalence of comorbid depression in adults with diabetes: meta-analysis. Diabetes Care.",
+   "url": "https://doi.org/10.2337/diacare.24.6.1069",
+   "via": "crossref",
+   "matched": "The Prevalence of Comorbid Depression in Adults With Diabetes"
+  },
+  "baf6ef36571f": {
+   "entry": "Livesey G (2003). El potencial de los polialcoholes como sustitutos del azúcar. Nutr Res Rev 16:163–191.",
+   "url": null
+  },
+  "bb41979c5f2e": {
+   "entry": "Berson DM, Dunn FA, Takao M (2002). Fototransducción por células ganglionares de la retina que ajustan el reloj circadiano. Science.",
+   "url": null
+  },
+  "bb48bc71614d": {
+   "entry": "Choi HK, Curhan G (2008). Refrescos, fructosa y riesgo de gota en hombres. BMJ 336:309–312.",
+   "url": null
+  },
+  "bba47b29d3f0": {
+   "entry": "Ly C et al. (2018). Los psicodélicos promueven la plasticidad neural. Cell Reports.",
+   "url": null
+  },
+  "bbb4cebc3c0e": {
+   "entry": "Borkovec TD et al. (2004). The avoidant function of worry. In Generalized Anxiety Disorder.",
+   "url": null
+  },
+  "bc193c3c1ae1": {
+   "entry": "Cole SW (2013). Regulación social de la expresión génica humana. American Journal of Public Health.",
+   "url": null
+  },
+  "bc2a56c7ada6": {
+   "entry": "McEwen BS (1998). Efectos protectores y dañinos de los mediadores del estrés. New England Journal of Medicine.",
+   "url": null
+  },
+  "bc81c9a2598b": {
+   "entry": "Kessler RC et al. (2005). Prevalencia de por vida de los trastornos DSM-IV (NCS-R). Archives of General Psychiatry.",
+   "url": null
+  },
+  "bd1068cf7196": {
+   "entry": "Madsen IEH et al. (2017). La tensión laboral como factor de riesgo de depresión clínica. Psychological Medicine.",
+   "url": null
+  },
+  "bd6d55871553": {
+   "entry": "Nierenberg AA et al. (2006). Lithium vs T3 augmentation after two failed medication treatments: STARD report. American Journal of Psychiatry.",
+   "url": null
+  },
+  "bdc2f305b90d": {
+   "entry": "Leproult R, Van Cauter E (2011). Effect of 1 week of sleep restriction on testosterone levels in young healthy men. JAMA.",
+   "url": "https://doi.org/10.1001/jama.2011.710",
+   "via": "crossref",
+   "matched": "Effect of 1 Week of Sleep Restriction on Testosterone Levels in Young Healthy Men"
+  },
+  "be73375cd3c3": {
+   "entry": "Fagundes CP et al. (2019). Duelo, síntomas depresivos e inflamación en viudos. Psychoneuroendocrinology.",
+   "url": null
+  },
+  "be9a3d2ae55f": {
+   "entry": "Lauby-Secretan B et al. (2016). Grasa corporal y cáncer: punto de vista del grupo de trabajo de la IARC. N Engl J Med 375:794–798.",
+   "url": null
+  },
+  "bf0947360b6d": {
+   "entry": "Jang C et al. (2018). El intestino delgado convierte la fructosa de la dieta en glucosa y ácidos orgánicos. Cell Metab 27:351–361.",
+   "url": null
+  },
+  "bfaa6e0bd3fc": {
+   "entry": "Reynolds AN et al. (2016). Advice to walk after meals is more effective for lowering postprandial glycaemia. Diabetologia.",
+   "url": null
+  },
+  "c05f191b1cab": {
+   "entry": "Skovlund CW et al. (2016). Association of hormonal contraception with depression. JAMA Psychiatry.",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2016.2387",
+   "via": "crossref",
+   "matched": "Association of Hormonal Contraception With Depression"
+  },
+  "c06b267c3c52": {
+   "entry": "James A. Brundage, Law, Sex, and Christian Society in Medieval Europe (U. Chicago Press, 1987)",
+   "url": null
+  },
+  "c0b57c08507b": {
+   "entry": "Sapolsky RM (2004). Why Zebras Don't Get Ulcers, 3rd ed.",
+   "url": null
+  },
+  "c18e61dee674": {
+   "entry": "Nierenberg AA et al. (2006). Potenciación con litio vs T3 tras dos tratamientos fallidos: informe STARD. American Journal of Psychiatry.",
+   "url": null
+  },
+  "c289b62c4695": {
+   "entry": "Stone MB et al. (2022). Response to acute monotherapy for major depressive disorder: FDA data analysis. BMJ.",
+   "url": null
+  },
+  "c2b6fd9c82a0": {
+   "entry": "Roberts KE, Kaplan RM et al. (meta-analytic evidence) / Salles GF et al. (2016). Prognostic effect of the nocturnal blood pressure fall: ABC-H meta-analysis. Hypertension.",
+   "url": null
+  },
+  "c31e93af2d6a": {
+   "entry": "Cheng P et al. (2019). Depression prevention via digital CBT for insomnia. Psychological Medicine.",
+   "url": null
+  },
+  "c366c338f551": {
+   "entry": "Jauhar S et al. (2023). Respuesta a la revisión paraguas: el sistema serotoninérgico sí está implicado en la depresión. Molecular Psychiatry.",
+   "url": null
+  },
+  "c38444ea2747": {
+   "entry": "Osimo EF et al. (2019). Prevalence of low-grade inflammation in depression: meta-analysis of CRP levels. Psychological Medicine.",
+   "url": null
+  },
+  "c4b5678d009c": {
+   "entry": "Riemann D et al. (2020). Sleep, insomnia, and depression. Neuropsychopharmacology.",
+   "url": "https://doi.org/10.1038/s41386-019-0411-y",
+   "via": "crossref",
+   "matched": "Sleep, insomnia, and depression"
+  },
+  "c4c2ba6334c0": {
+   "entry": "Witkowski M et al. (2024). Ingestion of erythritol enhances platelet reactivity in healthy volunteers. Arterioscler Thromb Vasc Biol.",
+   "url": null
+  },
+  "c4f94a4ee6d5": {
+   "entry": "Allcott H et al. (2020). Los efectos de bienestar de las redes sociales. American Economic Review.",
+   "url": null
+  },
+  "c59f5f2039d7": {
+   "entry": "Report of the Inter-Departmental Committee to establish the facts of State involvement with the Magdalen Laundries (McAleese Report, Ireland, 2013)",
+   "url": null
+  },
+  "c64240eca584": {
+   "entry": "Freeman EW et al. (2006). Hormonas, estado menopáusico y ánimo deprimido. Archives of General Psychiatry.",
+   "url": null
+  },
+  "c70676a2352a": {
+   "entry": "Modell JG et al. (2005). Seasonal affective disorder and its prevention by bupropion XL. Biological Psychiatry.",
+   "url": null
+  },
+  "c7dbb657fe15": {
+   "entry": "Cole SW (2013). Social regulation of human gene expression. American Journal of Public Health.",
+   "url": "https://doi.org/10.2105/ajph.2012.301183",
+   "via": "crossref",
+   "matched": "Social Regulation of Human Gene Expression: Mechanisms and Implications for Public Health"
+  },
+  "c861961e5225": {
+   "entry": "Kuyken W et al. (2016). Terapia cognitiva basada en mindfulness para prevenir recaídas. JAMA Psychiatry.",
+   "url": null
+  },
+  "c90d27caf626": {
+   "entry": "Watson KT et al. (2021). Incident major depressive disorder predicted by three measures of insulin resistance. American Journal of Psychiatry.",
+   "url": null
+  },
+  "c9afc88717a8": {
+   "entry": "Erwin Panofsky (ed.), Abbot Suger on the Abbey Church of St.-Denis and Its Art Treasures (Princeton UP, 1946; 2nd ed. 1979)",
+   "url": null
+  },
+  "cae475cbc416": {
+   "entry": "Maier SF, Seligman MEP (2016). Learned helplessness at fifty: insights from neuroscience. Psychological Review.",
+   "url": "https://doi.org/10.1037/rev0000033",
+   "via": "crossref",
+   "matched": "Learned helplessness at fifty: Insights from neuroscience."
+  },
+  "cb38e9a9d626": {
+   "entry": "Harmer CJ, Goodwin GM, Cowen PJ (2009). ¿Por qué tardan tanto los antidepresivos? British Journal of Psychiatry.",
+   "url": null
+  },
+  "cb50b1e0f7b1": {
+   "entry": "Freud S (1917). Duelo y melancolía.",
+   "url": null
+  },
+  "cbe74772bdb7": {
+   "entry": "Fagundes CP et al. (2019). Grief, depressive symptoms and inflammation in the spousally bereaved. Psychoneuroendocrinology.",
+   "url": null
+  },
+  "cbfaacd0c26c": {
+   "entry": "Carpenter JK et al. (2018). TCC para la ansiedad: metaanálisis de ensayos controlados con placebo. Depression and Anxiety.",
+   "url": null
+  },
+  "cc096ee22e80": {
+   "entry": "Irwin MR et al. (2006). Sleep loss activates cellular inflammatory signaling. Archives of Internal Medicine.",
+   "url": null
+  },
+  "cc7626275eb8": {
+   "entry": "Taylor G et al. (2014). Cambios en la salud mental tras dejar de fumar: metaanálisis. BMJ.",
+   "url": null
+  },
+  "cd5a21dc5ac2": {
+   "entry": "Walker M (2017). Why We Sleep (Por qué dormimos).",
+   "url": null
+  },
+  "cdadaeb67407": {
+   "entry": "Freeman EW et al. (2006). Associations of hormones and menopausal status with depressed mood. Archives of General Psychiatry.",
+   "url": null
+  },
+  "cdd2a3ee5775": {
+   "entry": "O'Connor MF (2022). The Grieving Brain.",
+   "url": "https://openlibrary.org/works/OL24724009W",
+   "via": "openlibrary",
+   "matched": "The Grieving Brain"
+  },
+  "cdee4c842edb": {
+   "entry": "Ekers D et al. (2014). Activación conductual para la depresión: metaanálisis. PLoS ONE.",
+   "url": null
+  },
+  "ce8683ffa01a": {
+   "entry": "Pigott HE et al. (2023). ¿Cuáles son las tasas de remisión en STARD? Reanálisis. BMJ Open.",
+   "url": null
+  },
+  "ceb59e338508": {
+   "entry": "Bullmore E (2018). The Inflamed Mind.",
+   "url": "https://openlibrary.org/works/OL20742044W",
+   "via": "openlibrary",
+   "matched": "The Inflamed Mind"
+  },
+  "cec0274a5f6f": {
+   "entry": "Comisión de la Verdad y la Reconciliación de Canadá, Informe final (2015)",
+   "url": null
+  },
+  "cf4e8b4a7229": {
+   "entry": "Frank E et al. (2005). Interpersonal and social rhythm therapy in bipolar I disorder. Archives of General Psychiatry.",
+   "url": null
+  },
+  "cf8e768a452e": {
+   "entry": "Davies J, Read J (2019). Incidencia, gravedad y duración de la abstinencia de antidepresivos. Addictive Behaviors.",
+   "url": null
+  },
+  "cfb569badad8": {
+   "entry": "Toth B et al. (2019). Eficacia del azafrán en la depresión: metaanálisis. Planta Medica.",
+   "url": null
+  },
+  "cfbaa4eaab05": {
+   "entry": "Jauhar S et al. (2023). Reply to the umbrella review: evidence that the serotonin system is implicated in depression. Molecular Psychiatry.",
+   "url": null
+  },
+  "cfbccfe5cc9c": {
+   "entry": "Freud S (1917). Mourning and Melancholia.",
+   "url": "https://openlibrary.org/works/OL1069361W",
+   "via": "openlibrary",
+   "matched": "Mourning and melancholia (1917 [1915])"
+  },
+  "d07d9633bd36": {
+   "entry": "Atkinson FS, Foster-Powell K, Brand-Miller JC (2008). International tables of glycemic index and glycemic load values: 2008. Diabetes Care 31:2281–3. Values as listed by the Linus Pauling Institute, O",
+   "url": "https://doi.org/10.2337/dc08-1239",
+   "via": "crossref",
+   "matched": "International Tables of Glycemic Index and Glycemic Load Values: 2008"
+  },
+  "d129c4adaf91": {
+   "entry": "Ronald L. Numbers (ed.), Galileo Goes to Jail and Other Myths about Science and Religion (Harvard UP, 2009)",
+   "url": "https://doi.org/10.4159/9780674054394",
+   "via": "crossref",
+   "matched": "Galileo Goes to Jail and Other Myths about Science and Religion"
+  },
+  "d2218b78d2db": {
+   "entry": "Irwin MR et al. (2006). La falta de sueño activa la señalización inflamatoria celular. Archives of Internal Medicine.",
+   "url": null
+  },
+  "d23b2ec30fb2": {
+   "entry": "Edward Grant, The Foundations of Modern Science in the Middle Ages (Cambridge UP, 1996)",
+   "url": "https://doi.org/10.1017/cbo9780511817908",
+   "via": "crossref",
+   "matched": "The Foundations of Modern Science in the Middle Ages"
+  },
+  "d30dd8ba2c57": {
+   "entry": "Holt-Lunstad J et al. (2015). Soledad y aislamiento social como factores de riesgo de mortalidad. Perspectives on Psychological Science.",
+   "url": null
+  },
+  "d33c42e71036": {
+   "entry": "Phillips AJK et al. (2019). High sensitivity and interindividual variability in the response of the human circadian system to evening light. PNAS.",
+   "url": "https://doi.org/10.1073/pnas.1901824116",
+   "via": "crossref",
+   "matched": "High sensitivity and interindividual variability in the response of the human circadian system to evening light"
+  },
+  "d35cb2e07921": {
+   "entry": "Erwin Panofsky (ed.), Abbot Suger on the Abbey Church of St.-Denis and Its Art Treasures (Princeton UP, 1946; 2.ª ed. 1979)",
+   "url": null
+  },
+  "d4006c106129": {
+   "entry": "Danese A et al. (2007). Childhood maltreatment predicts adult inflammation. PNAS.",
+   "url": null
+  },
+  "d41185644d82": {
+   "entry": "Solomon RL, Corbit JD (1974). Teoría del proceso oponente de la motivación. Psychological Review.",
+   "url": null
+  },
+  "d449013ce16d": {
+   "entry": "Bhasin S et al. (2018). Testosterone therapy in men with hypogonadism: Endocrine Society clinical practice guideline. Journal of Clinical Endocrinology & Metabolism.",
+   "url": "https://doi.org/10.1210/jc.2018-00229",
+   "via": "crossref",
+   "matched": "Testosterone Therapy in Men With Hypogonadism: An Endocrine Society* Clinical Practice Guideline"
+  },
+  "d563109dad1b": {
+   "entry": "Bikman B (2020). Why We Get Sick.",
+   "url": null
+  },
+  "d6eec8345a3d": {
+   "entry": "Dowlati Y et al. (2010). A meta-analysis of cytokines in major depression. Biological Psychiatry.",
+   "url": "https://doi.org/10.1016/j.biopsych.2009.09.033",
+   "via": "crossref",
+   "matched": "A Meta-Analysis of Cytokines in Major Depression"
+  },
+  "d7315aad6f66": {
+   "entry": "Sánchez-Villegas A et al. (2013). Mediterranean dietary pattern and depression: the PREDIMED randomized trial. BMC Medicine.",
+   "url": "https://doi.org/10.1186/1741-7015-11-208",
+   "via": "crossref",
+   "matched": "Mediterranean dietary pattern and depression: the PREDIMED randomized trial"
+  },
+  "d795e0084159": {
+   "entry": "Lundorff M et al. (2017). Prevalencia del trastorno de duelo prolongado: metaanálisis. Journal of Affective Disorders.",
+   "url": null
+  },
+  "d7c0cfe7fcf0": {
+   "entry": "Mantantzis K et al. (2019). Sugar rush or sugar crash? A meta-analysis of carbohydrate effects on mood. Neurosci Biobehav Rev 101:45–67.",
+   "url": "https://doi.org/10.1016/j.neubiorev.2019.03.016",
+   "via": "crossref",
+   "matched": "Sugar rush or sugar crash? A meta-analysis of carbohydrate effects on mood"
+  },
+  "d87ab6cbc6ec": {
+   "entry": "Lauby-Secretan B et al. (2016). Body fatness and cancer — viewpoint of the IARC Working Group. N Engl J Med 375:794–798.",
+   "url": "https://doi.org/10.1056/nejmsr1606602",
+   "via": "crossref",
+   "matched": "Body Fatness and Cancer — Viewpoint of the IARC Working Group"
+  },
+  "d953913aa431": {
+   "entry": "Kyle Harper, Slavery in the Late Roman World, AD 275–425 (Cambridge UP, 2011)",
+   "url": null
+  },
+  "d970ef1fc059": {
+   "entry": "Sullivan PF, Neale MC, Kendler KS (2000). Epidemiología genética de la depresión mayor. American Journal of Psychiatry.",
+   "url": null
+  },
+  "da4d4312365c": {
+   "entry": "Richard Taruskin, The Oxford History of Western Music, vol. 1 (Oxford UP, 2005)",
+   "url": null
+  },
+  "dab76a0c1f1c": {
+   "entry": "Goncalves MD et al. (2019). El jarabe de maíz alto en fructosa acelera el crecimiento de tumores intestinales en ratones. Science 363:1345–1349.",
+   "url": null
+  },
+  "dad80a703c02": {
+   "entry": "Chazelas E et al. (2019). Consumo de bebidas azucaradas y riesgo de cáncer: NutriNet-Santé. BMJ 366:l2408.",
+   "url": null
+  },
+  "db1cca2bf8e1": {
+   "entry": "Jackson BP et al. (2012). Arsénico, alimentos orgánicos y jarabe de arroz integral. Environ Health Perspect.",
+   "url": null
+  },
+  "dc8f6b215275": {
+   "entry": "Felger JC (2018). Imaging the role of inflammation in mood and anxiety-related disorders. Current Neuropharmacology.",
+   "url": "https://doi.org/10.2174/1570159x15666171123201142",
+   "via": "crossref",
+   "matched": "Imaging the Role of Inflammation in Mood and Anxiety-related Disorders"
+  },
+  "dd8aecc56228": {
+   "entry": "Bikman B (2026). Metabolic Classroom 171: How fructose can drive insulin resistance.",
+   "url": null
+  },
+  "de469d8019b1": {
+   "entry": "Davis M et al. (2010). Miedo fásico frente a sostenido: el papel del BNST. Neuropsychopharmacology.",
+   "url": null
+  },
+  "df143dc2065d": {
+   "entry": "Yoo SS et al. (2007). The human emotional brain without sleep: a prefrontal–amygdala disconnect. Current Biology.",
+   "url": "https://doi.org/10.1016/j.cub.2007.08.007",
+   "via": "crossref",
+   "matched": "The human emotional brain without sleep — a prefrontal amygdala disconnect"
+  },
+  "dfa35103913f": {
+   "entry": "Krystal JH et al. (2019). Ketamine: a paradigm shift for depression research and treatment. Neuron.",
+   "url": null
+  },
+  "dfb729c26725": {
+   "entry": "Miller AH, Raison CL (2016). El papel de la inflamación en la depresión. Nature Reviews Immunology.",
+   "url": null
+  },
+  "dffc74a6c3b1": {
+   "entry": "Foster-Powell K, Holt SH, Brand-Miller JC (2002). International table of glycemic index and glycemic load values: 2002. Am J Clin Nutr 76:5–56.",
+   "url": "https://doi.org/10.1093/ajcn/76.1.5",
+   "via": "crossref",
+   "matched": "International table of glycemic index and glycemic load values: 2002,"
+  },
+  "e050a349813d": {
+   "entry": "International Astronomical Union, resolution on the Hubble–Lemaître law (2018)",
+   "url": null
+  },
+  "e091640d85a2": {
+   "entry": "Germain A (2013). Las alteraciones del sueño como rasgo distintivo del TEPT. American Journal of Psychiatry.",
+   "url": null
+  },
+  "e092832172af": {
+   "entry": "Guu TW et al. (2019). ISNPR practice guideline for omega-3 fatty acids in MDD. Psychotherapy and Psychosomatics.",
+   "url": null
+  },
+  "e1a76c9d1034": {
+   "entry": "Khalsa SBS et al. (2003). A phase response curve to single bright light pulses in human subjects. Journal of Physiology.",
+   "url": "https://doi.org/10.1113/jphysiol.2003.040477",
+   "via": "crossref",
+   "matched": "A Phase Response Curve to Single Bright Light Pulses in Human Subjects"
+  },
+  "e211d3f61ea0": {
+   "entry": "Spiegel K et al. (2004). Sleep curtailment is associated with decreased leptin, elevated ghrelin, and increased hunger. Annals of Internal Medicine.",
+   "url": null
+  },
+  "e27a605100c9": {
+   "entry": "Lembke A (2021). Dopamine Nation (Generación dopamina).",
+   "url": null
+  },
+  "e30c1e52de0d": {
+   "entry": "Goodwin GM et al. (2022). Psilocibina en dosis única para la depresión resistente. New England Journal of Medicine.",
+   "url": null
+  },
+  "e32f2cd33131": {
+   "entry": "Goodwin GM et al. (2022). Single-dose psilocybin for treatment-resistant depression. New England Journal of Medicine.",
+   "url": null
+  },
+  "e3557c5854b9": {
+   "entry": "Rosamond McKitterick, The Carolingians and the Written Word (Cambridge UP, 1989)",
+   "url": "https://doi.org/10.1017/cbo9780511583599",
+   "via": "crossref",
+   "matched": "The Carolingians and the Written Word"
+  },
+  "e38dc0a7fb75": {
+   "entry": "Kupfer DJ (1976). REM latency: a psychobiologic marker for primary depressive disease. Biological Psychiatry.",
+   "url": null
+  },
+  "e3aaaba8ef35": {
+   "entry": "Praschak-Rieder N et al. (2008). Seasonal variation in human brain serotonin transporter binding. Archives of General Psychiatry.",
+   "url": "https://doi.org/10.1001/archpsyc.65.9.1072",
+   "via": "crossref",
+   "matched": "Seasonal Variation in Human Brain Serotonin Transporter Binding"
+  },
+  "e4f4e3aefb95": {
+   "entry": "Miller AH, Raison CL (2016). The role of inflammation in depression. Nature Reviews Immunology.",
+   "url": null
+  },
+  "e5c6a2f39ac4": {
+   "entry": "Balban MY et al. (2023). Prácticas breves de respiración mejoran el ánimo y reducen la activación. Cell Reports Medicine.",
+   "url": null
+  },
+  "e739d7e0bede": {
+   "entry": "Maciejewski PK et al. (2007). Examen empírico de la teoría de las etapas del duelo. JAMA.",
+   "url": null
+  },
+  "e7673861cfe9": {
+   "entry": "Stone MB et al. (2022). Respuesta a la monoterapia aguda en el trastorno depresivo mayor: datos de la FDA. BMJ.",
+   "url": null
+  },
+  "e87001ceb0b6": {
+   "entry": "Watkins LE et al. (2018). Tratamiento del TEPT: revisión de psicoterapias basadas en evidencia. Frontiers in Behavioral Neuroscience.",
+   "url": null
+  },
+  "e8bcee13b1c6": {
+   "entry": "Otto von Simson, The Gothic Cathedral (Princeton UP, 1956)",
+   "url": null
+  },
+  "e9475adc0f94": {
+   "entry": "Truth and Reconciliation Commission of Canada, Final Report (2015)",
+   "url": null
+  },
+  "e979aa13cfcb": {
+   "entry": "Klass D, Silverman PR, Nickman S (1996). Continuing Bonds (Vínculos continuos).",
+   "url": null
+  },
+  "ea00c226cc54": {
+   "entry": "Deligiannidis KM et al. (2023). Zuranolona para la depresión posparto. American Journal of Psychiatry.",
+   "url": null
+  },
+  "ead944945692": {
+   "entry": "Tondo L et al. (2010). Tasas y predictores del viraje a manía con antidepresivos. Acta Psychiatrica Scandinavica.",
+   "url": null
+  },
+  "eb557c2fc324": {
+   "entry": "Sethi S et al. (2024). Intervención con dieta cetogénica en trastorno bipolar y esquizofrenia: ensayo piloto. Psychiatry Research.",
+   "url": null
+  },
+  "ed22a6df959f": {
+   "entry": "Jacka FN et al. (2017). Ensayo aleatorizado de mejora dietética en adultos con depresión mayor (SMILES). BMC Medicine.",
+   "url": null
+  },
+  "ed5c537edf03": {
+   "entry": "Mostofsky E et al. (2012). Risk of acute myocardial infarction after the death of a significant person. Circulation.",
+   "url": "https://doi.org/10.1161/circulationaha.111.061770",
+   "via": "crossref",
+   "matched": "Risk of Acute Myocardial Infarction After the Death of a Significant Person in One's Life"
+  },
+  "eded1034300e": {
+   "entry": "Mantantzis K et al. (2019). ¿Subidón o bajón de azúcar? Metaanálisis de los efectos de los carbohidratos en el ánimo. Neurosci Biobehav Rev 101:45–67.",
+   "url": null
+  },
+  "ef9979aa5db5": {
+   "entry": "Sahlem GL et al. (2014). Cronoterapia triple complementaria en pacientes hospitalizados con ideación suicida. Journal of Affective Disorders.",
+   "url": null
+  },
+  "f0b5878ab2f0": {
+   "entry": "Fujiwara Y et al. (2005). Association between dinner-to-bed time and gastro-esophageal reflux disease. American Journal of Gastroenterology.",
+   "url": "https://doi.org/10.1111/j.1572-0241.2005.00354.x",
+   "via": "crossref",
+   "matched": "Association Between Dinner-to-Bed Time and Gastro-Esophageal Reflux Disease"
+  },
+  "f0bf9bddd409": {
+   "entry": "Chazelas E et al. (2019). Sugary drink consumption and risk of cancer: NutriNet-Santé. BMJ 366:l2408.",
+   "url": null
+  },
+  "f1746173e759": {
+   "entry": "Osimo EF et al. (2019). Prevalencia de inflamación de bajo grado en la depresión: metaanálisis de PCR. Psychological Medicine.",
+   "url": null
+  },
+  "f2ad4b1f867b": {
+   "entry": "Castrén E (2005). Is mood chemistry? Nature Reviews Neuroscience.",
+   "url": "https://doi.org/10.1038/nrn1629",
+   "via": "crossref",
+   "matched": "Is mood chemistry?"
+  },
+  "f32ceb835144": {
+   "entry": "Danese A et al. (2007). El maltrato infantil predice inflamación en la adultez. PNAS.",
+   "url": null
+  },
+  "f42d35ab850c": {
+   "entry": "Allcott H et al. (2020). The welfare effects of social media. American Economic Review.",
+   "url": "https://doi.org/10.1257/aer.20190658",
+   "via": "crossref",
+   "matched": "The Welfare Effects of Social Media"
+  },
+  "f4333d8811ab": {
+   "entry": "Sahlem GL et al. (2014). Adjunctive triple chronotherapy in suicidal inpatients. Journal of Affective Disorders.",
+   "url": null
+  },
+  "f43724a7217a": {
+   "entry": "Hu D, Cheng L, Jiang W (2019). Sugar-sweetened beverages consumption and the risk of depression. J Affect Disord 245.",
+   "url": "https://doi.org/10.1016/j.jad.2018.11.015",
+   "via": "crossref",
+   "matched": "Sugar-sweetened beverages consumption and the risk of depression: A meta-analysis of observational studies"
+  },
+  "f5f45306ea4e": {
+   "entry": "Cipriani A et al. (2013). Lithium in the prevention of suicide in mood disorders. BMJ.",
+   "url": null
+  },
+  "f60cdee18127": {
+   "entry": "Chang AM et al. (2015). Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS.",
+   "url": "https://doi.org/10.1073/pnas.1418490112",
+   "via": "crossref",
+   "matched": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness"
+  },
+  "f675e0c69ee8": {
+   "entry": "Maier SF, Seligman MEP (2016). La indefensión aprendida a los cincuenta. Psychological Review.",
+   "url": null
+  },
+  "f71ed0e87a8f": {
+   "entry": "Picard M, McEwen BS (2018). Estrés psicológico y mitocondrias: revisión sistemática. Psychosomatic Medicine.",
+   "url": null
+  },
+  "f774aa67b014": {
+   "entry": "Thomas Cahill, De cómo los irlandeses salvaron la civilización (1995) — divulgativo, usar con cautela",
+   "url": null
+  },
+  "f857f52447e6": {
+   "entry": "John Paul II, Address to the Pontifical Academy of Sciences (31 Oct 1992)",
+   "url": null
+  },
+  "f91297d67b70": {
+   "entry": "Witkowski M et al. (2023). The artificial sweetener erythritol and cardiovascular event risk. Nat Med 29:710–718.",
+   "url": "https://doi.org/10.1038/s41591-023-02223-9",
+   "via": "crossref",
+   "matched": "The artificial sweetener erythritol and cardiovascular event risk"
+  },
+  "fa5425b58abf": {
+   "entry": "Walther A et al. (2019). Association of testosterone treatment with alleviation of depressive symptoms in men: meta-analysis. JAMA Psychiatry.",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2018.2734",
+   "via": "crossref",
+   "matched": "Association of Testosterone Treatment With Alleviation of Depressive Symptoms in Men"
+  },
+  "fb3bc55b51cc": {
+   "entry": "Lopez-Minguez J et al. (2018). La cena tardía empeora la tolerancia a la glucosa en portadores del alelo de riesgo MTNR1B. Clinical Nutrition.",
+   "url": null
+  },
+  "fd01411d5e57": {
+   "entry": "Garaulet M et al. (2022). Interplay of dinner timing and MTNR1B type 2 diabetes risk variant on glucose tolerance and insulin secretion. Diabetes Care.",
+   "url": "https://doi.org/10.2337/dc21-1314",
+   "via": "crossref",
+   "matched": "Interplay of Dinner Timing and\n                    <i>MTNR1B</i>\n                    Type 2 Diabetes Risk Variant on Glucose Tolerance and Insulin Secretion: A Randomized Crossover Trial"
+  },
+  "fd27d2e78cdf": {
+   "entry": "Garaulet M et al. (2013). El horario de las comidas predice la eficacia de la pérdida de peso. International Journal of Obesity.",
+   "url": null
+  },
+  "fd31e8b0a02a": {
+   "entry": "Erritzoe D et al. (2023). Brain serotonin release is reduced in patients with depression (PET study). Biological Psychiatry.",
+   "url": null
+  },
+  "fd55ebd24051": {
+   "entry": "Erritzoe D et al. (2023). Liberación reducida de serotonina en pacientes con depresión (estudio PET). Biological Psychiatry.",
+   "url": null
+  },
+  "fdaba008e408": {
+   "entry": "Baniassadi A et al. (2023). Temperatura ambiente nocturna y sueño en adultos mayores. Science of the Total Environment.",
+   "url": null
+  },
+  "fe2562f45e73": {
+   "entry": "Golden RN et al. (2005). Eficacia de la terapia de luz en los trastornos del ánimo: metaanálisis. American Journal of Psychiatry.",
+   "url": null
+  },
+  "fed661bc03e1": {
+   "entry": "Bonanno GA et al. (2002). Resiliencia ante la pérdida y duelo crónico: estudio prospectivo. Journal of Personality and Social Psychology.",
+   "url": null
+  },
+  "fee1a04a7ae3": {
+   "entry": "Poggiogalle E, Jamshed H, Peterson CM (2018). Circadian regulation of glucose, lipid, and energy metabolism in humans. Metabolism.",
+   "url": "https://doi.org/10.1016/j.metabol.2017.11.017",
+   "via": "crossref",
+   "matched": "Circadian regulation of glucose, lipid, and energy metabolism in humans"
+  },
+  "ff1fca59d2cf": {
+   "entry": "Mason IC et al. (2022). La exposición a la luz durante el sueño perjudica la función cardiometabólica. PNAS.",
+   "url": null
+  }
+ }
+}

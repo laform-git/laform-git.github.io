@@ -1,0 +1,523 @@
+{
+ "_doc": "Hotlinked photos only (never downloaded into the repo). key = sec/<section id> or book/<id>. url = bare images.unsplash.com address; the app adds size parameters. Check with: node scripts/check-images.mjs. Exception: source \"local\" is a book's own logo, given by its owner, kept in books/<id>/media/ (url relative to the site root; \"fit\":\"contain\" shows it whole on \"bg\").",
+ "images": [
+  {
+   "key": "sec/faith",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1676200259384-b2900d8478a3",
+   "alt": {
+    "en": "Ornate church nave with gilded vaults, painted ceiling and warm chandeliers",
+    "es": "Nave de iglesia ornamentada con bóvedas doradas, techo pintado y lámparas cálidas"
+   },
+   "credit": "Leonhard Niederwimmer",
+   "creditUrl": "https://unsplash.com/@lnlnln",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/4kB471fxQnA",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "sec/health",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1526797072-6f5b4aec8421",
+   "alt": {
+    "en": "Bright green horse chestnut leaves in sunlight",
+    "es": "Hojas verdes brillantes de castaño de Indias a la luz del sol"
+   },
+   "credit": "Kumiko SHIMIZU",
+   "creditUrl": "https://unsplash.com/@shimikumi32",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/Pxa0yJ2Elxc",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "sec/mindforge",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1531816458010-fb7685eecbcb",
+   "alt": {
+    "en": "Low-angle view of ancient Greek marble columns against a blue sky",
+    "es": "Columnas griegas antiguas de mármol vistas desde abajo contra un cielo azul"
+   },
+   "credit": "Hans Reniers",
+   "creditUrl": "https://unsplash.com/@hansreniers",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/DELDTYAjPrg",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "sec/tech",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1627637819794-fba32f82be16",
+   "alt": {
+    "en": "Abstract blue layered 3D waves",
+    "es": "Ondas abstractas azules en capas 3D"
+   },
+   "credit": "SIMON LEE",
+   "creditUrl": "https://unsplash.com/@simonppt",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/egWTpKFu8rU",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "sec/noemi",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1789730379429-a5ac523a48fc",
+   "alt": {
+    "en": "A hand gently holding soft yarn in warm golden light",
+    "es": "Una mano sostiene con suavidad un hilo de lana bajo una luz dorada y cálida"
+   },
+   "credit": "Liana S",
+   "creditUrl": "https://unsplash.com/@cherstve_pechivo",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/P-dMMbl9Q9A",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/christianity-and-islam",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1610402595224-45dff3d145ae",
+   "alt": {
+    "en": "Interior of Hagia Sophia with domes, arches and mosaics",
+    "es": "Interior de Santa Sofía con cúpulas, arcos y mosaicos"
+   },
+   "credit": "engin akyurt",
+   "creditUrl": "https://unsplash.com/@enginakyurt",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/n1kP9ANIAa4",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/the-church",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1489910339994-ce69e94e4856",
+   "alt": {
+    "en": "Detailed Gothic stone facade of Cologne Cathedral",
+    "es": "Detalle de la fachada gótica de piedra de la catedral de Colonia"
+   },
+   "credit": "Markus Gombocz",
+   "creditUrl": "https://unsplash.com/@cernoel",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/vOpcm_rehkg",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/apologetics-qa",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1419640303358-44f0d27f48e7",
+   "alt": {
+    "en": "Vintage desk lamp glowing beside a stack of old books",
+    "es": "Lámpara de escritorio antigua encendida junto a una pila de libros viejos"
+   },
+   "credit": "Jez Timms",
+   "creditUrl": "https://unsplash.com/@jeztimms",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/8muUTAmcWU4",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/jp2-jesus-christ",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1793303135603-541ebaffb1fa",
+   "alt": {
+    "en": "Painted, gilded dome seen from below inside St. Peter's Basilica",
+    "es": "Cúpula pintada y dorada vista desde abajo en la basílica de San Pedro"
+   },
+   "credit": "Mick Kirchman",
+   "creditUrl": "https://unsplash.com/@mickkirch",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/pv8XWnGm55o",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/aquinas",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1467688695332-6b486449d78f",
+   "alt": {
+    "en": "Page of an old handwritten manuscript",
+    "es": "Página de un antiguo manuscrito escrito a mano"
+   },
+   "credit": "Mark Rasmuson",
+   "creditUrl": "https://unsplash.com/@mrasmuson",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/yri82tuk2TQ",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/jehovahs-witnesses",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1759357001109-7c4f09b78b33",
+   "alt": {
+    "en": "Open book with its pages curved into a heart shape, in front of a bright window",
+    "es": "Libro abierto con las páginas curvadas en forma de corazón, frente a una ventana luminosa"
+   },
+   "credit": "Sixteen Miles Out",
+   "creditUrl": "https://unsplash.com/@sixteenmilesout",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/Wt230q30TGk",
+   "verified": "pending"
+  },
+  {
+   "key": "book/mormonism",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1729118321313-c16d853221fc",
+   "alt": {
+    "en": "Red sandstone cliffs of Capitol Reef, Utah, under a blue sky",
+    "es": "Acantilados de arenisca roja de Capitol Reef, Utah, bajo un cielo azul"
+   },
+   "credit": "Zoshua Colah",
+   "creditUrl": "https://unsplash.com/@zoshuacolah",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/aL_8PJ00Jdo",
+   "verified": "pending"
+  },
+  {
+   "key": "book/bikman-biology",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1631556097152-c39479bbff93",
+   "alt": {
+    "en": "Fluorescent blue cells under a microscope on a dark background",
+    "es": "Células azules fluorescentes al microscopio sobre fondo oscuro"
+   },
+   "credit": "National Cancer Institute",
+   "creditUrl": "https://unsplash.com/@nci",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/1PpyUZceg_I",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/bikman-physiology",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1559757175-0828e13882ed",
+   "alt": {
+    "en": "Anatomical teaching model of human organs",
+    "es": "Modelo anatómico didáctico de órganos humanos"
+   },
+   "credit": "Robina Weermeijer",
+   "creditUrl": "https://unsplash.com/@averey",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/igwG8aIaypo",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/bikman-endocrinology",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1581594693702-fbdc51b2763b",
+   "alt": {
+    "en": "Row of blood samples in labelled test tubes",
+    "es": "Fila de muestras de sangre en tubos de ensayo"
+   },
+   "credit": "National Cancer Institute",
+   "creditUrl": "https://unsplash.com/@nci",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/9k4Fglw6eFQ",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/bikman-why-we-get-sick",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528",
+   "alt": {
+    "en": "Stethoscope resting on textured fabric",
+    "es": "Estetoscopio sobre una tela con textura"
+   },
+   "credit": "Hush Naidoo Jade Photography",
+   "creditUrl": "https://unsplash.com/@hush52",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/yo01Z-9HQAw",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/insulin-resistance",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1624454002429-40ed87a5ec04",
+   "alt": {
+    "en": "Glucose meter, insulin pen, lancet and pills on an orange background",
+    "es": "Glucómetro, pluma de insulina, lanceta y pastillas sobre fondo naranja"
+   },
+   "credit": "Towfiqu barbhuiya",
+   "creditUrl": "https://unsplash.com/@towfiqu999999",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/ZJaK9jQXeDA",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/sugars-and-carbs",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1685967836908-7d3b4921a670",
+   "alt": {
+    "en": "Sugar cubes and a spoon on a red surface",
+    "es": "Terrones de azúcar y una cuchara sobre una superficie roja"
+   },
+   "credit": "Elena Leya",
+   "creditUrl": "https://unsplash.com/@foodistika",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/UE_Nl6Necnk",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/perfect-sleep",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1578571020914-1115acfd826e",
+   "alt": {
+    "en": "Unmade bed under a skylight in dim blue light",
+    "es": "Cama deshecha bajo un tragaluz con una tenue luz azul"
+   },
+   "credit": "Christopher Farrugia",
+   "creditUrl": "https://unsplash.com/@chrisfarr_",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/FqOMlLb5o7Y",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/depression",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1727373217103-d64866ce6ee8",
+   "alt": {
+    "en": "Rain on a window with blurred green trees behind",
+    "es": "Lluvia en una ventana con árboles verdes desenfocados detrás"
+   },
+   "credit": "Shutter Verse",
+   "creditUrl": "https://unsplash.com/@mad_maxxy",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/AuTZAjMj6Lg",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/abnormal-psychology",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1572625259782-94ac200efcdb",
+   "alt": {
+    "en": "Antique anatomical model of the human brain",
+    "es": "Modelo anatómico antiguo del cerebro humano"
+   },
+   "credit": "David Matos",
+   "creditUrl": "https://unsplash.com/@davidmatos",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/xtLIgpytpck",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/pharma-industry",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de",
+   "alt": {
+    "en": "Assorted colourful pills and capsules",
+    "es": "Pastillas y cápsulas de varios colores"
+   },
+   "credit": "freestocks",
+   "creditUrl": "https://unsplash.com/@freestocks",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/nss2eRzQwgw",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/nutrition",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1610348725531-843dff563e2c",
+   "alt": {
+    "en": "Fresh fruits and vegetables around a round wooden board",
+    "es": "Frutas y verduras frescas alrededor de una tabla redonda de madera"
+   },
+   "credit": "engin akyurt",
+   "creditUrl": "https://unsplash.com/@enginakyurt",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/Y5n8mCpvlZU",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/claude-school",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1453928582365-b6ad33cbcf64",
+   "alt": {
+    "en": "Laptop, coffee, pencils and sticky notes on a light wooden desk",
+    "es": "Portátil, café, lápices y notas adhesivas sobre un escritorio de madera clara"
+   },
+   "credit": "Lauren Mancke",
+   "creditUrl": "https://unsplash.com/@laurenmancke",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/aOC7TSLb1o8",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/elle-bakehouse",
+   "source": "local",
+   "url": "books/elle-bakehouse/media/logo.png",
+   "fit": "contain",
+   "bg": "#703247",
+   "alt": {
+    "en": "Elle Bakehouse logo: the name in white script on a plum background, with a small sprig of leaves",
+    "es": "Logo de Elle Bakehouse: el nombre en letra cursiva blanca sobre fondo ciruela, con una ramita de hojas"
+   },
+   "credit": "Elle Bakehouse",
+   "license": "The business's own logo, used with permission",
+   "sourcePage": "books/elle-bakehouse/media/logo.png"
+  },
+  {
+   "key": "book/noemi/toca-escucha-y-aprende",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1660839061462-c9c8ceecb33d",
+   "alt": {
+    "en": "Close-up of a page of raised braille dots",
+    "es": "Primer plano de una página con puntos en braille en relieve"
+   },
+   "credit": "Ramona",
+   "creditUrl": "https://unsplash.com/@mo_tographie",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/i8UxWRabF0E",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/iphone",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1488509082528-cefbba5ad692",
+   "alt": {
+    "en": "Hands with rings holding a smartphone in warm, soft light",
+    "es": "Manos con anillos sosteniendo un teléfono móvil con luz cálida y suave"
+   },
+   "credit": "Priscilla Du Preez",
+   "creditUrl": "https://unsplash.com/@priscilladupreez",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/BjhUu6BpUZA",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/architects",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1768741876647-0c39850cdc33",
+   "alt": {
+    "en": "Dim Gothic cloister with fan-vaulted ceiling",
+    "es": "Claustro gótico en penumbra con bóveda de abanico"
+   },
+   "credit": "Annie Spratt",
+   "creditUrl": "https://unsplash.com/@anniespratt",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/hCwKOU0URbo",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/western-civilization",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1625053376622-e462848c453f",
+   "alt": {
+    "en": "Dark old library wall lined with rows of antique books",
+    "es": "Pared de una biblioteca antigua y oscura llena de libros viejos"
+   },
+   "credit": "Peter Herrmann",
+   "creditUrl": "https://unsplash.com/@tama66",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/aT88kga0g_M",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/mere-christianity",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1733503930152-8ee20a60edd4",
+   "alt": {
+    "en": "Black-and-white view across parkland to the spires of Oxford",
+    "es": "Vista en blanco y negro sobre un parque hacia las agujas de Oxford"
+   },
+   "credit": "Kevin Hessey",
+   "creditUrl": "https://unsplash.com/@kevinhessey",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/cTrrXgJE2Uc",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/creator-evidence",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1637929476734-bd7f5f78e40a",
+   "alt": {
+    "en": "White and blue DNA double helix on a dark background",
+    "es": "Doble hélice de ADN blanca y azul sobre fondo oscuro"
+   },
+   "credit": "Warren Umoh",
+   "creditUrl": "https://unsplash.com/@warrenumoh",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/-qycBqByWIY",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/plan-your-life",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1749661368537-729b6de42864",
+   "alt": {
+    "en": "Stone path winding through green mountain peaks at dawn",
+    "es": "Sendero de piedra entre picos verdes de montaña al amanecer"
+   },
+   "credit": "Valeriia Kryshchuk",
+   "creditUrl": "https://unsplash.com/@mooonshine",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/t6BwhiIQusU",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/on-narcissism",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1772669179170-227fda8cad65",
+   "alt": {
+    "en": "Yellow daffodils reflected in still water",
+    "es": "Narcisos amarillos reflejados en agua quieta"
+   },
+   "credit": "James Wainscoat",
+   "creditUrl": "https://unsplash.com/@tumbao1949",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/2-WkV5fJFqs",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/god-bible-humanity",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1514902915413-c58ad04fd61e",
+   "alt": {
+    "en": "Open Bible beside a glowing candle",
+    "es": "Biblia abierta junto a una vela encendida"
+   },
+   "credit": "Anthony Garand",
+   "creditUrl": "https://unsplash.com/@garand",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/70HRUm5TKj0",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/mass-step-by-step",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1698822079732-501a7e06860f",
+   "alt": {
+    "en": "Altar with a brass crucifix and candlesticks in a quiet church",
+    "es": "Altar con crucifijo de latón y candelabros en una iglesia tranquila"
+   },
+   "credit": "Gianna B",
+   "creditUrl": "https://unsplash.com/@gia123x",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/5qadrlhlpkY",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/sins-and-virtues",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1564732465131-478a336a21ad",
+   "alt": {
+    "en": "Thin lit candles glowing in a dark church",
+    "es": "Velas finas encendidas en una iglesia oscura"
+   },
+   "credit": "Olga Kononenko",
+   "creditUrl": "https://unsplash.com/@olga_kononenko",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/XlzUu4VvSN0",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  },
+  {
+   "key": "book/noemi/libreria",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1484704849700-f032a568e944",
+   "alt": {
+    "en": "Brown leather and silver headphones in warm light",
+    "es": "Auriculares de cuero marrón y plata con luz cálida"
+   },
+   "credit": "Lee Campbell",
+   "creditUrl": "https://unsplash.com/@leecampbell",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/GI6L2pkiZgQ",
+   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
+  }
+ ]
+}

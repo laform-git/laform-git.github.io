@@ -1,0 +1,114 @@
+{
+ "title": "Elle Bakehouse",
+ "titleHtml": "Elle <span>Bakehouse</span>",
+ "eyebrow": {
+  "en": "A real project with Claude · in Spanish · 6 notes",
+  "es": "Proyecto real con Claude · 6 notas"
+ },
+ "lede": {
+  "en": "A home bakery that sells on Instagram, organised with Claude, Trello, Notion and Google Drive, in three phases.",
+  "es": "Una repostería que vende por Instagram, organizada con Claude, Trello, Notion y Google Drive, en tres fases."
+ },
+ "langs": [
+  "es"
+ ],
+ "layout": "visual",
+ "footer": {
+  "en": "Elle Bakehouse · a finished project, step by step",
+  "es": "Elle Bakehouse · un proyecto terminado, paso a paso"
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "Start here",
+    "es": "Empieza aquí"
+   },
+   "notes": [
+    {
+     "id": "herramientas",
+     "es": {
+      "title": "Empieza aquí: tus herramientas",
+      "blurb": "Qué hace cada herramienta, en qué fase la usas y el orden a seguir.",
+      "file": "es/herramientas.md"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Phase 1 · A system for your orders",
+    "es": "Fase 1 · Un sistema para tus pedidos"
+   },
+   "summary": {
+    "en": "No order gets lost.",
+    "es": "Que ningún pedido se pierda."
+   },
+   "notes": [
+    {
+     "id": "fase-1",
+     "es": {
+      "title": "De Instagram a un sistema",
+      "blurb": "De la venta en Instagram a un sistema con Trello, Notion y Google Drive donde ningún pedido se pierde.",
+      "file": "es/fase-1.md"
+     }
+    },
+    {
+     "id": "memoria",
+     "es": {
+      "title": "La memoria del negocio",
+      "blurb": "Notion como el cuaderno de tu repostería que nunca olvida: clientas, precios, recetas y lo pendiente.",
+      "file": "es/memoria.md"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Phase 2 · Your website",
+    "es": "Fase 2 · Tu sitio web"
+   },
+   "summary": {
+    "en": "A simple site you make yourself, then a pro one.",
+    "es": "Un sitio sencillo que haces tú misma, y luego uno pro."
+   },
+   "notes": [
+    {
+     "id": "fase-2",
+     "es": {
+      "title": "Tu sitio web",
+      "blurb": "Cómo hacer tú misma tu sitio web en GitHub, con la ayuda de Claude, y enlazarlo a tu Instagram.",
+      "file": "es/fase-2.md"
+     }
+    },
+    {
+     "id": "fase-2b",
+     "es": {
+      "title": "Tu sitio pro",
+      "blurb": "Avanzada. Claude Code hace todo lo técnico: fotos por sección, varias páginas, GitHub guarda cada versión y Cloudflare lo publica.",
+      "file": "es/fase-2b.md"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Phase 3 · Let the system work for you",
+    "es": "Fase 3 · Que el sistema trabaje por ti"
+   },
+   "summary": {
+    "en": "Advanced: one improvement at a time.",
+    "es": "Avanzada: una mejora a la vez."
+   },
+   "notes": [
+    {
+     "id": "fase-3",
+     "es": {
+      "title": "Que el sistema trabaje por ti",
+      "blurb": "Avanzada. Catálogo con fotos, costos y ganancia, reporte semanal y mensajes para clientas, una mejora a la vez.",
+      "file": "es/fase-3.md"
+     }
+    }
+   ]
+  }
+ ]
+}
