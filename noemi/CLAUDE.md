@@ -9,12 +9,12 @@
 
 ## How home/ works
 - One page, `home/index.html` + `home/app.js` + `home/app.css` + `home/sonidos.js` (Web Audio reward sounds and lesson progress). Each screen is a hash address: #inicio, #toca, #nivel/1, #leccion/5/p3, #sonidos, #diploma, #libreria, #favoritos, #cat/2, #libro/2/0, #reproductor, #lectura/9/0/3, #juego/8/0.
-- Home (#inicio) has exactly two buttons: «Toca, escucha y aprende» (her lessons) and «Mi librería» (audio, readings, music, podcasts, the game).
+- Home (#inicio) has exactly two buttons: «Toca, escucha y aprende» (her lessons) and «Mi librería» (audio, readings, music, podcasts).
 - Data, all in `home/datos/` (never hand-edit the generated ones):
   - `toca.json`, generated: `python3 noemi/_fuente/toca/build.py` from `_fuente/toca/*.py` (see `_fuente/toca/LEEME.md`).
   - `lecturas/<name>.json`, generated: `python3 noemi/_fuente/lecturas/build.py` from `_fuente/lecturas/<name>.md` (see `_fuente/lecturas/LEEME.md`).
   - `medios.json`, edited by hand: her library.
-  - `que-sonido.json`: the sounds of the game «¿Qué sonido es?».
+  - `que-sonido.json`: the sounds of the game «¿Qué sonido es?». Its section «Sonidos del mundo» (the game and farm-animal sounds) was removed from her library on 2026-12-18 (Oscar: too childish, she is 10 and already reading); the file and the game code stay, unlinked.
 - Progress is kept on her iPhone in localStorage (toca-progreso, toca-sonidos, noemi-favs, noemi-ultimo, noemi-libro:*, noemi-pos:*, lectura:*). Keep those key names: changing them loses her stars and places.
 
 ## Her library (home/datos/medios.json)
