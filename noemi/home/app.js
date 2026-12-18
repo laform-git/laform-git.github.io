@@ -30,7 +30,12 @@ function boton(texto, fn, cls){
   if(cls) b.className = cls; b.addEventListener('click', fn); return add(b);
 }
 function ir(texto, ruta, cls){ var b = boton(texto, function(){ go(ruta); }, cls); b.dataset.go = ruta; return b; }
-function atras(ruta, texto){ return boton(texto || 'Atrás', function(){ up(ruta); }, 'atras'); }
+// Si entró desde la portada de Noemi en la biblioteca, Atrás desde sus dos secciones regresa a esa portada (Oscar 261218).
+// En la app instalada no hay portada: ahí Atrás nunca sale de home/.
+var PORTADA = '../../books/noemi/#es/';
+try{ if(/\/books\/noemi\//.test(document.referrer)) sessionStorage.setItem('noemi-portada', '1'); }catch(e){}
+function dePortada(){ try{ return sessionStorage.getItem('noemi-portada') === '1'; }catch(e){ return false; } }
+function atras(ruta, texto){ return boton(texto || 'Atrás', function(){ if(ruta === 'inicio' && dePortada()){ location.href = PORTADA; return; } up(ruta); }, 'atras'); }
 function enlace(texto, href){
   var a = document.createElement('a'); a.className = 'btn'; a.href = href; a.target = '_blank'; a.rel = 'noopener';
   a.textContent = texto; return add(a);
@@ -196,7 +201,9 @@ PANTALLAS.leccion = function(key, paso){
 function pantallaLeccion(S, paso, base){
   var L = S.L, C = S.C, seguimos = S.seguimos; S.seguimos = false;
   limpia();
-  atras('nivel/' + S.nivel, 'Lecciones');
+  // Atrás siempre arriba, en el mismo lugar (Oscar 261218): pantalla anterior; en la primera, a la lista de lecciones.
+  var topTo = null;
+  boton('Atrás', function(){ if(topTo) a(topTo); else up('nivel/' + S.nivel); }, 'atras');
   function a(r){ go(base + '/' + r, true); }
 
   // Menú de burbujas (nivel c)
@@ -304,8 +311,9 @@ function pantallaLeccion(S, paso, base){
     // Siguiente siempre visible, también en preguntas sin contestar (Oscar 261218)
     guarda(S, 'p' + i);
   }
-  if(backTo) boton(backTo === 'menu' && C ? 'Menú' : 'Atrás', function(){ a(backTo); });
+  topTo = p.t === 'inicio' && !C ? null : backTo;
   if(C && p.t !== 'fin' && backTo !== 'menu') boton('Menú', function(){ a('menu'); });
+  boton('Salir a las lecciones', function(){ up('nivel/' + S.nivel); });
   if(p.t === 'fin') LS = null; // la próxima vez empieza de nuevo (las mejores estrellas se quedan)
   return S.ROT;
 }

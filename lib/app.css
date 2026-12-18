@@ -179,9 +179,9 @@ html.busy { cursor: progress; }
 /* ---- banners (section, book, note) ---- */
 /* "Back to Faith" / "Back to the library" at the top of section, book and note pages */
 .backbar { margin: 20px 0 0; }
-.backlink { display: inline-flex; align-items: center; gap: 6px; padding: 7px 15px 7px 11px; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--accent); font-weight: 650; font-size: 14px; text-decoration: none; transition: border-color .2s, transform .2s; }
+.backlink { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px 11px 15px; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); color: var(--accent); font-weight: 650; font-size: 16.5px; text-decoration: none; transition: border-color .2s, transform .2s; }
 .backlink:hover, .backlink:focus-visible { border-color: var(--accent); transform: translateX(-2px); }
-.backlink .ic { width: 16px; height: 16px; }
+.backlink .ic { width: 19px; height: 19px; }
 .backbar + .banner { margin-top: 14px; }
 .banner { position: relative; isolation: isolate; margin: 22px 0 30px; border-radius: var(--r-lg); overflow: hidden; color: #fff; min-height: clamp(300px, 40vw, 460px); display: flex; align-items: flex-end; box-shadow: var(--shadow); }
 .banner .media { position: absolute; inset: 0; z-index: -2; }

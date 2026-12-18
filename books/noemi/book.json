@@ -24,8 +24,8 @@
    "es": "Ir a Noemi Home"
   },
   "note": {
-   "en": "Once you go in, there is no way back to this library from inside: use the browser's Back button or type the address again.",
-   "es": "Una vez que entras, no hay forma de volver a esta biblioteca desde adentro: usa el botón Atrás del navegador o vuelve a escribir la dirección."
+   "en": "Inside, «Atrás» at the top always goes back one step, and from either section back to this page.",
+   "es": "Adentro, «Atrás» arriba siempre regresa un paso, y desde cualquiera de las dos secciones regresa a esta página."
   },
   "links": [
    {
