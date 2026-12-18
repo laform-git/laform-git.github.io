@@ -335,13 +335,18 @@
     "icon": "<rect x=\"18\" y=\"6\" width=\"28\" height=\"52\" rx=\"6\"/><path d=\"M28 12h8\"/><circle cx=\"32\" cy=\"34\" r=\"7\"/><path d=\"M24 50c2-4 5-6 8-6s6 2 8 6\"/>"
   },
   {
-    "name": "Toca, escucha y aprende",
+    "name": "Noemi",
     "section": "Noemi",
-    "path": "https://laform-git.github.io/noemi/toca-escucha-y-aprende/",
-    "blurb": "Lecciones para aprender a usar el iPhone con VoiceOver y Siri, desde cero.",
-    "langs": "Español",
+    "path": "books/noemi/",
+    "label": "For VoiceOver",
+    "blurb": "Noemi's space, made for a blind girl and VoiceOver: her iPhone lessons and her library, in Spanish.",
+    "langs": "English · Español",
     "status": "Live",
-    "sym": "Te",
+    "name_es": "Noemi",
+    "label_es": "Para VoiceOver",
+    "blurb_es": "El espacio de Noemi, hecho para una niña ciega y para VoiceOver: sus lecciones de iPhone y su librería.",
+    "path_es": "books/noemi/#es/",
+    "sym": "No",
     "num": 17,
     "icon": "<path d=\"M10 24h10l14-12v40L20 40H10z\"/><path d=\"M42 22a14 14 0 0 1 0 20M48 16a22 22 0 0 1 0 32\"/>"
   },
@@ -488,15 +493,5 @@
     "sym": "Sv",
     "num": 31,
     "icon": "<path d=\"M32 8l20 40H12z\"/><path d=\"M32 22v14M26 30h12\"/>"
-  },
-  {
-    "name": "Mi librería",
-    "section": "Noemi",
-    "path": "https://laform-git.github.io/noemi/libreria.html",
-    "blurb": "Audiolibros, cuentos, podcasts y videos en español, con un reproductor sencillo para VoiceOver.",
-    "langs": "Español",
-    "status": "Live",
-    "sym": "Ml",
-    "num": 32
   }
 ]

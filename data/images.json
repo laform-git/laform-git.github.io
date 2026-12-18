@@ -352,7 +352,7 @@
    "sourcePage": "books/elle-bakehouse/media/logo.png"
   },
   {
-   "key": "book/noemi/toca-escucha-y-aprende",
+   "key": "book/noemi",
    "source": "unsplash",
    "url": "https://images.unsplash.com/photo-1660839061462-c9c8ceecb33d",
    "alt": {
@@ -503,20 +503,6 @@
    "creditUrl": "https://unsplash.com/@olga_kononenko",
    "license": "Unsplash License",
    "sourcePage": "https://unsplash.com/photos/XlzUu4VvSN0",
-   "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
-  },
-  {
-   "key": "book/noemi/libreria",
-   "source": "unsplash",
-   "url": "https://images.unsplash.com/photo-1484704849700-f032a568e944",
-   "alt": {
-    "en": "Brown leather and silver headphones in warm light",
-    "es": "Auriculares de cuero marrón y plata con luz cálida"
-   },
-   "credit": "Lee Campbell",
-   "creditUrl": "https://unsplash.com/@leecampbell",
-   "license": "Unsplash License",
-   "sourcePage": "https://unsplash.com/photos/GI6L2pkiZgQ",
    "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
   },
   {

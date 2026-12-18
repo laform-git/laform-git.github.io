@@ -15,11 +15,16 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; ch
   ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif", ".ico": "image/x-icon", ".mp4": "video/mp4", ".webm": "video/webm",
   ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".pdf": "application/pdf", ".webmanifest": "application/manifest+json", ".woff2": "font/woff2" };
 
+/* /noemi/… is the separate laform-git/noemi repo: served from its clone next to this one (or NOEMI_DIR), as on GitHub Pages. */
+const NOEMI = process.env.NOEMI_DIR || path.resolve(ROOT, "..", "noemi");
+
 http.createServer((req, res) => {
   let p;
   try { p = decodeURIComponent(new URL(req.url, "http://x").pathname); } catch { res.writeHead(400).end(); return; }
-  let file = path.join(ROOT, p);
-  if (!file.startsWith(ROOT)) { res.writeHead(403).end(); return; }
+  let base = ROOT, rel = p;
+  if ((p === "/noemi" || p.startsWith("/noemi/")) && fs.existsSync(NOEMI)) { base = NOEMI; rel = p.slice(6) || "/"; }
+  let file = path.join(base, rel);
+  if (!file.startsWith(base)) { res.writeHead(403).end(); return; }
   if (fs.existsSync(file) && fs.statSync(file).isDirectory()) {
     if (!p.endsWith("/")) { res.writeHead(301, { Location: p + "/" }).end(); return; }
     file = path.join(file, "index.html");

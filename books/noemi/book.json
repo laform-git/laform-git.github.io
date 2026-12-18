@@ -1,0 +1,32 @@
+{
+ "title": "Noemi",
+ "titleHtml": "Noemi",
+ "eyebrow": {
+  "en": "Noemi's space · for VoiceOver · in Spanish",
+  "es": "El espacio de Noemi · para VoiceOver"
+ },
+ "lede": {
+  "en": "Her own app, made for a blind girl and Apple's VoiceOver: her iPhone lessons, «Toca, escucha y aprende», and her library of stories, books, music and readings. In Spanish, dark mode only.",
+  "es": "Su propia app, hecha para una niña ciega y para VoiceOver: sus lecciones de iPhone, «Toca, escucha y aprende», y su librería de cuentos, libros, música y lecturas. Solo en español y en modo oscuro."
+ },
+ "langs": [
+  "en",
+  "es"
+ ],
+ "footer": {
+  "en": "Noemi · her lessons and her library",
+  "es": "Noemi · sus lecciones y su librería"
+ },
+ "enter": {
+  "href": "noemi/home/",
+  "label": {
+   "en": "Go to Noemi Home",
+   "es": "Ir a Noemi Home"
+  },
+  "note": {
+   "en": "Once you go in, there is no way back to this library from inside: use the browser's Back button or type the address again.",
+   "es": "Una vez que entras, no hay forma de volver a esta biblioteca desde adentro: usa el botón Atrás del navegador o vuelve a escribir la dirección."
+  }
+ },
+ "sections": []
+}

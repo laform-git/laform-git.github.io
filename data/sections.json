@@ -1,5 +1,5 @@
 {
-  "_doc": "Library sections, in display order. 'match' is the section name used in sites.json. Colours live in lib/app.css ([data-sec=<id>]). A section with no live book is hidden. 'frozen' lists paths the app and the service worker must never touch (Noemi pages and their redirects).",
+  "_doc": "Library sections, in display order. 'match' is the section name used in sites.json. Colours live in lib/app.css ([data-sec=<id>]). A section with no live book is hidden. 'frozen' lists paths the app and the service worker must never touch (the Noemi site, served by the laform-git/noemi repo). 'direct': true makes a section with one book open that book straight from the home page.",
   "sections": [
     {
       "id": "faith",
@@ -75,16 +75,13 @@
         "es": "Noemi"
       },
       "summary": {
-        "en": "Touch, listen and learn: lessons and an audio library made for Noemi, and iPhone lessons for her mom.",
-        "es": "Toca, escucha y aprende: lecciones y una librería de audio para Noemi, y lecciones de iPhone para su mamá."
-      }
+        "en": "Noemi's own space, made for a blind girl and Apple's VoiceOver: her iPhone lessons and her library (in Spanish).",
+        "es": "El espacio de Noemi, hecho para una niña ciega y para VoiceOver: sus lecciones de iPhone y su librería."
+      },
+      "direct": true
     }
   ],
   "frozen": [
-    "/noemi/",
-    "/iphone-y-ios/",
-    "/toca-escucha-y-aprende/",
-    "/mama-aprende-iphone/",
-    "/el-mundo-en-voz-alta/"
+    "/noemi/"
   ]
 }
