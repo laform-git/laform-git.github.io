@@ -1,4 +1,4 @@
-# Toca, escucha y aprende · Nivel 4 · lecciones 19 a 22: la escuela y hacer cosas sola.
+# Toca, escucha y aprende · Nivel 4 · lecciones 19 a 23: la escuela y hacer cosas sola.
 # Español de México. Habla con ella (tú). Sin nombres. Nada visual.
 
 LECCIONES4 = [
@@ -114,6 +114,36 @@ dict(num=22, titulo="Tu librería: cuentos y libros", nivel="c",
   ]),
   dict(nombre="Reto", pantallas=[
    dict(t="texto", titulo="Tu reto de hoy", text="Abre tu librería y entra a Audio cuentos. Escucha una fábula. Cuando termine, cuéntale a mamá qué aprendió el personaje."),
+  ]),
+ ],
+ despedida="En la próxima lección aprendes a usar Safari, la app para visitar páginas de internet.",
+ ),
+
+# ───────────────────────── LECCIÓN 23 ─────────────────────────
+dict(num=23, titulo="Safari: visita páginas de internet", nivel="c",
+  intro="Hoy aprendes Safari, tu navegador: la app para visitar páginas de internet. Muchas cosas de la escuela y muchos juegos están ahí. Elige una burbuja.",
+ secciones=[
+  dict(nombre="Historia", pantallas=[
+   dict(t="texto", text="Internet es como una biblioteca gigante con millones de páginas. Safari es un navegador: tu guía para recorrer internet. En inglés a un navegador le dicen «browser». Safari ya viene en tu iPhone y funciona muy bien con VoiceOver. Tu librería y tus lecciones también viven en una página de internet."),
+   dict(t="texto", text="Para abrir Safari, dile a Siri: «Abre Safari». O búscalo en tu pantalla de inicio: VoiceOver dice «Safari» y tocas dos veces."),
+   dict(t="texto", text="Para ir a una página, busca la barra de dirección. Toca dos veces y escribe o dicta lo que buscas, como «cuentos para niños». Luego busca el botón «Ir» y toca dos veces."),
+   dict(t="texto", text="Una página tiene títulos, textos y enlaces. Un enlace te lleva a otra página. VoiceOver te avisa: «enlace». Tocas dos veces para abrirlo."),
+   dict(t="texto", text="Para regresar a la página de antes, Safari tiene un botón «Atrás» en la parte de abajo de la pantalla. Desliza un dedo hasta oír «Atrás, botón» y toca dos veces. A veces también está «Adelante», que te lleva otra vez hacia la página de donde regresaste."),
+   dict(t="texto", text="Hay un gesto mágico para regresar: pon dos dedos en la pantalla y muévelos rápido de un lado a otro, como si dibujaras una «Z». Así regresas en Safari y en casi todas las apps."),
+   dict(t="texto", text="El rotor te ayuda a recorrer una página rápido. Gíralo hasta «Encabezados» para brincar de título en título, o hasta «Enlaces» para escuchar solo los enlaces."),
+   dict(t="salud", titulo="Tip de salud", text="En internet no todo es verdad ni todo es para niñas. Si algo te da miedo o no entiendes, deja el teléfono y díselo a mamá. Nunca digas tu nombre completo ni dónde vives en una página."),
+  ]),
+  dict(nombre="Juego", pantallas=[
+   dict(t="texto", titulo="Juego: Safari", text="Seis preguntas. Dos son de encontrar un botón."),
+   dict(t="pregunta", text="Safari es un navegador: la app para visitar páginas de internet.", ok=True, fb="¡Cierto! Un navegador es tu guía por internet."),
+   dict(t="busca", text="Encuentra el botón que te regresa a la página de antes.", opciones=["Compartir","Atrás","Pestañas","Ir"], correcta="Atrás"),
+   dict(t="pregunta", text="Un enlace te lleva a otra página.", ok=True, fb="¡Cierto! VoiceOver te avisa cuando algo es un enlace."),
+   dict(t="pregunta", text="Para regresar en Safari tienes que cerrar la app.", ok=False, fb="¡Bien! Es falso. Usas el botón Atrás o el gesto de la Z con dos dedos."),
+   dict(t="busca", text="Encuentra el botón que abre la página que escribiste.", opciones=["Atrás","Ir","Adelante","Cancelar"], correcta="Ir"),
+   dict(t="pregunta", text="Está bien decir dónde vives en cualquier página de internet.", ok=False, fb="¡Bien! Es falso. Tu nombre completo y tu casa son secretos de familia."),
+  ]),
+  dict(nombre="Reto", pantallas=[
+   dict(t="texto", titulo="Tu reto de hoy", text="Con mamá: abre Safari y busca «cuentos para niños». Abre un enlace con dos toques. Luego regresa con el botón Atrás. Ábrelo otra vez y ahora regresa con el gesto de la Z. ¿Cuál te gustó más?"),
   ]),
  ],
  despedida="¡Terminaste el Nivel 4! Ahora haz el repaso y gana tu diploma.",

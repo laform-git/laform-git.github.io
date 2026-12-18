@@ -4,7 +4,7 @@ Las lecciones viven en `home/datos/toca.json`, que se genera con:
 
     python3 noemi/_fuente/toca/build.py
 
-- `contenido.py`: Nivel 1 (lecciones 1 a 6). `nivel2.py`: Nivel 2 (7 a 12). `nivel3.py`: Nivel 3 (13 a 18). `nivel4.py`: Nivel 4 (19 a 22) y la entrada de los repasos.
+- `contenido.py`: Nivel 1 (lecciones 1 a 6). `nivel2.py`: Nivel 2 (7 a 12). `nivel3.py`: Nivel 3 (13 a 18). `nivel4.py`: Nivel 4 (19 a 23) y la entrada de los repasos.
 - Repasos: uno por nivel, armados solos con preguntas de las lecciones del nivel.
 - Pantallas de una lección: `texto`, `salud`, `pregunta` (cierto o falso), `busca` (encontrar un botón entre varios), `mision` y `tesoro` (práctica del rotor: `partes` con encabezados y `tesoro` = cuál tiene el premio).
 - Niveles de una lección: `a` = un solo botón; `b` = Siguiente y Atrás; `c` = menú de burbujas (una por sección), con Siguiente, Atrás y Menú.
