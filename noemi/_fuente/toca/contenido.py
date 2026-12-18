@@ -4,7 +4,7 @@
 LECCIONES = [
 # ───────────────────────── LECCIÓN 1 ─────────────────────────
 dict(num=1, titulo="¿Qué es la accesibilidad?", nivel="a",
- intro="Cada pantalla tiene un solo botón. Para seguir, desliza un dedo a la derecha hasta oír «Empezar, botón». Luego toca dos veces la pantalla.",
+ intro="Para empezar, desliza un dedo a la derecha hasta oír «Empezar, botón». Luego toca dos veces la pantalla. Después, en cada pantalla hay dos botones: Siguiente para avanzar y Atrás para regresar.",
  secciones=[
   dict(nombre="Historia", pantallas=[
    dict(t="texto", text="¡Hola! Hoy vas a aprender una palabra nueva: accesibilidad."),
@@ -27,12 +27,12 @@ dict(num=1, titulo="¿Qué es la accesibilidad?", nivel="a",
    dict(t="texto", titulo="Tu reto de hoy", text="Toma tu iPhone. Busca con los dedos los botones de los lados. Cuéntale a mamá cuántos encontraste y para qué crees que sirve cada uno."),
   ]),
  ],
- despedida="En la próxima lección aparece un botón nuevo: Atrás.",
+ despedida="¡Muy bien! En la próxima lección vas a usar Atrás y Siguiente otra vez.",
  ),
 
 # ───────────────────────── LECCIÓN 2 ─────────────────────────
 dict(num=2, titulo="¿Por qué iPhone?", nivel="b",
- intro="Hoy hay un botón nuevo: Atrás. Siguiente avanza y Atrás regresa. Desliza a la derecha para encontrarlos.",
+ intro="Recuerda los dos botones: Siguiente avanza y Atrás regresa. Desliza a la derecha para encontrarlos.",
  secciones=[
   dict(nombre="Historia", pantallas=[
    dict(t="texto", text="Hay muchos teléfonos. Los que usan Android también tienen un lector de pantalla. Se llama TalkBack."),

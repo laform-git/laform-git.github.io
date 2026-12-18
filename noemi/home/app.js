@@ -289,7 +289,7 @@ function pantallaLeccion(S, paso, base){
       else nextTo = 'p' + (i + 1);
     }
   } else {
-    if(i > 0 && L.nivel === 'b') backTo = 'p' + (i - 1);
+    if(i > 0) backTo = 'p' + (i - 1); // Atrás en todas las pantallas (Oscar 261218)
     if(p.t !== 'fin') nextTo = 'p' + (i + 1);
   }
   if(p.t === 'inicio') label = 'Empezar';
@@ -301,10 +301,10 @@ function pantallaLeccion(S, paso, base){
     else ir('Abre tu diploma', 'diploma', 'go');
   } else {
     next = boton(label, function(){ a(nextTo); }, 'go');
-    if((p.t === 'pregunta' || p.t === 'busca' || p.t === 'tesoro') && !S.done[i]) next.hidden = true;
+    // Siguiente siempre visible, también en preguntas sin contestar (Oscar 261218)
     guarda(S, 'p' + i);
   }
-  if(backTo && p.t !== 'inicio') boton(backTo === 'menu' && C ? 'Menú' : 'Atrás', function(){ a(backTo); });
+  if(backTo) boton(backTo === 'menu' && C ? 'Menú' : 'Atrás', function(){ a(backTo); });
   if(C && p.t !== 'fin' && backTo !== 'menu') boton('Menú', function(){ a('menu'); });
   if(p.t === 'fin') LS = null; // la próxima vez empieza de nuevo (las mejores estrellas se quedan)
   return S.ROT;
