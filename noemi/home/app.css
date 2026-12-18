@@ -39,3 +39,5 @@ main.casa button.atras{flex:none;min-height:72px;font-size:24px;text-align:cente
 video{display:block;width:calc(100% - 28px);max-width:692px;margin:0 auto 40px;border-radius:16px;background:#000}
 [hidden]{display:none!important}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+iframe.yt{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000;margin-top:8px}

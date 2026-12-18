@@ -36,7 +36,19 @@ var PORTADA = '../../books/noemi/#es/';
 try{ if(/\/books\/noemi\//.test(document.referrer)) sessionStorage.setItem('noemi-portada', '1'); }catch(e){}
 function dePortada(){ try{ return sessionStorage.getItem('noemi-portada') === '1'; }catch(e){ return false; } }
 function atras(ruta, texto){ return boton(texto || 'Atrás', function(){ if(ruta === 'inicio' && dePortada()){ location.href = PORTADA; return; } up(ruta); }, 'atras'); }
+// YouTube suena dentro de su app, con el reproductor de YouTube (Oscar 261218): así nunca se queda atorada en otra app.
+function E2(s){ return encodeURIComponent(encodeURIComponent(s)); } // la dirección se decodifica una vez al leerla
+function D2(s){ s = s || ''; try{ for(var k = 0; k < 3 && /%[0-9A-Fa-f]{2}/.test(s); k++) s = decodeURIComponent(s); }catch(e){} return s; }
+function ytEmbed(h){
+  var m = /[?&]list=([\w-]+)/.exec(h); if(m) return 'https://www.youtube-nocookie.com/embed/videoseries?list=' + m[1] + '&playsinline=1&rel=0';
+  m = /(?:youtu\.be\/|[?&]v=|embed\/|shorts\/|live\/)([\w-]{11})/.exec(h); return m ? 'https://www.youtube-nocookie.com/embed/' + m[1] + '?playsinline=1&rel=0' : null;
+}
 function enlace(texto, href){
+  if(ytEmbed(href)){
+    var desde = cur, tit = texto.split('\n')[0];
+    var b = boton(texto.replace('\nSe abre en otra app.', '\nSuena aquí.'), function(){ go('yt/' + E2(href) + '/' + E2(desde) + '/' + E2(tit)); });
+    return b;
+  }
   var a = document.createElement('a'); a.className = 'btn'; a.href = href; a.target = '_blank'; a.rel = 'noopener';
   a.textContent = texto; return add(a);
 }
@@ -432,7 +444,7 @@ PANTALLAS.libro = function(ci, j){
     var lista = x.partes || x.enlaces || [], k = +store('noemi-libro:' + x.titulo) || 0;
     bloque(x.titulo + (x.autor ? '\n' + punto(x.autor) : '') + '\n\n' +
       (x.partes ? plural(lista.length, 'parte', 'partes') + '.' + (k ? ' Te quedaste en la parte ' + (k + 1) + '.' : '')
-                : plural(lista.length, 'lista', 'listas') + '. Cada una se abre en otra app.'));
+                : plural(lista.length, 'lista', 'listas') + '. Cada una suena aquí.'));
     var fb = boton('', function(){
       var f = favs();
       if(esFav(c.nombre, x.titulo)) f = f.filter(function(y){ return !(y.c === c.nombre && y.t === x.titulo); });
@@ -453,6 +465,21 @@ PANTALLAS.libro = function(ci, j){
     } else lista.forEach(function(e){ enlace(punto(e.titulo) + '\nSe abre en otra app.', e.enlace); });
     return x.titulo;
   });
+};
+
+// ── YouTube dentro de su app: Atrás arriba, el texto, y el reproductor de YouTube abajo. Al salir, se quita y deja de sonar. ──
+PANTALLAS.yt = function(h, desde, tit){
+  h = D2(h); desde = D2(desde) || 'libreria'; tit = D2(tit);
+  var src = ytEmbed(h); if(!src) throw 0;
+  limpia();
+  atras(desde);
+  bloque(tit + '\n\nAbajo está el reproductor. Desliza un dedo a la derecha hasta oír «Reproducir» y toca dos veces. Para regresar, usa Atrás, arriba.');
+  var f = document.createElement('iframe');
+  f.className = 'yt'; f.src = src; f.title = 'Reproductor de YouTube';
+  f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+  f.setAttribute('allowfullscreen', ''); f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+  add(f);
+  return tit || 'YouTube';
 };
 
 // ── el reproductor: un solo <audio> para todo (y <video> si el archivo es video) ──
