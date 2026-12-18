@@ -11084,67 +11084,883 @@
    "items": [
     {
      "titulo": "Niños católicos",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1541675848"
+     "autor": "Podcast",
+     "podcast": "1541675848",
+     "partes": [
+      {
+       "titulo": "Z de Rezar",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/422072c5-575e-4422-ac21-95b876c5c551/z-de-rezar.mp3"
+      },
+      {
+       "titulo": "Y de Yahveh",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/de3bf866-1879-43e5-aae7-d7b714e48793/y-de-yave.mp3"
+      },
+      {
+       "titulo": "X de Éxodo",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/a9dd7066-acce-4fe8-b0b9-9b680ccd3763/x-de-exodo.mp3"
+      },
+      {
+       "titulo": "V de Virtud",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/adb19ea3-49de-4fee-ba1f-9b30307d4507/v-de-virtud.mp3"
+      },
+      {
+       "titulo": "U de Unidad",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/c3f7ecf9-b91c-40b5-b6aa-b3467b1138e6/u-de-unidad.mp3"
+      },
+      {
+       "titulo": "T de Tabernáculo",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/c2efd7d6-442f-46d4-bef3-2cac6623a654/t-nin-os-catolicos.mp3"
+      },
+      {
+       "titulo": "S de Sagrado Corazón de Jesús",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/5d1bd11a-77da-4cc3-b129-883413ed89c7/s.mp3"
+      },
+      {
+       "titulo": "R de Rosario",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/6a9169fa-1077-4df3-b596-07dffce8f127/r-de-rosario.mp3"
+      },
+      {
+       "titulo": "Q de Querubines y Serafines",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/20139669-561f-4a85-bd92-c9a32aa19279/nin-os-cato-licos-q.mp3"
+      },
+      {
+       "titulo": "P de Papa",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/44369bbe-284c-4ba0-9e50-89e4bd59f8c7/p.mp3"
+      },
+      {
+       "titulo": "O de Ordenación",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/adf6c207-20f9-4844-aaf4-5111ce440c80/o-d-ordenacion.mp3"
+      },
+      {
+       "titulo": "N de Navidad",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/podcasts.captivate.fm/media/0e48e8d1-e5cd-4a6d-bee3-79a64cc9e0d5/n-d-navidad.mp3"
+      }
+     ]
     },
     {
      "titulo": "El Evangelio del domingo para niños",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1593731761"
+     "autor": "Podcast",
+     "podcast": "1593731761",
+     "partes": [
+      {
+       "titulo": "Domingo 13 de diciembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149309577.mp3"
+      },
+      {
+       "titulo": "Domingo 6 de diciembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149305516.mp3"
+      },
+      {
+       "titulo": "Domingo 29 de noviembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149299345.mp3"
+      },
+      {
+       "titulo": "Domingo 22 de noviembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149291792.mp3"
+      },
+      {
+       "titulo": "Domingo 15 de noviembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149286110.mp3"
+      },
+      {
+       "titulo": "Domingo 8 de noviembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149281347.mp3"
+      },
+      {
+       "titulo": "Domingo 1 de noviembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149276957.mp3"
+      },
+      {
+       "titulo": "Domingo 25 de octubre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149275688.mp3"
+      },
+      {
+       "titulo": "Domingo 18 de octubre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149268727.mp3"
+      },
+      {
+       "titulo": "Domingo 11 de octubre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149265760.mp3"
+      },
+      {
+       "titulo": "Domingo 4 de octubre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149263032.mp3"
+      },
+      {
+       "titulo": "Domingo 27 de septiembre del 2026",
+       "archivo": "https://app.kajabi.com/podcasts/medias/2149260971.mp3"
+      }
+     ]
     },
     {
      "titulo": "Cráneo: ciencia para niños curiosos",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1701287435"
+     "autor": "Podcast",
+     "podcast": "1701287435",
+     "partes": [
+      {
+       "titulo": "Exoplanetas: ¿¡Planetas donde llueve hierro y diamantes!?",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20285750-exoplanetas-planetas-donde-llueve-hierro-y-diamantes.mp3"
+      },
+      {
+       "titulo": "Sarisariñama: Un abismo con un mundo casi desconocido",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20270605-sarisarinama-un-abismo-con-un-mundo-casi-desconocido.mp3"
+      },
+      {
+       "titulo": "Serpientes Constrictoras: ¿Cómo cazan sin veneno?",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20236858-serpientes-constrictoras-como-cazan-sin-veneno.mp3"
+      },
+      {
+       "titulo": "Felinos Salvajes de Latinoamérica: gatos que casi nadie conoce",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20216389-felinos-salvajes-de-latinoamerica-gatos-que-casi-nadie-conoce.mp3"
+      },
+      {
+       "titulo": "La Luz: ¿De dónde salen los colores?",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20182789-la-luz-de-donde-salen-los-colores.mp3"
+      },
+      {
+       "titulo": "Olas de calor: ¿Las ciudades son más calientes que el campo?",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20162728-olas-de-calor-las-ciudades-son-mas-calientes-que-el-campo.mp3"
+      },
+      {
+       "titulo": "El rinoceronte de un solo cuerno",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20146550-el-rinoceronte-de-un-solo-cuerno.mp3"
+      },
+      {
+       "titulo": "¿Por qué las aves son dinosaurios?",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20120169-por-que-las-aves-son-dinosaurios.mp3"
+      },
+      {
+       "titulo": "Murciélagos: El único mamífero volador del mundo",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20100945-murcielagos-el-unico-mamifero-volador-del-mundo.mp3"
+      },
+      {
+       "titulo": "Guepardo: el más rápido del planeta y su secreto de 20 segundos",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20076048-guepardo-el-mas-rapido-del-planeta-y-su-secreto-de-20-segundos.mp3"
+      },
+      {
+       "titulo": "Urumaco: Tierra de gigantes prehistóricos",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/20025560-urumaco-tierra-de-gigantes-prehistoricos.mp3"
+      },
+      {
+       "titulo": "Cotorra Margariteña: el ave que sobrevivió al borde de la extinción",
+       "archivo": "https://www.buzzsprout.com/2635355/episodes/19991753-cotorra-margaritena-el-ave-que-sobrevivio-al-borde-de-la-extincion.mp3"
+      }
+     ]
     },
     {
      "titulo": "Cuentos de buenas noches para niñas rebeldes: mujeres que cambiaron el mundo",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1643740029"
+     "autor": "Podcast",
+     "podcast": "1643740029",
+     "partes": [
+      {
+       "titulo": "Extra: Conoce a Lila Downs",
+       "archivo": "https://media.transistor.fm/8bc5c89d/70e2be30.mp3"
+      },
+      {
+       "titulo": "Frida Kahlo narrado por Lila Downs",
+       "archivo": "https://media.transistor.fm/fd354367/867e9d15.mp3"
+      },
+      {
+       "titulo": "Extra: Conoce a Karla Souza",
+       "archivo": "https://media.transistor.fm/7b87eb2a/14912706.mp3"
+      },
+      {
+       "titulo": "Naomi Osaka narrado por Karla Souza",
+       "archivo": "https://media.transistor.fm/16a3fac3/485715f9.mp3"
+      },
+      {
+       "titulo": "Extra: Conoce a Ana Flores",
+       "archivo": "https://media.transistor.fm/e5e5f7d8/f12a31fa.mp3"
+      },
+      {
+       "titulo": "Ruth Bader Ginsburg narrado por Ana Flores",
+       "archivo": "https://media.transistor.fm/7a2c2458/2440ea6a.mp3"
+      },
+      {
+       "titulo": "Extra: Conoce a Natalia Reyes",
+       "archivo": "https://media.transistor.fm/2a71a8b1/fe342bd1.mp3"
+      },
+      {
+       "titulo": "Jane Goodall narrado por Natalia Reyes",
+       "archivo": "https://media.transistor.fm/0219ea91/fc8e174b.mp3"
+      },
+      {
+       "titulo": "Extra: Conoce a Isidora Guzmán",
+       "archivo": "https://media.transistor.fm/e6902636/ead1076a.mp3"
+      },
+      {
+       "titulo": "Malala Yousafzai narrado por Isidora Guzmán",
+       "archivo": "https://media.transistor.fm/372ffb6b/4f54657b.mp3"
+      },
+      {
+       "titulo": "Extra: Conoce a Ilia Calderón",
+       "archivo": "https://media.transistor.fm/6eabad27/948e105d.mp3"
+      },
+      {
+       "titulo": "Oprah Winfrey narrado por Ilia Calderón",
+       "archivo": "https://media.transistor.fm/e71457d9/cc02cb69.mp3"
+      }
+     ]
     },
     {
      "titulo": "Cuentos para niños y niñas",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1504016736"
+     "autor": "Podcast",
+     "podcast": "1504016736",
+     "partes": [
+      {
+       "titulo": "Cuento de Navidad, de Charles Dickens",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77038910/obra.mp3"
+      },
+      {
+       "titulo": "Alicia en el País de las Maravillas",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76633679/obra.mp3"
+      },
+      {
+       "titulo": "Los tres cerditos",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76609677/obra.mp3"
+      },
+      {
+       "titulo": "Los tres cerditos",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76574977/obra.mp3"
+      },
+      {
+       "titulo": "¿Qué suena, osito?",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76512282/cuento.mp3"
+      },
+      {
+       "titulo": "El principito y las preguntas del cielo",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72214575/story.mp3"
+      },
+      {
+       "titulo": "La puerta entreabierta",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72086852/story.mp3"
+      },
+      {
+       "titulo": "El barquito de la panza",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/71981887/story.mp3"
+      },
+      {
+       "titulo": "Lumo y las palabras antes del fuego",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/71914784/story.mp3"
+      },
+      {
+       "titulo": "Mi papá es un genio",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/71796420/story.mp3"
+      },
+      {
+       "titulo": "Sapo de otro pozo, Cuento infantil de Rodrigo Folgueira y Poly Bérnatene.",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/49831350/sapo_de_otro_pozo.mp3"
+      },
+      {
+       "titulo": "A veces mama tiene truenos en la cabeza, Cuento infantil de las emociones",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/45571332/a_veces_mama_tiene_truenos_en_la_cabeza_cuento_infantil_de_las_emociones.mp3"
+      }
+     ]
     },
     {
      "titulo": "Cuentopía",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id801041888"
+     "autor": "Podcast",
+     "podcast": "801041888",
+     "partes": [
+      {
+       "titulo": "Cuentopía 21-03-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-21-03-2014_mf_2950136_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 14-03-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-14-03-2014_mf_2925114_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 07-03-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-07-03-2014_mf_2900562_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 28-02-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-28-02-2014_mf_2879491_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 21-02-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-21-02-2014_mf_2856614_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 14-02-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-14-02-2014_mf_2835605_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 07-02-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-07-02-2014_mf_2811286_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 31-01-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-31-01-2014_mf_2789573_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 24-01-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-24-01-2014_mf_2756190_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 10-01-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-10-01-2014_mf_2727774_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 17-01-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-17-01-2014_mf_2727772_feed_1.mp3"
+      },
+      {
+       "titulo": "Cuentopía 03-01-2014",
+       "archivo": "https://www.ivoox.com/cuentopia-03-01-2014_mf_2727771_feed_1.mp3"
+      }
+     ]
     },
     {
      "titulo": "Mitología griega y romana",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1597487657"
+     "autor": "Podcast",
+     "podcast": "1597487657",
+     "partes": [
+      {
+       "titulo": "Ilíada 7.313-482 Tregua para los muertos",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74302064/7_313_482.mp3"
+      },
+      {
+       "titulo": "Ilíada 7.1-312 Duelo de Héctor y Ayante",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/74302065/7_1_312.mp3"
+      },
+      {
+       "titulo": "Ilíada 6.237-529 El diálogo de Héctor y Andrómaca",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/73486984/6_237_529.mp3"
+      },
+      {
+       "titulo": "Ilíada 6.1-236 El diálogo de Diomedes y Glauco",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/73485316/6_1_236.mp3"
+      },
+      {
+       "titulo": "Ilíada 5.519-909 Diomedes hiere a Ares",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/73258494/5_519_909.mp3"
+      },
+      {
+       "titulo": "Ilíada 5.274-518 Diomedes hiere a Afrodita",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/73258493/5_274_518.mp3"
+      },
+      {
+       "titulo": "Ilíada 5.1-273 Atenea infunde valor a Diomedes",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/73229431/5_1_273.mp3"
+      },
+      {
+       "titulo": "Ilíada 4.220-544 Agamenón revisa el ejército aqueo",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72968352/4_220_544.mp3"
+      },
+      {
+       "titulo": "Ilíada 4.1-219 Los troyanos traicionan el juramento",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72968351/4_1_219.mp3"
+      },
+      {
+       "titulo": "Ilíada 3.244-461 Duelo de Paris y Menelao",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72911558/86727496_488f_4a97_8472_2ddf4755551a.mp3"
+      },
+      {
+       "titulo": "Ilíada 3.1-243 Helena y Príamo desde la muralla",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72911559/9504de0e_7660_4e5e_af51_0f4a889e4dc9.mp3"
+      },
+      {
+       "titulo": "Ilíada 2.484-877 Catálogo de las naves",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/72870019/2_484_877.mp3"
+      }
+     ]
     },
     {
      "titulo": "Dioses, héroes y monstruos",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1753054511"
+     "autor": "Podcast",
+     "podcast": "1753054511",
+     "partes": [
+      {
+       "titulo": "Miguel Arcángel contra Satanás: la disputa por el cuerpo de Moisés",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285020/miguel_arca_ngel_vs_satana_s_la_batalla_e_pica_por_el_cuerpo_de_moise_s.mp3"
+      },
+      {
+       "titulo": "Prometeo y Atenea: cómo modelaron a los primeros humanos y les dieron vida",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285021/prometeo_y_atenea_el_origen_divino_de_la_humanidad_en_la_mitologi_a_griega.mp3"
+      },
+      {
+       "titulo": "Tetis: la madre de Aquiles obligada a casarse con un mortal por una profecía",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285022/la_maldicio_n_de_tetis_zeus_y_poseido_n_la_queri_an_pero_su_hijo_los_destruiri_a.mp3"
+      },
+      {
+       "titulo": "Pretorianos: de guardaespaldas a asesinos de emperadores",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285024/los_pretorianos_de_guardaespaldas_a_asesinos_de_emperadores_roma_imperial.mp3"
+      },
+      {
+       "titulo": "El rapto de las sabinas: el secuestro que aseguró el futuro de Roma",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285023/el_rapto_de_las_sabinas_la_leyenda_que_unifico_roma_en_sus_inicios.mp3"
+      },
+      {
+       "titulo": "Constantinopla 1453: el asedio que cerró la Edad Media",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69284999/el_asedio_de_constantinopla_1453_el_fin_de_la_edad_media_historia_medieval.mp3"
+      },
+      {
+       "titulo": "Gaugamela 331 a.C.: la batalla final de Alejandro Magno contra Persia",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69284982/gaugamela_331_a_c_alejandro_magno_destruye_el_imperio_persa_historia_antigua.mp3"
+      },
+      {
+       "titulo": "Issos 333 a.C.: cuando Alejandro destruyó el imperio persa",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285028/la_batalla_de_issos_co_mo_alejandro_destruyo_el_imperio_persa_para_siempre.mp3"
+      },
+      {
+       "titulo": "Espartanos: el entrenamiento militar más brutal de la historia",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285035/los_espartanos_reales_el_entrenamiento_ma_s_brutal_de_la_historia.mp3"
+      },
+      {
+       "titulo": "Jasón y Medea: el viaje que terminó en tragedia",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285036/jaso_n_y_medea_la_gran_boda_en_la_isla_de_corfu_historias_del_vellocino_de_oro.mp3"
+      },
+      {
+       "titulo": "Atenea en Troya: la diosa que guió a los griegos hasta la victoria",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285039/atenea_la_arquitecta_de_la_victoria_griega_en_troya_mitologi_a_griega.mp3"
+      },
+      {
+       "titulo": "Hera: la reina de los dioses que buscó venganza en Troya",
+       "archivo": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/69285037/hera_en_la_guerra_de_troya_la_venganza_de_la_reina_de_los_dioses_mitologi_a_griega.mp3"
+      }
+     ]
     },
     {
      "titulo": "Historiografía mexicana: historia de México",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1415566127"
+     "autor": "Podcast",
+     "podcast": "1415566127",
+     "partes": [
+      {
+       "titulo": "Ep. 176: Delirios de grandeza  José Juan Tablada",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_176_RF_v2_.mp3"
+      },
+      {
+       "titulo": "Ep. 175: Día de Muertos  Ignacio Manuel Altamirano",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_175_RF_v1_.mp3"
+      },
+      {
+       "titulo": "Ep. 174: Después de muertos  José Tomás de Cuéllar",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_174_RF_v1.mp3"
+      },
+      {
+       "titulo": "Historiografía Mexicana gana el premio Latin Podcast 2026",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Premio_LPA_fragmento_de_ceremonia_RF.mp3"
+      },
+      {
+       "titulo": "Ep. 173: Sobre historia  José Alvarado",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_173_RF_v1.mp3"
+      },
+      {
+       "titulo": "Ep. 172: Memorias de un criollo  Enrique de Olavarría y Ferrari",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_172_RF_v1_.mp3"
+      },
+      {
+       "titulo": "Ep. 171: El castillo imperial de Chapultepec  Paula Kolonitz",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_171_RF_v1_.mp3"
+      },
+      {
+       "titulo": "Ep. 170: Un viaje a México en 1864  Paula Kolonitz",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_170_RF_v1_.mp3"
+      },
+      {
+       "titulo": "Entrevista a Pedro César Beas  Letras al Aire , Fusión 102.5 FM (IMER, Tijuana)",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Entrevista_a_Beas_en_Letras_al_Aire_30_07_2026_RF_3_.mp3"
+      },
+      {
+       "titulo": "Ep. 169: El infierno de Tijuana  L'abc (1925)",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_169_RF_V3.mp3"
+      },
+      {
+       "titulo": "Ep. 168: Desde harapos hasta la última moda  Anne Staples",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/168_Ep_168_RF_v1_.mp3"
+      },
+      {
+       "titulo": "Ep. 167: Mi debut en México  Madame Calderón de la Barca",
+       "archivo": "https://media.blubrry.com/h_mexicana/content.blubrry.com/h_mexicana/Ep_167_RF_V2.mp3"
+      }
+     ]
     },
     {
      "titulo": "Astrobitácora: astronomía",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1476802627"
+     "autor": "Podcast",
+     "podcast": "1476802627",
+     "partes": [
+      {
+       "titulo": "Astrobitacora - 8x09 - Nancy Grace Roman y el misterio de los júpiteres calientes",
+       "archivo": "https://www.ivoox.com/astrobitacora-8x09-nancy-grace-roman-y_mf_185258719_feed_1.mp3?d=1797106963"
+      },
+      {
+       "titulo": "Nómadas de las estrellas - Ep. 08: El primer viaje del ser humano a Marte - Episodio exclusivo para mecenas",
+       "archivo": "https://www.ivoox.com/nomadas-estrellas-ep-08-el_mf_184892751_feed_1.mp3?d=1796502105"
+      },
+      {
+       "titulo": "Astrobitácora - 8x08 - Las últimas horas antes de la muerte de una estrella",
+       "archivo": "https://www.ivoox.com/astrobitacora-8x08-las-ultimas-horas-antes_mf_184493878_feed_1.mp3?d=1795885467"
+      },
+      {
+       "titulo": "Nómadas de las estrellas - Ep. 07: La independencia de una ciudad en la Luna - Episodio exclusivo para mecenas",
+       "archivo": "https://www.ivoox.com/nomadas-estrellas-ep-07-la_mf_184178897_feed_1.mp3?d=1795291785"
+      },
+      {
+       "titulo": "Astrobitácora - 8x07 - ¿Sería habitable la Tierra sin vida?",
+       "archivo": "https://www.ivoox.com/astrobitacora-8x07-seria-habitable-tierra_mf_183822012_feed_1.mp3?d=1794681922"
+      },
+      {
+       "titulo": "Nómadas de las estrellas - Ep. 06: El camino a la primera base lunar - Episodio exclusivo para mecenas",
+       "archivo": "https://www.ivoox.com/nomadas-estrellas-ep-06-el_mf_183458516_feed_1.mp3?d=1794079713"
+      },
+      {
+       "titulo": "Astrobitácora -8x06 - Comienza la ambiciosa misión MMX",
+       "archivo": "https://www.ivoox.com/astrobitacora-8x06-comienza-ambiciosa-mision-mmx_mf_183080255_feed_1.mp3?d=1793475671"
+      },
+      {
+       "titulo": "Nómadas de las estrellas - Ep. 05: La importancia de la robótica - Episodio exclusivo para mecenas",
+       "archivo": "https://www.ivoox.com/nomadas-estrellas-ep-05-la_mf_182723251_feed_1.mp3?d=1792866464"
+      },
+      {
+       "titulo": "Astrobitácora - 8x05 - La curiosa historia de los planetas rocosos",
+       "archivo": "https://www.ivoox.com/astrobitacora-8x05-la-curiosa-historia-de_mf_182348683_feed_1.mp3?d=1792261302"
+      },
+      {
+       "titulo": "Nómadas de las estrellas - Ep. 04: La minería espacial - Episodio exclusivo para mecenas",
+       "archivo": "https://www.ivoox.com/nomadas-estrellas-ep-04-la_mf_181980971_feed_1.mp3?d=1791654281"
+      },
+      {
+       "titulo": "Astrobitácora -8x04 - El misterio de las primeras estrellas",
+       "archivo": "https://www.ivoox.com/astrobitacora-8x04-el-misterio-primeras_mf_181610036_feed_1.mp3?d=1791052274"
+      },
+      {
+       "titulo": "Nómadas de las estrellas - Ep. 03: Una ciudad en el espacio - Episodio exclusivo para mecenas",
+       "archivo": "https://www.ivoox.com/nomadas-estrellas-ep-03-una_mf_181228068_feed_1.mp3?d=1790443243"
+      }
+     ]
     },
     {
      "titulo": "Descubrimientos: ciencia de Radio Educación",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1697954589"
+     "autor": "Podcast",
+     "podcast": "1697954589",
+     "partes": [
+      {
+       "titulo": "Las y los conductores de la serie se despiden y cuentan su experiencia",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/80472461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-26%2F361268645-44100-2-a6c02650d2ae5.m4a"
+      },
+      {
+       "titulo": "Patricia Hernández, física especialista en micro meteoritos y formación del Sistema solar",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/80471114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-26%2F361264855-44100-2-3ce7d06f6fce2.m4a"
+      },
+      {
+       "titulo": "Sor Juana Inés de la Cruz y su relación con la ciencia",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/80470983/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-26%2F361264477-44100-2-749a3545f513e.m4a"
+      },
+      {
+       "titulo": "Jorge Hernández, Eduardo Chávez Martin y Santiago Chevez Trejo de Quantum Robotics",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/80469232/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-26%2F361259912-44100-2-c6a4396b438b7.m4a"
+      },
+      {
+       "titulo": "Teresa Gutiérrez Vázquez, geógrafa mexicana",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/80469059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-26%2F361259368-44100-2-2601fc88ddf68.m4a"
+      },
+      {
+       "titulo": "Conversamos con Georgina Cárdenas Acosta, Dra. en Estudios de Género",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/79797581/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-9%2F28b2b817-b641-59b6-efc1-36cadf6ae9eb.mp3"
+      },
+      {
+       "titulo": "Hipatia: filosofa y matemática griega.",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/79466928/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-11-2%2F0cb0abce-f0e4-0bd4-d0b9-3d97feac3920.mp3"
+      },
+      {
+       "titulo": "Miguel García Guerrero, divulgador de la ciencia y especialista en física cuántica",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/79139692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-26%2F21c800d4-8e23-1cf4-dd88-c36aaeea0956.mp3"
+      },
+      {
+       "titulo": "Alejandra Jáidar, primera física mexicana",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/78821054/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-18%2Ffe13b920-be49-57f9-4d88-47757d584e2d.mp3"
+      },
+      {
+       "titulo": "Dalila Aldana, Dra. en Oceanografía",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/78492439/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-11%2F39371859-9dbb-3115-37a0-e77828b3acaf.mp3"
+      },
+      {
+       "titulo": "Ciencia, cine y cuerpo",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/78171693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-10-4%2F49a1abec-a1af-4d3b-f576-82603c86ecaa.mp3"
+      },
+      {
+       "titulo": "Cristopher Rogel Blanquet, ganador del World Press Photo 2023",
+       "archivo": "https://anchor.fm/s/e5d5c268/podcast/play/77853160/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-28%2F288f3d44-7408-dc7e-f6d7-5ca771292a00.mp3"
+      }
+     ]
     },
     {
      "titulo": "Buenas noches, Cráneo: cuentos para dormir",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1715070171"
+     "autor": "Podcast",
+     "podcast": "1715070171",
+     "partes": [
+      {
+       "titulo": "Los Aviones (Asombro)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20267899-los-aviones-asombro.mp3"
+      },
+      {
+       "titulo": "Los Terrarios (Calidez,Descanso)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20231313-los-terrarios-calidez-descanso.mp3"
+      },
+      {
+       "titulo": "Fases del Sueño (Serenidad)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20197694-fases-del-sueno-serenidad.mp3"
+      },
+      {
+       "titulo": "Animales Míticos, el Unicornio (Asombro)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20162455-animales-miticos-el-unicornio-asombro.mp3"
+      },
+      {
+       "titulo": "Los Dinosaurios (Asombro)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20129522-los-dinosaurios-asombro.mp3"
+      },
+      {
+       "titulo": "Los Dragones (Valentía) - Reposición",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20092973-los-dragones-valentia-reposicion.mp3"
+      },
+      {
+       "titulo": "El Ballet (Curiosidad,Equilibrio)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20055240-el-ballet-curiosidad-equilibrio.mp3"
+      },
+      {
+       "titulo": "Día de Muertos (Especial)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/20019075-dia-de-muertos-especial.mp3"
+      },
+      {
+       "titulo": "El Florecimiento de las Flores (Serenidad)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/19980942-el-florecimiento-de-las-flores-serenidad.mp3"
+      },
+      {
+       "titulo": "Una Canción de Cuna para el Cuerpo (Paz,Cariño)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/19941174-una-cancion-de-cuna-para-el-cuerpo-paz-carino.mp3"
+      },
+      {
+       "titulo": "El Lago de Pátzcuaro (Cuidado,Nostalgia)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/19909104-el-lago-de-patzcuaro-cuidado-nostalgia.mp3"
+      },
+      {
+       "titulo": "Cocodrilos (Fuerza y Calma)",
+       "archivo": "https://www.buzzsprout.com/2635354/episodes/19870493-cocodrilos-fuerza-y-calma.mp3"
+      }
+     ]
     },
     {
      "titulo": "Cuentos Increíbles",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1578971025"
+     "autor": "Podcast",
+     "podcast": "1578971025",
+     "partes": [
+      {
+       "titulo": "Pie de elfo , Cuentos para niños",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO8886132496.mp3"
+      },
+      {
+       "titulo": "Buzón Saludos Increíbles",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO4727606754.mp3"
+      },
+      {
+       "titulo": "Elfos y mascotas , Cuentos para niños",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO6475013224.mp3"
+      },
+      {
+       "titulo": "Buzón Saludos Increíbles",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO7821745269.mp3"
+      },
+      {
+       "titulo": "Trailer - Travesuras Increíbles",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO7081616356.mp3"
+      },
+      {
+       "titulo": "La cigarra y la hormiga",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO8214539053.mp3"
+      },
+      {
+       "titulo": "Buzón Saludos Increíbles",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO9089924562.mp3"
+      },
+      {
+       "titulo": "El niño y los dulces , Fábulas , Cuentos para niños",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO2240675641.mp3"
+      },
+      {
+       "titulo": "Buzón Saludos Increíbles",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO5148169587.mp3"
+      },
+      {
+       "titulo": "El león y el ratón , Fábulas , Cuentos para niños",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO7947740760.mp3"
+      },
+      {
+       "titulo": "Buzón Saludos Increíbles",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO1502904925.mp3"
+      },
+      {
+       "titulo": "El hombre de nieve , Clásico , Cuentos para niños",
+       "archivo": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/titlepl.us/redirect.mp3/SONORO/40/traffic.megaphone.fm/SONORO6038947458.mp3"
+      }
+     ]
     },
     {
      "titulo": "Había una vez: cuentos infantiles",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1555761441"
+     "autor": "Podcast",
+     "podcast": "1555761441",
+     "partes": [
+      {
+       "titulo": "La leyenda del mar salado 303 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6b1b08a9b2a4554b8c60723c/media.mp3"
+      },
+      {
+       "titulo": "Las galletas de la abuela 302 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6b1b07e6dd5caa0f5cb4b289/media.mp3"
+      },
+      {
+       "titulo": "La hibernación de los ositos 301 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6b00c0d8a94212ad7c4ddb4e/media.mp3"
+      },
+      {
+       "titulo": "La oficina de objetos perdidos 300 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6b00c16c98701522404c5442/media.mp3"
+      },
+      {
+       "titulo": "La fiesta de las vaquitas 299 , Cuentos de animales",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6aff390e8f8ad2908fa92640/media.mp3"
+      },
+      {
+       "titulo": "El baúl de recuerdos 298 , Cuentos de animales",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6af68e399dce432809c354e4/media.mp3"
+      },
+      {
+       "titulo": "La alcancía de cerdito 297 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6adaebbcf92693313c2aeb73/media.mp3"
+      },
+      {
+       "titulo": "El primer Halloween de Valentina 296 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6adaeaed8d92a22156a6011c/media.mp3"
+      },
+      {
+       "titulo": "El Día de Muertos de las mascotas 295 , Cuentos de animales",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6adaea632ae01c30d94a0511/media.mp3"
+      },
+      {
+       "titulo": "Steri y el jaguar de la nariz tapada 294 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6abebaaf6d06b1436e91f561/media.mp3"
+      },
+      {
+       "titulo": "La voz interior de Lucio 293 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6ac687468f90a39dfc7a2224/media.mp3"
+      },
+      {
+       "titulo": "Morty, la perrita salchicha 292 , Cuentos infantiles",
+       "archivo": "https://sphinx.acast.com/p/open/s/6446e30da189ca00112be9de/e/6abeb7327a2f8831f4b6437b/media.mp3"
+      }
+     ]
     },
     {
      "titulo": "Cometa Colín: un extraterrestre aprende del mundo",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1484845220"
+     "autor": "Podcast",
+     "podcast": "1484845220",
+     "partes": [
+      {
+       "titulo": "T3 - E31 -¿Desde cuándo existen los bomberos?",
+       "archivo": "https://www.ivoox.com/t3-e31-desde-cuando-existen-bomberos_mf_89192129_feed_1.mp3"
+      },
+      {
+       "titulo": "T3 - E30 -¿Cómo surgió el alpinismo?",
+       "archivo": "https://www.ivoox.com/t3-e30-como-surgio-alpinismo_mf_87718857_feed_1.mp3"
+      },
+      {
+       "titulo": "T3 - E29 - Indios y vaqueros",
+       "archivo": "https://www.ivoox.com/t3-e29-indios-vaqueros_mf_86399396_feed_1.mp3"
+      },
+      {
+       "titulo": "T3 - E28 - ¿Existen las brujas?",
+       "archivo": "https://www.ivoox.com/t3-e28-existen-brujas_mf_85007615_feed_1.mp3"
+      },
+      {
+       "titulo": "T3 - E27 - ¿Quién inventó el surf?",
+       "archivo": "https://www.ivoox.com/t3-e27-quien-invento-surf_mf_83069481_feed_1.mp3"
+      },
+      {
+       "titulo": "T3 - E26 - ¿Quiénes eran los vikingos?",
+       "archivo": "https://www.ivoox.com/t3-e26-quienes-eran-vikingos_mf_81791776_feed_1.mp3"
+      },
+      {
+       "titulo": "T2 - E25 - ¿Cuáles son las siete maravillas del mundo?",
+       "archivo": "https://www.ivoox.com/t2-e25-cuales-son-siete_mf_72573297_feed_1.mp3"
+      },
+      {
+       "titulo": "T2 - E24 - ¿Por qué vuelan los aviones?",
+       "archivo": "https://www.ivoox.com/t2-e24-por-vuelan-los_mf_71287480_feed_1.mp3"
+      },
+      {
+       "titulo": "T2 - E23 - ¿Cómo se forman los volcanes?",
+       "archivo": "https://www.ivoox.com/t2-e23-como-se-forman-los_mf_69685151_feed_1.mp3"
+      },
+      {
+       "titulo": "T2 - E22 - Robos Históricos",
+       "archivo": "https://www.ivoox.com/t2-e22-robos-historicos_mf_68356863_feed_1.mp3"
+      },
+      {
+       "titulo": "T2 - E21 - Los trenes en el mundo",
+       "archivo": "https://www.ivoox.com/t2-e21-los-trenes-el_mf_66724998_feed_1.mp3"
+      },
+      {
+       "titulo": "T2 - E20 - ¿Qué fue el Renacimiento?",
+       "archivo": "https://www.ivoox.com/t2-e20-que-fue-renacimiento_mf_64304892_feed_1.mp3"
+      }
+     ]
     },
     {
      "titulo": "Tres Cuentos: leyendas de Latinoamérica",
-     "enlace": "https://podcasts.apple.com/mx/podcast/id1352098030"
+     "autor": "Podcast",
+     "podcast": "1352098030",
+     "partes": [
+      {
+       "titulo": "056 - EN - Woman - Kianny Antigua - Dominican Republic",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119406732/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F11bd2132-8265-7ca0-f22b-9fb567f2f0e6.mp3"
+      },
+      {
+       "titulo": "055 - EN - Belated Hypotheses - Sandra Uribe Perez - Colombia",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119406660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F53b92a29-e4c7-56ea-ffbe-dd88f2074e63.mp3"
+      },
+      {
+       "titulo": "054 - SP - Una Poeta Entre Dos Mundos - Liliana Valenzuela - México y Estados Unidos",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119642066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-7%2F34ba2d2d-db12-bc4f-cba3-d8188adfbd87.mp3"
+      },
+      {
+       "titulo": "054 - EN - A Poet Between Two Worlds - Liliana Valenzuela - Mexico and United States",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119405987/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F3953355f-329b-21ff-af37-274dfb667663.mp3"
+      },
+      {
+       "titulo": "053 - SP - Gabriela Mistral, Santiago Dabove, Emilia Pardo Bazan - Tres Autores",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119641767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-7%2F2f546cb0-f665-dcdb-4b06-6134f64c5231.mp3"
+      },
+      {
+       "titulo": "053 - EN - Gabriela Mistral, Santiago Dabove, Emilia Pardo Bazan - Three Authors",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119400610/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F0eae17be-2ccc-ae43-4ec3-2af7ea50da76.mp3"
+      },
+      {
+       "titulo": "052 - SP - La Resucitada - Emilia Pardo Bazán - España",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119641674/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-7%2Fbffe93f1-310f-e084-1892-a87d725d52a4.mp3"
+      },
+      {
+       "titulo": "052 - EN - The Woman Who Came Back to Life - Espana",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119400527/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F5fb7d625-c6a9-090a-55a9-5bd9e1fb25db.mp3"
+      },
+      {
+       "titulo": "051 - SP - El Ángel Caído - Amado Nervo - México",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119641526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-7%2Fa58b07f7-898c-43d4-7e97-1b4850515705.mp3"
+      },
+      {
+       "titulo": "051 - EN - The Fallen Angel - Amado Nervo - Mexico",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119400491/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F56934b10-eac8-6fbd-401c-99bb70a1bb18.mp3"
+      },
+      {
+       "titulo": "050 - SP - Lo Secreto - María Luisa Bombal - Chile",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/120086653/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-16%2Ff97fa551-a0a8-0b20-cb3e-a42cf156abc7.mp3"
+      },
+      {
+       "titulo": "050 - EN - The Secret - Maria Luisa Bombal - Chile",
+       "archivo": "https://anchor.fm/s/1117cf0e4/podcast/play/119400422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-3%2F69d8683c-9679-ceb8-6200-6f3553ab38c1.mp3"
+      }
+     ]
     }
    ]
   },

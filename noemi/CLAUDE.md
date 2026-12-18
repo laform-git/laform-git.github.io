@@ -25,6 +25,7 @@
   - `{"titulo","autor","enlace":"https://…"}` one outside link (opens another app);
   - `{"titulo","autor","lectura":"<name>"}` a reading from home/datos/lecturas/<name>.json;
   - `{"titulo","autor","juego":"que-sonido"}` the game.
+- Podcasts (Oscar 261218) play inside her app, never in the Podcasts app (she could not get back from it): each item in «Podcasts» is a book with its latest 12 episodes, linked from the podcast's public feed. Refresh them with `python3 noemi/_fuente/podcasts.py`; to add one, put {"titulo": "…", "podcast": "<Apple Podcasts id>"} in that category and run it.
 - Audio files: links to free content (LibriVox, archive.org) or Oscar's own recordings in home/audio/ (under 100 MB each; keep the repo under ~1 GB). Never copyrighted files (Bishop Barron / Word on Fire, Audible, purchased music): those go as links ("enlace") or in the private iCloud folder.
 - Readings: categories named «Lee …». Titles in Spanish, short and clear: VoiceOver reads them as buttons.
 
