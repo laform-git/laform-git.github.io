@@ -29,6 +29,7 @@
 - Readings: categories named «Lee …». Titles in Spanish, short and clear: VoiceOver reads them as buttons.
 
 ## Standing rules for everything she uses (Oscar)
+- Function over looks (Oscar 261218): her app is for finger touch and VoiceOver, not for the eyes. Easy navigation and big, predictable buttons in the same places come first; no effort on images, balance or decoration. (The Study Library pages stay visual.)
 - Written for age 9–10, Spanish (Mexico). Nothing visual in the text: no «mira», «cierra los ojos», no colour as the only clue.
 - Every reading is paged (one part per screen) and includes an age-appropriate meditation (sound, touch and smell imagery, never visual), and a «Para pensar en tu corazón» question per part.
 - NO personal content: no family names beyond her first name, no addresses, no family voice messages, no recordings or notes from Oscar's personal files, no Mexican music section.
