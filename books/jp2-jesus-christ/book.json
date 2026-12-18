@@ -8,12 +8,12 @@
   "es": "Juan Pablo II: <span>Jesucristo</span>"
  },
  "eyebrow": {
-  "en": "Wednesday audiences · 1 note",
-  "es": "Audiencias de los miércoles · 1 nota"
+  "en": "Wednesday audiences · 7 notes",
+  "es": "Audiencias de los miércoles · 7 notas"
  },
  "lede": {
-  "en": "Study notes on John Paul II's Wednesday catechesis on Jesus Christ, starting with the prologue on sin and the promise of a Redeemer (1986). More chapters to come.",
-  "es": "Notas de estudio sobre la catequesis de los miércoles de Juan Pablo II sobre Jesucristo, empezando por el prólogo sobre el pecado y la promesa del Redentor (1986). Vendrán más capítulos."
+  "en": "John Paul II's 97 Wednesday talks on Jesus Christ (1986–1989), in plain words: who Jesus is, what he taught and did, his Passion, Resurrection and Ascension.",
+  "es": "Las 97 catequesis de los miércoles de Juan Pablo II sobre Jesucristo (1986–1989), en palabras sencillas: quién es Jesús, qué enseñó e hizo, su Pasión, Resurrección y Ascensión."
  },
  "langs": [
   "en",
@@ -43,6 +43,144 @@
       "aka": [
        "Jesucristo-0a El pecado y la promesa del Redentor"
       ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "The Life of Christ",
+    "es": "La vida de Cristo"
+   },
+   "summary": {
+    "en": "Six chapters, from Bethlehem to the Ascension, in plain words.",
+    "es": "Seis capítulos, de Belén a la Ascensión, en palabras sencillas."
+   },
+   "notes": [
+    {
+     "id": "c1",
+     "en": {
+      "title": "The Incarnation: Who Is Jesus?",
+      "h1": "The Incarnation: Who Is Jesus?",
+      "file": "en/c1.md",
+      "aka": [
+       "Chapter 1"
+      ],
+      "blurb": "Who Jesus is: his name, his birth, his hidden years, and the titles King, Priest and Prophet."
+     },
+     "es": {
+      "title": "La Encarnación: ¿quién es Jesús?",
+      "h1": "La Encarnación: ¿quién es Jesús?",
+      "file": "es/c1.md",
+      "aka": [
+       "Capítulo 1"
+      ],
+      "blurb": "Quién es Jesús: su nombre, su nacimiento, sus años ocultos y los títulos de Rey, Sacerdote y Profeta."
+     }
+    },
+    {
+     "id": "c2",
+     "en": {
+      "title": "Public Life: The Son Who Shows Us the Father",
+      "h1": "Public Life: The Son Who Shows Us the Father",
+      "file": "en/c2.md",
+      "aka": [
+       "Chapter 2"
+      ],
+      "blurb": "The Father's voice, the Word made flesh, and the things only God can do."
+     },
+     "es": {
+      "title": "La vida pública: el Hijo que nos muestra al Padre",
+      "h1": "La vida pública: el Hijo que nos muestra al Padre",
+      "file": "es/c2.md",
+      "aka": [
+       "Capítulo 2"
+      ],
+      "blurb": "La voz del Padre, la Palabra hecha carne y las cosas que solo Dios puede hacer."
+     }
+    },
+    {
+     "id": "c3",
+     "en": {
+      "title": "Teaching and Miracles: Stories That Open the Heart",
+      "h1": "Teaching and Miracles: Stories That Open the Heart",
+      "file": "en/c3.md",
+      "aka": [
+       "Chapter 3"
+      ],
+      "blurb": "Teaching with authority, the parables, the miracles, and true God and true man."
+     },
+     "es": {
+      "title": "Enseñanzas y milagros: historias que abren el corazón",
+      "h1": "Enseñanzas y milagros: historias que abren el corazón",
+      "file": "es/c3.md",
+      "aka": [
+       "Capítulo 3"
+      ],
+      "blurb": "Enseñar con autoridad, las parábolas, los milagros, y verdadero Dios y verdadero hombre."
+     }
+    },
+    {
+     "id": "c4",
+     "en": {
+      "title": "The Passion: Love That Chose the Cross",
+      "h1": "The Passion: Love That Chose the Cross",
+      "file": "en/c4.md",
+      "aka": [
+       "Chapter 4"
+      ],
+      "blurb": "Gethsemane, the trials, the words from the Cross, and the descent to the dead."
+     },
+     "es": {
+      "title": "La Pasión: un amor que escogió la cruz",
+      "h1": "La Pasión: un amor que escogió la cruz",
+      "file": "es/c4.md",
+      "aka": [
+       "Capítulo 4"
+      ],
+      "blurb": "Getsemaní, los juicios, las palabras desde la cruz y el descenso a los muertos."
+     }
+    },
+    {
+     "id": "c5",
+     "en": {
+      "title": "The Resurrection: The Day Everything Changed",
+      "h1": "The Resurrection: The Day Everything Changed",
+      "file": "en/c5.md",
+      "aka": [
+       "Chapter 5"
+      ],
+      "blurb": "The empty tomb, the witnesses, and the new life Easter brings."
+     },
+     "es": {
+      "title": "La Resurrección: el día que todo cambió",
+      "h1": "La Resurrección: el día que todo cambió",
+      "file": "es/c5.md",
+      "aka": [
+       "Capítulo 5"
+      ],
+      "blurb": "El sepulcro vacío, los testigos y la vida nueva de la Pascua."
+     }
+    },
+    {
+     "id": "c6",
+     "en": {
+      "title": "The Ascension: Jesus Is Lord",
+      "h1": "The Ascension: Jesus Is Lord",
+      "file": "en/c6.md",
+      "aka": [
+       "Chapter 6"
+      ],
+      "blurb": "The Ascension, a human being in God's glory, and the final word: Jesus is Lord."
+     },
+     "es": {
+      "title": "La Ascensión: Jesús es el Señor",
+      "h1": "La Ascensión: Jesús es el Señor",
+      "file": "es/c6.md",
+      "aka": [
+       "Capítulo 6"
+      ],
+      "blurb": "La Ascensión, un ser humano en la gloria de Dios y la última palabra: Jesús es el Señor."
      }
     }
    ]
