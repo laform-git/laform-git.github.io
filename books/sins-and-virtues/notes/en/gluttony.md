@@ -4,9 +4,15 @@
 
 **In plain words:** food, drink and feasting are good gifts from God, and the Church loves a good celebration. Gluttony is letting the appetite take over: eating or drinking too much, too fast, too fussily, or using food to fill a hunger only God can fill. The cure is **temperance**, trained by **asceticism**: small, freely chosen "no's" like fasting, so that we stay in charge and our deepest hunger can turn toward God.
 
+## A Story: A Rule With Bread and Wine
+
+Around the year 530, Saint Benedict wrote a short rule for his monks that shaped Europe for centuries. When he got to food, he did not ask for starvation. He set out two cooked dishes at the main meal, fruit or vegetables when there were some, and a generous pound of bread a day.
+
+On wine he was disarmingly honest. He admitted he had read that wine is not for monks at all, but since monks in his day could not be persuaded of that, he asked them at least to drink in moderation (*Rule of Saint Benedict* 39–40). That is temperance: not hatred of good things, but enjoying them in their right measure.
+
 ## Where gluttony sits
 
-Gluttony is the **sixth** deadly sin, near the top of Dante's mountain. Bishop Barron explains that pride, envy and anger are at the bottom because they twist the *spirit*. Gluttony and lust are more about **passions overpowering reason**. They are still deadly sins, but the great spiritual masters treat them with more compassion. 🟡 Aquinas agrees: gluttony is less grave *in kind* because the appetite it disorders is natural and necessary. But less grave doesn't mean harmless; it dulls the mind and often opens the door to other sins.
+Gluttony is the **sixth** deadly sin, near the top of Dante's mountain. Bishop Barron explains that pride, envy and anger are at the bottom because they twist the *spirit*. Gluttony and lust are more about **passions overpowering reason**. They are still deadly sins, but the great spiritual masters treat them with more compassion. Aquinas agrees: gluttony is less grave *in kind* because the appetite it disorders is natural and necessary. But less grave doesn't mean harmless; it dulls the mind and often opens the door to other sins.
 
 ## What gluttony is
 
@@ -46,8 +52,7 @@ Our appetites are the same. If they run everything, life shrinks to chasing them
 
 Aquinas also lists gluttony's "children": silly, excessive giddiness, coarse talk, impurity, babbling, and a dull, foggy mind.
 
-> *"Do not be among drunkards or among gluttonous eaters of meat, for the drunkard and the glutton will come to poverty."* — Proverbs 23:20-21
-
+> *"Do not be among drunkards or among gluttonous eaters of meat, for the drunkard and the glutton will come to poverty."* (Proverbs 23:20-21)
 🕯 **Reflect:** Of Aquinas's five forms, which is *mine*? Maybe not "too much"; maybe too eagerly, too fussily, too soon. Where has an ordinary good become a little master over me?
 
 ## The cure: temperance and asceticism
@@ -107,7 +112,7 @@ Dante also gives Mary as the example here: at the wedding in Cana, she cared abo
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 7 "Gluttony & Asceticism."
-- Catechism of the Catholic Church 1434, 1438, 1805, 1809.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.148.
-- St. Augustine, *Confessions* I.1.
-- Dante Alighieri, *Purgatorio*, cantos XXII-XXIV.
+- Catechism of the Catholic Church 1434, 1438, 1805, 1809: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.148](https://www.newadvent.org/summa/3148.htm).
+- St. Augustine, *Confessions* I.1: [New Advent](https://www.newadvent.org/fathers/110101.htm)
+- Dante Alighieri, *Purgatorio*, cantos XXII-XXIV: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

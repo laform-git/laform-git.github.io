@@ -4,9 +4,15 @@
 
 **En palabras sencillas:** la soberbia es ponerse en el lugar de Dios: *mi plan, mis reglas, mi vida.* Es el pecado más antiguo y la raíz de todos los demás. Promete grandeza, pero nos deja pequeños, ansiosos y, como dice el obispo Barron, *aburridos*. La humildad no es pensar mal de uno mismo. Es ver la verdad: todo lo bueno que hay en ti es un regalo, y Dios tiene una gran aventura para tu vida. La persona humilde es libre, ligera y está plenamente viva.
 
+## Una historia: la paja
+
+Tomás de Aquino fue probablemente la mente más grande de la Edad Media. Su *Suma teológica* tiene millones de palabras, y la Iglesia todavía enseña con ella. Pero el 6 de diciembre de 1273, después de celebrar Misa en Nápoles, dejó de escribir. Cuando su amigo y secretario Reginaldo le rogó que terminara, Tomás respondió que, después de lo que había visto, todo lo que había escrito le parecía paja.
+
+El teólogo más brillante de su época no creía que su obra lo hiciera grande. Algo más grande le había mostrado lo pequeña que era. Murió tres meses después. Eso es la humildad: no despreciar tus dones, sino verlos en su verdadero tamaño junto a Dios.
+
 ## Dónde está la soberbia
 
-La soberbia es **el primero y el peor** de los siete pecados capitales, "raíz y reina" de todos. 🟡 Santo Tomás de Aquino la llama "el principio de todo pecado": dentro de cada pecado hay un corazón que se aparta de Dios y se vuelve hacia sí mismo, y eso es la soberbia en semilla.
+La soberbia es **el primero y el peor** de los siete pecados capitales, "raíz y reina" de todos. Santo Tomás de Aquino la llama "el principio de todo pecado": dentro de cada pecado hay un corazón que se aparta de Dios y se vuelve hacia sí mismo, y eso es la soberbia en semilla.
 
 La Iglesia llama **capitales** a estos siete pecados, del latín *caput*, "cabeza", *"porque generan otros pecados, otros vicios"* (Catecismo 1866). El Catecismo los enumera: soberbia, avaricia, envidia, ira, lujuria, gula y pereza. La soberbia va primero.
 
@@ -16,7 +22,7 @@ El obispo Barron imagina los siete pecados como lo hizo el poeta Dante: siete te
 
 ### Hacerse Dios
 
-La primera tentación fue *"seréis como dioses"* (Génesis 3,5). El Catecismo dice que Adán y Eva quisieron ser como Dios, *"pero sin Dios, antes que Dios y no según Dios"* (Catecismo 398). Cinco palabras resumen la soberbia: **como Dios, pero sin Dios.**
+La primera tentación fue la promesa de ser como dioses (Génesis 3,5). El Catecismo dice que Adán y Eva quisieron ser como Dios, *"pero sin Dios, antes que Dios y no según Dios"* (Catecismo 398). Cinco palabras resumen la soberbia: **como Dios, pero sin Dios.**
 
 - **Lucifer**, uno de los ángeles más grandes de Dios, dijo *"Non serviam"*: *"No serviré."* Yo decidiré qué es bueno y qué es malo, no Dios.
 - **San Miguel** le respondió. Su nombre significa *"¿Quién como Dios?"* Cuando nos tienta manejar el universo nosotros solos, podemos oír la pregunta de Miguel riéndose suavemente de nosotros.
@@ -34,8 +40,8 @@ San Gregorio Magno, como explica Santo Tomás, describe cuatro escalones de la s
 
 La soberbia empieza como una pequeña mentira sobre de dónde vienen nuestros dones y termina en desprecio por los demás.
 
-> *"El principio de la soberbia es apartarse del Señor."* — Eclesiástico (Sirácida) 10,12
-> *"Dios resiste a los soberbios y da su gracia a los humildes."* — 1 Pedro 5,5
+> La soberbia empieza cuando el hombre se aparta del Señor (Eclesiástico 10,12).
+> Dios se opone a los soberbios y da su gracia a los humildes (1 Pedro 5,5).
 
 ### Se esconde hasta en las buenas obras
 
@@ -78,9 +84,9 @@ En la montaña de Dante, los soberbios cargan enormes piedras en la espalda. La 
 
 ### Los modelos: Jesús y María
 
-**Jesús.** Dios respondió a la soberbia del Edén con la humildad de Belén y de la Cruz. *"Se despojó de sí mismo tomando la condición de esclavo... y se humilló a sí mismo, haciéndose obediente hasta la muerte, y una muerte de cruz"* (Filipenses 2,7-8). Adán estiró la mano para arrebatar; Cristo se inclinó para servir.
+**Jesús.** Dios respondió a la soberbia del Edén con la humildad de Belén y de la Cruz. Se vació de sí mismo, tomó la condición de esclavo y se rebajó, obediente hasta la muerte, y muerte de cruz (Filipenses 2,7-8). Adán estiró la mano para arrebatar; Cristo se inclinó para servir.
 
-**María.** Cuando el ángel le dijo que sería la Madre de Dios, respondió: *"Hágase en mí según tu palabra"* (Lucas 1,38). No *mi* palabra, *Tu* palabra. Su *Magníficat* canta: *"ha mirado la humildad de su esclava"* (Lucas 1,48). No es la voz de alguien débil. Es la voz de una joven lista para la aventura más grande de la historia.
+**María.** Cuando el ángel le dijo que sería la Madre de Dios, respondió que se hiciera en ella según la palabra de Dios (Lucas 1,38). No *mi* palabra, *Tu* palabra. Su *Magníficat* canta que Dios se fijó en la pequeñez de su sierva (Lucas 1,48). No es la voz de alguien débil. Es la voz de una joven lista para la aventura más grande de la historia.
 
 ### Santos para recordar
 
@@ -115,7 +121,7 @@ En la montaña de Dante, los soberbios cargan enormes piedras en la espalda. La 
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 2 "Soberbia y humildad".
-- Catecismo de la Iglesia Católica 397-400, 1456-1458, 1866, 2544-2559.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.162.
-- San Agustín, *La Ciudad de Dios* XIV,28.
-- Dante Alighieri, *Purgatorio*, cantos X-XII.
+- Catecismo de la Iglesia Católica 397-400, 1456-1458, 1866, 2544-2559: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.162](https://www.newadvent.org/summa/3162.htm).
+- San Agustín, *La Ciudad de Dios* XIV,28: [New Advent](https://www.newadvent.org/fathers/120114.htm)
+- Dante Alighieri, *Purgatorio*, cantos X-XII: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

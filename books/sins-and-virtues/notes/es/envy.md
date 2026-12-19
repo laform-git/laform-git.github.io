@@ -4,9 +4,15 @@
 
 **En palabras sencillas:** la envidia es sentir tristeza cuando a otro le va bien y alegría secreta cuando fracasa. Nace del miedo: olvidar que Dios nos ama tal como somos. A nadie daña tanto como al envidioso. El remedio es la **admiración**: ver todo lo bueno de los demás como regalo de Dios, alabarlo y celebrarlo como si fuera nuestro. Y en la familia de Dios, de hecho lo es.
 
+## Una historia: la canción que arruinó a un rey
+
+El rey Saúl de Israel era alto, valiente y elegido por Dios. Entonces un joven pastor llamado David venció al gigante Goliat. Cuando el ejército volvía a casa, las mujeres de Israel salieron a bailar cantando que Saúl había matado a miles, y David a decenas de miles (1 Samuel 18,7).
+
+Saúl no lo soportó. Desde ese día, dice la Escritura, miró a David con recelo (1 Samuel 18,9). Tenía un reino, un ejército y el favor de Dios, pero una sola canción sobre el éxito de otro lo envenenó todo. Pasó años persiguiendo al joven que solo le había servido con lealtad. Eso es la envidia: no querer lo que el otro tiene, sino no soportar que lo tenga.
+
 ## Dónde está la envidia
 
-La envidia es el **segundo** pecado capital, junto a la soberbia en la base de la montaña de Dante, donde todo pesa más. El obispo Barron la llama **la hija más cercana de la soberbia**. 🟡 Santo Tomás de Aquino la cuenta entre los pecados más graves porque ataca al amor mismo: el amor se alegra del bien del otro, y la envidia se entristece por él.
+La envidia es el **segundo** pecado capital, junto a la soberbia en la base de la montaña de Dante, donde todo pesa más. El obispo Barron la llama **la hija más cercana de la soberbia**. Santo Tomás de Aquino la cuenta entre los pecados más graves porque ataca al amor mismo: el amor se alegra del bien del otro, y la envidia se entristece por él.
 
 ## Qué es la envidia
 
@@ -22,7 +28,7 @@ Los alemanes tienen una palabra para el otro lado de la envidia: *schadenfreude*
 
 ### El pecado más triste
 
-Todos los demás pecados al menos *prometen* algún placer: la gula tiene su banquete, la lujuria su emoción. La envidia no da nada. Solo carcome. *"Corazón tranquilo, vida del cuerpo; la envidia, caries de los huesos"* (Proverbios 14,30). San Juan Crisóstomo decía que la envidia se come a la persona *"como la polilla se come el vestido"*.
+Todos los demás pecados al menos *prometen* algún placer: la gula tiene su banquete, la lujuria su emoción. La envidia no da nada. Solo carcome. Un corazón en paz da vida al cuerpo, pero la envidia pudre los huesos (Proverbios 14,30). San Juan Crisóstomo decía que la envidia se come a la persona *"como la polilla se come el vestido"*.
 
 ### De dónde viene: el miedo
 
@@ -32,7 +38,7 @@ El obispo Barron dice que la raíz es el **miedo**. Olvidamos que valemos porque
 
 - **En la Escritura:** la envidia llevó a **Caín a matar a Abel**, la primera muerte de la historia (Génesis 4). Enfrentó a **Jacob** con Esaú, a **los hermanos de José** con José (lo echaron a un pozo y lo vendieron), al **rey Saúl** con el joven David, y hasta a los apóstoles con Santiago y Juan.
 - **En la literatura:** en Shakespeare, Yago destruye a Otelo por celos, y Macbeth asesina al rey Duncan.
-- **El pecado del diablo:** *"Por envidia del diablo entró la muerte en el mundo"* (Sabiduría 2,24).
+- **El pecado del diablo:** por la envidia del diablo entró la muerte en el mundo (Sabiduría 2,24).
 
 Por eso estos pecados se llaman **capitales**, del latín *caput*, "cabeza": son la cabeza de muchos otros pecados. El Catecismo, citando a los santos, dice que de la envidia nacen *"el odio, la maledicencia, la calumnia, la alegría causada por el mal del prójimo y la tristeza causada por su prosperidad"* (Catecismo 2539).
 
@@ -52,7 +58,7 @@ En la montaña de Dante, los envidiosos se sientan al borde del precipicio con *
 
 ### Somos un solo cuerpo
 
-La verdad más profunda, dice Barron, es que todos estamos unidos. El mismo Dios que en este momento te está amando y dando la existencia ama a cada persona a tu alrededor. San Pablo dice que somos un solo cuerpo: *"Si un miembro es honrado, todos los demás comparten su alegría"* (1 Corintios 12,26).
+La verdad más profunda, dice Barron, es que todos estamos unidos. El mismo Dios que en este momento te está amando y dando la existencia ama a cada persona a tu alrededor. San Pablo dice que somos un solo cuerpo: cuando un miembro recibe honor, todos se alegran con él (1 Corintios 12,26).
 
 Imagina que el hígado tuviera envidia del estómago y tratara de sabotearlo. ¡Todo el cuerpo se vendría abajo! En un cuerpo sano, cada parte se alegra de las demás. El santo dice: **cuando tú triunfas, yo triunfo; cuando tú sufres, yo sufro.**
 
@@ -60,11 +66,11 @@ Imagina que el hígado tuviera envidia del estómago y tratara de sabotearlo. ¡
 
 El obispo Barron llama a la virtud viva contra la envidia **admiración**. Todo don que alguien tiene viene de Dios. "¡Me lo gané con mi esfuerzo!" Muy bien, pero ¿de dónde sacaste la capacidad de esforzarte? ¿Tu inteligencia? ¿Tu fuerza de voluntad? Todo es regalo. Entonces, ¿para qué competir? Mira a tu alrededor y **admira** lo que Dios ha hecho en los demás, y también en ti: *Gracias, Señor. Usa este don a través de mí.*
 
-El versículo favorito de Barron para esto, digno de pegarse en el refrigerador: *"Tú, Señor, eres quien realiza todas nuestras obras"* (Isaías 26,12).
+El versículo favorito de Barron para esto, digno de pegarse en el refrigerador: todo lo que logramos, Señor, eres tú quien lo hace en nosotros (Isaías 26,12).
 
 ### El amor que se alegra
 
-La famosa descripción del amor de San Pablo empieza así: *"El amor es paciente, es servicial; el amor no es envidioso"* (1 Corintios 13,4). El Catecismo dice que combatimos la envidia *"mediante la benevolencia, la humildad y el abandono en la providencia de Dios"* (Catecismo 2554).
+La famosa descripción del amor de San Pablo empieza así: el amor es paciente, es bondadoso, el amor no tiene envidia (1 Corintios 13,4). El Catecismo dice que combatimos la envidia *"mediante la benevolencia, la humildad y el abandono en la providencia de Dios"* (Catecismo 2554).
 
 **Santa Teresita de Lisieux** veía a la Iglesia como el jardín de Dios: Él quiere rosas grandes y florecitas silvestres, cada una hermosa en su lugar. Querer ser la flor de otro es perderse la belleza que Dios pensó para **ti**.
 
@@ -74,7 +80,7 @@ La famosa descripción del amor de San Pablo empieza así: *"El amor es paciente
 
 ### María en Caná
 
-En la boda de Caná se acabó el vino, una vergüenza enorme para los novios. Un invitado envidioso habría susurrado: "¿Ya supiste? ¡Se les acabó el vino! Nuestra fiesta estuvo mejor." María hizo lo contrario. Le dijo a Jesús: *"No tienen vino"*, y a los sirvientes: *"Hagan lo que él les diga"* (Juan 2,3-5). Nada de chismes ni de gusto escondido: solo amor que se apresura a ayudar.
+En la boda de Caná se acabó el vino, una vergüenza enorme para los novios. Un invitado envidioso habría susurrado: "¿Ya supiste? ¡Se les acabó el vino! Nuestra fiesta estuvo mejor." María hizo lo contrario. Le avisó a Jesús que no tenían vino, y a los sirvientes les dijo que hicieran lo que él les dijera (Juan 2,3-5). Nada de chismes ni de gusto escondido: solo amor que se apresura a ayudar.
 
 🕯 **Reflexiona:** ¿Puedo alabar, en voz alta y de corazón, a alguien cuyo don envidio? Alabar justo lo que envidio es como el amor rompe el poder de la envidia.
 
@@ -104,6 +110,6 @@ En la boda de Caná se acabó el vino, una vergüenza enorme para los novios. Un
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 3 "Envidia y admiración".
-- Catecismo de la Iglesia Católica 1866, 1937-1948, 2538-2540, 2554.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.36.
-- Dante Alighieri, *Purgatorio*, cantos XIII-XIV.
+- Catecismo de la Iglesia Católica 1866, 1937-1948, 2538-2540, 2554: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.36](https://www.newadvent.org/summa/3036.htm).
+- Dante Alighieri, *Purgatorio*, cantos XIII-XIV: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

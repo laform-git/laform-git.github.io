@@ -4,9 +4,15 @@
 
 **In plain words:** sloth isn't just being lazy. A person can be busy all day long and still be slothful. Sloth is **boredom with God**: a heavy "why bother?" about prayer, Mass and the spiritual life. Bishop Barron's cure is **zeal for the mission**. Everyone God touches, He also sends. Each of us was made for a definite purpose, and when we find it, the heaviness lifts and life catches fire.
 
+## A Story: The Noonday Demon
+
+In the Egyptian desert in the 300s, a monk named Evagrius wrote about the temptation that hit monks around midday. He called it the "noonday demon." The monk keeps looking out the window to see how far the sun has moved. The day feels fifty hours long. He starts wondering whether anyone will visit, whether he would be happier somewhere else, whether any of this is worth it.
+
+The monks named it *acedia*: not tiredness, but a heavy boredom with God and with your own calling. It still shows up today, often on a phone screen instead of a window. Recognizing it is the first step to beating it.
+
 ## Where sloth sits
 
-Sloth is the **fourth** deadly sin. On Dante's mountain it sits exactly halfway up, which makes it the very center of his whole poem. 🟡 The tradition counts it among the serious "spiritual" sins, because it attacks our friendship with God directly. And it's the most misunderstood of the seven.
+Sloth is the **fourth** deadly sin. On Dante's mountain it sits exactly halfway up, which makes it the very center of his whole poem. The tradition counts it among the serious "spiritual" sins, because it attacks our friendship with God directly. And it's the most misunderstood of the seven.
 
 The great Protestant theologian Karl Barth even thought sloth, not pride, was the deadliest sin. Pride, envy and anger usually crash, and in the crash people often come back to God. Sloth just sits there, bored and indifferent: *"I couldn't care less."*
 
@@ -101,8 +107,8 @@ On Dante's mountain, the slothful have to **run**, nonstop, like on a treadmill.
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 5 "Sloth & Zeal."
-- Catechism of the Catholic Church 1866, 2094, 2733.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.35.
-- John Cassian, *Institutes* X; Rule of St. Benedict, ch. 48.
-- St. John Henry Newman, *Meditations and Devotions*.
-- Dante Alighieri, *Purgatorio*, cantos XVII-XVIII.
+- Catechism of the Catholic Church 1866, 2094, 2733: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.35](https://www.newadvent.org/summa/3035.htm).
+- John Cassian, [*Institutes* X](https://www.newadvent.org/fathers/350710.htm); Rule of St. Benedict, ch. 48.
+- St. John Henry Newman, *Meditations and Devotions*: [Newman Reader](https://www.newmanreader.org/works/meditations/index.html)
+- Dante Alighieri, *Purgatorio*, cantos XVII-XVIII: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

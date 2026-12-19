@@ -4,9 +4,15 @@
 
 **In plain words:** sex is good, a beautiful gift from God meant for the faithful, life-giving love of husband and wife. Lust is **using another person** for my own pleasure, treating someone as an object instead of a person. Chastity isn't being against sex or pretending we don't have desires. It's **respect**: desire brought into harmony with love, so that we see every person as God's image, never as a thing. It's a lifelong path, with falls and fresh starts, and grace makes the victory real.
 
+## A Story: "But Not Yet"
+
+As a young man, Augustine of Hippo was brilliant, ambitious and tied down by his desires. He knew the truth about God before he could live it. He later admitted that he used to pray, "Grant me chastity and continency, but not yet" ([*Confessions* 8.7](https://www.newadvent.org/fathers/110108.htm)).
+
+Then, in a garden in Milan in 386, he heard a child's voice say "take up and read," opened Paul's letters, and found the strength to change. He went on to become one of the greatest saints of the Church (see [Augustine: The Garden in Milan](../augustine/#en/a2)). His story is proof that this chain, however strong it feels, can be broken.
+
 ## Where lust sits
 
-Lust is the **seventh** and last deadly sin, at the very top of Dante's mountain. Many people think it's the worst sin, but the tradition ranks it the **least grave in kind**. 🟡 St. Thomas Aquinas explains: the bodily sins misuse appetites that are natural and good, while pride and envy turn the soul directly against God.
+Lust is the **seventh** and last deadly sin, at the very top of Dante's mountain. Many people think it's the worst sin, but the tradition ranks it the **least grave in kind**. St. Thomas Aquinas explains: the bodily sins misuse appetites that are natural and good, while pride and envy turn the soul directly against God.
 
 That doesn't make lust harmless. Fully consented to in a serious matter, it is a mortal sin (Catechism 2351-2352), and its power to enslave and wound is enormous, as anyone who has struggled knows. **Last in kind, never last in danger.**
 
@@ -44,8 +50,7 @@ Aquinas lists lust's "children": blindness of mind, thoughtlessness, inconstancy
 
 The Church is realistic and merciful: habit, anxiety, immaturity and other factors *"can lessen, if not even reduce to a minimum, moral culpability"* (Catechism 2352). That's mercy, not permission. God sees the whole struggle of the heart.
 
-> *"Do you not know that your body is a temple of the Holy Spirit within you?"* — 1 Corinthians 6:19
-
+> *"Do you not know that your body is a temple of the Holy Spirit within you?"* (1 Corinthians 6:19)
 🕯 **Reflect:** Where do I treat a person, in a picture or in my imagination, as a *thing* for my pleasure instead of a soul made in God's image?
 
 ## The cure: chastity
@@ -125,8 +130,8 @@ So, says Barron: **realize that God is loving you into existence right now. Rela
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 8 "Lust & Chastity."
-- Catechism of the Catholic Church 1496, 2337, 2342, 2348-2352, 2360-2363, 2518-2519.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.153-154.
+- Catechism of the Catholic Church 1496, 2337, 2342, 2348-2352, 2360-2363, 2518-2519: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.153](https://www.newadvent.org/summa/3153.htm)-154.
 - St. John Paul II, *Love and Responsibility*; *Theology of the Body*.
-- St. Augustine, *Confessions* VIII.
-- Dante Alighieri, *Purgatorio*, cantos XXV-XXVII.
+- St. Augustine, *Confessions* VIII: [New Advent](https://www.newadvent.org/fathers/110108.htm)
+- Dante Alighieri, *Purgatorio*, cantos XXV-XXVII: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

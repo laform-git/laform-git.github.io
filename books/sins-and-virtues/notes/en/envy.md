@@ -4,9 +4,15 @@
 
 **In plain words:** envy is feeling sad when someone else does well, and secretly glad when they fail. It grows from fear: forgetting that we are loved by God just as we are. It hurts nobody more than the envious person. The cure is **admiration**: seeing every good thing in others as God's gift, praising it, and celebrating it as if it were our own. After all, in God's family it is.
 
+## A Story: The Song That Ruined a King
+
+King Saul of Israel was tall, brave and chosen by God. Then a shepherd boy named David killed the giant Goliath. As the army came home, the women of Israel danced in the streets singing that Saul had slain his thousands, and David his ten thousands (1 Sam 18:7).
+
+Saul could not bear it. From that day on, Scripture says, he kept a jealous eye on David (1 Sam 18:9). He had a kingdom, an army and God's favor, yet one song about someone else's success poisoned it all. He spent years hunting the young man who had only ever served him loyally. That is envy: not wanting what the other has, but being unable to stand that they have it.
+
 ## Where envy sits
 
-Envy is the **second** deadly sin, right next to pride at the bottom of Dante's mountain, where things are heaviest. Bishop Barron calls it **pride's closest daughter**. 🟡 St. Thomas Aquinas ranks it among the gravest sins because it attacks love itself: love rejoices in another's good, and envy grieves over it.
+Envy is the **second** deadly sin, right next to pride at the bottom of Dante's mountain, where things are heaviest. Bishop Barron calls it **pride's closest daughter**. St. Thomas Aquinas ranks it among the gravest sins because it attacks love itself: love rejoices in another's good, and envy grieves over it.
 
 ## What envy is
 
@@ -104,6 +110,6 @@ At the wedding in Cana, the wine ran out, an embarrassing disaster for the hosts
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 3 "Envy & Admiration."
-- Catechism of the Catholic Church 1866, 1937-1948, 2538-2540, 2554.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.36.
-- Dante Alighieri, *Purgatorio*, cantos XIII-XIV.
+- Catechism of the Catholic Church 1866, 1937-1948, 2538-2540, 2554: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.36](https://www.newadvent.org/summa/3036.htm).
+- Dante Alighieri, *Purgatorio*, cantos XIII-XIV: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

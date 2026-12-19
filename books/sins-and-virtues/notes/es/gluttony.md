@@ -4,15 +4,21 @@
 
 **En palabras sencillas:** la comida, la bebida y las fiestas son buenos regalos de Dios, y a la Iglesia le encanta una buena celebración. La gula es dejar que el apetito tome el control: comer o beber demasiado, demasiado rápido, con demasiados caprichos, o usar la comida para llenar un hambre que solo Dios puede llenar. El remedio es la **templanza**, entrenada con el **ascetismo**: pequeños "no" elegidos libremente, como el ayuno, para que nosotros sigamos al mando y nuestra hambre más profunda se vuelva hacia Dios.
 
+## Una historia: una regla con pan y vino
+
+Hacia el año 530, San Benito escribió una regla breve para sus monjes que marcó a Europa durante siglos. Cuando llegó a la comida, no pidió pasar hambre. Fijó dos platos cocinados en la comida principal, fruta o verdura cuando hubiera, y una buena libra de pan al día.
+
+Sobre el vino fue de una honestidad desarmante. Reconoció haber leído que el vino no es para monjes, pero como a los monjes de su tiempo no se les podía convencer de eso, les pidió al menos beber con moderación (*Regla de San Benito* 39-40). Eso es la templanza: no odiar las cosas buenas, sino disfrutarlas en su justa medida.
+
 ## Dónde está la gula
 
-La gula es el **sexto** pecado capital, cerca de la cima de la montaña de Dante. El obispo Barron explica que la soberbia, la envidia y la ira están abajo porque tuercen el *espíritu*. La gula y la lujuria tienen más que ver con **las pasiones que vencen a la razón**. Siguen siendo pecados capitales, pero los grandes maestros espirituales las tratan con más compasión. 🟡 Santo Tomás coincide: la gula es menos grave *en su especie* porque el apetito que desordena es natural y necesario. Pero menos grave no quiere decir inofensiva: nubla la mente y muchas veces abre la puerta a otros pecados.
+La gula es el **sexto** pecado capital, cerca de la cima de la montaña de Dante. El obispo Barron explica que la soberbia, la envidia y la ira están abajo porque tuercen el *espíritu*. La gula y la lujuria tienen más que ver con **las pasiones que vencen a la razón**. Siguen siendo pecados capitales, pero los grandes maestros espirituales las tratan con más compasión. Santo Tomás coincide: la gula es menos grave *en su especie* porque el apetito que desordena es natural y necesario. Pero menos grave no quiere decir inofensiva: nubla la mente y muchas veces abre la puerta a otros pecados.
 
 ## Qué es la gula
 
 ### No es puritanismo
 
-Quede claro: la fe católica **no** está contra el placer. El escritor Hilaire Belloc bromeaba: *"Donde brilla el sol católico, siempre hay risa y buen vino tinto."* El sabor, las fiestas y la buena compañía son regalos de Dios. Santo Tomás de Aquino define la gula como **un placer desmedido o irracional en la comida y la bebida**. El pecado no es comer; es que la comida *nos mande*. San Pablo advierte de aquellos *"cuyo dios es el vientre"* (Filipenses 3,19).
+Quede claro: la fe católica **no** está contra el placer. El escritor Hilaire Belloc bromeaba: *"Donde brilla el sol católico, siempre hay risa y buen vino tinto."* El sabor, las fiestas y la buena compañía son regalos de Dios. Santo Tomás de Aquino define la gula como **un placer desmedido o irracional en la comida y la bebida**. El pecado no es comer; es que la comida *nos mande*. San Pablo advierte de aquellos cuyo dios es su propio estómago (Filipenses 3,19).
 
 ### Cinco maneras de ser glotón
 
@@ -34,7 +40,7 @@ San Agustín explica por qué: *"Nos hiciste, Señor, para ti, y nuestro corazó
 
 ### La primera tentación de Jesús
 
-Después de ayunar cuarenta días en el desierto, Jesús tuvo hambre. El diablo señaló las piedras (que en el desierto de Judea de veras parecen panecitos) y le dijo: *"Ordena que estas piedras se conviertan en panes"* (Mateo 4,3). La tentación era poner **la satisfacción del cuerpo** en el centro de la vida. Jesús respondió: *"No solo de pan vive el hombre, sino de toda palabra que sale de la boca de Dios"* (Mateo 4,4).
+Después de ayunar cuarenta días en el desierto, Jesús tuvo hambre. El diablo señaló las piedras (que en el desierto de Judea de veras parecen panecitos) y le propuso convertir esas piedras en pan (Mateo 4,3). La tentación era poner **la satisfacción del cuerpo** en el centro de la vida. Jesús respondió: *"No solo de pan vive el hombre, sino de toda palabra que sale de la boca de Dios"* (Mateo 4,4).
 
 Y fíjate: el primer pecado en el Edén también tuvo que ver con comer (Génesis 3,6). Jesús empieza su misión dándole la vuelta.
 
@@ -46,7 +52,7 @@ Con nuestros apetitos pasa igual. Si lo mandan todo, la vida se reduce a persegu
 
 Santo Tomás también enumera los "hijos" de la gula: alegría tonta y desmedida, conversación grosera, impureza, hablar de más y una mente embotada y lenta.
 
-> *"No te juntes con los que se emborrachan de vino ni con los que se atiborran de carne, porque el borracho y el glotón se empobrecen."* — Proverbios 23,20-21
+> No andes con los que se emborrachan ni con los que se atascan de carne, porque el borracho y el glotón terminan en la pobreza (Proverbios 23,20-21).
 
 🕯 **Reflexiona:** De las cinco formas de Santo Tomás, ¿cuál es *la mía*? Tal vez no "demasiado"; tal vez con avidez, con exigencia, antes de tiempo. ¿Dónde se ha vuelto un bien ordinario en un pequeño amo sobre mí?
 
@@ -66,7 +72,7 @@ Barron recuerda a unos estudiantes que visitaron Tierra Santa durante el Ramadá
 
 ### El ayuno: practicar el "no"
 
-El Catecismo nombra el ayuno como una de las formas principales de penitencia (Catecismo 1434, 1438), sobre todo en Cuaresma. Ayunar no dice que la comida sea mala. **Entrena la voluntad**, enseñando al cuerpo a obedecer en lugar de mandar. Jesús ayunó, y dijo que algunas victorias solo llegan *"con la oración y el ayuno"* (Mateo 17,21). Practicar el "no" a cosas buenas hace posible decir "no" a las malas.
+El Catecismo nombra el ayuno como una de las formas principales de penitencia (Catecismo 1434, 1438), sobre todo en Cuaresma. Ayunar no dice que la comida sea mala. **Entrena la voluntad**, enseñando al cuerpo a obedecer en lugar de mandar. Jesús ayunó, y dijo que algunos males solo se vencen con la oración (Marcos 9,29), y la Iglesia siempre ha unido la oración al ayuno. Practicar el "no" a cosas buenas hace posible decir "no" a las malas.
 
 ### Alimentar el hambre más profunda
 
@@ -74,7 +80,7 @@ La Eucaristía pone todo en orden: nuestra hambre más honda no es de pan, sino 
 
 ### "Señor, ábreme los labios"
 
-En la montaña de Dante, los glotones cantan un verso de los Salmos: *"Señor, ábreme los labios, y mi boca proclamará tu alabanza"* (Salmo 51,17). Antes abrían los labios solo para alimentarse. Ahora los abren para alabar a Dios. La sugerencia de Barron: a veces, en lugar de comer, **reza**.
+En la montaña de Dante, los glotones cantan un verso de los Salmos que pide a Dios abrirles los labios para que su boca lo alabe (Salmo 51,17). Antes abrían los labios solo para alimentarse. Ahora los abren para alabar a Dios. La sugerencia de Barron: a veces, en lugar de comer, **reza**.
 
 Dante también pone aquí a María como ejemplo: en la boda de Caná, le importaba más la alegría de la fiesta para los demás que su propia boca (Juan 2,3).
 
@@ -107,7 +113,7 @@ Dante también pone aquí a María como ejemplo: en la boda de Caná, le importa
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 7 "Gula y ascetismo".
-- Catecismo de la Iglesia Católica 1434, 1438, 1805, 1809.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.148.
-- San Agustín, *Confesiones* I,1.
-- Dante Alighieri, *Purgatorio*, cantos XXII-XXIV.
+- Catecismo de la Iglesia Católica 1434, 1438, 1805, 1809: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.148](https://www.newadvent.org/summa/3148.htm).
+- San Agustín, *Confesiones* I,1: [New Advent](https://www.newadvent.org/fathers/110101.htm)
+- Dante Alighieri, *Purgatorio*, cantos XXII-XXIV: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

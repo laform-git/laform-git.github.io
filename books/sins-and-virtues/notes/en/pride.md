@@ -4,9 +4,15 @@
 
 **In plain words:** pride is putting yourself in God's place: *my plan, my rules, my life.* It is the oldest sin and the root of all the others. It promises greatness but leaves us small, anxious and, as Bishop Barron says, *bored*. Humility is not thinking badly of yourself. It is seeing the truth: everything good in you is a gift, and God has a great adventure for your life. The humble person is free, light and fully alive.
 
+## A Story: The Straw
+
+Thomas Aquinas was probably the greatest mind of the Middle Ages. His *Summa Theologiae* runs to millions of words, and the Church still teaches from it today. Then, on December 6, 1273, after celebrating Mass in Naples, he stopped writing. When his friend and secretary Reginald begged him to finish, Thomas answered that after what he had seen, everything he had written seemed like straw.
+
+The most brilliant theologian of his age did not think his work made him great. Something greater had shown him how small it was. He died three months later. That is humility: not thinking little of your gifts, but seeing them in their true size next to God.
+
 ## Where pride sits
 
-Pride is **the first and worst** of the seven capital sins — the "root and queen" of them all. 🟡 St. Thomas Aquinas calls it "the beginning of all sin": inside every sin is a heart turning away from God toward itself, and that is pride in seed form.
+Pride is **the first and worst** of the seven capital sins — the "root and queen" of them all. St. Thomas Aquinas calls it "the beginning of all sin": inside every sin is a heart turning away from God toward itself, and that is pride in seed form.
 
 The Church calls these seven sins **capital** — from the Latin *caput*, "head" — *"because they engender other sins, other vices"* (Catechism 1866). The Catechism lists them: pride, avarice, envy, wrath, lust, gluttony and sloth. Pride comes first.
 
@@ -34,9 +40,8 @@ St. Gregory the Great, as Aquinas explains, describes four steps of pride, each 
 
 Pride starts as a small lie about where our gifts come from and ends in contempt for other people.
 
-> *"The beginning of pride is when one departs from God."* — Sirach 10:12
-> *"God resists the proud, and gives grace to the humble."* — 1 Peter 5:5
-
+> *"The beginning of pride is when one departs from God."* (Sirach 10:12)
+> *"God resists the proud, and gives grace to the humble."* (1 Peter 5:5)
 ### It even hides in good deeds
 
 St. Augustine said all of history is the story of two loves: *love of self, even to contempt of God*, and *love of God, even to contempt of self* (City of God XIV.28). He also warned that pride is sneaky: *other sins attach to bad deeds, but pride attaches even to good deeds, so that they are lost.* You can do something kind and then spoil it by needing everyone to notice.
@@ -115,7 +120,7 @@ On Dante's mountain, the proud carry huge boulders on their backs. The stone is 
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 2 "Pride & Humility"; free audio: The Word on Fire Show, episode 188 (2019).
-- Catechism of the Catholic Church 397-400, 1456-1458, 1866, 2544-2559.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.162.
-- St. Augustine, *City of God* XIV.28.
-- Dante Alighieri, *Purgatorio*, cantos X-XII.
+- Catechism of the Catholic Church 397-400, 1456-1458, 1866, 2544-2559: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.162](https://www.newadvent.org/summa/3162.htm).
+- St. Augustine, *City of God* XIV.28: [New Advent](https://www.newadvent.org/fathers/120114.htm)
+- Dante Alighieri, *Purgatorio*, cantos X-XII: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

@@ -4,11 +4,17 @@
 
 **In plain words:** feeling angry isn't always a sin. Jesus was angry at injustice too. Anger becomes a sin when it turns into **wanting to hurt someone back**. It blinds us and chokes our words. The cure is **forgiveness**, and it isn't weak. Forgiveness is the bravest thing a person can do: standing in the middle of the cycle of "you hurt me, I hurt you" and saying *stop*. Jesus did exactly that on the Cross, and He asks us to do it too, with gentleness (meekness) as its everyday form.
 
+## A Story: The Gentleman Saint
+
+Francis de Sales, bishop of Geneva around the year 1600, was famous for his gentleness. People called him the "gentleman saint." Crowds came to hear him, and his book *Introduction to the Devout Life* is still read today.
+
+What most did not know is that gentleness did not come naturally to him. He was born with a quick, hot temper, and those who knew him said he worked for many years to tame it. His calm was not a personality trait. It was a victory, won one small choice at a time. That is good news for anyone with a short fuse: meekness can be learned.
+
 ## Where anger sits
 
 Anger is the **third** deadly sin on Dante's mountain. Bishop Barron jokes that there's enough anger in any room "to light up a whole city," because every one of us has been hurt.
 
-🟡 St. Thomas Aquinas defines the sin as **an unreasonable desire for revenge**. The Catechism says the same: *"Anger is a desire for revenge"* (Catechism 2302).
+ St. Thomas Aquinas defines the sin as **an unreasonable desire for revenge**. The Catechism says the same: *"Anger is a desire for revenge"* (Catechism 2302).
 
 ## What anger is
 
@@ -33,10 +39,9 @@ On Dante's mountain, the angry walk through thick, choking **smoke**, coughing a
 
 When soldiers came to arrest Jesus, Peter pulled a sword and cut off the ear of the high priest's servant (John 18:10). The early Church Fathers saw a lesson here: anger **cuts off our ears**, so we stop listening to each other. And what did Jesus do? He immediately **healed the ear** (Luke 22:51). That's His work: reconnecting people.
 
-> *"Be angry and do not sin; do not let the sun go down on your anger."* — Ephesians 4:26
-> *"A soft answer turns away wrath, but a harsh word stirs up anger."* — Proverbs 15:1
-> *"Let every person be quick to hear, slow to speak, slow to anger; for the anger of man does not produce the righteousness of God."* — James 1:19-20
-
+> *"Be angry and do not sin; do not let the sun go down on your anger."* (Ephesians 4:26)
+> *"A soft answer turns away wrath, but a harsh word stirs up anger."* (Proverbs 15:1)
+> *"Let every person be quick to hear, slow to speak, slow to anger; for the anger of man does not produce the righteousness of God."* (James 1:19-20)
 🕯 **Reflect:** When I'm angry, do I want *the wrong made right*, or the person *hurt*? Which one am I really feeling?
 
 ## The cure: forgiveness and meekness
@@ -110,7 +115,7 @@ When Mary and Joseph lost the twelve-year-old Jesus for three days, then found H
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 4 "Anger & Forgiveness."
-- Catechism of the Catholic Church 1716, 2302.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.157-158.
-- St. Francis de Sales, *Introduction to the Devout Life*.
-- Dante Alighieri, *Purgatorio*, cantos XV-XVII.
+- Catechism of the Catholic Church 1716, 2302: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.157](https://www.newadvent.org/summa/3157.htm)-158.
+- St. Francis de Sales, *Introduction to the Devout Life*: [CCEL](https://www.ccel.org/ccel/desales/devout_life)
+- Dante Alighieri, *Purgatorio*, cantos XV-XVII: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

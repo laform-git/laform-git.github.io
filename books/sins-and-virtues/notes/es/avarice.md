@@ -4,9 +4,15 @@
 
 **En palabras sencillas:** el dinero y los bienes no son malos, y la Iglesia incluso alaba el trabajo honrado, los negocios y la propiedad privada. La avaricia es querer riquezas **de más**, aferrarse a ellas por miedo y olvidar que Dios nos las dio para compartir. Lo que apretamos, lo perdemos. El remedio es la **generosidad**, porque Dios mismo es generoso: se da por completo, y mientras más damos, más vivos estamos.
 
+## Una historia: el hombre que devolvió su ropa
+
+En 1206, en la plaza de Asís, un rico comerciante de telas llamado Pietro Bernardone llevó a su hijo ante el obispo. El joven, Francisco, había estado dando el dinero de la familia a los pobres y para reparar una iglesia en ruinas. Su padre lo quería de vuelta.
+
+Francisco se lo devolvió, y más. Delante de todo el pueblo se quitó su ropa fina, la dejó a los pies de su padre y dijo que desde entonces solo llamaría Padre a Dios. El obispo lo cubrió con su propio manto. Francisco casi no tuvo nada el resto de su vida, y fue uno de los hombres más libres y alegres que han existido.
+
 ## Dónde está la avaricia
 
-Con la avaricia llegamos a la parte alta de la montaña de Dante. El obispo Barron explica que los últimos tres pecados (avaricia, gula y lujuria) son **los menos mortales**; todo se vuelve más ligero al subir. 🟡 La tradición ve la avaricia como un puente: más grave que los apetitos del cuerpo porque puede llevar a la injusticia contra otros, pero menos directa que los pecados espirituales. Aun así, San Pablo advierte: *"la raíz de todos los males es el amor al dinero"* (1 Timoteo 6,10).
+Con la avaricia llegamos a la parte alta de la montaña de Dante. El obispo Barron explica que los últimos tres pecados (avaricia, gula y lujuria) son **los menos mortales**; todo se vuelve más ligero al subir. La tradición ve la avaricia como un puente: más grave que los apetitos del cuerpo porque puede llevar a la injusticia contra otros, pero menos directa que los pecados espirituales. Aun así, San Pablo advierte que el amor al dinero es la raíz de todos los males (1 Timoteo 6,10).
 
 ## Qué es la avaricia
 
@@ -31,17 +37,17 @@ La verdadera pregunta para quien tiene dinero, dice Barron, es: *¿Por qué me d
 
 ### La avaricia es idolatría disfrazada
 
-Jesús lo dijo claro: *"No pueden servir a Dios y al dinero"* (Mateo 6,24). La avaricia no solo ama el dinero: lo **sirve**, y pone una cosa creada en el trono de Dios. Convierte a las personas en esclavas de lo que tienen. Santo Tomás enumera lo que engendra: traición, fraude, mentira, inquietud, violencia y un corazón duro ante los pobres.
+Jesús lo dijo claro: nadie puede servir a Dios y al dinero (Mateo 6,24). La avaricia no solo ama el dinero: lo **sirve**, y pone una cosa creada en el trono de Dios. Convierte a las personas en esclavas de lo que tienen. Santo Tomás enumera lo que engendra: traición, fraude, mentira, inquietud, violencia y un corazón duro ante los pobres.
 
 ### El hijo pródigo
 
-*"Padre, dame la parte de la herencia que me corresponde"* (Lucas 15,12). Barron señala lo ofensivo que era: en el fondo, "no puedo esperar a que te mueras". Yo, yo, yo. El hijo se va a un "país lejano", en griego *jóra makrá*, **"el gran lugar vacío"**, y pronto lo malgasta todo.
+El hijo menor le pide a su padre la parte de la herencia que le toca (Lucas 15,12). Barron señala lo ofensivo que era: en el fondo, "no puedo esperar a que te mueras". Yo, yo, yo. El hijo se va a un "país lejano", en griego *jóra makrá*, **"el gran lugar vacío"**, y pronto lo malgasta todo.
 
-Esa es la ley espiritual: cuando nos aferramos por miedo, perdemos. *"El que quiera salvar su vida, la perderá"* (Lucas 9,24). La vida de Dios en nosotros crece solo cuando la **damos**, tan seguro como una ley de la física.
+Esa es la ley espiritual: cuando nos aferramos por miedo, perdemos. Quien quiere salvar su vida la pierde (Lucas 9,24). La vida de Dios en nosotros crece solo cuando la **damos**, tan seguro como una ley de la física.
 
 ### El rico insensato
 
-Jesús contó de un rico que construía graneros cada vez más grandes para guardarlo todo. Dios le dijo: *"¡Insensato! Esta misma noche te pedirán tu alma"* (Lucas 12,20). *"Donde está tu tesoro, allí estará también tu corazón"* (Mateo 6,21). Y *"el que ama el dinero no se sacia de dinero"* (Eclesiastés 5,9).
+Jesús contó de un rico que construía graneros cada vez más grandes para guardarlo todo. Dios le llamó necio, porque esa misma noche moriría (Lucas 12,20). Donde está tu tesoro, ahí está tu corazón (Mateo 6,21). Y quien ama el dinero nunca tiene suficiente (Eclesiastés 5,9).
 
 ### Un examen sobre el dinero
 
@@ -64,11 +70,11 @@ Dios no creó el mundo porque necesitara algo. Lo creó, y lo sigue creando en e
 
 ### Jesús se hizo pobre por nosotros
 
-*"Siendo rico, se hizo pobre por ustedes, para enriquecerlos con su pobreza"* (2 Corintios 8,9). Al joven rico le dijo: *"Ve, vende lo que tienes y dáselo a los pobres, y tendrás un tesoro en el cielo"* (Mateo 19,21).
+Jesús, siendo rico, se hizo pobre para enriquecernos con su pobreza (2 Corintios 8,9). Al joven rico le pidió vender lo que tenía, darlo a los pobres y tener así un tesoro en el cielo (Mateo 19,21).
 
 ### Las dos moneditas de la viuda
 
-Una viuda pobre echó dos moneditas en el tesoro del Templo, *"todo lo que tenía"*, y Jesús dijo que dio más que todos los ricos (Marcos 12,41-44). La generosidad no se mide por la cantidad, sino por el **amor y el sacrificio**. La avaricia pregunta: *"¿Cuánto puedo guardar?"* La generosidad pregunta: *"¿Cuánto puedo dar?"*
+Una viuda pobre echó dos moneditas en el tesoro del Templo, todo lo que tenía para vivir, y Jesús dijo que dio más que todos los ricos (Marcos 12,41-44). La generosidad no se mide por la cantidad, sino por el **amor y el sacrificio**. La avaricia pregunta: *"¿Cuánto puedo guardar?"* La generosidad pregunta: *"¿Cuánto puedo dar?"*
 
 ### Santos de la mano abierta
 
@@ -113,7 +119,7 @@ César Augusto vivía en su palacio del monte Palatino, en Roma. María dio a lu
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 6 "Avaricia y generosidad".
-- Catecismo de la Iglesia Católica 2113, 2402-2406, 2447, 2536, 2544.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.117-118.
-- Papa León XIII, *Rerum Novarum* (1891).
-- Dante Alighieri, *Purgatorio*, cantos XIX-XX.
+- Catecismo de la Iglesia Católica 2113, 2402-2406, 2447, 2536, 2544: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.117](https://www.newadvent.org/summa/3117.htm)-118.
+- Papa León XIII, *Rerum Novarum* (1891): [texto en el Vaticano](https://www.vatican.va/content/leo-xiii/es/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html)
+- Dante Alighieri, *Purgatorio*, cantos XIX-XX: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

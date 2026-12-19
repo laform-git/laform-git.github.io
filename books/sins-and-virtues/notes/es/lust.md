@@ -4,9 +4,15 @@
 
 **En palabras sencillas:** la sexualidad es buena, un regalo hermoso de Dios pensado para el amor fiel y abierto a la vida entre esposo y esposa. La lujuria es **usar a otra persona** para el propio placer, tratar a alguien como objeto y no como persona. La castidad no es estar en contra de la sexualidad ni fingir que no tenemos deseos. Es **respeto**: el deseo en armonía con el amor, para ver a cada persona como imagen de Dios, nunca como una cosa. Es un camino de toda la vida, con caídas y nuevos comienzos, y la gracia hace real la victoria.
 
+## Una historia: "pero todavía no"
+
+De joven, Agustín de Hipona era brillante, ambicioso y estaba atado por sus deseos. Conocía la verdad sobre Dios antes de poder vivirla. Después reconoció que, en el fondo, rezaba así: dame la castidad, pero todavía no ([*Confesiones* 8.7](https://www.newadvent.org/fathers/110108.htm)).
+
+Entonces, en un jardín de Milán en el año 386, oyó la voz de un niño que decía "toma y lee", abrió las cartas de Pablo y encontró la fuerza para cambiar. Llegó a ser uno de los grandes santos de la Iglesia (ver [Agustín: el jardín de Milán](../augustine/#es/a2)). Su historia demuestra que esta cadena, por fuerte que se sienta, se puede romper.
+
 ## Dónde está la lujuria
 
-La lujuria es el **séptimo** y último pecado capital, en la cima de la montaña de Dante. Mucha gente cree que es el peor pecado, pero la tradición la considera **la menos grave en su especie**. 🟡 Santo Tomás de Aquino explica: los pecados del cuerpo usan mal apetitos naturales y buenos, mientras que la soberbia y la envidia vuelven el alma directamente contra Dios.
+La lujuria es el **séptimo** y último pecado capital, en la cima de la montaña de Dante. Mucha gente cree que es el peor pecado, pero la tradición la considera **la menos grave en su especie**. Santo Tomás de Aquino explica: los pecados del cuerpo usan mal apetitos naturales y buenos, mientras que la soberbia y la envidia vuelven el alma directamente contra Dios.
 
 Eso no la hace inofensiva. Consentida plenamente en materia grave, es pecado mortal (Catecismo 2351-2352), y su poder para esclavizar y herir es enorme, como sabe cualquiera que haya luchado contra ella. **Última en especie, nunca última en peligro.**
 
@@ -30,7 +36,7 @@ En el plan de Dios, la unión de esposo y esposa tiene dos fines que van juntos:
 
 ### Empieza en el corazón
 
-Jesús dijo: *"El que mira a una mujer deseándola, ya cometió adulterio con ella en su corazón"* (Mateo 5,28). La lujuria no está solo en los actos; empieza en la **mirada** y en la imaginación. Por eso la batalla se libra sobre todo con los ojos y la mente, antes de llegar al cuerpo.
+Jesús enseñó que quien mira a una mujer con deseo ya cometió adulterio en su corazón (Mateo 5,28). La lujuria no está solo en los actos; empieza en la **mirada** y en la imaginación. Por eso la batalla se libra sobre todo con los ojos y la mente, antes de llegar al cuerpo.
 
 ### Dónde la vemos hoy
 
@@ -44,7 +50,7 @@ Santo Tomás enumera los "hijos" de la lujuria: ceguera de la mente, irreflexió
 
 La Iglesia es realista y misericordiosa: el hábito, la ansiedad, la inmadurez y otros factores *"pueden atenuar o reducir al mínimo la culpabilidad moral"* (Catecismo 2352). Eso es misericordia, no permiso. Dios ve toda la lucha del corazón.
 
-> *"¿No saben que su cuerpo es templo del Espíritu Santo, que habita en ustedes?"* — 1 Corintios 6,19
+> Tu cuerpo es templo del Espíritu Santo, que vive en ti (1 Corintios 6,19).
 
 🕯 **Reflexiona:** ¿Dónde trato a una persona, en una imagen o en mi imaginación, como una *cosa* para mi placer en lugar de un alma hecha a imagen de Dios?
 
@@ -66,7 +72,7 @@ Y es para **todos**: casados, solteros, sacerdotes y religiosos, cada uno según
 
 ### El corazón limpio ve a Dios
 
-*"Bienaventurados los limpios de corazón, porque verán a Dios"* (Mateo 5,8). La lujuria ciega; la pureza aclara la vista, para ver a las personas como personas y, al final, ver a Dios (Catecismo 2518-2519).
+Dichosos los limpios de corazón, porque verán a Dios (Mateo 5,8). La lujuria ciega; la pureza aclara la vista, para ver a las personas como personas y, al final, ver a Dios (Catecismo 2518-2519).
 
 ### Santos que ganaron esta batalla
 
@@ -78,7 +84,7 @@ Ellos prueban que las cadenas de verdad se pueden romper, no solo con fuerza de 
 
 ### María: "¿Cómo será esto?"
 
-Cuando el ángel le dijo a María que sería la Madre de Dios, ella preguntó: *"¿Cómo será esto, si no conozco varón?"* (Lucas 1,34). El obispo Barron ve en su pureza lo contrario de la lujuria: un corazón que nunca hace de otra persona un objeto.
+Cuando el ángel le dijo a María que sería la Madre de Dios, ella preguntó cómo sería eso, si no conocía varón (Lucas 1,34). El obispo Barron ve en su pureza lo contrario de la lujuria: un corazón que nunca hace de otra persona un objeto.
 
 En la montaña de Dante, los lujuriosos tienen que **pasar por el fuego**. La lujuria quema y duele, pero lo atraviesan rápido, y el fuego los purifica. Después, por fin, llegan a la cima, lo bastante ligeros para volar al cielo.
 
@@ -108,7 +114,7 @@ En la montaña de Dante, los lujuriosos tienen que **pasar por el fuego**. La lu
 
 ### Una palabra de esperanza
 
-Para mucha gente, esta es la batalla diaria más dura. Ánimo: el pecado que se siente más esclavizante no es, a los ojos de la Iglesia, el que más dice de qué tan lejos estamos de Dios. La soberbia es peor. Y los santos muestran que esta misma cadena se puede romper. *"Donde abundó el pecado, sobreabundó la gracia"* (Romanos 5,20). La desesperación es la última mentira de la lujuria.
+Para mucha gente, esta es la batalla diaria más dura. Ánimo: el pecado que se siente más esclavizante no es, a los ojos de la Iglesia, el que más dice de qué tan lejos estamos de Dios. La soberbia es peor. Y los santos muestran que esta misma cadena se puede romper. Donde abundó el pecado, la gracia fue todavía más abundante (Romanos 5,20). La desesperación es la última mentira de la lujuria.
 
 **La lujuria agarra a una persona como cosa; la castidad la ve como regalo, y queda libre para amar.**
 
@@ -118,15 +124,15 @@ En la cima de la montaña de Dante, el alma por fin está lo bastante ligera par
 
 Los siete pecados capitales nacen del **miedo**. Con miedo, nos aferramos. Con miedo, tratamos de justificarnos. Con miedo, llenamos la vida de placer, dinero, poder y nuestro propio ego.
 
-San Agustín leía la resurrección de Lázaro como nuestra historia. Somos como Lázaro en el sepulcro, envueltos en las vendas de la soberbia, la envidia, la ira, la pereza, la avaricia, la gula y la lujuria. Jesús llama: *"¡Lázaro, sal fuera!"*, y luego dice: *"Desátenlo y déjenlo ir"* (Juan 11,43-44).
+San Agustín leía la resurrección de Lázaro como nuestra historia. Somos como Lázaro en el sepulcro, envueltos en las vendas de la soberbia, la envidia, la ira, la pereza, la avaricia, la gula y la lujuria. Jesús lo llama a salir del sepulcro y luego pide que lo desaten y lo dejen andar (Juan 11,43-44).
 
 Así que, dice Barron: **date cuenta de que Dios te está amando y dándote la existencia en este momento. Tranquilízate. Encuentra tu misión. Y deja que ese amor pase a través de ti a todo el mundo.**
 
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 8 "Lujuria y castidad".
-- Catecismo de la Iglesia Católica 1496, 2337, 2342, 2348-2352, 2360-2363, 2518-2519.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.153-154.
+- Catecismo de la Iglesia Católica 1496, 2337, 2342, 2348-2352, 2360-2363, 2518-2519: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.153](https://www.newadvent.org/summa/3153.htm)-154.
 - San Juan Pablo II, *Amor y responsabilidad*; *Teología del Cuerpo*.
-- San Agustín, *Confesiones* VIII.
-- Dante Alighieri, *Purgatorio*, cantos XXV-XXVII.
+- San Agustín, *Confesiones* VIII: [New Advent](https://www.newadvent.org/fathers/110108.htm)
+- Dante Alighieri, *Purgatorio*, cantos XXV-XXVII: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

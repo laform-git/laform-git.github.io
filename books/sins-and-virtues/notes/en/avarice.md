@@ -4,9 +4,15 @@
 
 **In plain words:** money and property aren't evil, and the Church even praises honest work, business and private property. Avarice (greed) is wanting riches **too much**, clinging to them out of fear, and forgetting that God gave them to us to share. What we clutch, we lose. The cure is **generosity**, because God Himself is generous: He gives everything away, and the more we give, the more alive we become.
 
+## A Story: The Man Who Gave Back His Clothes
+
+In 1206, in the town square of Assisi, a rich cloth merchant named Pietro Bernardone dragged his son before the bishop. The young man, Francis, had been giving the family's money to the poor and to repair a ruined church. His father wanted it back.
+
+Francis gave it back, and then some. In front of the whole town he took off his fine clothes, laid them at his father's feet, and said that from now on he would only call God his Father. The bishop covered him with his own cloak. Francis owned almost nothing for the rest of his life, and he became one of the freest and happiest men who ever lived.
+
 ## Where avarice sits
 
-With avarice we reach the upper part of Dante's mountain. Bishop Barron explains that the last three sins (avarice, gluttony and lust) are **the least deadly**; things get lighter as we climb. 🟡 The tradition sees greed as a bridge: more serious than the bodily appetites because it can lead to injustice against others, yet less direct than the spiritual sins. St. Paul still warns: *"the love of money is the root of all kinds of evil"* (1 Timothy 6:10).
+With avarice we reach the upper part of Dante's mountain. Bishop Barron explains that the last three sins (avarice, gluttony and lust) are **the least deadly**; things get lighter as we climb. The tradition sees greed as a bridge: more serious than the bodily appetites because it can lead to injustice against others, yet less direct than the spiritual sins. St. Paul still warns: *"the love of money is the root of all kinds of evil"* (1 Timothy 6:10).
 
 ## What avarice is
 
@@ -113,7 +119,7 @@ Caesar Augustus lived in his palace on Rome's Palatine Hill. Mary gave birth to 
 ## Sources
 
 - Bishop Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), talk 6 "Avarice & Generosity."
-- Catechism of the Catholic Church 2113, 2402-2406, 2447, 2536, 2544.
-- St. Thomas Aquinas, *Summa Theologiae* II-II, q.117-118.
-- Pope Leo XIII, *Rerum Novarum* (1891).
-- Dante Alighieri, *Purgatorio*, cantos XIX-XX.
+- Catechism of the Catholic Church 2113, 2402-2406, 2447, 2536, 2544: [full text at the Vatican](https://www.vatican.va/archive/ENG0015/_INDEX.HTM)
+- St. Thomas Aquinas, *Summa Theologiae* II-II, [q.117](https://www.newadvent.org/summa/3117.htm)-118.
+- Pope Leo XIII, *Rerum Novarum* (1891): [text at the Vatican](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html)
+- Dante Alighieri, *Purgatorio*, cantos XIX-XX: [Longfellow translation at Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

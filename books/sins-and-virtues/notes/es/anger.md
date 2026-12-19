@@ -4,11 +4,17 @@
 
 **En palabras sencillas:** sentir enojo no siempre es pecado. Jesús también se enojó ante la injusticia. El enojo se vuelve pecado cuando se convierte en **querer hacerle daño al otro**. Nos ciega y nos ahoga las palabras. El remedio es el **perdón**, y no es debilidad. Perdonar es lo más valiente que puede hacer una persona: ponerse en medio del ciclo de "tú me lastimas, yo te lastimo" y decir *basta*. Jesús hizo exactamente eso en la Cruz, y nos pide hacerlo también, con la mansedumbre como su forma de cada día.
 
+## Una historia: el santo caballero
+
+Francisco de Sales, obispo de Ginebra hacia el año 1600, era famoso por su dulzura. Lo llamaban "el santo caballero". Multitudes iban a escucharlo, y su libro *Introducción a la vida devota* se sigue leyendo hoy.
+
+Lo que pocos sabían es que la dulzura no le salía natural. Tenía un carácter rápido y fuerte, y quienes lo conocieron decían que trabajó muchos años para dominarlo. Su calma no era un rasgo de personalidad: era una victoria, ganada una pequeña decisión a la vez. Es una buena noticia para quien se enoja fácil: la mansedumbre se aprende.
+
 ## Dónde está la ira
 
 La ira es el **tercer** pecado capital en la montaña de Dante. El obispo Barron bromea que en cualquier salón hay suficiente enojo "para iluminar toda una ciudad", porque todos hemos sido heridos.
 
-🟡 Santo Tomás de Aquino define el pecado como **un deseo irracional de venganza**. El Catecismo dice lo mismo: *"La cólera es un deseo de venganza"* (Catecismo 2302).
+ Santo Tomás de Aquino define el pecado como **un deseo irracional de venganza**. El Catecismo dice lo mismo: *"La cólera es un deseo de venganza"* (Catecismo 2302).
 
 ## Qué es la ira
 
@@ -16,7 +22,7 @@ La ira es el **tercer** pecado capital en la montaña de Dante. El obispo Barron
 
 No todo enojo es pecado. Cuando Jesús echó a los cambistas del Templo (Juan 2,15), su enojo era santo, dirigido contra lo que estaba mal. Santo Tomás dice que el enojo puede ser hasta digno de alabanza *"cuando se dirige contra el pecado y la injusticia, conforme a la razón"*.
 
-La línea se cruza cuando el enojo deja de querer **corregir el mal** y empieza a querer **dañar a la persona**. El Catecismo advierte: *"Si la cólera llega hasta el deseo deliberado de matar al prójimo o de herirlo gravemente, constituye una falta grave contra la caridad; es pecado mortal"* (Catecismo 2302). Y Jesús dijo: *"Todo el que se enoje con su hermano será llevado ante el tribunal"* (Mateo 5,22).
+La línea se cruza cuando el enojo deja de querer **corregir el mal** y empieza a querer **dañar a la persona**. El Catecismo advierte: *"Si la cólera llega hasta el deseo deliberado de matar al prójimo o de herirlo gravemente, constituye una falta grave contra la caridad; es pecado mortal"* (Catecismo 2302). Y Jesús enseñó que quien se enoja con su hermano ya merece juicio (Mateo 5,22).
 
 ### La ira crece
 
@@ -33,9 +39,9 @@ En la montaña de Dante, los iracundos caminan entre un **humo** espeso que los 
 
 Cuando los soldados vinieron a arrestar a Jesús, Pedro sacó la espada y le cortó la oreja al criado del sumo sacerdote (Juan 18,10). Los Padres de la Iglesia vieron aquí una lección: la ira **nos corta las orejas**, y dejamos de escucharnos. ¿Y qué hizo Jesús? Enseguida **le sanó la oreja** (Lucas 22,51). Esa es su obra: volver a unir a las personas.
 
-> *"Si se enojan, no pequen; que la puesta del sol no los sorprenda enojados."* — Efesios 4,26
-> *"Una respuesta suave aplaca la ira; una palabra hiriente enciende el enojo."* — Proverbios 15,1
-> *"Que cada uno esté pronto para escuchar, sea lento para hablar y lento para enojarse, porque la ira del hombre no realiza la justicia de Dios."* — Santiago 1,19-20
+> Si se enojan, no pequen, y no dejen que el sol se ponga sobre su enojo (Efesios 4,26).
+> Una respuesta suave calma la ira; una palabra dura la enciende (Proverbios 15,1).
+> Sé rápido para escuchar, lento para hablar y lento para enojarte, porque la ira humana no produce la justicia de Dios (Santiago 1,19-20).
 
 🕯 **Reflexiona:** Cuando me enojo, ¿quiero que *se corrija el mal* o que *la persona sufra*? ¿Cuál de las dos siento de verdad?
 
@@ -46,11 +52,11 @@ Cuando los soldados vinieron a arrestar a Jesús, Pedro sacó la espada y le cor
 El obispo Barron llama a la virtud viva contra la ira **perdón**, y está en toda la vida de Jesús:
 
 - En la oración que nos enseñó: *"Perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden."*
-- Al paralítico: *"Tus pecados te son perdonados... levántate y anda."*
+- Al paralítico le perdonó primero los pecados y después lo hizo levantarse y caminar (Marcos 2,5-12).
 - Al resucitar, sopló sobre sus discípulos y los envió a perdonar pecados (Juan 20,22-23).
-- ¿Cuántas veces perdonar? *"No te digo siete veces, sino setenta veces siete"* (Mateo 18,22). Es decir, siempre.
+- ¿Cuántas veces perdonar? No siete veces, sino setenta veces siete (Mateo 18,22). Es decir, siempre.
 
-El modo de Dios es hermoso. Pedro cayó a los pies de Jesús: *"Apártate de mí, Señor, que soy un pecador"* (Lucas 5,8). Isaías gritó: *"Soy un hombre de labios impuros"* (Isaías 6,5). Las dos veces Dios respondió, más o menos: *Sí, ya sé que eres pecador. Ahora tengo un trabajo para ti.* El perdón no solo borra la cuenta: nos libera para una misión. Si el perdón es el camino de Dios, tiene que ser el nuestro.
+El modo de Dios es hermoso. Pedro cayó a los pies de Jesús y le pidió que se apartara de él, porque era un pecador (Lucas 5,8). Isaías gritó que era un hombre de labios impuros (Isaías 6,5). Las dos veces Dios respondió, más o menos: *Sí, ya sé que eres pecador. Ahora tengo un trabajo para ti.* El perdón no solo borra la cuenta: nos libera para una misión. Si el perdón es el camino de Dios, tiene que ser el nuestro.
 
 ### El perdón es valiente, no cobarde
 
@@ -66,20 +72,20 @@ Perdonar es más que decir "me gustaría desquitarme, pero lo voy a dejar pasar"
 
 Barron compara la enseñanza de Jesús con el arte marcial del **aikido**: cuando alguien golpea, no huyes ni te rindes. Te mantienes firme, te apartas de la línea del golpe y dejas que su fuerza caiga sin hacer daño. Si respondes al fuego con fuego, el fuego crece. Si respondes con perdón, se apaga.
 
-En la Cruz, todo el odio, la violencia y la injusticia del mundo se lanzaron contra Jesús. Podía haber llamado a legiones de ángeles. En cambio dejó que todo se gastara sobre Él y rezó: *"Padre, perdónalos, porque no saben lo que hacen"* (Lucas 23,34). Por eso lo llamamos **el Cordero de Dios que quita el pecado del mundo**.
+En la Cruz, todo el odio, la violencia y la injusticia del mundo se lanzaron contra Jesús. Podía haber llamado a legiones de ángeles. En cambio dejó que todo se gastara sobre Él y le pidió al Padre que los perdonara, porque no sabían lo que hacían (Lucas 23,34). Por eso lo llamamos **el Cordero de Dios que quita el pecado del mundo**.
 
 ### Mansedumbre: fuerza bajo control
 
 La cara diaria del perdón es la **mansedumbre**, que no es debilidad. Es fuerza bajo el control de Dios. Santo Tomás dice que la mansedumbre *"frena el ímpetu de la ira"*: la persona mansa puede enojarse ante la injusticia, pero su enojo obedece.
 
-La única vez que Jesús describe su propio corazón en los Evangelios, dice: *"Aprendan de mí, que soy manso y humilde de corazón, y encontrarán descanso para sus almas"* (Mateo 11,29). El que podía mandar ejércitos de ángeles se quedó callado ante sus acusadores. Y prometió: *"Bienaventurados los mansos, porque heredarán la tierra"* (Mateo 5,5).
+La única vez que Jesús describe su propio corazón en los Evangelios, nos invita a aprender de él, que es manso y humilde de corazón, y promete descanso para el alma (Mateo 11,29). El que podía mandar ejércitos de ángeles se quedó callado ante sus acusadores. Y prometió: *"Bienaventurados los mansos, porque heredarán la tierra"* (Mateo 5,5).
 
 - **San Francisco de Sales**, el más dulce de los santos: *"Nada calma tanto a un elefante furioso como ver un corderito; nada detiene mejor una bala de cañón que la lana."* También enseñó a ser manso **con uno mismo**. Enfurecerse con las propias faltas es solo ira vuelta hacia adentro.
 - **Santo Tomás Moro**, a punto de ser ejecutado, conservó la paz y hasta bromeó con bondad con su verdugo.
 
 ### María en el Templo
 
-Cuando María y José perdieron al Niño Jesús de doce años durante tres días y luego lo encontraron en el Templo (Lucas 2,48), cualquier madre se habría asustado y enojado. Las palabras de María fueron suaves. Como dice San Pablo, digan solo *"lo que sea bueno para edificar... para que haga bien a los que lo escuchan"* (Efesios 4,29).
+Cuando María y José perdieron al Niño Jesús de doce años durante tres días y luego lo encontraron en el Templo (Lucas 2,48), cualquier madre se habría asustado y enojado. Las palabras de María fueron suaves. San Pablo pide decir solo palabras buenas, que construyan y hagan bien a quien las escucha (Efesios 4,29).
 
 🕯 **Reflexiona:** ¿Puedo ser *fuerte* sin ser *duro*? Cuando hoy me ofendan, ¿puedo corregir el mal con firmeza sin desearle daño a la persona?
 
@@ -96,7 +102,7 @@ Cuando María y José perdieron al Niño Jesús de doce años durante tres días
 ### Hacer crecer la virtud
 
 - **Da hoy un paso concreto para sanar una relación rota.** Si hay familiares que no se hablan, métete en medio. Escribe la nota, haz la llamada.
-- **Perdona rápido.** El regalo de las familias amish fue la rapidez; rumiar hace crecer el enojo. *"Que la puesta del sol no los sorprenda enojados."* Si vas a Misa con un rencor, Jesús dice: ve primero a reconciliarte (Mateo 5,23-24).
+- **Perdona rápido.** El regalo de las familias amish fue la rapidez; rumiar hace crecer el enojo. No dejes que el sol se ponga sobre tu enojo (Efesios 4,26). Si vas a Misa con un rencor, Jesús dice: ve primero a reconciliarte (Mateo 5,23-24).
 - **Frena el chisme.** San Agustín tenía un letrero sobre su mesa: *"En esta mesa nadie habla mal de su hermano"*, y lo hacía cumplir. Cuando otros empiecen a criticar a alguien, di algo bueno de esa persona.
 - **Responde con suavidad a propósito** (Proverbios 15,1).
 - **Reza por quien te hizo enojar**, enseguida y por su nombre.
@@ -110,7 +116,7 @@ Cuando María y José perdieron al Niño Jesús de doce años durante tres días
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 4 "Ira y perdón".
-- Catecismo de la Iglesia Católica 1716, 2302.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.157-158.
-- San Francisco de Sales, *Introducción a la vida devota*.
-- Dante Alighieri, *Purgatorio*, cantos XV-XVII.
+- Catecismo de la Iglesia Católica 1716, 2302: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.157](https://www.newadvent.org/summa/3157.htm)-158.
+- San Francisco de Sales, *Introducción a la vida devota*: [CCEL](https://www.ccel.org/ccel/desales/devout_life)
+- Dante Alighieri, *Purgatorio*, cantos XV-XVII: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)

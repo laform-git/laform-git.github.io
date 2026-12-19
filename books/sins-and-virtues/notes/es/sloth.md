@@ -4,9 +4,15 @@
 
 **En palabras sencillas:** la pereza no es solo ser flojo. Una persona puede estar ocupada todo el día y aun así ser perezosa. La pereza es **aburrirse de Dios**: un pesado "¿para qué?" ante la oración, la Misa y la vida espiritual. El remedio del obispo Barron es el **fervor por la misión**. A todos los que Dios toca, también los envía. Cada uno fue hecho para un propósito concreto, y cuando lo encontramos, el peso se levanta y la vida se enciende.
 
+## Una historia: el demonio del mediodía
+
+En el desierto de Egipto, en el siglo IV, un monje llamado Evagrio escribió sobre la tentación que golpeaba a los monjes hacia el mediodía. La llamó el "demonio del mediodía". El monje se asoma una y otra vez a la ventana para ver cuánto se ha movido el sol. El día parece durar cincuenta horas. Empieza a preguntarse si alguien vendrá a visitarlo, si sería más feliz en otro lugar, si todo esto vale la pena.
+
+Los monjes la llamaron *acedia*: no es cansancio, sino un aburrimiento pesado de Dios y de la propia vocación. Todavía aparece hoy, muchas veces en la pantalla del celular en lugar de una ventana. Reconocerla es el primer paso para vencerla.
+
 ## Dónde está la pereza
 
-La pereza es el **cuarto** pecado capital. En la montaña de Dante está justo a la mitad, lo que la pone en el centro mismo de todo su poema. 🟡 La tradición la cuenta entre los pecados "espirituales" graves, porque ataca directamente nuestra amistad con Dios. Y es el más malentendido de los siete.
+La pereza es el **cuarto** pecado capital. En la montaña de Dante está justo a la mitad, lo que la pone en el centro mismo de todo su poema. La tradición la cuenta entre los pecados "espirituales" graves, porque ataca directamente nuestra amistad con Dios. Y es el más malentendido de los siete.
 
 El gran teólogo protestante Karl Barth llegó a pensar que la pereza, y no la soberbia, era el pecado más mortal. La soberbia, la envidia y la ira suelen estrellarse, y en el choque mucha gente vuelve a Dios. La pereza se queda sentada, aburrida e indiferente: *"Me da igual."*
 
@@ -26,7 +32,7 @@ Los primeros monjes la llamaban el **demonio del mediodía** (del Salmo 91,6). I
 
 Santo Tomás dice que de la pereza nacen la desesperanza, la falta de ánimo, la flojera ante los mandamientos, la amargura y una mente que **divaga** tras cosas vacías. Hoy eso se ve muchas veces como pasar horas en el celular, ruido constante y no poder estar en silencio con Dios. La pereza muchas veces se disfraza de estar ocupado.
 
-La Escritura nombra su sello: **la tibieza**. *"Porque eres tibio, y no frío ni caliente, voy a vomitarte de mi boca"* (Apocalipsis 3,16). No es odio a Dios ni amor ardiente: solo un encogerse de hombros.
+La Escritura nombra su sello: **la tibieza**. Al que no es ni frío ni caliente, sino tibio, el Señor lo vomitará de su boca (Apocalipsis 3,16). No es odio a Dios ni amor ardiente: solo un encogerse de hombros.
 
 ### Cuando "nada es verdad", nada importa
 
@@ -68,7 +74,7 @@ La tradición también llama al remedio **diligencia**, del latín *diligere*, "
 
 ### María fue de prisa
 
-En la montaña de Dante, los perezosos tienen que **correr** sin parar, como en una caminadora. Mientras corren, oyen las palabras del Evangelio de Lucas sobre María: justo después del mensaje del ángel, *"María se levantó y se fue de prisa a la montaña"* a ayudar a su prima Isabel (Lucas 1,39). Conocía su misión y se apresuró a cumplirla. Eso es fervor.
+En la montaña de Dante, los perezosos tienen que **correr** sin parar, como en una caminadora. Mientras corren, oyen las palabras del Evangelio de Lucas sobre María: justo después del mensaje del ángel, María se puso en camino y fue de prisa a la montaña a ayudar a su prima Isabel (Lucas 1,39). Conocía su misión y se apresuró a cumplirla. Eso es fervor.
 
 🕯 **Reflexiona:** ¿Qué práctica espiritual tengo ganas de dejar porque se siente seca? ¿Puedo volver hoy a ella, no por el sentimiento, sino por amor?
 
@@ -101,8 +107,8 @@ En la montaña de Dante, los perezosos tienen que **correr** sin parar, como en 
 ## Fuentes
 
 - Obispo Robert Barron, *Seven Deadly Sins, Seven Lively Virtues* (Word on Fire), charla 5 "Pereza y fervor".
-- Catecismo de la Iglesia Católica 1866, 2094, 2733.
-- Santo Tomás de Aquino, *Suma Teológica* II-II, q.35.
-- Juan Casiano, *Instituciones* X; Regla de San Benito, cap. 48.
-- San John Henry Newman, *Meditaciones y devociones*.
-- Dante Alighieri, *Purgatorio*, cantos XVII-XVIII.
+- Catecismo de la Iglesia Católica 1866, 2094, 2733: [texto completo en el Vaticano](https://www.vatican.va/archive/catechism_sp/index_sp.html)
+- Santo Tomás de Aquino, *Suma Teológica* II-II, [q.35](https://www.newadvent.org/summa/3035.htm).
+- Juan Casiano, [*Instituciones* X](https://www.newadvent.org/fathers/350710.htm); Regla de San Benito, cap. 48.
+- San John Henry Newman, *Meditaciones y devociones*: [Newman Reader](https://www.newmanreader.org/works/meditations/index.html)
+- Dante Alighieri, *Purgatorio*, cantos XVII-XVIII: [traducción inglesa de Longfellow en Project Gutenberg](https://www.gutenberg.org/ebooks/1004)
