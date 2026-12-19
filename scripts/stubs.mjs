@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-/* Writes the app shell: index.html (library) and books/<id>/index.html for every booklet in sites.json.
+/* Writes the app shell: index.html (library) and books/<id>/index.html for every booklet in sites.json
+   (or <page>/index.html when the entry has a "page", e.g. Noemi's noemi/index.html).
    All shells are identical except <title> and <meta description> (link previews read them without running JS).
    Run after adding a booklet:  node scripts/stubs.mjs        Check only (exit 1 if a shell drifted):  node scripts/stubs.mjs --check */
 import fs from "node:fs";
@@ -46,7 +47,7 @@ for (const s of sites) {
   if (!fs.existsSync(path.join(dir, "book.json"))) continue;
   const B = JSON.parse(fs.readFileSync(path.join(dir, "book.json"), "utf8"));
   const title = typeof B.title === "string" ? B.title : B.title.en;
-  pages.push({ file: path.join(s.path, "index.html"), title, description: s.description || s.blurb || title });
+  pages.push({ file: path.join(s.page || s.path, "index.html"), title, description: s.description || s.blurb || title });
 }
 let bad = 0;
 for (const p of pages) {

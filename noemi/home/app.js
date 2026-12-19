@@ -30,12 +30,7 @@ function boton(texto, fn, cls){
   if(cls) b.className = cls; b.addEventListener('click', fn); return add(b);
 }
 function ir(texto, ruta, cls){ var b = boton(texto, function(){ go(ruta); }, cls); b.dataset.go = ruta; return b; }
-// Si entró desde la portada de Noemi en la biblioteca, Atrás desde sus dos secciones regresa a esa portada (Oscar 261218).
-// En la app instalada no hay portada: ahí Atrás nunca sale de home/.
-var PORTADA = '../../books/noemi/#es/';
-try{ if(/\/books\/noemi\//.test(document.referrer)) sessionStorage.setItem('noemi-portada', '1'); }catch(e){}
-function dePortada(){ try{ return sessionStorage.getItem('noemi-portada') === '1'; }catch(e){ return false; } }
-function atras(ruta, texto){ return boton(texto || 'Atrás', function(){ if(ruta === 'inicio' && dePortada()){ location.href = PORTADA; return; } up(ruta); }, 'atras'); }
+function atras(ruta, texto){ return boton(texto || 'Atrás', function(){ up(ruta); }, 'atras'); }
 // YouTube suena dentro de su app, con el reproductor de YouTube (Oscar 261218): así nunca se queda atorada en otra app.
 function E2(s){ return encodeURIComponent(encodeURIComponent(s)); } // la dirección se decodifica una vez al leerla
 function D2(s){ s = s || ''; try{ for(var k = 0; k < 3 && /%[0-9A-Fa-f]{2}/.test(s); k++) s = decodeURIComponent(s); }catch(e){} return s; }
@@ -98,8 +93,6 @@ function limpia(){ app.innerHTML = ''; app.className = ''; }
 var PANTALLAS = {};
 PANTALLAS.inicio = function(){
   limpia(); app.className = 'casa'; // los dos botones llenan la pantalla: arriba lecciones, abajo librería
-  // Si entró desde la portada de la biblioteca, Atrás regresa a esa portada (Oscar 261218). En la app instalada no aparece.
-  if(dePortada()) boton('Atrás', function(){ location.href = PORTADA; }, 'atras');
   bloque('Hola, Noemi.\n\nEsta es tu casa. Aquí están tus lecciones de iPhone y tu librería.');
   ir('Toca, escucha y aprende', 'toca', 'go');
   ir('Mi librería', 'libreria', 'go');

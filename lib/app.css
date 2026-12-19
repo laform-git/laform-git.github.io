@@ -183,29 +183,6 @@ html.busy { cursor: progress; }
 .backlink:hover, .backlink:focus-visible { border-color: var(--accent); transform: translateX(-2px); }
 .backlink .ic { width: 19px; height: 19px; }
 .backbar + .banner { margin-top: 14px; }
-/* two big buttons under a banner (books/noemi, book.json "enter.links") */
-.enterlinks { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 22px 0 8px; }
-.enterlinks a { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 170px; padding: 26px 64px 26px 28px; border-radius: 24px; background: var(--accent); color: var(--surface); text-decoration: none; box-shadow: var(--shadow); transition: transform .2s; }
-.enterlinks a:hover, .enterlinks a:focus-visible { transform: translateY(-2px); }
-.enterlinks .t { font-size: 27px; font-weight: 750; letter-spacing: -.02em; line-height: 1.15; }
-.enterlinks .nb { margin-top: 8px; font-size: 16.5px; line-height: 1.45; opacity: .9; }
-.enterlinks .go { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
-.enterlinks .go svg { width: 26px; height: 26px; }
-/* on a phone: the cover and the two buttons share the screen in three equal parts (Oscar 261218) */
-@media (max-width: 700px) {
-  .enterlinks a { height: calc((100svh - 500px) / 2); min-height: 110px; }
-  .banner[data-sec="noemi"] { min-height: calc((100svh - 250px) / 3); }
-  .banner[data-sec="noemi"] .banner-body { padding: 34px 18px 14px; }
-  .banner[data-sec="noemi"] .eyebrow { font-size: 11px; margin-bottom: 4px; }
-  .banner[data-sec="noemi"] h1 { font-size: 26px; margin: 0 0 6px; }
-  .banner[data-sec="noemi"] .lede { font-size: 14px; line-height: 1.4; margin: 0 0 6px; }
-  .banner[data-sec="noemi"] .credit { top: 12px; bottom: auto; right: 16px; left: auto; }
-  .enterlinks { gap: 14px; margin: 14px 0 8px; }
-  .enterlinks a { padding: 18px 58px 18px 24px; }
-  .enterlinks .t { font-size: 22px; }
-  .enterlinks .nb { font-size: 15px; }
-}
-
 .banner { position: relative; isolation: isolate; margin: 22px 0 30px; border-radius: var(--r-lg); overflow: hidden; color: #fff; min-height: clamp(300px, 40vw, 460px); display: flex; align-items: flex-end; box-shadow: var(--shadow); }
 .banner .media { position: absolute; inset: 0; z-index: -2; }
 .banner::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, color-mix(in srgb, var(--sb) 72%, #000) 0%, rgb(0 0 0 / .5) 45%, rgb(0 0 0 / .12) 100%), linear-gradient(90deg, rgb(0 0 0 / .35), transparent 70%); }

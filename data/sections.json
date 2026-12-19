@@ -1,5 +1,5 @@
 {
-  "_doc": "Library sections, in display order. 'match' is the section name used in sites.json. Colours live in lib/app.css ([data-sec=<id>]). A section with no live book is hidden. 'frozen' lists paths the app and the service worker must never touch (noemi/, Noemi's own app). 'direct': true makes a section with one book open that book straight from the home page.",
+  "_doc": "Library sections, in display order. 'match' is the section name used in sites.json. Colours live in lib/app.css ([data-sec=<id>]). A section with no live book is hidden. 'frozen' lists paths the app and the service worker must never touch (noemi/home/, Noemi's own app). 'direct': true makes a section with one book open that book straight from the home page.",
   "sections": [
     {
       "id": "faith",
@@ -82,6 +82,6 @@
     }
   ],
   "frozen": [
-    "/noemi/"
+    "/noemi/home/"
   ]
 }

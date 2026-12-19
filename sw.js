@@ -2,12 +2,12 @@
    - Same-site files: network first (always fresh when online), saved copy when offline.
    - Any app address (/, /books/<id>/…) works offline: the app shell renders it from the saved data.
    - Fonts, CDN scripts and hotlinked photos: saved copy first, refreshed in the background.
-   - NOEMI: requests under FROZEN are never intercepted and never saved (noemi/ is Noemi's own app: always fresh from the network, never cached by the library).
+   - NOEMI: requests under FROZEN are never intercepted and never saved (noemi/home/ is Noemi's own app: always fresh from the network, never cached by the library).
      FROZEN must match "frozen" in data/sections.json. */
-const VERSION = "2026-12-18.6";
+const VERSION = "2026-12-18.7";
 const RUNTIME = "study-library-" + VERSION;
 const OFFLINE = "study-library-offline"; /* filled by the "Save for offline" button (lib/offline.js) */
-const FROZEN = ["/noemi/"];
+const FROZEN = ["/noemi/home/"];
 const SHELL = ["./", "index.html", "lib/app.css", "lib/app.js", "lib/i18n.js", "lib/data.js", "lib/views.js", "lib/markdown.js", "lib/cite.js", "lib/search.js", "lib/reader.js", "lib/offline.js", "data/ccc.json", "data/church-docs.json",
   "lib/icon.svg", "sites.json", "data/sections.json", "data/images.json", "manifest.webmanifest"];
 const CROSS = /^(fonts\.googleapis\.com|fonts\.gstatic\.com|cdn\.jsdelivr\.net|images\.unsplash\.com|upload\.wikimedia\.org)$/;
