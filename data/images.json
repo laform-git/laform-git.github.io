@@ -543,6 +543,32 @@
    "key": "book/augustine",
    "source": "unsplash",
    "license": "Unsplash License"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1697445635277-c3b4387e3fed",
+   "alt": {
+    "en": "Close-up of the spiral seeds in a sunflower head",
+    "es": "Primer plano de las semillas en espiral de un girasol"
+   },
+   "credit": "Mike Erskine",
+   "creditUrl": "https://unsplash.com/@mikejerskine",
+   "sourcePage": "https://unsplash.com/photos/vVVoWxMb_FQ",
+   "key": "book/natures-hidden-math",
+   "source": "unsplash",
+   "license": "Unsplash License"
+  },
+  {
+   "key": "sec/mirabilia",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1700164748020-263700047c4b",
+   "alt": {
+    "en": "A nautilus shell's spiral on a black background",
+    "es": "La espiral de una concha de nautilo sobre fondo negro"
+   },
+   "credit": "Content Pixie",
+   "creditUrl": "https://unsplash.com/@contentpixie",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/2bKHyFH_S7o"
   }
  ]
 }

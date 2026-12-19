@@ -525,5 +525,21 @@
     "path": "books/augustine/",
     "path_es": "books/augustine/#es/",
     "num": 35
+  },
+  {
+    "name": "Nature's Hidden Math",
+    "section": "Mirabilia",
+    "label": "Wonders",
+    "blurb": "Fibonacci spirals in sunflowers, the golden ratio in a well-made cabinet, and how sunlight becomes a heartbeat. Myths set aside. 3 notes.",
+    "langs": "English · Español",
+    "status": "Live",
+    "name_es": "Las matemáticas escondidas de la naturaleza",
+    "label_es": "Maravillas",
+    "blurb_es": "Las espirales de Fibonacci en los girasoles, la proporción áurea en un buen mueble y cómo la luz del sol se vuelve un latido. Sin mitos. 3 notas.",
+    "sym": "Nm",
+    "icon": "<path d=\"M32 32m-2 0a2 2 0 1 0 4 0a4 4 0 1 0-8 0a8 8 0 1 0 16 0a14 14 0 1 0-28 0\"/>",
+    "path": "books/natures-hidden-math/",
+    "path_es": "books/natures-hidden-math/#es/",
+    "num": 36
   }
 ]

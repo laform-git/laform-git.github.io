@@ -1,0 +1,114 @@
+{
+ "title": {
+  "en": "Nature's Hidden Math",
+  "es": "Las matemáticas escondidas de la naturaleza"
+ },
+ "titleHtml": {
+  "en": "Nature's <span>Hidden Math</span>",
+  "es": "Las matemáticas <span>escondidas de la naturaleza</span>"
+ },
+ "eyebrow": {
+  "en": "Wonders · 3 notes",
+  "es": "Maravillas · 3 notas"
+ },
+ "lede": {
+  "en": "Simple rules behind beautiful things: the Fibonacci spirals of a sunflower, the golden ratio in a well-made cabinet, and how sunlight becomes a heartbeat. With the myths set aside.",
+  "es": "Reglas sencillas detrás de cosas bellas: las espirales de Fibonacci del girasol, la proporción áurea en un buen mueble y cómo la luz del sol se vuelve un latido. Sin los mitos."
+ },
+ "langs": [
+  "en",
+  "es"
+ ],
+ "layout": "visual",
+ "sections": [
+  {
+   "title": {
+    "en": "Wonders",
+    "es": "Maravillas"
+   },
+   "notes": [
+    {
+     "id": "f1",
+     "en": {
+      "title": "The Sunflower's Secret Code",
+      "h1": "The Sunflower's Secret Code",
+      "file": "en/f1.md",
+      "aka": [
+       "Fibonacci",
+       "Golden Ratio",
+       "Fibonacci Sequence"
+      ]
+     },
+     "es": {
+      "title": "El código secreto del girasol",
+      "h1": "El código secreto del girasol",
+      "file": "es/f1.md",
+      "aka": [
+       "Fibonacci",
+       "Golden Ratio",
+       "Fibonacci Sequence"
+      ]
+     },
+     "blurb": {
+      "en": "A rabbit puzzle, the number 1.618, and why sunflowers spiral.",
+      "es": "Un problema de conejos, el número 1.618 y por qué los girasoles forman espirales."
+     }
+    },
+    {
+     "id": "f2",
+     "en": {
+      "title": "The Golden Ratio in Woodwork",
+      "h1": "The Golden Ratio in Woodwork",
+      "file": "en/f2.md",
+      "aka": [
+       "Golden Ratio in Millwork",
+       "Golden ratio in woodwork",
+       "Proporción áurea"
+      ]
+     },
+     "es": {
+      "title": "La proporción áurea en la carpintería",
+      "h1": "La proporción áurea en la carpintería",
+      "file": "es/f2.md",
+      "aka": [
+       "Golden Ratio in Millwork",
+       "Golden ratio in woodwork",
+       "Proporción áurea"
+      ]
+     },
+     "blurb": {
+      "en": "One proportion family for drawers, doors and walls, with function first.",
+      "es": "Una sola familia de proporciones para cajones, puertas y muros, con la función primero."
+     }
+    },
+    {
+     "id": "f3",
+     "en": {
+      "title": "How Light Becomes Life",
+      "h1": "How Light Becomes Life",
+      "file": "en/f3.md",
+      "aka": [
+       "Light Becomes Life",
+       "Photosynthesis",
+       "Fotosíntesis"
+      ]
+     },
+     "es": {
+      "title": "Cómo la luz se vuelve vida",
+      "h1": "Cómo la luz se vuelve vida",
+      "file": "es/f3.md",
+      "aka": [
+       "Light Becomes Life",
+       "Photosynthesis",
+       "Fotosíntesis"
+      ]
+     },
+     "blurb": {
+      "en": "From a ray of sunlight to a tree made of air to your heartbeat.",
+      "es": "De un rayo de sol a un árbol hecho de aire y al latido de tu corazón."
+     }
+    }
+   ]
+  }
+ ]
+}
