@@ -530,6 +530,19 @@
    "creditUrl": "https://unsplash.com/@garand",
    "license": "Unsplash License",
    "sourcePage": "https://unsplash.com/photos/70HRUm5TKj0"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1778955832212-7023067487de",
+   "alt": {
+    "en": "Arches of a cloister in Milan overlooking a garden courtyard",
+    "es": "Arcos de un claustro en Milán que dan a un jardín"
+   },
+   "credit": "Paolo Chiabrando",
+   "creditUrl": "https://unsplash.com/@chiabra",
+   "sourcePage": "https://unsplash.com/photos/iuXDLwK3jo0",
+   "key": "book/augustine",
+   "source": "unsplash",
+   "license": "Unsplash License"
   }
  ]
 }

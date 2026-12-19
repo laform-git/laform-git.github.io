@@ -1,0 +1,147 @@
+{
+ "title": {
+  "en": "Augustine: The Restless Heart",
+  "es": "Agustín: el corazón inquieto"
+ },
+ "titleHtml": {
+  "en": "Augustine: <span>The Restless Heart</span>",
+  "es": "Agustín: <span>el corazón inquieto</span>"
+ },
+ "eyebrow": {
+  "en": "Church Fathers · 5 notes",
+  "es": "Padres de la Iglesia · 5 notas"
+ },
+ "lede": {
+  "en": "The life of Augustine of Hippo, from a restless young man to the bishop who shaped the West: his story first, then his influence on the Church and philosophy, then what he taught.",
+  "es": "La vida de Agustín de Hipona, del joven inquieto al obispo que marcó a Occidente: primero su historia, luego su influencia en la Iglesia y la filosofía, y al final lo que enseñó."
+ },
+ "langs": [
+  "en",
+  "es"
+ ],
+ "sections": [
+  {
+   "title": {
+    "en": "His Life and Legacy",
+    "es": "Su vida y su legado"
+   },
+   "notes": [
+    {
+     "id": "a1",
+     "en": {
+      "title": "The Restless Young Man",
+      "h1": "The Restless Young Man",
+      "file": "en/a1.md",
+      "aka": [
+       "Augustine 1"
+      ]
+     },
+     "es": {
+      "title": "El joven inquieto",
+      "h1": "El joven inquieto",
+      "file": "es/a1.md",
+      "aka": [
+       "Augustine 1"
+      ]
+     },
+     "blurb": {
+      "en": "Talent, success, pleasure, and a heart that would not rest.",
+      "es": "Talento, éxito, placer y un corazón que no descansaba."
+     }
+    },
+    {
+     "id": "a2",
+     "en": {
+      "title": "The Garden in Milan",
+      "h1": "The Garden in Milan",
+      "file": "en/a2.md",
+      "aka": [
+       "Augustine 2"
+      ]
+     },
+     "es": {
+      "title": "El jardín de Milán",
+      "h1": "El jardín de Milán",
+      "file": "es/a2.md",
+      "aka": [
+       "Augustine 2"
+      ]
+     },
+     "blurb": {
+      "en": "Ambrose, the problem of evil, and \"take up and read.\"",
+      "es": "Ambrosio, el problema del mal y el «toma y lee»."
+     }
+    },
+    {
+     "id": "a3",
+     "en": {
+      "title": "The Bishop Who Did Not Want the Job",
+      "h1": "The Bishop Who Did Not Want the Job",
+      "file": "en/a3.md",
+      "aka": [
+       "Augustine 3"
+      ]
+     },
+     "es": {
+      "title": "El obispo que no quería el puesto",
+      "h1": "El obispo que no quería el puesto",
+      "file": "es/a3.md",
+      "aka": [
+       "Augustine 3"
+      ]
+     },
+     "blurb": {
+      "en": "Hippo, three great debates, the fall of Rome and The City of God.",
+      "es": "Hipona, tres grandes debates, la caída de Roma y La ciudad de Dios."
+     }
+    },
+    {
+     "id": "a4",
+     "en": {
+      "title": "How One Man Shaped the West",
+      "h1": "How One Man Shaped the West",
+      "file": "en/a4.md",
+      "aka": [
+       "Augustine 4"
+      ]
+     },
+     "es": {
+      "title": "Cómo un hombre marcó a Occidente",
+      "h1": "Cómo un hombre marcó a Occidente",
+      "file": "es/a4.md",
+      "aka": [
+       "Augustine 4"
+      ]
+     },
+     "blurb": {
+      "en": "His mark on the Church, on philosophy and on politics.",
+      "es": "Su huella en la Iglesia, la filosofía y la política."
+     }
+    },
+    {
+     "id": "a5",
+     "en": {
+      "title": "What Augustine Taught",
+      "h1": "What Augustine Taught",
+      "file": "en/a5.md",
+      "aka": [
+       "Augustine 5"
+      ]
+     },
+     "es": {
+      "title": "Lo que enseñó Agustín",
+      "h1": "Lo que enseñó Agustín",
+      "file": "es/a5.md",
+      "aka": [
+       "Augustine 5"
+      ]
+     },
+     "blurb": {
+      "en": "Six core teachings, in plain words.",
+      "es": "Seis enseñanzas centrales, en palabras sencillas."
+     }
+    }
+   ]
+  }
+ ]
+}

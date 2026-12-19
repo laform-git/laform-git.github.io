@@ -509,5 +509,21 @@
     "sym": "Dv",
     "num": 34,
     "icon": "<path d=\"M12 14h18v36H12zM34 14h18v36H34z\"/><path d=\"M32 8v6\"/>"
+  },
+  {
+    "name": "Augustine: The Restless Heart",
+    "section": "Faith",
+    "label": "Church Fathers",
+    "blurb": "The life of Augustine of Hippo: a restless young man, a garden in Milan, a reluctant bishop, and the ideas that shaped the West. 5 notes.",
+    "langs": "English · Español",
+    "status": "Live",
+    "name_es": "Agustín: el corazón inquieto",
+    "label_es": "Padres de la Iglesia",
+    "blurb_es": "La vida de Agustín de Hipona: un joven inquieto, un jardín en Milán, un obispo a su pesar y las ideas que marcaron a Occidente. 5 notas.",
+    "sym": "Ag",
+    "icon": "<path d=\"M32 52c-12-8-18-15-18-23a9 9 0 0 1 18-3 9 9 0 0 1 18 3c0 8-6 15-18 23z\"/><path d=\"M32 30v12M26 36h12\"/>",
+    "path": "books/augustine/",
+    "path_es": "books/augustine/#es/",
+    "num": 35
   }
 ]
