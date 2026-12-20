@@ -2,14 +2,14 @@
 - This is the noemi/ folder of the public Study Library repo (laform-git.github.io), served at https://laform-git.github.io/noemi/ . It moved here from the separate laform-git/noemi repo on 2026-12-17; that repo is retired: never push there. The repo's root CLAUDE.md also applies (public repo: no private info). Noemi is a blind girl (9–10 years old) who uses her iPhone only with VoiceOver and touch, never with her eyes.
 - Two parts, nothing else:
   - `index.html` (/noemi/): the cover page, in the Study Library's normal look (banner, a bold warning that there is no way back from inside, and the button «Ir a Noemi Home»). It is a Study Library page shell written by `node scripts/stubs.mjs` (its text is in ../books/noemi/book.json); do not hand-edit it.
-  - `home/` (/noemi/home/): her app. Spanish (es-MX) only, dark mode only, no link out of it (only media links that open another app). It is installable: `home/manifest.json` has start_url and scope `./`, so the home-screen app stays inside /noemi/home/.
+  - `home/` (/noemi/home/): her app. Spanish (es-MX) only, dark mode only, one link out: «Atrás» on the home screen (#inicio) goes back to the /noemi/ cover (Oscar 261220); otherwise only media links that open another app. It is installable: `home/manifest.json` has start_url and scope `./`, so the home-screen app stays inside /noemi/home/.
 - The old pages (iphone-y-ios/, toca-escucha-y-aprende/ with the mom notes, libreria.html, lecturas/*.html, juegos/, lib/) were deleted on 2026-12-17 with no redirects, as Oscar asked. Do not bring them back. A read-only copy is kept in ../archive/noemi-2026-12-17/ (not linked, not to be edited). The iPhone lessons for adults live in the Study Library (books/iphone/).
 - Test locally from the repo root: `node scripts/serve.mjs` (add `--lan` for the iPhone), then open http://127.0.0.1:8765/noemi/home/. Then test with VoiceOver on a real iPhone: the browser cannot tell you how it sounds.
 - Shared editing: other AI sessions (e.g. Grok) may push to this repo. Always git pull before editing and before pushing; follow every rule in this file.
 
 ## How home/ works
 - One page, `home/index.html` + `home/app.js` + `home/app.css` + `home/sonidos.js` (Web Audio reward sounds and lesson progress). Each screen is a hash address: #inicio, #toca, #nivel/1, #leccion/5/p3, #sonidos, #diploma, #libreria, #favoritos, #cat/2, #libro/2/0, #reproductor, #lectura/9/0/3, #juego/8/0.
-- Home (#inicio) has exactly two buttons: «Toca, escucha y aprende» (her lessons) and «Mi librería» (audio, readings, music, podcasts).
+- Home (#inicio) has «Atrás» (to the /noemi/ cover) on top, then exactly two main buttons: «Toca, escucha y aprende» (her lessons) and «Mi librería» (audio, readings, music, podcasts).
 - Data, all in `home/datos/` (never hand-edit the generated ones):
   - `toca.json`, generated: `python3 noemi/_fuente/toca/build.py` from `_fuente/toca/*.py` (see `_fuente/toca/LEEME.md`).
   - `lecturas/<name>.json`, generated: `python3 noemi/_fuente/lecturas/build.py` from `_fuente/lecturas/<name>.md` (see `_fuente/lecturas/LEEME.md`).

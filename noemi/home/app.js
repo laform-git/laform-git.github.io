@@ -93,6 +93,7 @@ function limpia(){ app.innerHTML = ''; app.className = ''; }
 var PANTALLAS = {};
 PANTALLAS.inicio = function(){
   limpia(); app.className = 'casa'; // los dos botones llenan la pantalla: arriba lecciones, abajo librería
+  boton('Atrás', function(){ location.href = '../'; }, 'atras'); // vuelve a la portada de Noemi (/noemi/)
   bloque('Hola, Noemi.\n\nEsta es tu casa. Aquí están tus lecciones de iPhone y tu librería.');
   ir('Toca, escucha y aprende', 'toca', 'go');
   ir('Mi librería', 'libreria', 'go');
