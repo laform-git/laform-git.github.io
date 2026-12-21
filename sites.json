@@ -320,21 +320,6 @@
     "name_es": "Elle Bakehouse"
   },
   {
-    "name": "iPhone and iOS",
-    "section": "Tech",
-    "path": "books/iphone/",
-    "label": "From scratch",
-    "blurb": "iPhone lessons from scratch, in Spanish: the basics first, then Settings, your Apple Account, Control Center and more, in depth.",
-    "langs": "Español",
-    "status": "Live",
-    "name_es": "iPhone y iOS",
-    "label_es": "Desde cero",
-    "blurb_es": "Clases de iPhone desde cero: primero lo básico y después Configuración, tu Cuenta de Apple, el Centro de control y más, a fondo.",
-    "sym": "Ip",
-    "num": 29,
-    "icon": "<rect x=\"18\" y=\"6\" width=\"28\" height=\"52\" rx=\"6\"/><path d=\"M28 12h8\"/><circle cx=\"32\" cy=\"34\" r=\"7\"/><path d=\"M24 50c2-4 5-6 8-6s6 2 8 6\"/>"
-  },
-  {
     "name": "Noemi",
     "section": "Noemi",
     "path": "books/noemi/",
@@ -349,6 +334,21 @@
     "sym": "No",
     "num": 17,
     "icon": "<path d=\"M10 24h10l14-12v40L20 40H10z\"/><path d=\"M42 22a14 14 0 0 1 0 20M48 16a22 22 0 0 1 0 32\"/>"
+  },
+  {
+    "name": "iPhone and iOS",
+    "section": "Noemi",
+    "path": "books/iphone/",
+    "label": "From scratch",
+    "blurb": "iPhone lessons from scratch, in Spanish: the basics first, then Settings, your Apple Account, Control Center and more, in depth.",
+    "langs": "Español",
+    "status": "Live",
+    "name_es": "iPhone y iOS",
+    "label_es": "Desde cero",
+    "blurb_es": "Clases de iPhone desde cero: primero lo básico y después Configuración, tu Cuenta de Apple, el Centro de control y más, a fondo.",
+    "sym": "Ip",
+    "num": 29,
+    "icon": "<rect x=\"18\" y=\"6\" width=\"28\" height=\"52\" rx=\"6\"/><path d=\"M28 12h8\"/><circle cx=\"32\" cy=\"34\" r=\"7\"/><path d=\"M24 50c2-4 5-6 8-6s6 2 8 6\"/>"
   },
   {
     "name": "Architects of the Culture of Death",
