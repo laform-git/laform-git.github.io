@@ -2,12 +2,12 @@
  "title": "iPhone y iOS",
  "titleHtml": "iPhone <span>y iOS</span>",
  "eyebrow": {
-  "en": "iPhone lessons from scratch · in Spanish · 24 lessons",
-  "es": "Clases de iPhone desde cero · 24 lecciones"
+  "en": "iPhone lessons from scratch · in Spanish · 24 lessons in 7 chapters",
+  "es": "Clases de iPhone desde cero · 24 lecciones en 7 capítulos"
  },
  "lede": {
-  "en": "From the buttons and the first swipe to Settings, your Apple Account and Control Center. One lesson a day: read it, do the practice, and carry on tomorrow.",
-  "es": "De los botones y el primer deslizar a Configuración, tu Cuenta de Apple y el Centro de control. Una lección por día: léela, haz la práctica y sigue mañana."
+  "en": "Lessons grouped by topic: first steps, staying in touch, photos, safety, care, making it yours and family. One lesson a day: read it, do the practice, and carry on tomorrow.",
+  "es": "Lecciones por tema: primeros pasos, comunicarte, fotos, seguridad, cuidado, tu iPhone a tu gusto y familia. Una lección por día: léela, haz la práctica y sigue mañana."
  },
  "langs": [
   "es"
@@ -20,12 +20,12 @@
  "sections": [
   {
    "title": {
-    "en": "Part 1 · Your iPhone, step by step",
-    "es": "Parte 1 · Tu iPhone, paso a paso"
+    "en": "Chapter 1 · First steps",
+    "es": "Capítulo 1 · Primeros pasos"
    },
    "summary": {
-    "en": "The basics, to use your iPhone with confidence.",
-    "es": "Lo básico, para usar tu iPhone con confianza."
+    "en": "The buttons, finger moves, Settings and internet.",
+    "es": "Los botones, los movimientos del dedo, Configuración e internet."
    },
    "notes": [
     {
@@ -71,7 +71,19 @@
        "Lección 4"
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Chapter 2 · Staying in touch",
+    "es": "Capítulo 2 · Comunicarte"
+   },
+   "summary": {
+    "en": "Contacts, calls, messages and email.",
+    "es": "Contactos, llamadas, mensajes y correo."
+   },
+   "notes": [
     {
      "id": "l05",
      "es": {
@@ -115,7 +127,19 @@
        "Lección 8"
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Chapter 3 · Photos, voice and documents",
+    "es": "Capítulo 3 · Fotos, voz y documentos"
+   },
+   "summary": {
+    "en": "Camera, Siri, Safari and your files.",
+    "es": "La cámara, Siri, Safari y tus archivos."
+   },
+   "notes": [
     {
      "id": "l09",
      "es": {
@@ -139,16 +163,28 @@
      }
     },
     {
-     "id": "l11",
+     "id": "l21",
      "es": {
-      "title": "Encontrar: tu iPhone y los de tu familia",
-      "blurb": "La app Encontrar sirve para hacer sonar un iPhone perdido y para ver dónde están las personas de tu familia que comparten su ubicación contigo.",
-      "file": "es/l11.md",
+      "title": "Archivos, Safari y documentos",
+      "blurb": "Guardar páginas y documentos para leerlos sin internet.",
+      "file": "es/l21.md",
       "aka": [
-       "Lección 11"
+       "Lección 21"
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Chapter 4 · Safety and your account",
+    "es": "Capítulo 4 · Seguridad y tu cuenta"
+   },
+   "summary": {
+    "en": "Your passcode, Apple Account, passwords and Find My.",
+    "es": "Tu código, tu Cuenta de Apple, contraseñas y Encontrar."
+   },
+   "notes": [
     {
      "id": "l12",
      "es": {
@@ -161,6 +197,51 @@
      }
     },
     {
+     "id": "l15",
+     "es": {
+      "title": "Tu Cuenta de Apple e iCloud",
+      "blurb": "Qué es tu cuenta, qué guarda iCloud y cómo no perder nada.",
+      "file": "es/l15.md",
+      "aka": [
+       "Lección 15"
+      ]
+     }
+    },
+    {
+     "id": "l20",
+     "es": {
+      "title": "Contraseñas y privacidad",
+      "blurb": "La app Contraseñas, y qué pueden ver tus apps.",
+      "file": "es/l20.md",
+      "aka": [
+       "Lección 20"
+      ]
+     }
+    },
+    {
+     "id": "l11",
+     "es": {
+      "title": "Encontrar: tu iPhone y los de tu familia",
+      "blurb": "La app Encontrar sirve para hacer sonar un iPhone perdido y para ver dónde están las personas de tu familia que comparten su ubicación contigo.",
+      "file": "es/l11.md",
+      "aka": [
+       "Lección 11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Chapter 5 · Taking care of your iPhone",
+    "es": "Capítulo 5 · Cuidar tu iPhone"
+   },
+   "summary": {
+    "en": "Battery, safe cables and chargers, and what to do when something goes wrong.",
+    "es": "Batería, cables y cargadores seguros, y qué hacer cuando algo falla."
+   },
+   "notes": [
+    {
      "id": "l13",
      "es": {
       "title": "Cuidar tu iPhone",
@@ -170,17 +251,39 @@
        "Lección 13"
       ]
      }
+    },
+    {
+     "id": "l24",
+     "es": {
+      "title": "Usa cables y cargadores certificados",
+      "blurb": "Por qué un cable o cargador falso es peligroso, y cuáles comprar.",
+      "file": "es/l24.md",
+      "aka": [
+       "Lección 24"
+      ]
+     }
+    },
+    {
+     "id": "l23",
+     "es": {
+      "title": "Cuando algo falla",
+      "blurb": "Actualizar, reiniciar y resolver los problemas más comunes sin ayuda.",
+      "file": "es/l23.md",
+      "aka": [
+       "Lección 23"
+      ]
+     }
     }
    ]
   },
   {
    "title": {
-    "en": "Part 2 · Master your iPhone",
-    "es": "Parte 2 · Domina tu iPhone"
+    "en": "Chapter 6 · Make it yours",
+    "es": "Capítulo 6 · Tu iPhone a tu gusto"
    },
    "summary": {
-    "en": "Once you feel at ease: Settings, accounts and more, in depth.",
-    "es": "Cuando ya tengas confianza: Configuración, cuentas y más, a fondo."
+    "en": "Settings in depth, Control Center, notifications and your Home Screen.",
+    "es": "Configuración a fondo, Centro de control, avisos y tu pantalla de inicio."
    },
    "notes": [
     {
@@ -191,17 +294,6 @@
       "file": "es/l14.md",
       "aka": [
        "Lección 14"
-      ]
-     }
-    },
-    {
-     "id": "l15",
-     "es": {
-      "title": "Tu Cuenta de Apple e iCloud",
-      "blurb": "Qué es tu cuenta, qué guarda iCloud y cómo no perder nada.",
-      "file": "es/l15.md",
-      "aka": [
-       "Lección 15"
       ]
      }
     },
@@ -237,7 +329,19 @@
        "Lección 18"
       ]
      }
-    },
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Chapter 7 · Family",
+    "es": "Capítulo 7 · Familia"
+   },
+   "summary": {
+    "en": "App Store, purchases, Family Sharing and Screen Time.",
+    "es": "App Store, compras, Compartir en familia y Tiempo en pantalla."
+   },
+   "notes": [
     {
      "id": "l19",
      "es": {
@@ -250,28 +354,6 @@
      }
     },
     {
-     "id": "l20",
-     "es": {
-      "title": "Contraseñas y privacidad",
-      "blurb": "La app Contraseñas, y qué pueden ver tus apps.",
-      "file": "es/l20.md",
-      "aka": [
-       "Lección 20"
-      ]
-     }
-    },
-    {
-     "id": "l21",
-     "es": {
-      "title": "Archivos, Safari y documentos",
-      "blurb": "Guardar páginas y documentos para leerlos sin internet.",
-      "file": "es/l21.md",
-      "aka": [
-       "Lección 21"
-      ]
-     }
-    },
-    {
      "id": "l22",
      "es": {
       "title": "Tiempo en pantalla para tu familia",
@@ -279,28 +361,6 @@
       "file": "es/l22.md",
       "aka": [
        "Lección 22"
-      ]
-     }
-    },
-    {
-     "id": "l23",
-     "es": {
-      "title": "Cuando algo falla",
-      "blurb": "Actualizar, reiniciar y resolver los problemas más comunes sin ayuda.",
-      "file": "es/l23.md",
-      "aka": [
-       "Lección 23"
-      ]
-     }
-    },
-    {
-     "id": "l24",
-     "es": {
-      "title": "Usa cables y cargadores certificados",
-      "blurb": "Un cable o cargador certificado protege tu iPhone, tu casa y a ti.",
-      "file": "es/l24.md",
-      "aka": [
-       "Lección 24"
       ]
      }
     }
