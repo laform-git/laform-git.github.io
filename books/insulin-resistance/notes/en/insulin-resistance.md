@@ -106,6 +106,12 @@ In this view insulin resistance is not primarily caused by dietary fat but by ch
 
 ---
 
+## Sleep — A Hidden Driver
+
+Food is not the only thing that wears insulin down. Short or broken sleep does it too, and fast. Within days it keeps stress hormones (adrenaline and cortisol) high, lets more fat into the blood at night, and turns up hunger. In controlled studies, one night of 4 hours cut the response to insulin by about 20–25%, and a week of 5-hour nights by 11–20%. In a six-week trial, sleeping about 6 hours a night raised insulin resistance by about 15% in healthy women, and it went back to normal with normal sleep. 🟢 Strong evidence. The full story, step by step and with its sources: [The Cost of Poor Sleep](../perfect-sleep/#en/00b), in the Perfect Sleep booklet.
+
+---
+
 ## Why It Matters Beyond Blood Sugar
 
 Chronically high insulin: stores fat, drives liver triglyceride production, wrecks cholesterol — all simultaneously.

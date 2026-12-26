@@ -20,6 +20,8 @@ La resistencia a la insulina no aparece de un día para otro, como un interrupto
 
 Lo más importante para el diagnóstico: la diabetes y la prediabetes se diagnostican midiendo el azúcar y la HbA1c (el promedio del azúcar de los últimos tres meses), no la insulina (ADA 2026). ✅ Por eso buena parte de la etapa en que el páncreas compensa, muchas veces años, no se ve en los análisis de rutina. 🟢 La insulina en ayunas y el índice HOMA-IR (una cuenta que combina azúcar e insulina en ayunas) pueden detectarla antes 🟡, pero sirven sobre todo para investigación y estudios de muchas personas. Los análisis de insulina no son iguales en todos los laboratorios, no hay un número límite que todos acepten, y un solo resultado de HOMA-IR puede variar mucho (alrededor de 31%) (Matthews 1985; Wallace 2004). El azúcar en ayunas y la HbA1c suben claramente sobre todo cuando el páncreas ya no logra compensar (Tabák 2009). 🟢
 
+**Dormir mal acelera todo esto.** Dormir poco o con cortes sube la adrenalina, el cortisol y la grasa de la sangre en la noche, y eso empuja estos pasos aunque la comida sea buena. 🟢 Ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b), en el cuaderno Sueño Perfecto.
+
 **La idea para recordar: la resistencia a la insulina crece en silencio durante años, y mientras más temprano se detecta, más fácil es revertirla.**
 
 ---

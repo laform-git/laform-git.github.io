@@ -103,6 +103,12 @@ Según esta visión, la resistencia a la insulina no la causa sobre todo la gras
 
 ---
 
+## El sueño — un motor escondido
+
+La comida no es lo único que desgasta a la insulina. Dormir poco o con cortes también lo hace, y rápido. En pocos días mantiene altas las hormonas del estrés (adrenalina y cortisol), deja pasar más grasa a la sangre en la noche y sube el hambre. En estudios controlados, una noche de 4 horas bajó la respuesta a la insulina cerca de 20–25%, y una semana de noches de 5 horas, 11–20%. En un estudio de seis semanas, dormir unas 6 horas por noche subió la resistencia a la insulina cerca de 15% en mujeres sanas, y volvió a lo normal al dormir normal. 🟢 Evidencia sólida. La historia completa, paso a paso y con sus fuentes: [El Costo de Dormir Mal](../perfect-sleep/#es/00b), en el cuaderno Sueño Perfecto.
+
+---
+
 ## Por qué importa más allá del azúcar en la sangre
 
 La insulina alta todo el tiempo guarda grasa, hace que el hígado fabrique más triglicéridos y desordena el colesterol, todo a la vez.

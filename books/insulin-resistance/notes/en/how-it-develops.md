@@ -14,6 +14,8 @@ Insulin resistance does not switch on overnight. It builds slowly, often for ten
 
 **Why routine blood tests miss it.** Diabetes and prediabetes are diagnosed by blood sugar and HbA1c (a three-month sugar average), not by insulin (ADA 2026). ✅ So most of the overtime phase, often years, does not show up on routine bloodwork. 🟢 Two other tests, fasting insulin and HOMA-IR (a score calculated from fasting sugar and insulin), can catch it earlier. 🟡 But they are mainly research tools: labs measure insulin in different ways, there is no agreed cutoff, and a single HOMA-IR result can vary a lot from one test to the next (about 31%) (Matthews 1985; Wallace 2004). Fasting sugar and HbA1c climb sharply mainly once the pancreas can no longer keep up (Tabák 2009). 🟢
 
+**Sleep speeds this up.** Short or broken sleep raises adrenaline, cortisol and the fat in the blood at night, and that pushes these steps forward even when the diet is good. 🟢 See [The Cost of Poor Sleep](../perfect-sleep/#en/00b), in the Perfect Sleep booklet.
+
 **The point to remember: normal blood sugar does not always mean normal insulin. The body can hide this problem for years by working harder.**
 
 ---
