@@ -1,4 +1,4 @@
-# Magnesio y glucosa
+# 07 Magnesio
 
 *El magnesio es indispensable para que la insulina funcione. Tener poco magnesio empeora la resistencia a la insulina, y el azúcar alta en sangre gasta magnesio: un círculo. Reponerlo ayuda sobre todo si hay deficiencia.*
 

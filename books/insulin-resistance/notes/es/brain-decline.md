@@ -1,4 +1,4 @@
-# Resistencia a la Insulina y Deterioro Cerebral — De la Dieta al Riesgo de Alzheimer
+# 05 Deterioro Cerebral
 > **Qué es esto:** Una explicación completa en sí misma de cómo se desarrolla la resistencia a la insulina y de cómo empuja la pérdida de memoria y de capacidad para pensar, y el riesgo de Alzheimer. Escrita para entenderse sin necesidad de leer ninguna otra nota primero.
 
 > **Cómo leer los marcadores de color usados en esta nota:**

@@ -1,4 +1,4 @@
-# Resistencia a la insulina — Cómo se desarrolla
+# 02 Cómo se Desarrolla
 
 **En resumen:** esta nota cuenta, paso a paso, cómo se va formando la resistencia a la insulina. No aparece de un día para otro: es una cadena de cambios que puede crecer en silencio diez años o más. Primero sube la insulina para compensar, luego la grasa se acumula donde no debe, y al final el azúcar sube y aparece la diabetes. Por eso medir solo el azúcar la descubre tarde. Lo comprobado va marcado ✅ y lo que se discute 🟡.
 

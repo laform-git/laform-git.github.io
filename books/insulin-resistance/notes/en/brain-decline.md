@@ -1,4 +1,4 @@
-# Insulin Resistance and Brain Decline — From Diet to Alzheimer's Risk
+# 05 Brain Decline
 > **What this is:** A self-contained explanation of how insulin resistance develops and how it drives cognitive decline and Alzheimer's risk. Written to be understood without reading any other note first.
 
 **In brief:** insulin resistance means the body's cells stop answering insulin well, so the body makes more and more insulin to keep blood sugar normal. It usually builds up from diet, too little movement, poor sleep and stress, and it can stay hidden for years. It is linked to a long list of conditions, from diabetes and fatty liver to high blood pressure. The brain gets its own form of it, and that is one likely contributor to memory loss and Alzheimer's disease. It is a probable contributor, not the only cause. The good news is that the same habits that improve insulin resistance also match what experts advise for lowering dementia risk.

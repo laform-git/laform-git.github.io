@@ -1,4 +1,4 @@
-# El viaje de la glucosa — Un mapa de la resistencia a la insulina en el cuerpo
+# 04 Viaje de la Glucosa
 
 > **Qué es esto:** Un recorrido por cómo se mueven la glucosa y la insulina en el cuerpo, y por lo que ocurre cuando ese proceso falla. No hace falta formación médica. Para el mecanismo técnico, consulta [[Insulin Resistance]].
 

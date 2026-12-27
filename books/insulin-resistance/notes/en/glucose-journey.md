@@ -1,4 +1,4 @@
-# The Glucose Journey — A Map of Insulin Resistance Through the Body
+# 04 Glucose Journey
 
 > **What this is:** An account of how glucose and insulin move through the body, and of what follows when that process fails. No medical background is needed. For the technical mechanism behind any part of this story, see [[Insulin Resistance]].
 

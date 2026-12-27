@@ -1,4 +1,4 @@
-# Insulin Signaling — Molecular Cascade
+# 03 Molecular Cascade
 *The molecular chain reaction from insulin binding its receptor through Akt activation to GLUT4 glucose uptake, and exactly where insulin resistance jams the cascade.*
 
 **In brief:** when insulin reaches a cell, it does not open the glucose transporter directly. It sets off a chain of signals inside the cell, and the last one brings the glucose transporters to the surface. This note follows that chain step by step and shows the two points where misplaced fat interrupts it. That interruption is what "insulin resistance" means at the molecular level. The protein names are long; the table below gives the role of each.

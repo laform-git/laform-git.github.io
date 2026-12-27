@@ -1,4 +1,4 @@
-# Insulin Resistance — How It Develops
+# 02 How It Develops
 
 **In brief:** insulin allows glucose to leave the blood and enter the cells. In insulin resistance the cells respond weakly, and the body compensates by producing more. This can go on for years before a routine blood test shows anything.
 

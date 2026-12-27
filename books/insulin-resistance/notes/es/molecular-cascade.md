@@ -1,4 +1,4 @@
-# Resistencia a la Insulina — Cascada Molecular
+# 03 Cascada Molecular
 
 **En resumen:** esta nota explica lo que pasa dentro de la célula cuando llega la insulina. La señal pasa de una proteína a otra hasta que los transportadores de glucosa llegan a la superficie. En la resistencia a la insulina, dos derivados de la grasa (el DAG y la ceramida) interrumpen esa cadena en puntos concretos. Saber dónde se interrumpe explica por qué el ejercicio, el ayuno y la berberina ayudan. Lo comprobado va marcado ✅ y lo que se discute 🟡.
 

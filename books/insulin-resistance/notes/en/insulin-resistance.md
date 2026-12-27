@@ -1,4 +1,4 @@
-# Insulin Resistance
+# 01 Insulin Resistance
 
 *Insulin resistance is the common root of type 2 diabetes, fatty liver and much heart disease. It develops silently, over years, and it is shaped by three things that happen every day: what a person eats, how much they move, and how they spend the night. Its companion is [The Cost of Poor Sleep](../perfect-sleep/#en/00b), which covers the third.*
 

@@ -1,4 +1,4 @@
-# Resistencia a la Insulina
+# 01 Resistencia a la Insulina
 
 *La resistencia a la insulina es la raíz común de la diabetes tipo 2, el hígado graso y buena parte de las enfermedades del corazón. Se desarrolla en silencio, durante años, y la moldean tres cosas de todos los días: lo que se come, cuánto se mueve el cuerpo y cómo se pasa la noche. Su compañera es [El Costo de Dormir Mal](../perfect-sleep/#es/00b), que trata la tercera.*
 
