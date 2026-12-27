@@ -93,14 +93,6 @@ El pasaje acomoda de otra manera dos cosas que la gente muchas veces entiende al
 
 **La idea de Barron en una línea: la Ley no es una jaula. Es la práctica que te hace libre.**
 
-## 10 · Temas abiertos
-
-- La lección 4 pasa al rey David como sacerdote, profeta y rey, y al relato del llamado de Isaías.
-- Posible nota aparte: las tres etapas de Pinckaers hacia la libertad para la excelencia, que Barron no detalla aquí.
-- Diario de fe: en una semana, nombrar un «Agag» que solo has atendido a medias.
-
-**Pregunta socrática:** Si la libertad es interiorizar un buen patrón hasta que sale sin esfuerzo, ¿qué patrón me estoy negando a practicar ahora?
-
 ## 11 · Navegación de la serie
 
 Índice: [[GBH-0 Dios, la Biblia y la humanidad (índice de la serie)]] · Anterior: [[GBH-2 La alabanza correcta y el sacrificio]] · Siguiente: [[GBH-4 La gracia y la misión]]

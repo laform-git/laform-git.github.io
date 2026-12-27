@@ -93,14 +93,6 @@ The passage reframes two things people often get backward: freedom and law. If f
 
 **Barron's point in one line: the Law is not a cage. It is the practice that makes you free.**
 
-## 10 · Open Threads
-
-- Lecture 4 moves to King David as priest, prophet and king, and to Isaiah's call narrative.
-- Possible side note: Pinckaers's three stages toward freedom for excellence, which Barron does not detail here.
-- Faith Journal: in a week, name one "Agag" you have only partly dealt with.
-
-**Socratic question:** If freedom is internalizing a good pattern until it becomes effortless, what pattern am I currently refusing to practice?
-
 ## 11 · Series Navigation
 
 Hub: [[GBH-0 God, the Bible and Humanity (Series Hub)]] · Previous: [[GBH-2 Right Praise and Sacrifice]] · Next: [[GBH-4 Grace and Mission]]

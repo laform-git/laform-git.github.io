@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick", Clase 2 + preguntas y respuestas (transcripción). Sigue del Cap.1 — revisa esa nota para la cadena básica, las ceramidas y la diferencia entre agrandar células (hipertrofia) y hacer células nuevas (hiperplasia), que es la base de este capítulo.*
 
-**En palabras sencillas:** cada cuerpo tiene un límite de cuánta grasa puede guardar de forma sana, y ese límite cambia de una persona a otra. Depende de si la grasa puede hacer células nuevas o solo agrandar las que ya tiene, y eso lo deciden los genes y la comida. Por eso dos personas con la misma grasa pueden estar sanas o enfermas. La clase también explica la grasa parda, la grasa de entre los órganos, dos hormonas de la grasa y por qué no toda resistencia a la insulina es mala. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** cada cuerpo tiene un límite de cuánta grasa puede guardar de forma sana, y ese límite cambia de una persona a otra. Depende de si la grasa puede hacer células nuevas o solo agrandar las que ya tiene, y eso lo deciden los genes y la comida. Por eso dos personas con la misma grasa pueden estar sanas o enfermas. La clase también explica la grasa parda, la grasa de entre los órganos, dos hormonas de la grasa y por qué no toda resistencia a la insulina es mala. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **IMC**: índice de masa corporal, el peso comparado con la estatura
@@ -44,7 +44,7 @@ Todo cuerpo tiene un máximo de grasa que puede guardar: el **límite personal d
 **La prueba en la vida real — Estudio de hombres del sur de Asia y hombres blancos:**
 
 - Hombres jóvenes con un IMC (índice de masa corporal: peso comparado con estatura) parecido, comparados según su origen (en realidad, los del sur de Asia tenían más grasa: 22% contra 15%) (Chandalia 2007)
-- Las células de grasa de los hombres del sur de Asia eran **cerca del doble de grandes** (unos 3,500 contra unos 1,650 micrómetros cuadrados de área en promedio) que las de los hombres blancos, y la diferencia seguía al compararlos con la misma cantidad de grasa bajo la piel de la barriga (Chandalia 2007) — o sea, la grasa de los hombres blancos lograba hacer más células nuevas (más células y más pequeñas); la grasa de los del sur de Asia tenía que agrandar sus células (menos células y mucho más grandes)
+- Las células de grasa de los hombres del sur de Asia eran **cerca del doble de grandes** (unos 3,500 contra unos 1,650 micrómetros cuadrados de área en promedio) que las de los hombres blancos, y la diferencia seguía al compararlos con la misma cantidad de grasa bajo la piel del abdomen (Chandalia 2007) — o sea, la grasa de los hombres blancos lograba hacer más células nuevas (más células y más pequeñas); la grasa de los del sur de Asia tenía que agrandar sus células (menos células y mucho más grandes)
 - Resultado: aunque tenían un IMC parecido, los hombres del sur de Asia tenían claramente más resistencia a la insulina en la prueba de laboratorio (la "pinza"), y las células de grasa más grandes iban con peor respuesta a la insulina y menos adiponectina (Chandalia 2007)
 - Esto explica directamente el mapa mundial del Cap.1 (donde el sur de Asia aparece como la región más afectada) — no es solo la dieta, es una diferencia en cómo cada cuerpo guarda la grasa
 
@@ -93,7 +93,7 @@ Bikman dice que existe una forma real de hacer que la grasa que solo agranda sus
 ## Grasa entre los órganos y grasa debajo de la piel — Por qué medir la cintura sirve de verdad
 
 - **Grasa debajo de la piel** (la que se puede pellizcar): puede crecer hacia afuera casi sin límite y con menos problemas — un lugar relativamente "más seguro" para guardar. Puede tanto agrandar sus células como hacer células nuevas.
-- **Grasa visceral** (la que está entre los órganos de la barriga): está encerrada en un espacio que no crece. Si crece, aprieta los intestinos, los riñones, los pulmones y el corazón — así que el cuerpo limita cuánto puede crecer ahí.
+- **Grasa visceral** (la que está entre los órganos del abdomen): está encerrada en un espacio que no crece. Si crece, aprieta los intestinos, los riñones, los pulmones y el corazón — así que el cuerpo limita cuánto puede crecer ahí.
 - **Por falta de espacio, la grasa visceral tiene que crecer agrandando sus células** (no puede seguir haciendo células nuevas sin quedarse sin lugar) — y eso hace que la grasa visceral llegue mucho más rápido a los problemas del Cap.1: soltar grasa, quedarse sin oxígeno y fabricar citocinas.
 - La grasa visceral está llena de **macrófagos** (células de defensa) — sirven para limpiar la sangre con bacterias que viene de los intestinos, pero cuando hay demasiados se vuelven una fuente importante de citocinas e inflamación.
 - **Esta es la verdadera razón para medir la cintura** — es una forma indirecta de saber cuánta grasa visceral hay, que es mucho más peligrosa que la misma cantidad de grasa guardada bajo la piel. 🟢 Evidencia fuerte (Ross 2020).
@@ -173,7 +173,7 @@ Bikman lo dice claro: no toda resistencia a la insulina es enfermedad. Hay un ti
 - El **número** de células de grasa prácticamente no cambia desde la edad adulta (Spalding 2008) hasta más o menos los 70 años — subir o bajar de peso en esos años se debe casi todo a que las células se agrandan o se achican, no a que cambie cuántas hay
 - Perder muchísima grasa (por ejemplo, hasta cerca de 2% de grasa en el cuerpo): las células de grasa que ya hay solo se achican mucho; no se destruyen y no tienen que "volver a crecer"
 - **Después de los 70, más o menos:** el *número* de células de grasa empieza a bajar — y, aunque parezca contradictorio, eso puede *empeorar* el metabolismo en la vejez, porque la misma cantidad de grasa ahora se reparte entre menos células, y las que quedan tienen que agrandarse. 🟡 No verificado.
-- **Lo que enseña la liposucción:** quita justamente células de grasa *de debajo de la piel* (no la grasa entre los órganos, a la que no se puede llegar así sin peligro) — si no cambia la forma de comer, el cuerpo manda la presión de seguir guardando (por la insulina y las calorías) a la grasa entre los órganos, porque con la cirugía se quitó espacio de debajo de la piel. Se ha visto en mujeres que guardan más grasa en la barriga después de una liposucción de caderas o glúteos. Un hallazgo real y que va en contra de lo que uno pensaría: una operación para quitar grasa puede mandar la grasa al lugar más peligroso. 🟢 En un estudio en mujeres sin obesidad, sorteadas al azar, la grasa quitada de caderas y muslos había regresado al año, pero repartida hacia la barriga (Hernandez 2011); 🟡 no se demostró con claridad que fuera justamente grasa entre los órganos.
+- **Lo que enseña la liposucción:** quita justamente células de grasa *de debajo de la piel* (no la grasa entre los órganos, a la que no se puede llegar así sin peligro) — si no cambia la forma de comer, el cuerpo manda la presión de seguir guardando (por la insulina y las calorías) a la grasa entre los órganos, porque con la cirugía se quitó espacio de debajo de la piel. Se ha visto en mujeres que guardan más grasa abdominal después de una liposucción de caderas o glúteos. Un hallazgo real y que va en contra de lo que uno pensaría: una operación para quitar grasa puede mandar la grasa al lugar más peligroso. 🟢 En un estudio en mujeres sin obesidad, sorteadas al azar, la grasa quitada de caderas y muslos había regresado al año, pero repartida hacia el abdomen (Hernandez 2011); 🟡 no se demostró con claridad que fuera justamente grasa entre los órganos.
 
 ## Correcciones clave para recordar
 
@@ -217,19 +217,6 @@ B. *Bajar grasa quitando células de grasa con cirugía (en vez de bajar la señ
 C. La liposucción no tiene ningún efecto en dónde se guardará la grasa después
 
 *Por qué B: esto refuerza lo del Cap.1 de que es la insulina, y no solo que haya células de grasa, lo que manda guardar — quitar células no quita la señal que le dice al cuerpo que guarde energía en algún lado.*
-
-## Temas abiertos
-
-- **Cómo subir el límite personal de grasa** — Bikman lo deja a propósito para una clase posterior de "soluciones". Lo más importante para el siguiente capítulo.
-- Meterse en agua fría / activar la grasa parda como algo práctico — se dijo que se vería más a fondo en una clase posterior ("al día siguiente", según la transcripción).
-- Las diferencias entre personas en el glucagón que sube con la proteína — un tema que el propio Bikman está investigando, todavía sin resolver.
-- La liposucción y cómo la grasa se pasa a entre los órganos.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-
-- Historias personales: la de Bikman sobre su Subaru de cambios manuales, lo que vio de sus hijos tiritando en la tina, sus bromas de "peso welter", las presentaciones de los participantes y las cortesías de la sesión de preguntas en vivo
-- Toda la sesión de preguntas en vivo palabra por palabra — se resumió solo a la ciencia importante y a las preguntas, no a la conversación de ida y vuelta
-- Comparaciones repetidas una vez que la idea ya estaba explicada de forma sencilla (por ejemplo, la del camión de combustible se conserva porque de verdad ayuda a entender y no se había visto antes; la del carro de cambios manuales para la grasa parda se resume en vez de contarla completa)
 
 **La idea para recordar: lo que pesa no es solo cuánta grasa tienes, sino si tu cuerpo todavía tiene lugar sano donde guardarla.**
 

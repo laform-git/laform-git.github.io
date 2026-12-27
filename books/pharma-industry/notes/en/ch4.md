@@ -4,7 +4,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry," Lecture 4 (transcript). Fourth of eight lectures; follows Ch.3 Selling Sickness and sets up Ch.5 Mother's Little Helper. The lecture ends with three audience Q&A exchanges (off-label prescribing, government versus competition, Big Food and Big Pharma). Transcript is complete.*
 
-**In plain words:** until 1962, a US drug company only had to show that a drug was fairly safe, never that it actually worked. Senator Estes Kefauver spent years investigating high prices, copycat drugs and misleading ads, and proposed a bill to shorten patents. The industry killed that bill. Then the thalidomide disaster in Europe, kept out of the US by one FDA reviewer, Frances Kelsey, brought a new law in 1962: drugs must now be proven to work, factories are inspected and bad drugs can be recalled. But patents and prices were left alone. Posner's facts are marked ✅ and his opinions 🟡.
+**In brief:** until 1962, a US drug company only had to show that a drug was fairly safe, never that it actually worked. Senator Estes Kefauver spent years investigating high prices, copycat drugs and misleading ads, and proposed a bill to shorten patents. The industry killed that bill. Then the thalidomide disaster in Europe, kept out of the US by one FDA reviewer, Frances Kelsey, brought a new law in 1962: drugs must now be proven to work, factories are inspected and bad drugs can be recalled. But patents and prices were left alone. Posner's facts are marked ✅ and his opinions 🟡.
 
 **Words in this note:**
 - **FDA**: U.S. Food and Drug Administration
@@ -175,21 +175,6 @@ A. She proved in her own trials that thalidomide caused birth defects
 B. \* She used the one lever the 60-day automatic-approval rule allowed, repeatedly finding the application incomplete and requesting more safety data
 C. She invoked the FDA's power to demand proof of efficacy
 *Why B: the requirement to prove a drug works did not exist yet, and an unanswered application was approved after 60 days, so asking for more data was her only tool.*
-
-## Open Threads
-- ✅ **Transcript complete:** the lecture closes with audience questions after the Ch.5 preview; no gaps.
-- **Off-label prescribing** (using a drug for something it was not approved for; from the audience questions): Posner calls it "one of the greatest loopholes." Examples: minoxidil (a blood-pressure drug, now used for hair growth), Botox (which he says was first approved as an orphan drug, meaning a drug for a rare disease, for a throat stricture 🟡; Evidence check: as Oculinum it was licensed on 29 December 1989 for strabismus and blepharospasm, both eye-muscle conditions: Scott 2023; then used for looks; Allergan earned more from off-label use), Viagra, and Lupron used off-label as a puberty blocker. He says doctors gained the right to prescribe off-label in 1938 🟡 (off-label use rests on the FDA not regulating medical practice, not on a 1938 provision: Wittich 2012; see Ch.2). Promised in a later lecture.
-- **Fees for faster review** and their share of the FDA budget: settled: 46% of the FDA's budget and 66% of human-drug review in fiscal 2022 (ASPE 2023).
-- **Biologics** (medicines made from living cells): he says the FDA only got power over them in the 1970s 🟡; innovation goes on, but he wishes there were fewer me-too drugs.
-- **Moving production abroad:** India and China can make drugs at about 20% of the US cost.
-- **Big Food and Big Pharma** as occasional allies: streptomycin sprayed on Florida citrus crops despite worries about antibiotic resistance.
-- **Ch.5 preview:** Librium and Valium (Valium the first drug to earn $100 million a year, then the first billion-dollar drugs), amphetamine diet centers, and Arthur Sackler again, this time for Hoffmann-La Roche.
-
-## What Was Deliberately Cut (Self-Audit)
-- Colour from Kefauver's life (posture, glasses, Posner's law-review aside) beyond what explains his "star power."
-- Repetition of the Welch salary correction and of the "third wave" quote.
-- The wording of the audience questions, kept only as summarized threads.
-- Posner's asides on how dull congressional hearings are and on the "-mycin" names.
 
 **The point to remember: since 1962 a US drug must be proven to work before it is sold, but approval is only a snapshot, and the law left drug patents and prices untouched.**
 

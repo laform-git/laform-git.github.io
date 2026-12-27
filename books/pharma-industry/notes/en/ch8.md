@@ -4,7 +4,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry," Lecture 8 (transcript). Final lecture of the eight-part course; it closes the series with COVID-19 as the case study for every pattern in Ch.1 to Ch.7, then a short audience Q&A on doctors, the FDA and the ProPublica payments database. Transcript complete: it ends naturally at the end of the Q&A.*
 
-**In plain words:** in this last lecture Posner "follows the money" in COVID-19. He does not discuss whether the vaccines worked. His point is that taxpayers paid most of the cost and carried the risk (research, trials, guaranteed purchases, protection from lawsuits), while the companies kept the patents and made record profits. He ends with simple habits for being a questioning patient without refusing care you need. His facts are marked ✅ and his opinions 🟡; several of his dollar figures disagree with each other and are flagged, with a 2026 source check.
+**In brief:** in this last lecture Posner "follows the money" in COVID-19. He does not discuss whether the vaccines worked. His point is that taxpayers paid most of the cost and carried the risk (research, trials, guaranteed purchases, protection from lawsuits), while the companies kept the patents and made record profits. He ends with simple habits for being a questioning patient without refusing care you need. His facts are marked ✅ and his opinions 🟡; several of his dollar figures disagree with each other and are flagged, with a 2026 source check.
 
 **Words in this note:**
 - **FDA**: U.S. Food and Drug Administration
@@ -156,22 +156,6 @@ A. Refuse drugs from companies with high profit margins
 B. \* Stay engaged and skeptical (ask why, check the ProPublica database, separate innovation from price) without rejecting care you genuinely need
 C. Trust FDA approvals completely, because regulation removes the need for questions
 *Why B: he insists "being a smarter patient does not mean rejecting care" and calls his stance "informed participation," not distrust.*
-
-## Open Threads
-- ✅ **Transcript complete:** it ends naturally after the audience questions on ProPublica.
-- 🟡 **Funding figures that disagree:** $2B "US alone," $10B initial, $22B Warp Speed, $25.3B, $31B and $31.9B are all given; the $25.3B / $20.69-a-dose sentence is garbled. Partly sorted out: $31.9B in total, of which $2.2B went to medical trials and $29.2B to purchases (Lalani 2023).
-- 🟡 **A garbled sentence on Pfizer/BioNTech sales** ("They formed together a their COVID-19 sales"); the Pfizer "$223 million / $30 million R&D" chart reading is probably in billions.
-- **How well the vaccines worked and what is in them:** he set these aside on purpose ("we could have an hour"); not covered here.
-- **A pandemic agreement:** he says governments never acted on calls to put public health ahead of profits; no detail given.
-- **mRNA treatments in development:** his prediction that $45B by 2034 will be beaten can be checked later.
-
-## What Was Deliberately Cut (Self-Audit)
-- Stories from the book tour (the Bill Maher cancellation, bookstores closing, novels outselling investigative books) beyond one line.
-- The aside on PPP-loan fraud and the "alien invasion" unity comparison.
-- Fleming's petri-dish story (covered in Ch.2), used here only to question "effective."
-- Narration of charts without readable numbers (a trading-volume chart on Webull, the full payouts-vs-R&D chart beyond the quoted figures).
-- His comments on Bristol-Myers "Sackler-inspired marketeers" beyond the 3% margin point.
-- Repeated restatements of "once-in-a-lifetime opportunity" and "follow the money."
 
 **The point to remember: in COVID-19 the public paid and took the risk while the companies kept the patents and the profits; Posner's answer is to stay a questioning patient, not to refuse the care you need.**
 

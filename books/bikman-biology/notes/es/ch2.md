@@ -4,13 +4,13 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 2 (transcripción, unas 9,400 palabras). El mismo profesor de las series "Why We Get Sick" y "Essentials of Endocrinology". Sigue directo del Cap. 1 (la célula y su cubierta); el siguiente capítulo es "Del ADN a la proteína" (el Dogma Central).*
 
-**En palabras sencillas:** esta clase explica cómo entran y salen cosas de una célula. Lo disuelto se mueve solo de donde hay más a donde hay menos (difusión), y el agua va hacia donde hay más cosas disueltas (ósmosis). Para todo lo demás, la célula usa porteros en su cubierta y bolsitas que meten o sacan cosas. Con esas pocas reglas se entiende por qué unas medicinas para la diabetes hacen orinar mucho, por qué tomar demasiada agua puede matar y por qué el músculo y la grasa necesitan insulina para tomar azúcar.
+**En resumen:** esta clase explica cómo entran y salen cosas de una célula. Lo disuelto se mueve solo de donde hay más a donde hay menos (difusión), y el agua va hacia donde hay más cosas disueltas (ósmosis). Para todo lo demás, la célula usa transportadores en su cubierta y bolsitas que meten o sacan cosas. Con esas pocas reglas se entiende por qué unas medicinas para la diabetes hacen orinar mucho, por qué tomar demasiada agua puede matar y por qué el músculo y la grasa necesitan insulina para tomar azúcar.
 
 **Palabras de esta nota:**
 - **SGLT2**: bomba del riñón que regresa el azúcar a la sangre; también un tipo de medicamento para la diabetes que la bloquea
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
 - **SGLT1**: bomba que jala el azúcar desde el intestino
-- **GLUT4**: la puerta del azúcar en músculo y grasa que abre la insulina
+- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **GLUT5**: la puerta del intestino para la fructosa
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
@@ -21,7 +21,7 @@
 - **ARN**: una copia de trabajo del código genético
 
 ## Por qué importa
-Esta clase es el manual de plomería. Explica por qué el azúcar entra al hígado sin insulina pero necesita insulina en el músculo y la grasa, por qué las medicinas para la diabetes que bloquean el SGLT2 (un portero del riñón que regresa el azúcar a la sangre) hacen orinar mucho y causan infecciones, por qué tomar demasiada agua sola puede matar, y cómo entra de verdad el LDL (la partícula que lleva el colesterol "malo") en una célula.
+Esta clase es el manual de plomería. Explica por qué el azúcar entra al hígado sin insulina pero necesita insulina en el músculo y la grasa, por qué las medicinas para la diabetes que bloquean el SGLT2 (un transportador del riñón que regresa el azúcar a la sangre) hacen orinar mucho y causan infecciones, por qué tomar demasiada agua sola puede matar, y cómo entra de verdad el LDL (la partícula que lleva el colesterol "malo") en una célula.
 
 ## Palabras y física básica
 - El **solvente** es el líquido en el que algo está disuelto (agua, en todos los seres con núcleo). El **soluto** es lo que está disuelto. La **concentración** es cuánto soluto hay en cierta cantidad de solvente. ✅
@@ -47,8 +47,8 @@ Esta clase es el manual de plomería. Explica por qué el azúcar entra al híga
 | **Cómo termina** | Misma concentración, mismo volumen | Misma concentración, volumen *distinto* |
 
 ### Dos usos médicos de la clase
-- **Hinchazón (edema):** después de estar mucho tiempo de pie, el agua sale de la sangre hacia el espacio alrededor de los vasos en la parte baja de las piernas. La presión que se va juntando empuja contra lo elástico de la piel, y por eso se hinchan las piernas y los pies. 🟡 Revisión de la evidencia: la causa principal es que la gravedad sube la presión del líquido dentro de los vasos pequeños de las piernas, y eso empuja el líquido hacia afuera; el jalón osmótico de las proteínas de la sangre es lo que normalmente lo regresa (principio de Starling revisado, la regla de cómo entra y sale el líquido de los vasos pequeños; Levick 2010).
-- **Por qué la diabetes sin control hace orinar de más:** el filtro del riñón (glomérulo) deja pasar el azúcar a unos tubitos (túbulos). Normalmente casi toda se vuelve a recoger (y el agua la sigue). Cuando el azúcar en la sangre está altísima (cifra de Bikman: unas 10 veces lo normal), es más de lo que se puede recoger, el azúcar se queda en el tubito y su jalón osmótico también deja ahí el agua, así que sale más orina. "Diabetes" viene del griego "sifón" (algo que pasa a través), por lo mucho que se orina. ✅ 🟡 Revisión de la evidencia sobre lo de 10 veces: el azúcar empieza a salir en la orina cuando el azúcar en la sangre pasa el límite del riñón, de unos 180 mg/dL (10 mmol/L; son dos maneras de medir el azúcar en la sangre), más o menos el doble de lo normal (Hieshima 2020).
+- **Hinchazón (edema):** después de estar mucho tiempo de pie, el agua sale de la sangre hacia el espacio alrededor de los vasos en la parte baja de las piernas. La presión que se va juntando empuja contra lo elástico de la piel, y por eso se hinchan las piernas y los pies. 🟡 Revisión de la evidencia: la causa principal es que la gravedad sube la presión del líquido dentro de los vasos pequeños de las piernas, y eso empuja el líquido hacia afuera; el arrastre osmótico de las proteínas de la sangre es lo que normalmente lo regresa (principio de Starling revisado, la regla de cómo entra y sale el líquido de los vasos pequeños; Levick 2010).
+- **Por qué la diabetes sin control hace orinar de más:** el filtro del riñón (glomérulo) deja pasar el azúcar a unos tubitos (túbulos). Normalmente casi toda se vuelve a recoger (y el agua la sigue). Cuando el azúcar en la sangre está altísima (cifra de Bikman: unas 10 veces lo normal), es más de lo que se puede recoger, el azúcar se queda en el tubito y su arrastre osmótico también deja ahí el agua, así que sale más orina. "Diabetes" viene del griego "sifón" (algo que pasa a través), por lo mucho que se orina. ✅ 🟡 Revisión de la evidencia sobre lo de 10 veces: el azúcar empieza a salir en la orina cuando el azúcar en la sangre pasa el límite del riñón, de unos 180 mg/dL (10 mmol/L; son dos maneras de medir el azúcar en la sangre), más o menos el doble de lo normal (Hieshima 2020).
 
 ## Tonicidad — La ósmosis aplicada a la célula
 El líquido de dentro de las células es el **LIC** (líquido intracelular); todo el líquido de afuera (sangre, linfa, etc.) es el **LEC** (líquido extracelular). El agua cruza la cubierta de la célula rápido; lo disuelto, despacio y con mucho control, así que **el agua se mueve primero**. ✅
@@ -60,7 +60,7 @@ El líquido de dentro de las células es el **LIC** (líquido intracelular); tod
 | **LEC hipotónico (más diluido)** | Afuera demasiado diluido | Entra a la célula desde afuera | La célula se hincha y puede reventar |
 
 - **Intoxicación por agua:** un concurso de tomar agua de un programa de radio terminó con una muerte por haber diluido de más el líquido de afuera de las células. ✅ El caso es real: en enero de 2007, Jennifer Strange, de 28 años, murió por intoxicación por agua después de un concurso de la estación KDND-FM de Sacramento; en 2009 un jurado le dio 16.5 millones de dólares a su familia (ABC News/AP 2009).
-- **Un error con el suero:** poner por la vena una bolsa de suero demasiado diluido (hipotónico) aumenta el líquido de afuera de las células y, al mismo tiempo, lo diluye. Entonces las células jalan agua y se hinchan, hasta que el cuerpo saca el agua de más y guarda lo disuelto. Si la hinchazón va demasiado lejos, la célula revienta, lo que Bikman llama **degeneración hidrópica** (su comparación con el globo de agua). ✅ 🟡 Bikman usa ese nombre para cuando revienta, pero en patología (el estudio de las enfermedades) se suele usar para la célula hinchada, así que toma su definición como una simplificación de la clase.
+- **Un error con el suero:** poner por la vena una bolsa de suero demasiado diluido (hipotónico) aumenta el líquido de afuera de las células y, al mismo tiempo, lo diluye. Entonces las células atraen agua y se hinchan, hasta que el cuerpo saca el agua de más y guarda lo disuelto. Si la hinchazón va demasiado lejos, la célula revienta, lo que Bikman llama **degeneración hidrópica** (su comparación con el globo de agua). ✅ 🟡 Bikman usa ese nombre para cuando revienta, pero en patología (el estudio de las enfermedades) se suele usar para la célula hinchada, así que toma su definición como una simplificación de la clase.
 
 ## Atravesar la cubierta — Las herramientas para pasar
 La célula tiene que reconocer una molécula, decidir si la deja pasar o no, y cuánta. Dos grandes sistemas: **piezas metidas en la cubierta** y **transporte en bolsitas (vesículas)**.
@@ -88,8 +88,8 @@ El mejor ejemplo de la clase es una sola célula del recubrimiento del intestino
 
 ## Medicinas que bloquean los transportadores (gliflozinas)
 - Las medicinas cuyo nombre termina en **-gliflozina** bloquean el SGLT. ✅
-- **Las que bloquean el SGLT1:** el azúcar se queda en el intestino, eso jala agua y da diarrea fuerte; Bikman dice que por eso casi no se usan. ✅ 🟢 Revisión de la evidencia: no hay ninguna medicina aprobada que bloquee solo el SGLT1; la sotagliflozina, que bloquea el SGLT1 y el SGLT2 al mismo tiempo, la aprobó la FDA en 2023 para la insuficiencia cardiaca (cuando el corazón no bombea con suficiente fuerza), y la diarrea es uno de sus efectos secundarios conocidos (Siddiqui 2026).
-- **Las que bloquean el SGLT2:** el azúcar se queda en los tubitos del riñón; su jalón osmótico hace salir mucha más orina, da sed todo el tiempo y preocupa que haya deshidratación. El azúcar en las vías de la orina también alimenta a las bacterias (en la clase, la comparación con el puesto donde dan agua y comida en un maratón), así que las infecciones de orina se vuelven más comunes y más graves. 🟡 Revisión de la evidencia: un análisis que juntó 86 estudios (50,880 pacientes) encontró infecciones en los genitales unas 3 veces más comunes con estas medicinas, pero no más infecciones de orina en general (solo la dapagliflozina de 10 mg mostró un aumento) (Puckrin 2018). Agrega, con algo de ironía, que la alternativa es comer menos azúcar.
+- **Las que bloquean el SGLT1:** el azúcar se queda en el intestino, eso atrae agua y da diarrea fuerte; Bikman dice que por eso casi no se usan. ✅ 🟢 Revisión de la evidencia: no hay ninguna medicina aprobada que bloquee solo el SGLT1; la sotagliflozina, que bloquea el SGLT1 y el SGLT2 al mismo tiempo, la aprobó la FDA en 2023 para la insuficiencia cardiaca (cuando el corazón no bombea con suficiente fuerza), y la diarrea es uno de sus efectos secundarios conocidos (Siddiqui 2026).
+- **Las que bloquean el SGLT2:** el azúcar se queda en los tubitos del riñón; su arrastre osmótico hace salir mucha más orina, da sed todo el tiempo y preocupa que haya deshidratación. El azúcar en las vías de la orina también alimenta a las bacterias (en la clase, la comparación con el puesto donde dan agua y comida en un maratón), así que las infecciones de orina se vuelven más comunes y más graves. 🟡 Revisión de la evidencia: un análisis que juntó 86 estudios (50,880 pacientes) encontró infecciones en los genitales unas 3 veces más comunes con estas medicinas, pero no más infecciones de orina en general (solo la dapagliflozina de 10 mg mostró un aumento) (Puckrin 2018). Agrega, con algo de ironía, que la alternativa es comer menos azúcar.
 
 ## Transporte en bolsitas (vesículas)
 Una **vesícula** es una bolsita con su propia doble capa de fosfolípidos (la misma física que la cubierta de la célula, como en el Cap. 1), que sirve para meter cosas a la célula o sacarlas. ✅
@@ -100,7 +100,7 @@ Una **vesícula** es una bolsita con su propia doble capa de fosfolípidos (la m
 | **Pinocitosis** (la célula bebe) | Hacia adentro | La cubierta se cierra y forma una burbuja con moléculas de alrededor (no es un trago de agua) | Algunas vitaminas B, vitamina C (según se dice; en realidad estas vitaminas entran sobre todo por transportadores específicos, Said 2011) |
 | **Endocitosis con receptores** | Hacia adentro | Unos receptores agarran una molécula específica y luego la célula la envuelve y la mete | El LDL que se pega al receptor de LDL |
 | **Exocitosis** | Hacia afuera | La bolsita se une a la cubierta y suelta lo que trae | La célula beta del páncreas (la que fabrica insulina) que suelta insulina cuando sube el azúcar; los nervios que sueltan sus mensajeros químicos a otra célula |
-| **Transcitosis** | Adentro y luego afuera | Entra por un lado y sale por el otro; la sustancia cruza la célula sin mezclarse con ella | Cómo el intestino absorbe pedacitos chicos de proteína (según se dice; en realidad los pedazos de dos y tres piezas entran a las células del intestino por un portero llamado PepT1, Smith 2013) |
+| **Transcitosis** | Adentro y luego afuera | Entra por un lado y sale por el otro; la sustancia cruza la célula sin mezclarse con ella | Cómo el intestino absorbe pedacitos pequeños de proteína (según se dice; en realidad los pedazos de dos y tres piezas entran a las células del intestino por un transportador llamado PepT1, Smith 2013) |
 
 - **El LDL no es colesterol en sí:** Bikman lo describe como una partícula grande de grasas y proteínas; la célula la mete para aprovechar el colesterol y las grasas que trae, porque el colesterol es "una molécula para la vida". ✅ (Goldstein 2009)
 
@@ -108,7 +108,7 @@ Una **vesícula** es una bolsita con su propia doble capa de fosfolípidos (la m
 - **Las moléculas nunca dejan de moverse;** un gradiente no es más que moléculas amontonadas que se riegan al azar. No hace falta ninguna instrucción.
 - **Más de 10 veces más potasio dentro de la célula que afuera** — diferencia que solo se mantiene gastando energía.
 - **La difusión mueve lo disuelto; la ósmosis mueve el agua.** Cómo termina la ósmosis: concentraciones iguales, volúmenes distintos.
-- **"Diabetes" quiere decir orinar de más** — porque el azúcar jala y retiene el agua en los tubitos del riñón.
+- **"Diabetes" quiere decir orinar de más** — porque el azúcar atrae y retiene el agua en los tubitos del riñón.
 - **Bloquear el SGLT1 da diarrea; bloquear el SGLT2 hace orinar mucho y da infecciones** — los dos se explican por la ósmosis y por el azúcar que alimenta a las bacterias; no son efectos secundarios al azar.
 - **Una célula del intestino usa los tres tipos de transporte:** bomba, el que lleva dos juntas, el que lleva una.
 - **El músculo tiene una puerta de atrás:** al contraerse abre los transportadores de azúcar sin insulina.
@@ -126,16 +126,16 @@ Las mismas dos reglas de física explican casi toda la clase: las cosas van de d
 
 ## Preguntas para aprender (socráticas) — con opciones de respuesta
 **1. Después de una comida con mucho almidón, el azúcar entra al hígado sin insulina y sin gastar energía, mientras que en el músculo y la grasa necesita insulina. ¿Qué explica la diferencia?**
-A. El hígado gasta ATP (energía) para jalar el azúcar, y el músculo y la grasa no
+A. El hígado gasta ATP (energía) para introducir el azúcar, y el músculo y la grasa no
 B. El azúcar solo se mueve hacia las células más grandes
 C. \* Los transportadores de azúcar del hígado están siempre abiertos, así que el azúcar simplemente va de donde hay más a donde hay menos; el músculo y la grasa tienen sus transportadores tipo GLUT4 guardados dentro hasta que la insulina les dice que salgan a la superficie
-*Por qué C: aquí se juntan el ejemplo de transporte pasivo y lo que dice la clase sobre los transportadores que dependen de la insulina; entrar a favor de la diferencia no cuesta energía, y la insulina hace de portero solo en el músculo y la grasa.*
+*Por qué C: aquí se juntan el ejemplo de transporte pasivo y lo que dice la clase sobre los transportadores que dependen de la insulina; entrar a favor de la diferencia no cuesta energía, y la insulina hace de transportador solo en el músculo y la grasa.*
 
 **2. Un paciente que toma una medicina que bloquea el SGLT2 orina mucho y le dan infecciones de orina con facilidad. ¿Qué explicación va con la clase?**
-A. \* Bloquear el SGLT2 deja azúcar en los tubitos del riñón, y ese azúcar jala y retiene el agua ahí (más orina), y el azúcar en las vías de la orina alimenta a las bacterias
+A. \* Bloquear el SGLT2 deja azúcar en los tubitos del riñón, y ese azúcar atrae y retiene el agua ahí (más orina), y el azúcar en las vías de la orina alimenta a las bacterias
 B. Estas medicinas dañan directamente la pared de la vejiga, así que las bacterias entran más fácil
 C. Estas medicinas bloquean los canales del agua (acuaporinas), y eso hace que se junte la orina
-*Por qué A: la clase relaciona los dos efectos con el azúcar que se queda, la ósmosis que jala agua y las bacterias que usan el azúcar como combustible.*
+*Por qué A: la clase relaciona los dos efectos con el azúcar que se queda, la ósmosis que atrae agua y las bacterias que usan el azúcar como combustible.*
 
 **3. Una persona toma muchísima agua sola. ¿Qué les pasa a sus glóbulos rojos y por qué?**
 A. Se encogen, porque el líquido de afuera queda demasiado concentrado y el agua sale de las células
@@ -149,19 +149,7 @@ B. Porque dentro del intestino hay una fuente de energía que empuja el sodio ha
 C. \* Porque la bomba de sodio y potasio del lado de la sangre mantiene muy bajo el sodio de adentro, y eso crea una diferencia a favor de la cual entra el sodio, y el azúcar entra pegado a él por el SGLT1
 *Por qué C: la clase muestra que la bomba (que gasta energía) crea la diferencia de sodio que luego aprovecha el SGLT1; el SGLT1 necesita tener las dos moléculas, así que no es un canal abierto.*
 
-## Temas abiertos
-- **La energía de la célula (con qué se paga el transporte activo)** — se deja claramente para clases posteriores; el capítulo de Metabolic Mechanisms debería explicarlo.
-- **Las señales de los nervios y cómo se abren los canales, a fondo** — Bikman remite a su curso Fundamentals of Physiology.
-- **La siguiente clase es "Del ADN a la proteína"** (del ADN al ARN a la proteína).
-- **Revisar más adelante:** los ejemplos de pinocitosis (vitaminas B, vitamina C) y la cifra de cuánta energía gasta el riñón. Lo que encontró la revisión: esas vitaminas usan transportadores específicos, no pinocitosis (Said 2011), y el riñón gasta unas 30 veces más que el músculo en reposo por kilo (Wang 2010).
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales y chistes: las imágenes de la araña pequeñita (Itsy Bitsy Spider) y del puesto de agua del maratón, salvo una línea, el comentario del niño con el globo de agua, lo que dice de su propia piel que envejece y de su postura al dar clase.
-- El repaso del Cap. 1 con que empieza y termina la clase (teoría de la célula, células con y sin núcleo, organelos); ya está en la nota del Cap. 1.
-- Las repeticiones de los mismos ejemplos del tubo en U y de los dos recipientes, dejadas en una sola versión de cada uno.
-- El relato detallado, paso por paso, de los tres transportadores de la célula del intestino, resumido en una lista numerada.
-
-**La idea para recordar: lo disuelto va de donde hay más a donde hay menos, el agua sigue a lo disuelto, y la célula controla todo lo demás con porteros y bolsitas.**
+**La idea para recordar: lo disuelto va de donde hay más a donde hay menos, el agua sigue a lo disuelto, y la célula controla todo lo demás con transportadores y bolsitas.**
 
 ---
 **Referencias:**

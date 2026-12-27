@@ -4,7 +4,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry," Lecture 3 (transcript). Third of eight lectures; it opens with two add-ons to Ch.2 (penicillin use patents, farm antibiotics) and closes with a preview of Ch.4 (the 1959–62 investigation and bill). Transcript read in full and complete: it ends on the Lecture 4 preview.*
 
-**In plain words:** once antibiotics worked, the industry learned how to sell them. In the 1950s, Arthur Sackler and others invented the tools still used today: drug salesmen visiting doctors, free samples, articles written by the company, sponsored courses for doctors, tiny changes to a drug to get a new patent, and stretching what counts as an illness. A 1937 poisoning that killed over 100 people, mostly children, finally forced the first safety law. Posner's facts are marked ✅, his opinions 🟡, and the closing section lists questions a patient can ask about a new drug.
+**In brief:** once antibiotics worked, the industry learned how to sell them. In the 1950s, Arthur Sackler and others invented the tools still used today: drug salesmen visiting doctors, free samples, articles written by the company, sponsored courses for doctors, tiny changes to a drug to get a new patent, and stretching what counts as an illness. A 1937 poisoning that killed over 100 people, mostly children, finally forced the first safety law. Posner's facts are marked ✅, his opinions 🟡, and the closing section lists questions a patient can ask about a new drug.
 
 **Words in this note:**
 - **FDA**: U.S. Food and Drug Administration
@@ -145,20 +145,6 @@ A. Through a federal law passed by Congress in the 1950s
 B. By paying pharmacists to stock only their brands
 C. \* By lobbying state legislatures one by one, with AMA support, until 44 states banned substitution, framed as protecting the doctor's judgment
 *Why C: Posner says Washington was not interested, so the industry went state by state and argued it was protecting patients.*
-
-## Open Threads
-- ✅ **Transcript complete:** it ends on the Lecture 4 preview.
-- **Sackler's own journals** ("as you'll see") and the medical tribunes (newspapers for doctors): promised for later lectures.
-- **The peak of benzodiazepines** (calming drugs: Librium, Valium, mild anxiety): Ch.5 Mother's Little Helper.
-- **The 1959–62 investigation and proposed bill** that "would have revolutionized" the industry: Ch.4.
-- **Garbled figures** (Pfizer two-thirds vs. 80%, fixed-dose 25%/40%, 240 firms, 35,000 physicians): still unconfirmed after the October 2026 audit; check against *Pharma* before quoting. The one-atom claim and the AMA's age were checked (see evidence checks).
-- **The opioid epidemic**, mentioned in passing as the most extreme harm from marketing: later lectures.
-
-## What Was Deliberately Cut (Self-Audit)
-- Repeated summaries and the "takeaways" restated at the end of the lecture.
-- Posner's personal asides (the vacuum-cleaner shopping comparison, the Google-search joke beyond one line).
-- The repeated recap of the world before 1906 (heroin cough syrups, cocaine inhalers), already covered in Ch.1.
-- The detailed rep sales pitch ("this one knocks my socks off"), kept only as an example of the friendship-and-trust method.
 
 **The point to remember: in the 1950s the industry learned that clever selling, tiny changes for new patents and wider definitions of illness could make more money than truly new medicines.**
 

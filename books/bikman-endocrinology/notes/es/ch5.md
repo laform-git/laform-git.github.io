@@ -3,7 +3,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology", Clase 5.*
 
-**En palabras sencillas:** esta clase explica las hormonas sexuales. Primero, cómo un bebé se forma como niño o como niña: el camino de niño necesita señales extra; si no llegan, se forma niña. Luego, cómo el cerebro manda a los testículos y a los ovarios fabricar testosterona y estrógeno, y por qué la pubertad la arranca un ritmo de pulsos, no una cantidad. También muestra que comer muy poca grasa puede bajar la testosterona, que la hormona del crecimiento sola no hace músculo, y repasa algunas condiciones raras del desarrollo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica las hormonas sexuales. Primero, cómo un bebé se forma como niño o como niña: el camino de niño necesita señales extra; si no llegan, se forma niña. Luego, cómo el cerebro manda a los testículos y a los ovarios fabricar testosterona y estrógeno, y por qué la pubertad la arranca un ritmo de pulsos, no una cantidad. También muestra que comer muy poca grasa puede bajar la testosterona, que la hormona del crecimiento sola no hace músculo, y repasa algunas condiciones raras del desarrollo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **HPG**: eje hipotálamo-hipófisis-gónadas, el sistema que controla las hormonas sexuales
@@ -17,7 +17,7 @@
 - **AMH**: hormona antimülleriana, que refleja la reserva de óvulos
 - **FSH**: hormona foliculoestimulante, señal del cerebro para producir espermatozoides y óvulos
 - **SHBG**: globulina fijadora de hormonas sexuales, una proteína que retiene las hormonas sexuales en la sangre
-- **StAR**: proteína que lleva el colesterol a la fábrica de hormonas de la célula
+- **StAR**: proteína que lleva el colesterol a la maquinaria hormonal de la célula
 - **IGF-1**: factor de crecimiento similar a la insulina tipo 1, por medio del cual actúa la hormona del crecimiento
 - **LPL**: lipoproteína lipasa, la enzima que descarga la grasa de la sangre en los tejidos
 
@@ -71,8 +71,8 @@ Este capítulo explica cómo se fabrica de verdad la testosterona (unas células
 ## La pubertad — importa el ritmo, no la cantidad
 - **Lo clave:** es el **ritmo en pulsos** de la GnRH, no cuánta hay, lo que arranca y mantiene la pubertad. Antes de la pubertad, la GnRH casi no tiene ritmo; al empezar la pubertad, cambia a un ritmo de pulsos bien marcado. ✅
 - La **kisspeptina** (una proteína del hipotálamo, llamada así por Hershey, Pensilvania, donde se descubrió) es la que pone a la GnRH en su ritmo de pulsos.
-- **La leptina hace falta para prender la kisspeptina.** Esto amplía la relación leptina-GnRH del Cap. 2 con el paso que faltaba: leptina → kisspeptina → GnRH en pulsos → pubertad. "Sin leptina, la pubertad es imposible." ✅
-- **La leptina hace más cosas además de prender la kisspeptina:** estimula directamente a la hipófisis (para que suelte LH y FSH), estimula directamente las glándulas sexuales, estimula directamente a la suprarrenal para fabricar testosterona, Y hace que el hígado fabrique menos SHBG (así hay más hormona libre, la que funciona). ✅ Una sola hormona con cinco puntos de contacto en la misma cadena de la reproducción. 🟡 Revisión de la evidencia: el camino por el hipotálamo (la kisspeptina) y los datos de personas sin leptina son sólidos (Farooqi 2002); los otros efectos directos vienen sobre todo de estudios en animales y en células.
+- **La leptina hace falta para activar la kisspeptina.** Esto amplía la relación leptina-GnRH del Cap. 2 con el paso que faltaba: leptina → kisspeptina → GnRH en pulsos → pubertad. "Sin leptina, la pubertad es imposible." ✅
+- **La leptina hace más cosas además de activar la kisspeptina:** estimula directamente a la hipófisis (para que suelte LH y FSH), estimula directamente las glándulas sexuales, estimula directamente a la suprarrenal para fabricar testosterona, Y hace que el hígado fabrique menos SHBG (así hay más hormona libre, la que funciona). ✅ Una sola hormona con cinco puntos de contacto en la misma cadena de la reproducción. 🟡 Revisión de la evidencia: el camino por el hipotálamo (la kisspeptina) y los datos de personas sin leptina son sólidos (Farooqi 2002); los otros efectos directos vienen sobre todo de estudios en animales y en células.
 
 ## Bloqueadores de la pubertad — cómo funcionan y las preocupaciones que se mencionan
 🟡 **Es un tema de verdad polémico, con debate científico y médico activo. Lo que sigue resume lo que dice Bikman, no un acuerdo comprobado.**
@@ -161,15 +161,6 @@ A. Se podría bajar la LH y la FSH directamente igual de bien; lo del ritmo de p
 B. \* La hipófisis está hecha para detectar la GnRH en pulsos: una señal de GnRH continua (sin pulsos), aunque sea alta, no hace que salga LH y FSH como lo hace una señal con el ritmo correcto. Por eso el ritmo de pulsos (y no solo si la hormona está o no está) es lo que de verdad "lee" la hipófisis
 C. La LH y la FSH no se pueden medir directamente, así que se usa el ritmo de pulsos como medida indirecta
 *Por qué B: es el mecanismo exacto que se explica en la clase; las células de la hipófisis responden al ritmo de la GnRH, no solo a cuánta se ha acumulado.*
-
-## Temas abiertos
-- **Clase o clases sobre las hormonas sexuales en la reproducción**: probablemente vienen pronto; explicarían el ciclo menstrual y los cambios de hormonas en el embarazo que aquí solo se mencionan.
-- **La relación con la capa reticular del Cap. 4**: este capítulo confirmó que la pequeña parte de hormonas sexuales que fabrica la suprarrenal importa más en ciertas etapas de la vida (pubertad, menopausia); conviene esperar un capítulo sobre la menopausia y la andropausia.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: la forma larga de Bikman de contar cada caso de DSD, su comentario sobre ser "caballeroso" al explicar primero el cuerpo masculino, y el comentario sobre los castrati más allá del punto principal sobre el cuerpo.
-- Las descripciones detalladas de cómo se ven los genitales en cada condición de DSD se resumieron al resultado en forma y función, en vez de repetir todo el detalle.
-- Cómo funcionan en general los receptores GPCR, la StAR y la pregnenolona (ya visto en el Cap. 1 y el Cap. 4); aquí solo se menciona aplicado a cómo las glándulas sexuales fabrican esteroides.
 
 **La idea para recordar: las hormonas sexuales dependen de una cadena de mando que arranca con pulsos, y la misma testosterona hace cosas distintas según en qué se convierte en cada tejido.**
 

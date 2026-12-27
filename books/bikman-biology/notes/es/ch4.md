@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 4 (transcripción). Cuarto de seis capítulos de un curso básico sobre la célula; se apoya en lo visto de las moléculas de la vida (Cap. 3) y las enzimas, y prepara el tema de cómo se dividen las células (Cap. 5).*
 
-**En palabras sencillas:** esta clase cuenta cómo los genes se convierten en el cuerpo. Primero la célula copia su ADN antes de dividirse. Luego hace una copia de trabajo de un gen (el ARN mensajero), le recorta los pedazos que no sirven y la manda fuera del núcleo. Ahí, una pequeña máquina (el ribosoma) la lee de tres en tres letras y arma la proteína, que después se dobla para poder trabajar. Al final, Bikman da su opinión sobre los aceites de semillas y explica la epigenética: marcas sobre los genes que cambian cómo se usan sin cambiar el ADN.
+**En resumen:** esta clase cuenta cómo los genes se convierten en el cuerpo. Primero la célula copia su ADN antes de dividirse. Luego hace una copia de trabajo de un gen (el ARN mensajero), le recorta los pedazos que no sirven y la manda fuera del núcleo. Ahí, una pequeña máquina (el ribosoma) la lee de tres en tres letras y arma la proteína, que después se dobla para poder trabajar. Al final, Bikman da su opinión sobre los aceites de semillas y explica la epigenética: marcas sobre los genes que cambian cómo se usan sin cambiar el ADN.
 
 **Palabras de esta nota:**
 - **ADN**: el código genético dentro de cada célula
@@ -72,14 +72,14 @@ En esta clase las piezas de antes (ácidos nucleicos, enzimas, partes de la cél
 - El ARNm recién hecho está **sin terminar** y es **demasiado grande para pasar por los poros del núcleo**. 🟡 Revisión de la evidencia: el tamaño no es el verdadero filtro. Un ARNm sale por los poros solo después de que lo procesan y lo empacan con proteínas de salida, y la salida va ligada al recorte, así que los que no están procesados se quedan adentro (Köhler 2007).
 - **Exones** = la parte con la receta; **intrones** = los pedazos de en medio, sin receta. ✅
 - El **espliceosoma** (un equipo de pequeños ARN del núcleo y proteínas, en el que el propio ARN hace el corte, Fica 2013; la terminación "-oma" quiere decir un conjunto completo, como en proteoma o lipidoma) reconoce cada intrón, corta sus dos puntas y vuelve a pegar los pedazos que quedan. ✅
-- Resultado: un **ARNm terminado** que mide más o menos **entre un tercio y un cuarto de lo que medía al principio**, lo bastante chico para salir por el poro al citosol. 🟡 La proporción se da sin fuente y cambia muchísimo de un gen a otro; en muchos genes humanos los intrones son mucho más largos que los exones, así que el ARNm terminado muchas veces mide bastante menos de un cuarto del original (no verificado como cifra general).
+- Resultado: un **ARNm terminado** que mide más o menos **entre un tercio y un cuarto de lo que medía al principio**, lo bastante pequeño para salir por el poro al citosol. 🟡 La proporción se da sin fuente y cambia muchísimo de un gen a otro; en muchos genes humanos los intrones son mucho más largos que los exones, así que el ARNm terminado muchas veces mide bastante menos de un cuarto del original (no verificado como cifra general).
 
 ## Paso 3 — Fabricar la proteína (traducción: ARNm → cadena de aminoácidos)
 - **La regla de las tres letras:** cada **tres letras** del ARNm forman un **codón**, y cada codón dice qué aminoácido va. La receta se lee de tres en tres, una tras otra. ✅
 - **Varias formas de decir lo mismo:** varios codones distintos pueden pedir el mismo aminoácido. Ejemplo: **la leucina tiene seis codones**. Cada codón pide un solo aminoácido (menos los tres codones de alto), y la mayoría de los aminoácidos tiene varios codones; la metionina y el triptófano tienen solo uno. ✅
-- **El ribosoma:** una máquina diminuta con **una parte chica y una grande** que recorre el ARNm y da el andamio donde se pega el ARNt. ✅
+- **El ribosoma:** una máquina diminuta con **una parte pequeña y una grande** que recorre el ARNm y da el andamio donde se pega el ARNt. ✅
 - **Cómo pasa, paso a paso:**
-  1. La **parte chica** encuentra el **codón de arranque**.
+  1. La **parte pequeña** encuentra el **codón de arranque**.
   2. Se une la **parte grande**.
   3. Se pega un **ARNt** cuyo **anticodón** encaja con el codón; deja su aminoácido en el ribosoma y luego se va.
   4. El ribosoma avanza de codón en codón; cada ARNt que encaja entrega su aminoácido y se va, y así la cadena crece.
@@ -150,18 +150,6 @@ A. Las grasas de los aceites de semillas son demasiado grandes para entrar a las
 B. Las grasas poliinsaturadas no se pueden meter en las cubiertas, así que andan sueltas y se pegan directo al ADN
 C. \* Las cubiertas con muchas grasas poliinsaturadas tienden a oxidarse, y las grasas oxidadas que se forman, que se mueven, pueden atravesar la cubierta del núcleo, que también es de grasa, y pasarle el daño por oxidación al ADN, causando roturas; es el mecanismo y la opinión que él mismo plantea, y en la clase no cita ningún estudio
 *Por qué C: el argumento de la clase depende de que estas grasas entren a las cubiertas y de que la cubierta del núcleo sea de grasa; la marca 🟡 indica que se presenta como una postura razonada en la sesión de preguntas, no como algo demostrado.*
-
-## Temas abiertos
-- **Mitosis y meiosis (siguiente clase, Cap. 5):** copiar el ADN se presentó como lo que tiene que pasar antes de que la célula se divida y antes de formar óvulos y espermatozoides; cómo se dividen se ve después.
-- **La epigenética a fondo:** Bikman dijo que dudó en incluirla y solo dio una idea general (metilación, hambruna, radiación); aquí no se explica cómo funciona.
-- **Para qué sirven los intrones:** claramente sin resolver; su idea del colchón es una suposición.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales y comparaciones, menos las útiles: cuando hace las cadenas con los brazos, sus pecas y ojos azules, los comentarios del salón.
-- Las veces que repite ADN → ARN → proteína (lo dice, en sus palabras, "por décima vez").
-- La explicación larga, con gestos, sobre el punto exacto donde arranca la polimerasa en cada cadena; se resumió en la regla y el resultado porque la transcripción no es clara en esa parte.
-- Sus comentarios de filosofía y religión sobre el diseño y sobre el porqué contra el cómo, dejados en una sola línea señalada.
-- El repaso de lo que ya se vio de las moléculas de la vida y las enzimas en el Cap. 3.
 
 **La idea para recordar: el ADN se copia en ARN, el ARN se convierte en proteína, y son las proteínas las que de verdad hacen el trabajo del cuerpo.**
 

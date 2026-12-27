@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 4 (transcript). Fourth of six chapters in a foundational cell-biology course; builds on the biomolecule (Ch.3) and enzyme material and sets up the cell cycle (Ch.5).*
 
-**In plain words:** your genes are written in DNA, but DNA does not do the work itself. The cell first copies a gene into a working copy called RNA, then reads that RNA to build a protein, and the proteins do the actual work. This chain, DNA to RNA to protein, is called the central dogma. This lecture walks through each step: copying DNA before a cell divides, making the RNA copy, trimming it, and building and folding the protein.
+**In brief:** your genes are written in DNA, but DNA does not do the work itself. The cell first copies a gene into a working copy called RNA, then reads that RNA to build a protein, and the proteins do the actual work. This chain, DNA to RNA to protein, is called the central dogma. This lecture walks through each step: copying DNA before a cell divides, making the RNA copy, trimming it, and building and folding the protein.
 
 **Words in this note:**
 - **DNA**: the genetic code inside each cell
@@ -113,7 +113,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 
 **Epigenetics**
 - Epigenetics means changes that affect whether and how the genetic code is read, even when the DNA letters themselves are intact. Examples are **methylation** (small chemical tags added to DNA) and, he also mentions, carbonylation. They can arise at several stages (after transcription or after translation, according to Bikman) and are influenced by things such as the body's metabolic state. ✅ 🟢 Evidence check: the standard epigenetic marks are DNA methylation and chemical tags on histones (the spools DNA is wound around), such as acetylation and methylation, plus some control RNAs. Carbonylation is not usually counted as an epigenetic mark.
-- **The Dutch famine study:** children exposed in the womb to the 1944-45 Dutch Hunger Winter at the end of WWII, born to healthy parents, were later more likely to be overweight and diabetic. Because this happened within one generation, it cannot be a change in the genes or evolution. Bikman reads it as an epigenetic signal saying "be thrifty, store everything," because food was scarce. 🟢 Evidence check: the exposed children did show more obesity when exposed early in pregnancy (Ravelli 1976) and worse blood sugar handling (Ravelli 1998). Six decades later they had different methylation of a gene called IGF2 (Heijmans 2008). That the epigenetic changes cause the metabolic effects is plausible but not proven.
+- **The Dutch famine study:** children exposed in the womb to the 1944-45 Dutch Hunger Winter at the end of WWII, born to healthy parents, were later more likely to be overweight and diabetic. Because this happened within one generation, it cannot be a change in the genes or evolution. Bikman reads it as an epigenetic signal saying "be thrifty, store everything," because food was scarce. 🟢 Evidence check: the exposed children did show more obesity when exposed early in pregnancy (Ravelli 1976) and worse blood sugar handling (Ravelli 1998). Six decades later they had different methylation of a gene called IGF2 (Heijmans 2008). That the epigenetic changes cause the metabolic effects is probable.
 - **Radiation exposure** is another example of an exposure that can change how genes are expressed (too much or too little of a given protein). ✅
 
 ## Key Corrections to Carry Forward
@@ -150,18 +150,6 @@ A. Seed-oil fats are too big to enter cells, so they block ribosomes from buildi
 B. Polyunsaturated fats cannot be built into membranes, so they float around freely and attach to DNA directly
 C. \* Membranes rich in polyunsaturated fats go rancid easily, and the resulting mobile damaged fats can cross the fatty membrane around the nucleus and pass the damage on to DNA, causing breaks; this is his stated mechanism and opinion, with no studies cited in the lecture
 *Why C: the argument depends on PUFAs being built into membranes and on the membrane around the nucleus being made of fat. The 🟡 flag is because it is presented as a reasoned position in a Q&A, not as evidence.*
-
-## Open Threads
-- **Mitosis and meiosis (next lecture, Ch.5):** copying DNA was presented as the first step before cell division and before making eggs and sperm; how cells divide comes next.
-- **Epigenetics in more depth:** Bikman said he debated including it and gave only an overview (methylation, famine, radiation). The mechanisms are not covered here.
-- **What introns are for:** clearly unresolved; his buffer idea is a guess.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal stories and comparisons beyond the useful ones: acting out the strands with his arms, his freckles and blue eyes, the classroom framing.
-- Repeated restatements of the DNA → RNA → protein sequence (he says it, in his words, "for the 10th time").
-- The long hand-gesture walk-through of exactly where the polymerase starts on each strand, cut down to the rule and the result because the transcript is unclear there.
-- His philosophical and religious remarks on design and on why versus how, kept to one flagged line.
-- The recap of the biomolecule and enzyme material already covered in Ch.3.
 
 **The point to remember: DNA is the locked master recipe, RNA is the working copy that leaves the nucleus, and proteins, built and folded from that copy, are what actually shape the body.**
 

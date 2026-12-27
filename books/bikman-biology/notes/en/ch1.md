@@ -4,13 +4,13 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 1 (transcript). Same lecturer as the "Essentials of Endocrinology" and "Why We Get Sick" series; this is the ground-floor course that the others build on. New series, new note thread (six chapters: cell, membrane transport, biomolecules, central dogma, cell cycle, metabolism).*
 
-**In plain words:** every living thing is made of cells, the tiny units of life. This lecture explains how biologists decide what counts as alive, the two big families of cells, the small working parts inside a cell, and the thin skin around each cell (the membrane). That skin decides what gets in and what stays out, and cholesterol is one of its key building materials.
+**In brief:** every living thing is made of cells, the tiny units of life. This lecture explains how biologists decide what counts as alive, the two big families of cells, the small working parts inside a cell, and the thin skin around each cell (the membrane). That skin decides what gets in and what stays out, and cholesterol is one of its key building materials.
 
 **Words in this note:**
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **DNA**: the genetic code inside each cell
 - **RNA**: a working copy of genetic code
-- **GLUT4**: the sugar door in muscle and fat cells that insulin opens
+- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
 - **TRT**: testosterone replacement therapy
 - **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
@@ -53,7 +53,7 @@ Biologists sort cells into two families. Prokaryotes are simple cells with no in
 
 - **Archaea:** the least known and least common in Bikman's telling. They are single cells that live only where nothing else can: boiling hot springs, and very salty places such as the Dead Sea and Utah's Great Salt Lake. 🟡 Evidence check: some archaea do live in such extreme places. But archaea are not limited to them and are not rare. They are common in oceans, soil and the human gut. In the deep ocean they are about as plentiful as bacteria (Karner 2001).
 - **Bacteria:** live everywhere else, in and on animals and plants (gut, skin). A person has roughly 30 trillion of their own cells and roughly one bacterium for each human cell. ✅ The old claim of "10 times more bacteria than human cells" has been challenged. About 1 to 1 is now widely accepted (Sender 2016: about 38 trillion bacteria against 30 trillion human cells). These bacteria are a normal part of how the body works, not a problem.
-- **Endosymbiotic theory (Bikman stresses that it is a theory):** the idea of how complex cells began. A simple cell's outer skin folded inward, which gave rise to the nucleus and other inner rooms. It also swallowed another simple cell, a bacterium. The two found a way to help each other, and the swallowed bacterium became the **mitochondrion**, the cell's power plant. That is why the mitochondrion still has its own separate DNA. The chloroplast, the part of a plant cell that captures sunlight, is the plant version of the same story. 🟡 Bikman points out that we do not know exactly how life began; this is the leading explanation, not settled fact. 🟢 Evidence check: the idea that mitochondria came from bacteria is strongly supported. The open questions are what the host cell was and how the nucleus formed. Current data point to a kind of archaea called an Asgard archaeon as the host (Roger 2017; Imachi 2020).
+- **Endosymbiotic theory (Bikman stresses that it is a theory):** the idea of how complex cells began. A simple cell's outer skin folded inward, which gave rise to the nucleus and other inner rooms. It also swallowed another simple cell, a bacterium. The two found a way to help each other, and the swallowed bacterium became the **mitochondrion**, the cell's energy producer. That is why the mitochondrion still has its own separate DNA. The chloroplast, the part of a plant cell that captures sunlight, is the plant version of the same story. 🟡 Bikman points out that we do not know exactly how life began; this is the leading explanation, not settled fact. 🟢 Evidence check: the idea that mitochondria came from bacteria is strongly supported. The open questions are what the host cell was and how the nucleus formed. Current data point to a kind of archaea called an Asgard archaeon as the host (Roger 2017; Imachi 2020).
 
 ## The Cell as a Factory — And the Organelles
 Bikman compares a cell to a factory. A factory needs instructions (its protocols), tools to build machines, and the machines themselves (a muscle cell has different machines than a kidney cell). It needs an energy supply and someone to manage it (store energy or burn it). It needs separate rooms for separate jobs. And everything is built on site.
@@ -84,13 +84,13 @@ Organelles are the cell's inner rooms and machines:
 
 | Structure | Job |
 | --- | --- |
-| **Transporters** | Gatekeepers that let specific molecules through ("two of you can come in, no more") |
+| **Transporters** | Transporters that let specific molecules through ("two of you can come in, no more") |
 | **Enzymes** | Proteins that change one molecule into another. They can sit on the inner surface of the membrane or float free in the cytosol |
 | **Surface receptors** | Let the cell pick up signals from other cells |
 | **Identity markers** | "Same team" flags. When immune cells fail to recognize them, the body attacks itself (autoimmune disease) |
 | **Adhesion molecules** | Velcro-like grips that hold organs together |
 
-✅ **Insulin as a worked example.** Bikman's version: insulin attaches to its receptor, which spans the whole membrane ("knocking on the door"). The signal passes through an enzyme next to it in the membrane. The result is a transporter opening so glucose (blood sugar) can enter. He uses this to show receptor, enzyme and transporter working together. 🟢 Evidence check: in fact the insulin receptor is itself the enzyme (a type called a tyrosine kinase). In muscle and fat cells, its signal moves GLUT4 sugar doors from storage inside the cell up to the membrane. It does not open a door that is already there (Saltiel 2021).
+✅ **Insulin as a worked example.** Bikman's version: insulin attaches to its receptor, which spans the whole membrane ("knocking on the door"). The signal passes through an enzyme next to it in the membrane. The result is a transporter opening so glucose (blood sugar) can enter. He uses this to show receptor, enzyme and transporter working together. 🟢 Evidence check: in fact the insulin receptor is itself the enzyme (a type called a tyrosine kinase). In muscle and fat cells, its signal moves GLUT4 glucose transporters from storage inside the cell up to the membrane. It does not open a door that is already there (Saltiel 2021).
 
 ## What Crosses and What Doesn't
 - ✅ **Gets through easily:** small molecules, uncharged molecules (non-polar), fats ("like attracts like"), and water. This is why **steroid hormones**, such as estrogens and androgens like testosterone, move freely through the membrane. 🟢 Evidence check: water does cross the bare membrane, but slowly. Fast water movement depends on special water channels called aquaporins (Agre 2004).
@@ -141,25 +141,13 @@ C. Polyunsaturated tails like water and would face the inside of the cell
 A. Glucose and sodium pass freely; testosterone needs a transporter
 B. \* Testosterone and water pass easily; glucose and sodium, being large or charged, need controlled gates
 C. Everything passes equally if given enough time
-*Why B: small, uncharged and fat-based molecules slip through a fat membrane. Large or charged ones need specific gatekeepers.*
+*Why B: small, uncharged and fat-based molecules slip through a fat membrane. Large or charged ones need specific transporters.*
 
 **4. According to the endosymbiotic theory, why does the mitochondrion have its own DNA?**
 A. It copies the nucleus's DNA so it can divide separately
 B. It is a chloroplast that lost its ability to capture light
 C. \* It probably descends from a bacterium that an early simple cell swallowed and kept, with both sides benefiting
 *Why C: the lecture presents the mitochondrion's own DNA as a trace of this origin, and calls it a theory rather than settled fact.*
-
-## Open Threads
-- **Osmosis, diffusion and gradients** (how water and molecules drift from crowded to less crowded areas): listed as the fourth learning goal but not covered here. ✅ The transcript was confirmed complete (it ends after the membrane and the plant cell wall). This material is taught in Ch.2 (Crossing the Cell Wall).
-- **Central dogma (DNA to RNA to protein):** the nucleus pores, ER, ribosomes and Golgi finishing are previewed here and explained in Ch.4.
-- **Energy from mitochondria (Krebs cycle, electron transport) and the chloroplast:** left for the energy lecture, Ch.6.
-- **Mitosis, cytokinesis, centrosome and microfilaments:** left for Ch.5.
-- **Phospholipid structure and enzymes:** Bikman says both come later (biomolecules, Ch.3).
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal stories: his childhood trumpet playing and band, filming in Florida after coming from the Utah mountains, and his remark that cold plunges are popular.
-- Course roadmap details already covered in the series description (the four topics and the list of learning goals beyond the one noted as missing).
-- Repeated restatements of the factory comparison and of the head-and-tail description once the structure was clear.
 
 **The point to remember: a cell is a living factory wrapped in a smart, flexible skin, and that skin, built from fats and cholesterol, decides what gets in.**
 

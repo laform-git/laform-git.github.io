@@ -95,14 +95,6 @@ No se puede saltar ninguna etapa. Una misión sin conocerse con honestidad es pr
 
 **La frase de Barron para toda la lección: «tu vida no se trata de ti».**
 
-## 10 · Temas abiertos
-
-- La lección 5 pasa a Jonás, a la cristología del Concilio de Calcedonia y al nacimiento de Jesús en Lucas 2, leído como un contraste constante con el poder de César Augusto.
-- Posible nota aparte: la enseñanza de la Iglesia sobre el triple oficio de Cristo (CIC 783-786) como el marco doctrinal más completo detrás de la lectura de Barron de David como sacerdote, profeta y rey.
-- Diario de fe: volver en una semana a cuál de los tres pasos (gracia, honestidad sobre el pecado, misión) te es más fácil saltarte.
-
-**Pregunta socrática:** Si todo encuentro con Dios en la Escritura termina en una misión, ¿qué misión se me ha dado a la que todavía no he dicho que sí?
-
 ## 11 · Navegación de la serie
 
 Índice: [[GBH-0 Dios, la Biblia y la humanidad (índice de la serie)]] · Anterior: [[GBH-3 La ley y la verdadera libertad]] · Siguiente: [[GBH-5 Poderes que se enfrentan]]

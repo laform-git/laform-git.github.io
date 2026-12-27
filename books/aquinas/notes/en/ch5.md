@@ -145,14 +145,3 @@ A. Because enemies are not really enemies at all
 B. \* Because at the deepest level every creature is coming forth here and now from God, so even a real enemy is an "ontological sibling," and loving him signals that deeper bond
 C. Because morality is whatever God commands, whether or not it fits reality
 *Why B: Barron grants the enmity is real on the surface but grounds the Sermon on the Mount in a shared relation to the Creator. Answer C is the voluntarism the lecture rejects.*
-
-## Open Threads
-- **Providence and evil:** "why does God permit even great evil and suffering" in a beautiful creation is explicitly deferred to Ch.6.
-- **God as general of an army:** Barron says "I'll come back to that"; likely in Ch.6.
-- **Citations to verify:** the tertia pars Incarnation argument and the Summa questions after q.44 are unnumbered; Barron's Descartes summary is compressed and his de Caussade dating looks off 🟡.
-- **Back-references:** Psalm 139, Irenaeus and a Teilhard childhood story were cited in earlier lectures; the Teilhard story is not retold here.
-
-## Left Out of This Note
-- Personal asides (Paris memories, his golf swing, childhood myths), repeated "sit and sink" refrains, the full cave allegory and the football-catch example.
-- The Islam comparison in the Regensburg Address, beyond Barron's one-line remark, because the lecture explicitly sets it aside.
-

@@ -23,7 +23,7 @@ Insulin has other jobs that matter here:
 ## What insulin resistance is
 The cells still receive insulin but respond to it weakly. The body compensates by producing more. For years this works: blood sugar stays normal, insulin runs high, and nothing is felt.
 
-It is a core feature of type 2 diabetes and of fatty liver disease (MASLD), is common in polycystic ovary syndrome (PCOS), and is closely tied to obesity and cardiovascular disease (Rinella 2023; Diamanti-Kandarakis 2012). It is also associated with Alzheimer's disease and several cancers, without proof that it causes them. 🟡
+It is a core feature of type 2 diabetes and of fatty liver disease (MASLD), is common in polycystic ovary syndrome (PCOS), and is closely tied to obesity and cardiovascular disease (Rinella 2023; Diamanti-Kandarakis 2012). It is also associated with Alzheimer's disease and several cancers; how much it contributes is still being studied. 🟡
 
 ## The hidden years
 | Stage | What is happening | What the tests show |
@@ -41,7 +41,7 @@ Three mechanisms, which interact:
 
 1. **Fat in the wrong place.** When fat tissue is full, fat accumulates in muscle and liver. Two of its by-products interrupt the insulin signal inside the cell: diacylglycerol (DAG), which blocks it near the receptor, and ceramide, which switches off Akt, the next relay. This is the best-supported explanation (Petersen & Shulman 2018). 🟢 Details in [Molecular Cascade](#en/molecular-cascade).
 2. **Too much insulin, too often.** Four days of steadily raised insulin cut glucose disposal by 20–40% in healthy young adults (Del Prato 1994). 🟢 How much this starts the everyday problem, and how much it follows it, is debated. 🟡
-3. **Cells already full of energy.** Reduced response may be a form of self-protection against excess fuel. Plausible, not proven. 🟡
+3. **Cells already full of energy.** Reduced response may be a form of self-protection against excess fuel. Probable. 🟡
 
 **Where the experts disagree.** Benjamin Bikman and Robert Lustig place refined carbohydrates and chronically high insulin at the origin. 🔴 That is a position they argue for, beyond current evidence. Mainstream reviews give more weight to excess energy, inactivity, genetics and misplaced fat. The balanced reading is that all three mechanisms take part.
 
@@ -68,7 +68,7 @@ Diet and exercise get the attention. The hours between dinner and breakfast are 
 ### And insulin resistance damages the night
 - **Apnea.** In three large US cohorts, the fifth of people with the highest fasting insulin developed sleep apnea about 3.6 times as often as the lowest fifth, and 1.7 times as often once weight and waist were accounted for (Huang 2022). 🟢 for the association.
 - **Night urination.** Insulin makes the kidney retain sodium and water (DeFronzo 1975), which may be released at night. 🟡 When glucose is high enough to reach the urine, it carries water with it. 🟢 Metabolic syndrome goes with about 1.4 times the odds of nocturia (Kim 2026).
-- **Reflux,** from abdominal pressure, and possibly **waking around 3am** after large swings in blood sugar. 🔴 The second is plausible, not proven.
+- **Reflux,** from abdominal pressure, and possibly **waking around 3am** after large swings in blood sugar. 🟡 The second is probable.
 
 Each one shortens or breaks sleep, and the next day insulin works less well. In full: [how insulin resistance damages sleep](../perfect-sleep/#en/00b/how-insulin-resistance-damages-sleep).
 
@@ -158,7 +158,7 @@ None replaces the three above, and the ADA does not recommend supplements for bl
 - **"It is only about carbohydrates."** Excess energy, inactivity, misplaced fat and poor sleep all count.
 - **"It is only about food."** One short night changes insulin sensitivity by itself.
 - **"Protein does not raise insulin."** It does, together with glucagon and without the glucose spike, so it does not feed the same cycle.
-- **"It causes most cancers."** It is associated with several; cause is not proven.
+- **"It causes most cancers."** It is associated with several of them; a contribution is probable in some, not in most.
 
 ## Connects To
 - [The Cost of Poor Sleep](../perfect-sleep/#en/00b) — the companion note. Read the two as a pair.

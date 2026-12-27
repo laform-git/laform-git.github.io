@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 5 (transcripción). Es el mismo curso de los Cap. 1-4 y el Cap. 6 ("del ADN a la proteína", del Cap. 4, es lo que viene justo antes): biología básica de la célula, no una clase de tratamientos médicos.*
 
-**En palabras sencillas:** esta clase explica cómo se dividen las células. Casi todas las células del cuerpo se copian a sí mismas en dos células iguales (mitosis), y así crecemos y reparamos los tejidos. Solo las células que darán óvulos o espermatozoides hacen otra división (meiosis), que deja la mitad de los cromosomas y mezcla los genes, por eso los hermanos son distintos. La clase también muestra qué pasa cuando la división falla (por ejemplo, el síndrome de Down) y cómo se decide el sexo del bebé.
+**En resumen:** esta clase explica cómo se dividen las células. Casi todas las células del cuerpo se copian a sí mismas en dos células iguales (mitosis), y así crecemos y reparamos los tejidos. Solo las células que darán óvulos o espermatozoides hacen otra división (meiosis), que deja la mitad de los cromosomas y mezcla los genes, por eso los hermanos son distintos. La clase también muestra qué pasa cuando la división falla (por ejemplo, el síndrome de Down) y cómo se decide el sexo del bebé.
 
 **Palabras de esta nota:**
 - **SRY**: el gen del cromosoma Y que inicia el desarrollo masculino
@@ -81,7 +81,7 @@ Para Bikman, son tantas las cosas que pueden fallar que es un milagro que la div
 | **Duplicación** | Un pedazo se copia de más por accidente al intercambiar | El gen MYC (un gen que empuja a la célula a crecer), una causa común de cáncer de mama |
 | **Inversión** | Un pedazo se mete al revés | Cromosoma 16, algunas leucemias mieloides agudas (LMA, un cáncer de la sangre) |
 | **Translocación** | Intercambio entre cromosomas que no son pareja | 14 y 21 (robertsoniana), leucemia mieloide crónica (LMC, otro cáncer de la sangre) |
-| **Deleción** | Un pedazo no pasa y se pierde | Cromosoma 5, "cri du chat" (llanto como de maullido de gato, poco peso al nacer, cabeza chica) |
+| **Deleción** | Un pedazo no pasa y se pierde | Cromosoma 5, "cri du chat" (llanto como de maullido de gato, poco peso al nacer, cabeza pequeña) |
 
 🟡 Bikman atribuye estos errores al intercambio de pedazos de la meiosis. Los ejemplos de cáncer como MYC, LMA y LMC normalmente se describen como cambios que aparecen en células del cuerpo durante la vida, algo que la clase no separa; toma las enfermedades que menciona como ejemplos suyos, no como una explicación completa. En concreto: la LMC se define por la translocación 9;22 (el cromosoma Filadelfia, BCR-ABL1), no por la 14;21 (Shammas 2025); una translocación robertsoniana 14;21, en cambio, es una causa conocida de síndrome de Down heredado (por translocación); la inv(16) es un tipo reconocido de LMA (Talami 2021); y tener MYC de más aparece en un grupo de cánceres de mama, no es una causa común.
 
@@ -89,8 +89,8 @@ Para Bikman, son tantas las cosas que pueden fallar que es un milagro que la div
 - La **trisomía** (tres copias en vez de dos) es más común; la **monosomía** (una copia) es más rara porque casi siempre el embrión no sobrevive. ✅
 - **Causa: no disyunción**, o sea, los cromosomas no se separan en la meiosis I o en la meiosis II, y queda un óvulo o espermatozoide con una copia de más y otro sin ninguna. ✅ (Hassold 2001)
 - **Trisomías de los autosomas (las tres más comunes):**
-  - **Trisomía 13, síndrome de Patau:** discapacidad intelectual grave, dedos de más, cabeza chica.
-  - **Trisomía 18, síndrome de Edwards:** riñones y otros órganos malformados, intestinos que salen de la panza, bebé muy chico.
+  - **Trisomía 13, síndrome de Patau:** discapacidad intelectual grave, dedos de más, cabeza pequeña.
+  - **Trisomía 18, síndrome de Edwards:** riñones y otros órganos malformados, intestinos que salen del abdomen, bebé muy pequeño.
   - **Trisomía 21, síndrome de Down:** la más común y la que más sobrevive; discapacidad intelectual, estatura más baja, lengua grande (macroglosia).
 - **Número equivocado de cromosomas sexuales:**
   - **Triple X (XXX):** muchas veces no da problemas o no se nota, porque las mujeres ya tienen una X de sobra.
@@ -124,7 +124,7 @@ Para Bikman, son tantas las cosas que pueden fallar que es un milagro que la div
 | Problema | Genes | Qué falló | Resultado |
 |---|---|---|---|
 | **Disgenesia gonadal XY (Swyer)** | XY | Falta o cambio en el SRY (solo en cerca del 10-15% de los casos; otros genes causan el resto, Idris 2025) | Sin TDF, así que cuerpo femenino y estructuras de adentro femeninas; gónadas que no funcionan, estéril, sin pubertad sola (necesita hormonas) |
-| **DSD testicular 46,XX ("hombre XX"; la clase lo llama disgenesia gonadal XX)** | XX | El SRY pasó a una X al intercambiar pedazos (el SRY se encuentra en cerca de 9 de cada 10 casos, Terribile 2019) | Estructuras de adentro y de afuera masculinas; testículos chicos, firmes, que no fabrican espermatozoides; estéril |
+| **DSD testicular 46,XX ("hombre XX"; la clase lo llama disgenesia gonadal XX)** | XX | El SRY pasó a una X al intercambiar pedazos (el SRY se encuentra en cerca de 9 de cada 10 casos, Terribile 2019) | Estructuras de adentro y de afuera masculinas; testículos pequeños, firmes, que no fabrican espermatozoides; estéril |
 | **El receptor de las hormonas masculinas no funciona** | XY | El cuerpo no puede detectar la testosterona | Nace viéndose como mujer por fuera, con una vagina que termina en un saco cerrado, sin estructuras sexuales adentro (la AMH quitó las femeninas; no hay señal de testosterona que sirva para las masculinas) |
 
 ✅ Cuando el receptor no funciona, el cerebro no puede detectar la testosterona, así que **nunca le da la orden de frenar**. La testosterona sube muchísimo, la **aromatasa** convierte mucha de ella en estrógeno, y en la pubertad crecen pechos y caderas. El vello del cuerpo se queda como de niño y la estatura suele ser un poco mayor que la de la mujer promedio. (Hughes 2012)
@@ -138,7 +138,7 @@ Para Bikman, son tantas las cosas que pueden fallar que es un milagro que la div
 - **Después de la pubertad, el número de células de grasa normalmente se queda fijo**; la grasa que se sube después viene sobre todo de que las células que ya hay se agrandan.
 - **La mitosis deja igual el número; la meiosis I lo reduce y la meiosis II lo deja igual.**
 - **El intercambio de pedazos explica por qué los hermanos son distintos.**
-- **El cromosoma Y es de los más chicos (los cromosomas 21 y 22 son más chicos; NCBI GRCh38; el Y completo mide unos 62 Mb, o sea unos 62 millones de letras de ADN, Rhie 2023) pero "pelea en una categoría de peso más alta"** porque lleva el SRY.
+- **El cromosoma Y es de los más pequeños (los cromosomas 21 y 22 son más pequeños; NCBI GRCh38; el Y completo mide unos 62 Mb, o sea unos 62 millones de letras de ADN, Rhie 2023) pero "pelea en una categoría de peso más alta"** porque lleva el SRY.
 - **El sexo se define por la célula para reproducirse que produce una persona**, no por contar cromosomas.
 - **El camino de desarrollo de siempre es el femenino**; las estructuras masculinas solo se forman si reciben la orden.
 - **Cada molécula de estrógeno fue alguna vez una hormona masculina** (testosterona o androstenediona).
@@ -178,19 +178,6 @@ A. Un cuerpo masculino típico con pubertad normal
 B. Un cuerpo femenino con estrógeno alto, pero testosterona baja
 C. \* Un cuerpo que se ve femenino, con testosterona muy alta (porque nunca recibe la orden de frenar), estrógeno alto por la aromatasa, crecimiento de pechos y caderas, y poco vello en el cuerpo
 *Por qué C: el cerebro no puede detectar la testosterona, así que nunca baja su fabricación; mucho de lo que sobra se vuelve estrógeno por la aromatasa, lo que da una pubertad de tipo femenino, mientras que la falta de señal de las hormonas masculinas deja el vello del cuerpo como de niño.*
-
-## Temas abiertos
-- **La reproducción y el desarrollo como hombre o mujer, con más detalle:** dice que "hablará de eso" más adelante; no se detalla aquí.
-- **La orden de frenar (retroalimentación negativa) a fondo:** remite a los alumnos a la serie Fundamentals of Physiology.
-- **La relación con el cáncer (MYC, LMA, LMC):** solo se mencionan como ejemplos; no se explica cómo pasa.
-- **Cómo saca energía la célula (siguiente clase, Cap. 6):** sigue el tema de la biología de la célula.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Chistes y desvíos (el esposo y el lavaplatos, "gracias a Dios por las diferencias"), y el comentario cultural y político sobre qué define el sexo, que se conservó solo como su definición basada en las células para reproducirse.
-- Las explicaciones con las manos sobre la meiosis y la no disyunción; se cambiaron por los resúmenes paso a paso y la tabla.
-- Las descripciones detalladas del cuerpo en los síndromes de trisomía, más allá de lo principal.
-- Las repeticiones de cómo se copia el ADN (cadenas adelantada y atrasada, de 3' a 5') ya explicado en la clase anterior.
-- Errores de la transcripción que se anotaron pero no se pusieron: "síntesis" por sinapsis, "miótico" por mitótico, y células "leading" por células de Leydig.
 
 **La idea para recordar: la mitosis hace copias iguales para crecer y reparar, la meiosis hace óvulos y espermatozoides únicos, y casi todo problema de esta clase viene de un error en uno de esos pasos.**
 

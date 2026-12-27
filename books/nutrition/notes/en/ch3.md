@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 3 (transcript). Third chapter of an eight-chapter series (Fundamentals, Satiety Superstars, Standards, Timing, Tailoring, Controversies, Genius Foods, Microbiome). Lugavere states up front he is not a medical doctor; his lens is a decade of nutrition work and reader feedback, not clinical practice. His claims below are attributed to him, with 🟡 where unsupported or contested.*
 
-**In plain words:** the old way of thinking blamed one nutrient at a time (fat, then saturated fat, then carbs). Lugavere says the real problem is ultra-processed food: factory-made products that mix cheap carbs, fats, sugar and salt and are easy to overeat. In a careful hospital study, people ate about 500 calories a day more on ultra-processed food than on minimally processed food. Refined seed oils and added sugar are discussed with the evidence for and against, and five simple tests help spot real food.
+**In brief:** the old way of thinking blamed one nutrient at a time (fat, then saturated fat, then carbs). Lugavere says the real problem is ultra-processed food: factory-made products that mix cheap carbs, fats, sugar and salt and are easy to overeat. In a careful hospital study, people ate about 500 calories a day more on ultra-processed food than on minimally processed food. Refined seed oils and added sugar are discussed with the evidence for and against, and five simple tests help spot real food.
 
 **Words in this note:**
 - **NOVA**: a system that sorts foods by how processed they are
@@ -130,18 +130,6 @@ A. It is inherently toxic and fattening at any dose
 B. It raises LDL and causes insulin resistance directly
 C. \* Insidious, empty calories, hyper-palatable, displaces nutritious food, and may perpetuate hunger; with "the dose makes the poison" as the caveat
 *Why C: he clearly says sugar is not fattening or poisonous in itself; the harm depends on the dose, the setting and what it pushes out.*
-
-## Open Threads
-- **Seed oils versus blood fats:** the main disagreement with the "medical establishment" is unresolved; he cites no long-term human data, and neither side offers it in the lecture. Long-term group data are now cited above (Marklund 2019; Zhang 2025).
-- **Hall trial details:** now checked against the paper (Hall 2019): 20 adults, 2 weeks on each diet, about 508 kcal a day more eaten on the ultra-processed diet.
-- **The testosterone and sugar study:** identified as Caronia 2013 (75 g glucose dose, 74 men); whether it has been repeated was not checked.
-- **Protein next:** the lecture ends by promising the protein section (muscle as a sign of vitality), which builds on the protein leverage idea from Ch.2.
-- **The Food Compass controversy** and the NOVA group numbers: both described loosely.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal stories: the "Fat-Free Foods" supermarket story, his Instagram poll about fryers beyond the one takeaway, the side-story about a farmer friend and raw chicken beyond the safety warning.
-- Repeated "dose makes the poison" and "not a medical doctor" statements; each kept once.
-- Details of the RBD processing diagram (refining, pre-bleaching, de-waxing) beyond the deodorization step, since the slide itself is not in the transcript.
 
 **The point to remember: judge food by how processed it is, not by one nutrient; real food fills you up, and factory food makes it easy to eat far too much.**
 

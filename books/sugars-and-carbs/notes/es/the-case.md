@@ -2,7 +2,7 @@
 
 *El argumento de Robert Lustig contra el azúcar añadida, lo que se sostiene y dónde va demasiado lejos.*
 
-**En palabras sencillas:** el cuerpo funciona con glucosa, pero puede fabricar toda la que necesita. El azúcar añadida es opcional. El azúcar de mesa es mitad glucosa y mitad fructosa. La glucosa la usan todas las células. La fructosa la maneja primero el intestino, y las dosis grandes y rápidas (refrescos, jugos) pasan al hígado, que las convierte en grasa. Ese es el centro del caso del Dr. Robert Lustig. Casi todo se sostiene; algunas de sus palabras más fuertes ("veneno", "igual que el alcohol", "como una droga") van más allá de la evidencia. Cada afirmación lleva su etiqueta de evidencia.
+**En resumen:** el cuerpo funciona con glucosa, pero puede fabricar toda la que necesita. El azúcar añadida es opcional. El azúcar de mesa es mitad glucosa y mitad fructosa. La glucosa la usan todas las células. La fructosa la maneja primero el intestino, y las dosis grandes y rápidas (refrescos, jugos) pasan al hígado, que las convierte en grasa. Ese es el centro del caso del Dr. Robert Lustig. Casi todo se sostiene; algunas de sus palabras más fuertes ("veneno", "igual que el alcohol", "como una droga") van más allá de la evidencia. Cada afirmación lleva su etiqueta de evidencia.
 
 ## El argumento
 

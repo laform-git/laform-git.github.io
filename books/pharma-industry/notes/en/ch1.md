@@ -4,7 +4,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry" (introduced on screen as "Secrets of Big Pharma: How to Be a Smarter Patient"), Lecture 1 (transcript). First of eight lectures; covers roughly 1800 to the 1920s. Transcript complete: it closes with a preview of Lecture 2 and "Thank you very much."*
 
-**In plain words:** the drug industry did not start as science. In the 1800s, companies that are still famous today (Pfizer, Squibb, Lilly, Bayer, Merck) made their first money selling morphine, cocaine, heroin and sleeping drugs, with no prescriptions, no safety tests and no rules about what went in the bottle. Laws came late and were weak, and the companies fought them. Posner calls this start the industry's "DNA": a habit of selling hope first and checking the science later. His historical facts are marked ✅, his opinions 🟡, and a 2026 source check corrects several of his dates and figures.
+**In brief:** the drug industry did not start as science. In the 1800s, companies that are still famous today (Pfizer, Squibb, Lilly, Bayer, Merck) made their first money selling morphine, cocaine, heroin and sleeping drugs, with no prescriptions, no safety tests and no rules about what went in the bottle. Laws came late and were weak, and the companies fought them. Posner calls this start the industry's "DNA": a habit of selling hope first and checking the science later. His historical facts are marked ✅, his opinions 🟡, and a 2026 source check corrects several of his dates and figures.
 
 **Words in this note:**
 - **DNA**: the genetic code inside each cell
@@ -153,20 +153,6 @@ A. That insulin was invented by Eli Lilly's own scientists
 B. \* That a life-saving drug whose patent was sold for $1 was turned into a long-running moneymaker through control, adjustments and evergreening, which is why insulin pricing is still debated
 C. That 17-year patents make long-term control of a drug impossible
 *Why B: he contrasts the inventors' $1 patent sale with roughly 40 years of control and today's debates over price caps; the detail of patent versus distribution rights is muddled in the transcript.*
-
-## Open Threads
-- ✅ **Transcript complete:** it ends with the Lecture 2 preview and a sign-off. Three small typing errors, not missing text: "Kopp's Baby Fr[iend]," a dropped phrase in "the underlying cause of their [condition]," and an unfinished aside ("an industry that is looking for—").
-- **Dates checked** in the October 2026 audit (see the evidence checks above): Merck, not Bayer or Schering, made the first commercial morphine; aspirin 1897/1899; heroin 1898 and 2–3x morphine; barbital 1903–04 before phenobarbital 1911–12. Still unconfirmed: Merck's 180,000 pounds, the 1882 immigration claim, the Poison Squad death and the Moody's dates.
-- **Insulin patent vs. sole distribution rights:** settled: the University of Toronto held the patent, and Lilly held the sole manufacturing rights for the Americas.
-- **The fight over package inserts** (inserts sent to pharmacists, then fold-outs): promised in a later lecture, likely Ch.4 Regulation Revolution.
-- **Valium and Xanax, Ritalin prescribed too often:** previewed, likely Ch.5 Mother's Little Helper.
-- **Penicillin and the "real" birth of the modern industry:** Ch.2 Post-War Drug Boom.
-
-## What Was Deliberately Cut (Self-Audit)
-- Asides and repetition: the "DNA/template" framing restated many times, the "would I have trusted these medicines?" musing, the joke about Bayer and Merck annual reports.
-- Detail on the Poison Squad meals and preservative debates beyond what explains the 1906 Act.
-- The garbled Pfizer start-up figures ("$2,500 in savings of $1,000"), kept only as flagged.
-- The cartel comparison and the list of GLP-1 side benefits beyond one line each.
 
 **The point to remember: the drug industry was built on selling addictive drugs as miracle cures before any rules existed, and Posner argues that habit of marketing first and testing later still shapes it today.**
 

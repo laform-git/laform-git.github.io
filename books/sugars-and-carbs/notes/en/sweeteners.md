@@ -2,7 +2,7 @@
 
 *Every sugar and sweetener in one place: what it is, how sweet it is, what it does to blood sugar, the downsides of each, and why the best amount of added sugar is as close to zero as you can manage.*
 
-**In plain words:** there are five families. Real sugars and syrups raise blood sugar and add calories. Sugar alcohols raise it a little or not at all. Allulose, a "rare sugar", barely counts. The very strong sweeteners (stevia, monk fruit, sucralose, aspartame) add sweetness with almost no calories. "Natural" on a label does not mean better: honey, agave and maple syrup are still sugar. This note exists to help you eat less sugar in every form. It is not a menu of "healthier sugars."
+**In brief:** there are five families. Real sugars and syrups raise blood sugar and add calories. Sugar alcohols raise it a little or not at all. Allulose, a "rare sugar", barely counts. The very strong sweeteners (stevia, monk fruit, sucralose, aspartame) add sweetness with almost no calories. "Natural" on a label does not mean better: honey, agave and maple syrup are still sugar. This note exists to help you eat less sugar in every form. It is not a menu of "healthier sugars."
 
 ## The bottom line first
 

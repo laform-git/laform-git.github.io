@@ -4,7 +4,7 @@
 
 *Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Clase 1 (transcripción). Una forma práctica, no de doctorado, de ver la nutrición: qué tan procesada está la comida, los tres macronutrientes y la diferencia entre lo indispensable y lo mejor. Serie nueva, notas nuevas.*
 
-**En palabras sencillas:** esta primera clase da las palabras básicas del curso. La comida va de natural a muy procesada por grados, no en dos cajas. Hay tres grandes nutrientes: la proteína es indispensable, algunas grasas también, y los carbohidratos no, aunque ayudan. Las grasas saturadas no son todas iguales, y la proteína animal es la de mejor calidad. Lugavere es periodista y lo mueve la demencia de su mamá; algunas de sus frases fuertes se corrigen en la revisión. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta primera clase da las palabras básicas del curso. La comida va de natural a muy procesada por grados, no en dos cajas. Hay tres grandes nutrientes: la proteína es indispensable, algunas grasas también, y los carbohidratos no, aunque ayudan. Las grasas saturadas no son todas iguales, y la proteína animal es la de mejor calidad. Lugavere es periodista y lo mueve la demencia de su mamá; algunas de sus frases fuertes se corrigen en la revisión. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
@@ -29,7 +29,7 @@ Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho
 - **"La nutrición no es un sombrero."** — no hay un plan igual para todos; es a la medida.
 - **Qué tan procesada está la comida va por grados:** manzana, luego manzana en rebanadas, luego jugo, luego puré de manzana, luego gomitas sabor manzana. Sin procesar → poco procesado → ultraprocesado.
 - **Cerca del 60% de las calorías del adulto promedio (y cerca del 70% de las de los niños) vienen de comida ultraprocesada que dura mucho en el anaquel.** 🟢 Revisión de la evidencia: las encuestas nacionales de EE. UU. dan cerca del 58% de las calorías para todas las edades en 2009–2010 (Martínez Steele 2016), 67% en niños y adolescentes en 2018 (Wang 2021), y 53% en adultos y 62% en jóvenes en 2021–2023 (Williams 2025); sus cifras se acercan, aunque hoy son un poco altas para los adultos.
-- **Por cada 10% más de comida ultraprocesada, cerca de 25% más de riesgo de demencia** — de un estudio que llama reciente (relación de observación). 🟡 Fuente encontrada: un grupo del UK Biobank (un gran banco de datos de salud) con 72,083 adultos de 55 años o más, seguidos en promedio 10 años; cada 10% más de ultraprocesados fue junto con 25% más riesgo de demencia (HR 1.25, o sea 25% más riesgo; IC 95% 1.14–1.37, el rango probable), y cambiar 10% de los ultraprocesados por comida sin procesar o poco procesada, con 19% menos riesgo (Li 2022). Es de observación: muestra que van juntos, no que uno cause el otro.
+- **Por cada 10% más de comida ultraprocesada, cerca de 25% más de riesgo de demencia** — de un estudio que llama reciente (relación de observación). 🟡 Fuente encontrada: un grupo del UK Biobank (un gran banco de datos de salud) con 72,083 adultos de 55 años o más, seguidos en promedio 10 años; cada 10% más de ultraprocesados se asoció con 25% más riesgo de demencia (HR 1.25, o sea 25% más riesgo; IC 95% 1.14–1.37, el rango probable), y cambiar 10% de los ultraprocesados por comida sin procesar o poco procesada, con 19% menos riesgo (Li 2022). Es de observación: muestra que van juntos, no que uno cause el otro.
 - **No existe un carbohidrato indispensable.** La proteína es indispensable; algunas grasas son indispensables.
 - **"Lo que no es indispensable no es por eso peor."**
 - **"Si alguna vez oyes a alguien decir que las grasas saturadas son malas, malas sin duda, seguramente no sabe de lo que habla."** — sus palabras; vea la corrección abajo. 🟡 Revisión de la evidencia: un análisis Cochrane de estudios con grupos al azar encontró que bajar la grasa saturada bajó cerca de 17% los problemas del corazón y las arterias en total, con poco o ningún efecto en las muertes en general (Hooper 2020); la OMS (2023) y las Guías Alimentarias 2025–2030 de EE. UU. siguen limitando la grasa saturada al 10% de las calorías. Decir que "no es una sola cosa" es justo; decir que "quien la llama mala no sabe de lo que habla" exagera las pruebas.
@@ -41,10 +41,10 @@ Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho
 | Macro | ¿Indispensable? | Para qué sirve | Qué tan fácil se guarda como grasa del cuerpo |
 | --- | --- | --- | --- |
 | **Carbohidrato** (simple, complejo, fibra) | **No hay carbohidrato indispensable** — que falte no causa una enfermedad por falta, aunque los carbohidratos ayudan a que el cuerpo funcione mejor | Energía (menos la fibra) | Fácil (segundo lugar) |
-| **Grasa** (saturada, insaturada, trans) | **Algunas grasas son indispensables** (omega-3, omega-6) en cantidades chicas cada día | Energía | La más fácil |
+| **Grasa** (saturada, insaturada, trans) | **Algunas grasas son indispensables** (omega-3, omega-6) en cantidades pequeñas cada día | Energía | La más fácil |
 | **Proteína** (aminoácidos, sus piezas) | **Totalmente indispensable** — 9 aminoácidos indispensables | Pieza para construir el cuerpo, normalmente no se usa como energía | La más difícil |
 
-✅ Diferencia clave: la grasa que comes no es simplemente la grasa de tu cuerpo, y "la grasa engorda" es una idea equivocada (puede engordar si se come de más). También dice que las dietas con más grasa van junto con mejores niveles de hormonas. 🟡 lo dice sin fuente en esta clase.
+✅ Diferencia clave: la grasa que comes no es simplemente la grasa de tu cuerpo, y "la grasa engorda" es una idea equivocada (puede engordar si se come de más). También dice que las dietas con más grasa se asocian con mejores niveles de hormonas. 🟡 lo dice sin fuente en esta clase.
 
 ## Qué tan procesada está la comida — por qué "procesado o no procesado" se queda corto
 - **Sin procesar:** la comida entera como se encuentra (una manzana). **Poco procesada:** justo arriba (en rebanadas). **Ultraprocesada:** comida empacada que dura mucho en el anaquel, casi para siempre, la de los pasillos de en medio del súper. ✅
@@ -54,13 +54,13 @@ Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho
 ## Carbohidratos — simples, complejos y fibra
 - **Los carbohidratos simples** (azúcares) saben dulces; **los complejos** (almidones de frutas y verduras) no, hasta que se deshacen. ✅
 - La diferencia en el cuerpo entre ellos **no es tan de blanco y negro como uno malo y otro bueno** — los complejos se pueden deshacer casi tan rápido como los simples, así que la diferencia no importa en una comida con varias cosas. 🟢 El azúcar agregado, en particular, "de seguro no es sano".
-- **Fibra:** un carbohidrato que no podemos deshacer; no da energía, pero llena, alimenta a las bacterias del intestino y va junto con vivir más y con menos inflamación. Dice que cuánto se aguanta cambia según la persona. ✅ Los análisis de muchos estudios unen comer más fibra con menos muertes en general y menos enfermedad del corazón, diabetes tipo 2 y cáncer de colon (Reynolds 2019). (Las bacterias del intestino se ven más adelante en esta serie.)
+- **Fibra:** un carbohidrato que no podemos deshacer; no da energía, pero llena, alimenta a las bacterias del intestino y se asocia con vivir más y con menos inflamación. Dice que cuánto se aguanta cambia según la persona. ✅ Los análisis de muchos estudios unen comer más fibra con menos muertes en general y menos enfermedad del corazón, diabetes tipo 2 y cáncer de colon (Reynolds 2019). (Las bacterias del intestino se ven más adelante en esta serie.)
 
 ## Grasas — un poco de su química
 
 | Tipo | Dobles enlaces (uniones dobles en la molécula) | Qué tan estable es | Cómo suele estar | Dónde está |
 | --- | --- | --- | --- | --- |
-| **Saturada** | Ninguno | La más estable (no se echa a perder con el oxígeno) | Sólida a temperatura ambiente (una "grasa") | Productos de animales, lácteos, coco |
+| **Saturada** | Ninguno | La más estable (no se deteriora con el oxígeno) | Sólida a temperatura ambiente (una "grasa") | Productos de animales, lácteos, coco |
 | **Monoinsaturada** | Uno | En medio | Casi siempre líquida | Grasas de plantas |
 | **Poliinsaturada** | Más de uno | La menos estable | Líquida (un "aceite") | Aceites vegetales, nueces |
 | **Trans (de fábrica)** | Se le agrega hidrógeno de forma artificial | Se porta como saturada | Sólida | Aceites parcialmente hidrogenados |
@@ -77,7 +77,7 @@ Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho
 - **El whey** es su suplemento de proteína favorito y la proteína de mejor calidad; **los suplementos de proteína de plantas** están más procesados y suelen traer metales pesados, algo que podría preocupar sobre todo a los veganos que toman mucho. 🟡 sin datos en la clase. 🟢 Revisión de la evidencia: las pruebas de Consumer Reports de 2025 en 23 proteínas en polvo y licuados encontraron que los productos de plantas tenían en promedio unas nueve veces más plomo que los de leche (Consumer Reports 2025).
 
 ## Para cerrar — la comida como información y como medicina
-- La comida es información con "capacidad epigenética" (puede cambiar qué genes se prenden y se apagan). ✅ lo dice, no lo explica.
+- La comida es información con "capacidad epigenética" (puede cambiar qué genes se activan y se apagan). ✅ lo dice, no lo explica.
 - La comida es medicina, pero con límites: para **enfermedades que ya se tienen y no se quitan, puede poco; donde brilla es en prevenir y, en parte, en controlar.** 🟢
 - Temas que vienen y menciona: cómo está hecho el cuerpo (músculo contra grasa) y el rendimiento en el ejercicio.
 
@@ -100,7 +100,7 @@ C. Que el nutriente debe ser la mayor parte de las calorías
 
 **2. ¿Por qué dice Lugavere que la comida entera con mucha grasa poliinsaturada, como las nueces, no preocupa, mientras que la grasa poliinsaturada de la comida procesada sí puede preocupar?**
 A. La comida entera no tiene grasa poliinsaturada
-B. La grasa poliinsaturada es estable, así que solo se echa a perder al cocinarla
+B. La grasa poliinsaturada es estable, así que solo se deteriora al cocinarla
 C. \* La naturaleza acompaña estas grasas frágiles con antioxidantes como la vitamina E; el procesamiento saca la grasa de esa matriz del alimento que la protege
 *Por qué C: más dobles enlaces quieren decir menos estabilidad, pero en la comida entera la protección antioxidante viene junto con la grasa.*
 
@@ -115,17 +115,6 @@ A. La grasa saturada siempre protege
 B. Los lácteos ya no tienen grasa saturada después de procesarlos
 C. \* Las grasas de los lácteos vienen empacadas en una matriz del alimento, y no todas las grasas saturadas actúan igual, aunque las pruebas son de observación
 *Por qué C: su explicación es la matriz del alimento más las diferencias entre ácidos grasos; como los datos son de observación, tómalo como una idea, no como algo comprobado.*
-
-## Temas abiertos
-- **El estudio de ultraprocesados y demencia** (10% más de ultraprocesados, cerca de 25% más de riesgo) no se nombra en la clase; fuente encontrada: Li et al., *Neurology* 2022 (UK Biobank), en las referencias de abajo.
-- **La matriz del alimento** se anuncia para después; aquí no se explica cómo funciona.
-- **Dónde siguen habiendo grasas trans en la comida** se promete para una clase posterior.
-- **La hora y la cantidad de proteína, lo bueno de la fibra, las bacterias del intestino y cómo está hecho el cuerpo** se mencionan todos para capítulos posteriores.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Su historia personal más allá de lo que explica por qué lo hace, y lo que se ve en las fotos de las diapositivas de familias comprando en el súper (Reino Unido y EE. UU.).
-- Su bistec del desayuno, los detalles de la operación de rodilla de su papá más allá de lo del colágeno, y los muchos "ya llegaremos a eso".
-- Errores de la transcripción: "rumined into animals" se leyó como rumiantes; "prolene" como prolina; "hydroxyprolene" como hidroxiprolina.
 
 **La idea para recordar: come sobre todo comida natural o poco procesada, y fíjate en la calidad de la proteína y de las grasas.**
 

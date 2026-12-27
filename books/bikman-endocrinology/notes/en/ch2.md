@@ -3,7 +3,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 2 (transcript). Builds directly on Ch.1's hormone classification.*
 
-**In plain words:** a small area at the base of the brain (the hypothalamus) works like a company boss, giving orders to the pituitary gland just below it, which in turn gives orders to the thyroid, the adrenal glands and the sex glands. By checking whether the "order" hormone from the pituitary is high or low, doctors can tell where in this chain a problem starts. The back part of the pituitary works differently and releases two hormones of its own, one of which controls how much water the kidneys keep.
+**In brief:** a small area at the base of the brain (the hypothalamus) works like a company boss, giving orders to the pituitary gland just below it, which in turn gives orders to the thyroid, the adrenal glands and the sex glands. By checking whether the "order" hormone from the pituitary is high or low, doctors can tell where in this chain a problem starts. The back part of the pituitary works differently and releases two hormones of its own, one of which controls how much water the kidneys keep.
 
 **Words in this note:**
 - **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
@@ -107,16 +107,6 @@ A. Direct measurement is possible but too expensive to be practical
 B. \* These hypothalamus hormones only exist in a microscopic local blood vessel between the hypothalamus and the pituitary; they never reach the general circulation in measurable amounts, so a normal blood test from the arm cannot detect them, however advanced or costly the test
 C. GnRH, TRH and CRH are protein hormones stored in bubbles and released too slowly to measure
 *Why B: this is a specific limit of anatomy and blood flow stated directly in the lecture. It is not a problem of technology or cost, but a basic limit of the circulation.*
-
-## Open Threads
-- **The puberty lecture:** flagged as where growth hormone's link to rising sex hormones will be covered in full.
-- **The pregnancy and breastfeeding section:** flagged as where prolactin's full role will be explained.
-- **The thyroid, adrenal and sex-gland lectures:** all build directly on this chapter's chain of command; expect the three-level diagnostic reasoning to come back for each gland.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's joke about professors having poor fashion sense (the "insipidus"/tasteless wordplay), and his aside about references to his own physiology lectures.
-- The full patient-case dialogues, cut down to the diagnostic reasoning itself rather than reproduced as dialogue.
-- General detail on how GPCRs work (already fully covered in Ch.1), only mentioned here for the V1 and V2 receptors, not explained again.
 
 **The point to remember: the hypothalamus gives orders, the pituitary passes them on, and by checking whether the pituitary's signal is high or low, doctors can tell which level of the chain has failed.**
 

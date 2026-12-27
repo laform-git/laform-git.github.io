@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 2 (transcript). Builds directly on Lecture 1 (cell physiology, including the action potential and synapse). Same lecturer as the Endocrinology and Why We Get Sick series; this is the first systems-level lecture of the course.*
 
-**In plain words:** the nerves outside the brain carry messages in two directions: from the body up to the brain (what you feel) and from the brain out to the body (what you do). An automatic part of this system runs the heart, lungs, gut and fat without you thinking about it. It has two branches: one that revs the body up ("fight or flight") and one that calms it down ("rest and digest"). This lecture also explains how pain is turned up and turned down, and how stress signals tell fat cells to release stored fat.
+**In brief:** the nerves outside the brain carry messages in two directions: from the body up to the brain (what you feel) and from the brain out to the body (what you do). An automatic part of this system runs the heart, lungs, gut and fat without you thinking about it. It has two branches: one that revs the body up ("fight or flight") and one that calms it down ("rest and digest"). This lecture also explains how pain is turned up and turned down, and how stress signals tell fat cells to release stored fat.
 
 **Words in this note:**
 - **GABA**: the brain's main calming chemical messenger
@@ -136,18 +136,6 @@ A. They switch on the rest-and-digest system, which releases acetylcholine in fa
 B. They block GABA, removing the brake on fat cells
 C. \* They switch on the fight-or-flight system, releasing noradrenaline that attaches to beta-3 adrenergic receptors on fat cells and triggers fat release
 *Why C: Bikman says anything that switches on the fight-or-flight system, such as exercise or cold therapy, triggers fat release, freeing stored triglyceride as free fatty acids.*
-
-## Open Threads
-- **Motor nerves and the somatic branch:** saved for the skeletal muscle lecture (Ch.3).
-- **Chemoreceptors and the effects on the heart, lungs and vessels in more depth:** saved for the heart and lungs lecture (Ch.4).
-- **Gut movement and its control:** saved for the gut lecture (Ch.5).
-- **Adrenaline as a hormone from the adrenal glands, and the catecholamine family:** saved for the hormone lecture (Ch.6).
-- **Fat tissue and fight-or-flight control of fat in more depth:** Bikman's stated research focus; expect it in the fat tissue lecture (Ch.7). 🟡 Inferred from the course outline, not stated in this lecture.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal comments: Bikman's foot-shifting example, repeated "for better or for worse" asides, and the closing recap paragraph (its content is already in the sections above).
-- Repeated content from Lecture 1 (how the action potential and voltage-gated calcium channels work), mentioned only as background to the pain pathway.
-- Transcript quirks: a mid-sentence self-correction on the rest-and-digest effects on vessels and airways (settled above as wider vessels plus narrower airways), and spelling variants such as "perastalsis" and "nocireceptor," changed to the standard peristalsis and nociceptor.
 
 **The point to remember: nerves carry messages up to the brain and back out, and an automatic two-branch system, one that revs up and one that calms down, quietly runs your heart, lungs, gut and even the release of fat.**
 

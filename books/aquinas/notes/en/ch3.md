@@ -134,17 +134,3 @@ A. God learns about the world gradually, as we do
 B. \* God's knowledge is antecedent and creative: things exist because God knows them
 C. God knows only Himself and not particular creatures
 *Why B: our knowledge is derived from things; God, knowing His own power, knows everything that power produces, so He "knows you into being" and depends on nothing.*
-
-## Open Threads
-- **"God is implicitly co-willed in every act of the will":** promised for later, probably in the ethics and happiness lecture (Ch.8).
-- **Exitus–reditus** and the "ground of being" theme: promised for the creation lecture (Ch.5).
-- **Immaterial intellect** (*quodammodo omnia*): Barron says he will return to it, likely in Ch.7 (anthropology).
-- **Remaining attributes:** a few more are promised for the next lecture before the Trinity (Ch.4).
-- **Citation details not given in the lecture:** the exact Isaiah verse (commonly 26:12 🟡, not stated by Barron), the Arab philosophers he credits, and the article number for the genus question.
-
-## Left Out of This Note
-- Color: Casper, the Minnesota whiteout, the baseball and chef examples, the "Peterson recording" example.
-- Repeated restatements of "to be God is to be to be" and of the geometry analogy.
-- Deeper historical framing (Monte Cassino, young Aquinas's question) already covered in Ch.1 and Ch.2.
-- No outside Thomistic sources were added; question and article numbers are only those Barron gives.
-

@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 5 (transcript). Same course as Ch.1-4 and Ch.6 (the Central Dogma in Ch.4 is the direct prerequisite) — foundational cell biology, not a clinical protocol lecture.*
 
-**In plain words:** cells multiply by dividing in two. Before a cell divides, it checks itself, copies all its DNA, and then pulls the two copies apart so each new cell gets a full set. Egg and sperm cells use a special kind of division that halves the number of chromosomes and shuffles genes, which is why brothers and sisters differ. This lecture also shows what happens when division goes wrong, and how a baby develops as male or female.
+**In brief:** cells multiply by dividing in two. Before a cell divides, it checks itself, copies all its DNA, and then pulls the two copies apart so each new cell gets a full set. Egg and sperm cells use a special kind of division that halves the number of chromosomes and shuffles genes, which is why brothers and sisters differ. This lecture also shows what happens when division goes wrong, and how a baby develops as male or female.
 
 **Words in this note:**
 - **SRY**: the gene on the Y chromosome that starts male development
@@ -91,7 +91,7 @@ Bikman's view is that so many things can go wrong that it is a miracle division 
 - **Cause: nondisjunction**, a failure of chromosomes to separate in meiosis I or meiosis II. One egg or sperm ends up with an extra copy and another with none. ✅ (Hassold 2001)
 - **Trisomies of the non-sex chromosomes (the three most common):**
     - **Trisomy 13, Patau syndrome:** severe intellectual disability, extra fingers or toes (polydactyly), a small head.
-    - **Trisomy 18, Edwards syndrome:** badly formed kidneys and organs, intestines pushing out of the belly, a very small baby.
+    - **Trisomy 18, Edwards syndrome:** badly formed kidneys and organs, intestines pushing out of the abdomen, a very small baby.
     - **Trisomy 21, Down syndrome:** the most common and the one people most often survive; intellectual disability, shorter height, and macroglossia.
 - **Wrong number of sex chromosomes:**
     - **Trisomy X (XXX):** often minor or unnoticed, since females already carry an extra X.
@@ -179,19 +179,6 @@ A. A typical male body with normal puberty
 B. A female body with high estrogen but low testosterone
 C. \* A female-looking body with very high testosterone (no brake from negative feedback), high estrogen through aromatase, breast and hip development, and little body hair
 *Why C: the brain cannot detect testosterone, so production is never turned down. Much of the extra is turned into estrogen by aromatase, driving a female pattern of puberty, while the missing androgen signal leaves body hair childlike.*
-
-## Open Threads
-- **Reproduction and sex development in more detail:** he says he'll "talk about that" in later sections; not detailed here.
-- **Negative feedback in depth:** he sends students to the Fundamentals of Physiology series.
-- **Cancer links (MYC, AML, CML):** named as examples only; how they happen is not explained.
-- **Metabolic Mechanisms (next lecture, Ch.6):** continues the cell biology thread.
-
-## What Was Deliberately Cut (Self-Audit)
-- Jokes and asides (the husband and the dishwasher, "thank god for differences"), and the cultural and political commentary on what defines sex, kept only as his stated definition based on reproductive cells.
-- Hand-gesture walk-throughs of meiosis and nondisjunction, replaced by the step-by-step summaries and the table.
-- Detailed physical descriptions of the trisomy syndromes beyond the main features.
-- Repeated restatements of how DNA is copied (3' to 5', leading and lagging strands), already covered in the Central Dogma lecture.
-- Slips in the transcript noted but not carried forward: "synthesis" for synapse, "myotic" for mitotic, and "leading" cells for Leydig cells.
 
 **The point to remember: a cell checks itself twice, copies its DNA, and splits it evenly; nearly every disorder in this lecture comes from one slip in that careful routine.**
 

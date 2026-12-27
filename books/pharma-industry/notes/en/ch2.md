@@ -4,7 +4,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry," Lecture 2 (transcript). Second of eight lectures; follows Ch.1 Snake Oil Origins and sets up Ch.3 Selling Sickness. Transcript complete: it ends on a preview of the next lecture (key opinion leaders), consistent with Posner's continuous-talk style.*
 
-**In plain words:** penicillin was found by chance in 1928, but it only became a real medicine in World War II, when the US government paid for a secret program and banned anyone from patenting it. With no patent, many companies made it and the price fell. After the war, the same companies learned to make money another way: patenting small variations of drugs, selling to doctors, and moving toward pills people take every day for life. Posner's facts are marked ✅ and his opinions 🟡, with a 2026 source check where the record differs.
+**In brief:** penicillin was found by chance in 1928, but it only became a real medicine in World War II, when the US government paid for a secret program and banned anyone from patenting it. With no patent, many companies made it and the price fell. After the war, the same companies learned to make money another way: patenting small variations of drugs, selling to doctors, and moving toward pills people take every day for life. Posner's facts are marked ✅ and his opinions 🟡, with a 2026 source check where the record differs.
 
 **Words in this note:**
 - **USDA**: U.S. Department of Agriculture
@@ -85,7 +85,7 @@ Posner calls these "rough numbers," averaged from companies that reported them. 
 (R&D means research and development; regulatory compliance means meeting government rules.)
 
 - He says the marketing share "doesn't change much over time," and that today the top 10 companies still spend more on marketing and promotion than on R&D. **Adding share buybacks** (companies buying back their own stock to raise its price), the total is far more than R&D. 🟡 (his argument against the "we need profits for R&D" defence. He grants that developing a drug is now expensive, about a billion dollars per drug, counting failures; 🟢 a 2020 analysis put the median at $985 million including failures: Wouters 2020). 🟡 Evidence check: US medical marketing totalled $29.9 billion in 2016, most of it aimed at doctors (Schwartz 2019). Whether marketing is bigger than R&D depends on how each is counted, so this is disputed.
-- **Doctors as the gatekeepers:** marketing went to doctors, not patients (leaflets, hardcover books for Valium, ads in medical journals, paid-for studies likely to come out well). Doctors usually do not know or think about what a drug costs the patient, so high prices do not stop them prescribing. ✅
+- **Doctors as the transporters:** marketing went to doctors, not patients (leaflets, hardcover books for Valium, ads in medical journals, paid-for studies likely to come out well). Doctors usually do not know or think about what a drug costs the patient, so high prices do not stop them prescribing. ✅
 - **Partnership with universities:** Merck and others teamed up with Harvard, Yale and Johns Hopkins; researchers liked having their names on discoveries. ✅
 
 ## Political Capture — The Seeds
@@ -146,19 +146,6 @@ A. R&D was the largest category, so high prices are justified by research
 B. \* Marketing was about half of spending and R&D about a third, so the "we need profits for R&D" defence overstates research's share
 C. Regulatory compliance consumed most of the budget
 *Why B: his rough numbers put marketing near 50% and R&D near 30%, and he says marketing plus buybacks still exceed R&D today.*
-
-## Open Threads
-- ✅ **Transcript complete:** it ends on the Ch.3 preview of key opinion leaders (respected doctors paid to speak for a drug), in keeping with Posner's continuous style.
-- **The 600% figure:** industry revenues or Pfizer's? And "80% of revenues" vs "80% of profits" from tetracycline. Check against *Pharma* (the book).
-- **Pfizer's citric-acid link** to deep-tank fermentation: settled; Pfizer had used mold fermentation for citric acid since 1919.
-- **Bayer and acetaminophen** and the **Moody's 1909/1929** claim: still unconfirmed. **Thorazine/Miltown:** settled (antipsychotic 1950–54 vs tranquilizer 1955).
-- **Previewed for later lectures:** Congress and the fight over combination antibiotics, Arthur Sackler and the OxyContin story, the COVID "no patent" contrast (Ch.8), the growth of the DSM (the psychiatrists' book of diagnoses) and Xanax for panic disorder, drug ads aimed straight at the public (the US is "one of two countries"), key opinion leaders.
-
-## What Was Deliberately Cut (Self-Audit)
-- Posner's Oxford debate story (his side won 10:1 among students against a former FDA head and Pfizer's chief medical officer), kept only as a mention here.
-- Repetition: the lecture retells the penicillin story, the 600% figure and the summary list ("massive research facilities, global distribution, heavy lobbying power...") several times.
-- The comparison with Google/Facebook lobbying and the aside about the revolving door at defence contractors.
-- Detailed Ch.3 preview content (blood-pressure cut-offs, DSM, KOLs), kept for that chapter's note beyond the brief mentions above.
 
 **The point to remember: when government paid and nobody could patent, penicillin became cheap and plentiful; once patents were back, the industry learned to profit from small variations, doctor-targeted marketing and lifelong pills.**
 

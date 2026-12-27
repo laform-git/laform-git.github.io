@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 4 (transcript). Series note: Ch.1 to Ch.8 of the same course; Lugavere shifts here from nutrients to extrinsic variables around eating.*
 
-**In plain words:** what you eat matters far more than when you eat: about 80% of the effort should go to food quality and 20% to timing. Eating mostly in the earlier part of the day and stopping two to three hours before bed seems to help blood sugar and blood pressure, but fasting is not a magic fat-loss trick and has costs. For muscle, the total protein you eat each day matters most, not exact timing, and the "only 30 grams per meal" rule is a myth.
+**In brief:** what you eat matters far more than when you eat: about 80% of the effort should go to food quality and 20% to timing. Eating mostly in the earlier part of the day and stopping two to three hours before bed seems to help blood sugar and blood pressure, but fasting is not a magic fat-loss trick and has costs. For muscle, the total protein you eat each day matters most, not exact timing, and the "only 30 grams per meal" rule is a myth.
 
 **Words in this note:**
 - **IGF-1**: insulin-like growth factor 1, the hormone growth hormone works through
@@ -144,19 +144,6 @@ A. The body can only use about 30 g at a time, so extra is wasted
 B. Protein is best eaten in one meal at night
 C. \* The 30 g limit is a myth; total daily protein (at least about 1.6 g/kg for people who train) matters most, ideally spread evenly
 *Why C: he calls the 30 g ceiling a myth, says the body uses any amount, and puts total daily protein first.*
-
-## Open Threads
-- **Evidence for early TRE:** studies are mentioned in general, none named in the lecture; key trials now cited above (Sutton 2018; Liu 2022).
-- **IF and testosterone in men:** a single unnamed study, most likely Moro 2016 (34 men who lift weights, 8 weeks); small and not repeated, so unresolved.
-- **Protein before bed versus body temperature for sleep (Panda's idea):** he has seen no evidence; unresolved.
-- **Mattson's animal data on BDNF:** how well it applies to humans is not addressed.
-- **Next lectures:** Ch.5 Dietary Tailoring and Ch.6 Nutrition Controversies may come back to protein and fasting.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal asides: his side-story about French amuse-bouche (small appetizers), his own history of training on an empty stomach, and the framing about areas without fresh food and people who do not speak English beyond the single fairness point.
-- Repeated protein reminders and the back-and-forth between pounds and kilograms.
-- General definitions of daily body rhythms and hormesis beyond what the lecture itself said.
-- Sauna as an example of helpful stress kept to one line; the "30,000-foot overview" wording.
 
 **The point to remember: get the food right and eat enough protein first; an earlier, steady eating window is a helpful extra, not a magic trick.**
 

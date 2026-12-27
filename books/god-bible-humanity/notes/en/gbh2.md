@@ -85,14 +85,6 @@ If creation is gift rather than necessity, then my existence is not owed to me, 
 
 **Barron's point in one line: you were not needed. You were wanted.**
 
-## 10 · Open Threads
-
-- Lecture 3 picks up the theme of right worship and connects it to liberty: enslavement to false gods versus freedom through the law.
-- Consider a side note on Vatican II and Laudato Si' for a fuller statement on dominion versus stewardship.
-- Faith Journal: in a week, revisit which of the four substitutes (wealth, pleasure, power, honor) tends to be your own "altar."
-
-**Socratic question:** If I can name what I worship by what I keep returning to for a "buzz," what does my own pattern of return say about my actual god?
-
 ## 11 · Series Navigation
 
 Hub: [[GBH-0 God, the Bible and Humanity (Series Hub)]] · Previous: [[GBH-1 God Beyond Being]] · Next: [[GBH-3 Law and True Freedom]]

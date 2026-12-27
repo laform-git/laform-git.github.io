@@ -4,13 +4,13 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology", Lección 7. A diferencia de los Cap. 3–6 (tiroides, suprarrenales, glándulas sexuales), el páncreas NO obedece a la cadena hipotálamo-hipófisis: trabaja por su cuenta y revisa el cuerpo directamente.*
 
-**En palabras sencillas:** esta clase explica el páncreas, que revisa el azúcar de la sangre por su cuenta, sin órdenes del cerebro. En sus islotes hay células que hacen insulina (baja el azúcar), glucagón (lo sube) y una tercera hormona que frena a las dos. Explica cómo se hablan entre ellas, qué falla en la diabetes tipo 1 y en la tipo 2, y presenta la MODY: una diabetes heredada que muchas veces se confunde con la tipo 1 y que a veces se trata con una sola pastilla. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica el páncreas, que revisa el azúcar de la sangre por su cuenta, sin órdenes del cerebro. En sus islotes hay células que hacen insulina (baja el azúcar), glucagón (lo sube) y una tercera hormona que frena a las dos. Explica cómo se hablan entre ellas, qué falla en la diabetes tipo 1 y en la tipo 2, y presenta la MODY: una diabetes heredada que muchas veces se confunde con la tipo 1 y que a veces se trata con una sola pastilla. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **MODY**: diabetes de inicio en la madurez de los jóvenes, una forma hereditaria de diabetes
-- **GLUT1**: puerta del azúcar que funciona sin insulina, la usan el cerebro y los glóbulos rojos
-- **GLUT2**: puerta del azúcar de doble sentido en hígado, intestino y páncreas
-- **GLUT4**: la puerta del azúcar en músculo y grasa que abre la insulina
+- **GLUT1**: transportador de glucosa que funciona sin insulina; lo usan el cerebro y los glóbulos rojos
+- **GLUT2**: transportador de glucosa de doble sentido en hígado, intestino y páncreas
+- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **GLP-1**: hormona del intestino que baja el apetito y el azúcar; también un tipo de medicamento (como la semaglutida)
 - **HbA1c**: análisis que muestra el promedio de azúcar en sangre de unos tres meses
 - **AMP**: monofosfato de adenosina, señal de que a la célula le falta energía
@@ -40,7 +40,7 @@ A diferencia de la tiroides (Cap. 3), las suprarrenales (Cap. 4) y las glándula
 ✅ **El jaloneo, bien explicado (según Bikman):** la insulina y el glucagón se disparan con lo mismo (el azúcar), pero cuando salen las dos, la insulina frena activamente al glucagón. O sea, normalmente la insulina "gana" el control del azúcar momento a momento, no porque el glucagón no lo intente, sino porque la insulina lo calla directamente ahí mismo. 🟡 Revisión de la evidencia: el azúcar por sí solo sube la insulina pero baja el glucagón; lo que de verdad dispara a las dos hormonas al mismo tiempo es una comida con proteína (aminoácidos).
 
 ## GLUT1 y GLUT2 — por qué las células alfa y beta responden a niveles de azúcar DISTINTOS (según Bikman)
-- **Ni GLUT1 ni GLUT2 necesitan insulina** para funcionar: a diferencia de GLUT4 (ver abajo), casi todas las puertas del azúcar del cuerpo funcionan sin insulina. ✅
+- **Ni GLUT1 ni GLUT2 necesitan insulina** para funcionar: a diferencia de GLUT4 (ver abajo), casi todos los transportadores de glucosa del cuerpo funcionan sin insulina. ✅
 - **GLUT1 (célula alfa):** "agarra" el azúcar muy fácil; responde aunque el azúcar en la sangre esté BAJO.
 - **GLUT2 (célula beta):** "agarra" el azúcar con menos fuerza; necesita el azúcar MÁS ALTO para activarse.
 - **El diseño elegante:** con el azúcar bajo, solo la célula alfa "ve" suficiente azúcar para responder → suelta glucagón (que sube el azúcar, justo lo que hace falta). Con el azúcar alto, las DOS células pueden responder, pero la insulina manda en el vecindario (ver arriba) y calla a la célula alfa, y así se evita una doble señal contradictoria. ✅ Una solución de dos capas: distinta sensibilidad MÁS un freno activo para cuando se cruzan. 🔴 Revisión de la evidencia: este modelo viene de roedores. Las células beta humanas usan sobre todo GLUT1, no GLUT2, y el nivel de azúcar al que responden lo fija una enzima (la glucocinasa, el "sensor" de azúcar de la célula), no la puerta (De Vos 1995); cómo detectan el azúcar las células alfa todavía se discute.
@@ -55,7 +55,7 @@ A diferencia de la tiroides (Cap. 3), las suprarrenales (Cap. 4) y las glándula
 
 ## Todo lo que abarca la insulina — dicho con más fuerza
 - Todas las células del cuerpo tienen receptores de insulina, algo de verdad poco común para este tipo de hormona, con efectos en mucho más de 100 procesos distintos, no solo en el manejo del azúcar. ✅
-- **GLUT4 es la única puerta del azúcar que SÍ necesita insulina**: está en el músculo y en la grasa, los dos tejidos que pueden consumir muchísima azúcar. Como lo dice Bikman: el músculo está frenado a propósito para que no se "acapare" toda el azúcar antes de que los otros tejidos alcancen; solo puede comer cuando la insulina avisa que de verdad hay de sobra. ✅
+- **GLUT4 es el único transportador de glucosa que SÍ necesita insulina**: está en el músculo y en la grasa, los dos tejidos que pueden consumir muchísima azúcar. Como lo dice Bikman: el músculo está frenado a propósito para que no se "acapare" toda el azúcar antes de que los otros tejidos alcancen; solo puede comer cuando la insulina avisa que de verdad hay de sobra. ✅
 - **Todo lo que hace la insulina con cada tipo de alimento:** abre las puertas GLUT4 (entra azúcar), frena la quema de grasa Y pone a fabricar grasa, frena que el hígado suelte su azúcar guardado Y lo pone a guardarlo, y frena la fabricación de cetonas (que salen al quemar grasa). Siempre es una hormona de "construir y guardar" con todos los alimentos, nunca de "desarmar". ✅
 
 ## El ejercicio y la "puerta de atrás" de GLUT4
@@ -120,15 +120,6 @@ A. Cualquier caso de diabetes en cualquier parte de la familia
 B. \* Diabetes "tipo 1" en varias generaciones seguidas (padre o madre, abuelo o abuela, y/o varios hermanos), sin saltarse generaciones, porque el origen autoinmune de la tipo 1 verdadera no deja esa huella de herencia directa
 C. Diabetes tipo 2 en un abuelo o una abuela
 *Por qué B: es la pista exacta que se da en la lección; lo que importa es el PATRÓN de herencia, no solo que haya diabetes en algún lugar de la familia.*
-
-## Temas abiertos
-- **Lección sobre el tejido graso**: viene después; retomará con más detalle cómo crece la grasa donde se inyecta la insulina.
-- La investigación del Dr. Roger Unger sobre bloquear el glucagón en la tipo 1: se menciona como un enfoque prometedor pero todavía poco usado; vale la pena seguirla si interesa.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: las comparaciones largas de Bikman con la junta de vecinos, el vecindario y el volumen del altavoz (se conservó la idea central de la diferencia de concentración y se resumió el relato).
-- Lo que ya se explica en "Why We Get Sick" Cap. 1–3 y Cap. 5 NO se volvió a explicar completo.
-- Cómo funcionan en general los receptores GPCR y el AMP cíclico (ya visto a fondo en el Cap. 1 de esta serie); solo se menciona donde aplica a receptores nuevos (el alfa-2 de las células beta).
 
 **La idea para recordar: la insulina y el glucagón se equilibran dentro del páncreas, y si hay diabetes "tipo 1" en varias generaciones de una familia, vale la pena preguntar por la MODY.**
 

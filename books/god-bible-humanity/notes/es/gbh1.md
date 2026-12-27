@@ -100,14 +100,6 @@ Si Dios es un objeto, se vuelve opcional, y luego fácil de descartar. Si Dios e
 
 **La idea de Barron en una línea: Dios no es la cosa más grande del cuarto. Es la razón de que haya un cuarto.**
 
-## 10 · Temas abiertos
-
-- La lección 2 retoma el culto correcto: si Dios no necesita nada, ¿para qué el sacrificio?
-- Posible nota aparte: la traducción de los Setenta *ho on* en Éxodo 3,14 y su lugar en los Padres de la Iglesia.
-- Diario de fe: volver en una semana al par «no agarrar / no esconderse» y preguntarse cuál de los dos hago más.
-
-**Pregunta socrática:** Si Dios no te necesita, ¿por qué dice la Biblia que te llama por tu nombre?
-
 ## 11 · Navegación de la serie
 
 Índice: [[GBH-0 Dios, la Biblia y la humanidad (índice de la serie)]] · Siguiente: [[GBH-2 La alabanza correcta y el sacrificio]]

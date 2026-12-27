@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 6 + Q&A (final lecture, transcript). This closes the six-chapter arc: what insulin resistance is (Ch.1–2), why it matters (Ch.3–4), and now the full practical implementation (Ch.5–6).*
 
-**In plain words:** this last chapter is the step-by-step plan. Bikman's main rule is to lower insulin first, by choosing whole, fiber-rich carbohydrates, eating enough protein and not fearing natural fats, and only then, if still needed, to eat less or fast, because starting with hunger is a battle hunger usually wins. It also covers sauna and cold exposure, his number targets for blood tests, and a testing trap for people who eat low-carb. His targets are stricter than standard lab ranges, as marked below.
+**In brief:** this last chapter is the step-by-step plan. Bikman's main rule is to lower insulin first, by choosing whole, fiber-rich carbohydrates, eating enough protein and not fearing natural fats, and only then, if still needed, to eat less or fast, because starting with hunger is a battle hunger usually wins. It also covers sauna and cold exposure, his number targets for blood tests, and a testing trap for people who eat low-carb. His targets are stricter than standard lab ranges, as marked below.
 
 **Words in this note:**
 - **OGTT**: oral glucose tolerance test: you drink sugar and blood sugar is checked over two hours
@@ -89,7 +89,7 @@ This is the real "how to" chapter. It gives the four pillars of eating in a spec
 **A finding from Bikman's own lab: insulin and ketones have opposite effects on brown and white fat**
 
 - **Insulin makes brown fat act more like white fat.** It slows brown fat's normally high energy burning, in line with insulin's general "stop wasting energy" signal.
-- **Ketones make white fat act more like brown fat.** In Bikman's own data from samples of human fat, ketosis alone raised the energy burning of white (belly) fat about 3 times, similar to full cold-water immersion. **A truly practical finding: for someone unwilling to do cold-water immersion, getting into ketosis switches on white fat by a similar amount.** 🔴 The lecturer's own lab data; not independently verified.
+- **Ketones make white fat act more like brown fat.** In Bikman's own data from samples of human fat, ketosis alone raised the energy burning of white (abdominal) fat about 3 times, similar to full cold-water immersion. **A truly practical finding: for someone unwilling to do cold-water immersion, getting into ketosis switches on white fat by a similar amount.** 🔴 The lecturer's own lab data; not independently verified.
 
 ## The Homework — Specific Numeric Targets (Bikman's Own Words)
 
@@ -153,16 +153,6 @@ B. *It recasts eating natural fat as actively supporting a specific helpful horm
 C. It means seed oils are actually better, since they cause a smaller hormone rise
 
 *Why B: this is a new mechanism added by this chapter. It upgrades "do not fear fat" from a defensive claim (fat is not the villain) to an active one (fat is doing something helpful).*
-
-## Open Threads (Course-Wide, Now Largely Closed)
-
-- **How to raise the personal fat threshold** (first put off in Ch.2): partly answered through TZD drugs (Ch.5) and now the GLP-1 mechanism of making new fat cells. But across all six chapters, no purely diet or lifestyle way to directly raise the threshold (as opposed to shrinking existing fat cells) was given. This seems to remain outside what the course covered.
-- Comparing fasting schedules (18:6 vs. OMAD vs. every other day vs. 5:2).
-
-## Left Out of This Note
-
-- Personal comments: Bikman's story about family dinners, his aside that he has "never touched a drop of alcohol" while discussing fermentation, his sentimental wrap-up of the course, and the long pleasantries with Q&A speakers.
-- Material repeated from Ch.1–5: the general seed oil and polyunsaturated fat mechanism, the general brown fat and UCP1 mechanism (only the new finding contrasting insulin and ketones was kept), and the general nitric oxide and inflammation mechanisms, which are referred to rather than explained again.
 
 **The point to remember: order matters; lower insulin first, and hunger stops being the enemy.**
 

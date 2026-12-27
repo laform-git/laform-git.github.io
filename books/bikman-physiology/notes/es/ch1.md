@@ -4,14 +4,14 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 1 (transcripción). El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology", pero es otro curso: cómo funciona todo el cuerpo, armado a partir de la célula. Serie nueva, notas nuevas.*
 
-**En palabras sencillas:** esta primera clase explica cómo una célula se mantiene viva. El cuerpo siempre trata de regresar a lo normal, como un termostato que prende y apaga la calefacción. La célula también gasta energía para que adentro y afuera sean distintos: más sodio afuera, más potasio adentro. Cuando esas partículas con carga se mueven, nacen las señales eléctricas de los nervios. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta primera clase explica cómo una célula se mantiene viva. El cuerpo siempre trata de regresar a lo normal, como un termostato que enciende y apaga la calefacción. La célula también gasta energía para que adentro y afuera sean distintos: más sodio afuera, más potasio adentro. Cuando esas partículas con carga se mueven, nacen las señales eléctricas de los nervios. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **ADA**: Asociación Americana de Diabetes
 - **AHA**: Asociación Americana del Corazón
 - **ATPasa**: enzima que usa ATP como energía
-- **GLUT4**: la puerta del azúcar en músculo y grasa que abre la insulina
+- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **TRT**: terapia de reemplazo de testosterona
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
@@ -72,7 +72,7 @@ La pared de la célula es una **doble capa de grasa** (bicapa lipídica) — Bik
 
 **Puntos clave que vale la pena guardar:**
 - **La comparación de la piedra en el cerro:** pasar solo = la piedra rueda cuesta abajo; bombear = empujar la piedra cuesta arriba. Hasta lo de "pasar solo" dependió de energía que se gastó antes para armar la diferencia. ✅
-- **Cuánta pared hay:** más pared quiere decir que se pasa solo más rápido. El ejemplo de Bikman: los músculos más grandes toman azúcar más rápido solo por tener más puertas de entrada — una razón por la que tener más músculo ayuda a controlar el azúcar en la sangre. ✅ 🟡 La clase lo une a cuánta pared hay y no dice exactamente cómo entra el azúcar. ✅ Revisión de la evidencia: el azúcar entra al músculo "con ayuda" por unos transportadores llamados GLUT4 (la insulina y apretar el músculo ponen más en la pared), no pasando solo. El músculo se lleva casi todo el azúcar que se saca de la sangre con la insulina (DeFronzo 1981), y tener más músculo comparado con el cuerpo va junto con que la insulina funcione mejor y con menos prediabetes (Srikanthan & Karlamangla 2011).
+- **Cuánta pared hay:** más pared quiere decir que se pasa solo más rápido. El ejemplo de Bikman: los músculos más grandes toman azúcar más rápido solo por tener más puertas de entrada — una razón por la que tener más músculo ayuda a controlar el azúcar en la sangre. ✅ 🟡 La clase lo une a cuánta pared hay y no dice exactamente cómo entra el azúcar. ✅ Revisión de la evidencia: el azúcar entra al músculo "con ayuda" por unos transportadores llamados GLUT4 (la insulina y apretar el músculo ponen más en la pared), no pasando solo. El músculo se lleva casi todo el azúcar que se saca de la sangre con la insulina (DeFronzo 1981), y tener más músculo comparado con el cuerpo se asocia con que la insulina funcione mejor y con menos prediabetes (Srikanthan & Karlamangla 2011).
 - **El agua sigue a las partículas con carga:** los médicos pueden hacer que se saquen sales por la orina para que el agua las siga, y así bajar la presión en personas con agua de más en el cuerpo. ✅ (lo del riñón a propósito no se ve aquí)
 - **ATP** (adenosín trifosfato): romper sus uniones de fosfato con mucha energía (hidrólisis, romperlas con ayuda de agua) suelta la energía con la que la célula "paga" el trabajo. Lo fabrican las mitocondrias (las "plantas de energía" de la célula) con grasas y azúcar. La terminación **-asa** quiere decir que es una enzima. ✅
 - **La bomba de sodio-potasio (ATPasa):** saca sodio y mete potasio, los dos contra su diferencia, usando una sola proteína que funciona con ATP (saca 3 de sodio y mete 2 de potasio por cada ATP). ✅ (Clausen 2017) Vuelve a armar la diferencia después de cada señal.
@@ -91,12 +91,12 @@ La pared de la célula es una **doble capa de grasa** (bicapa lipídica) — Bik
 - 🟡 La clase en un momento dice que la hiperpolarización es "más potasio entrando", mientras que en otros une el potasio con su salida de la célula; lo único firme es que **mover potasio empuja el voltaje a negativo**. ✅ Revisión de la evidencia: la hiperpolarización pasa porque el potasio se sigue **saliendo** mientras los canales de potasio lentos siguen abiertos; lo de "entrando" fue un error al hablar (Hodgkin & Huxley 1952).
 - La hiperpolarización tiene efectos reales: las señales no llegan al corazón o a los nervios, así que el corazón se puede parar o se puede perder la sensibilidad. 🟢 Revisión de la evidencia: una célula hiperpolarizada cuesta más prenderla, y así es como la acetilcolina hace más lento el corazón; pero en los problemas de potasio que ven los médicos, que el corazón se pare es más típico del potasio *alto*, que despolariza las células y apaga los canales de sodio (Weiss 2017).
 
-**Señales chicas contra señales completas (potenciales graduados contra potenciales de acción)**
-- **Señal chica (potencial graduado):** chica, en un solo lugar, "pequeños baches" — muchas veces por canales con compuerta. Los tres tipos de compuerta: **que se abren con una sustancia química** (un mensajero químico, por ejemplo la acetilcolina, el mensajero que manda el nervio al músculo), **que se abren con el voltaje** (importantes en el músculo del esqueleto y del corazón), **que se abren con presión** (tocar, vibración y la panza estirada por gases). ✅
-- **El punto de disparo (umbral): unos -55 mV.** Al llegar ahí, la respuesta es de todo o nada. ✅ Un toque tan suave que no se siente es una señal chica que no llegó al punto de disparo.
+**Señales pequeñas contra señales completas (potenciales graduados contra potenciales de acción)**
+- **Señal pequeña (potencial graduado):** pequeña, en un solo lugar, "pequeños baches" — muchas veces por canales con compuerta. Los tres tipos de compuerta: **que se abren con una sustancia química** (un mensajero químico, por ejemplo la acetilcolina, el mensajero que manda el nervio al músculo), **que se abren con el voltaje** (importantes en el músculo del esqueleto y del corazón), **que se abren con presión** (tocar, vibración y el abdomen estirado por gases). ✅
+- **El punto de disparo (umbral): unos -55 mV.** Al llegar ahí, la respuesta es de todo o nada. ✅ Un toque tan suave que no se siente es una señal pequeña que no llegó al punto de disparo.
 
 **Los cuatro pasos de una señal completa (potencial de acción)**
-1. Las señales chicas suben el voltaje de -70 hasta el punto de disparo (-55).
+1. Las señales pequeñas suben el voltaje de -70 hasta el punto de disparo (-55).
 2. Se abren los canales de **sodio** que se abren con el voltaje; el sodio entra de golpe; el voltaje sube a unos **+30 mV** (Hodgkin & Huxley 1952).
 3. Los canales de sodio se cierran y se abren los canales de **potasio** que se abren con el voltaje; el potasio sale → el voltaje regresa rápido.
 4. Muchas veces se pasa un poco para abajo (hiperpolarización), y lo corrige la **bomba de sodio-potasio**. ✅
@@ -104,7 +104,7 @@ La pared de la célula es una **doble capa de grasa** (bicapa lipídica) — Bik
 **Cómo viaja la señal por un nervio**
 - Las neuronas pueden medir varios pies de largo (las células más largas del cuerpo); el **axón** es el hilo largo. ✅
 - **Viaje seguido (propagación continua):** la señal va sin cortes por un axón sin mielina — rápido, pero no lo bastante para muchas cosas.
-- **Viaje a brincos (propagación saltatoria):** capas de mielina ("perlas") envuelven el axón; solo los **nodos** descubiertos se prenden, así que la señal brinca hacia adelante, unas **50 veces más rápido**. ✅
+- **Viaje a brincos (propagación saltatoria):** capas de mielina ("perlas") envuelven el axón; solo los **nodos** descubiertos se activan, así que la señal brinca hacia adelante, unas **50 veces más rápido**. ✅
 
 **Cómo pasa la señal de una célula a otra (transmisión sináptica)**
 1. La señal completa llega a la punta del nervio.
@@ -148,17 +148,6 @@ A. No usa nada de energía, como pasar solo
 B. Gasta ATP directo en el transportador, como la bomba de sodio-potasio
 C. \* Aprovecha una diferencia que se armó antes con energía, dejando que una partícula baje por su diferencia para subir otra (mismo lado o lados contrarios)
 *Por qué C: una bomba de energía directa ya había empujado la piedra cuesta arriba; el mismo lado y los lados contrarios solo aprovechan esa diferencia guardada.*
-
-## Temas abiertos
-- **Los nervios fuera del cerebro (Clase 2)** — va a usar directo las señales completas, cómo viajan y cómo pasan de una célula a otra.
-- **El músculo del esqueleto y el corazón (Clases 3–4)** — los canales que se abren con el voltaje, el calcio y romper ATP regresan aquí.
-- **Las hormonas (Clase 6)** — vuelven a salir la forma de corregirse y el hipotálamo.
-- **El riñón y cómo se manejan el agua y las sales** — se mencionan solo de pasada en esta clase.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: los desvíos sobre el termostato en Canadá contra Florida, su doctorado en energía de las células (bioenergética), cuando describía las neuronas con las manos.
-- Repeticiones de las proporciones de sodio y potasio y de la comparación de la piedra en el cerro más allá de la primera vez clara.
-- Detalle del plan del curso más allá de una línea (se ve en la nota de cada clase que sigue).
 
 **La idea para recordar: la célula gasta energía para que adentro y afuera sean distintos, y de esa diferencia salen las señales que mueven al cuerpo.**
 

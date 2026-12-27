@@ -2,7 +2,7 @@
 
 *Todos los tipos de azúcar y endulzante en un solo lugar: qué es, qué tan dulce es, qué le hace al azúcar en la sangre, las desventajas de cada uno y por qué la mejor cantidad de azúcar añadida es la más cercana a cero que puedas lograr.*
 
-**En palabras sencillas:** hay cinco familias. Los azúcares y jarabes de verdad suben el azúcar en la sangre y dan calorías. Los polialcoholes ("azúcares alcohol") la suben poco o nada. La alulosa, un "azúcar raro", casi no cuenta. Los endulzantes muy intensos (stevia, fruta del monje, sucralosa, aspartame) dan dulzor casi sin calorías. "Natural" en la etiqueta no significa mejor: la miel, el agave y el jarabe de maple siguen siendo azúcar. Esta nota existe para ayudarte a comer menos azúcar en todas sus formas. No es un menú de "azúcares más sanos".
+**En resumen:** hay cinco familias. Los azúcares y jarabes de verdad suben el azúcar en la sangre y dan calorías. Los polialcoholes ("azúcares alcohol") la suben poco o nada. La alulosa, un "azúcar raro", casi no cuenta. Los endulzantes muy intensos (stevia, fruta del monje, sucralosa, aspartame) dan dulzor casi sin calorías. "Natural" en la etiqueta no significa mejor: la miel, el agave y el jarabe de maple siguen siendo azúcar. Esta nota existe para ayudarte a comer menos azúcar en todas sus formas. No es un menú de "azúcares más sanos".
 
 ## Lo más importante primero
 

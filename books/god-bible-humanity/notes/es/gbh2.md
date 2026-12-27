@@ -85,14 +85,6 @@ Si la creación es regalo y no necesidad, entonces mi existencia no se me debe, 
 
 **La idea de Barron en una línea: no hacías falta. Fuiste querido.**
 
-## 10 · Temas abiertos
-
-- La lección 3 retoma el tema del culto correcto y lo une con la libertad: la esclavitud a los falsos dioses contra la libertad por medio de la ley.
-- Pensar en una nota aparte sobre el Vaticano II y Laudato si' para una explicación más completa de dominio contra administración.
-- Diario de fe: en una semana, volver a ver cuál de los cuatro sustitutos (riqueza, placer, poder, honores) tiende a ser tu propio «altar».
-
-**Pregunta socrática:** Si puedo nombrar lo que adoro por aquello a lo que regreso una y otra vez por un «subidón», ¿qué dice mi propio patrón de regreso sobre cuál es en realidad mi dios?
-
 ## 11 · Navegación de la serie
 
 Índice: [[GBH-0 Dios, la Biblia y la humanidad (índice de la serie)]] · Anterior: [[GBH-1 Dios más allá del ser]] · Siguiente: [[GBH-3 La ley y la verdadera libertad]]

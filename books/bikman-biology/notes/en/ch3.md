@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 3 (transcript). Third chapter of a six-lecture foundations course; follows Ch.1 (The Cell) and Ch.2 (Crossing the Cell Wall). Separate course from the "Why We Get Sick" and "Essentials of Endocrinology" series by the same lecturer, but it supplies the molecular vocabulary both rely on.*
 
-**In plain words:** the body is built from four kinds of molecules: carbohydrates (sugars and starches), lipids (fats), proteins, and nucleic acids (DNA and RNA). This lecture shows what each one is made of and what it does. It also introduces enzymes, the proteins that make chemical reactions in the body happen fast enough to keep us alive.
+**In brief:** the body is built from four kinds of molecules: carbohydrates (sugars and starches), lipids (fats), proteins, and nucleic acids (DNA and RNA). This lecture shows what each one is made of and what it does. It also introduces enzymes, the proteins that make chemical reactions in the body happen fast enough to keep us alive.
 
 **Words in this note:**
 - **mRNA**: messenger RNA, the copy of a gene the cell reads to build a protein
@@ -12,7 +12,7 @@
 - **DNA**: the genetic code inside each cell
 - **RNA**: a working copy of genetic code
 - **ATP**: adenosine triphosphate, the cell's energy currency
-- **GLUT5**: the gut's door for fructose
+- **GLUT5**: the gut's transporter for fructose
 - **FDA**: U.S. Food and Drug Administration
 - **ATPase**: an enzyme that uses ATP for energy
 - **TRT**: testosterone replacement therapy
@@ -156,16 +156,6 @@ A. Phospholipids: a phosphate head with two fatty acids
 B. Steroids: four rings built on cholesterol
 C. \* Glycerolipids (triglycerides): a glycerol backbone with three fatty acids
 *Why C: Bikman says none of the other fat classes are used for energy. Phospholipids build membranes (and guard the fat droplet), and steroids become hormones.*
-
-## Open Threads
-- **The central dogma (DNA makes RNA, RNA makes protein):** announced at the start as the end goal, but not covered here. ✅ The transcript was confirmed complete (it ends after enzymes). Copying DNA, making RNA and building proteins are the subject of Ch.4.
-- **How stored fat is released for energy** (the phospholipids moving aside) and **how carbon gets into biomolecules from sunlight:** both saved for the cell energy lecture.
-- **The whole of glycolysis:** only its first, rate-limiting step is covered here.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal stories: the anecdote from his postdoctoral years about fat biology, and his hand gestures for nucleotide structure and base pairing ("my thumb is the phosphate").
-- Material repeated from Ch.1-2: membrane transport, the sodium-linked door, the double layer of phospholipids (only referred to).
-- Slips in the source transcript ("thiamine" for thymine, "glycocytic" for glycosidic bond) were read as the intended words rather than quoted.
 
 **The point to remember: life is built from four kinds of carbon molecules, and enzymes, the proteins whose names end in -ase, are the workers that make every reaction happen in time.**
 

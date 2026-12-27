@@ -23,7 +23,7 @@ La insulina tiene otras funciones que importan aquí:
 ## Qué es la resistencia a la insulina
 Las células siguen recibiendo insulina, pero responden débilmente. El cuerpo compensa produciendo más. Durante años funciona: el azúcar sigue normal, la insulina corre alta y no se siente nada.
 
-Es un rasgo central de la diabetes tipo 2 y del hígado graso (MASLD), es común en el síndrome de ovario poliquístico (SOP) y está muy ligada a la obesidad y a las enfermedades del corazón (Rinella 2023; Diamanti-Kandarakis 2012). También se asocia con el Alzheimer y con varios tipos de cáncer, sin prueba de que los cause. 🟡
+Es un rasgo central de la diabetes tipo 2 y del hígado graso (MASLD), es común en el síndrome de ovario poliquístico (SOP) y está muy ligada a la obesidad y a las enfermedades del corazón (Rinella 2023; Diamanti-Kandarakis 2012). También se asocia con el Alzheimer y con varios tipos de cáncer; todavía se estudia cuánto contribuye. 🟡
 
 ## Los años ocultos
 | Etapa | Qué está pasando | Qué muestran los análisis |
@@ -41,7 +41,7 @@ Tres mecanismos, que interactúan:
 
 1. **Grasa en el lugar equivocado.** Cuando el tejido graso se llena, la grasa se acumula en el músculo y el hígado. Dos de sus derivados interrumpen la señal de la insulina dentro de la célula: el diacilglicerol (DAG), que la bloquea cerca del receptor, y la ceramida, que apaga Akt, el siguiente relevo. Es la explicación mejor respaldada (Petersen & Shulman 2018). 🟢 Detalles en [Cascada molecular](#es/molecular-cascade).
 2. **Demasiada insulina, demasiado seguido.** Cuatro días de insulina elevada de forma sostenida redujeron de 20 a 40% el uso de glucosa en adultos jóvenes sanos (Del Prato 1994). 🟢 Se debate cuánto de esto inicia el problema cotidiano y cuánto es consecuencia de él. 🟡
-3. **Células ya llenas de energía.** Responder menos podría ser una forma de protegerse del exceso de combustible. Plausible, no demostrado. 🟡
+3. **Células ya llenas de energía.** Responder menos podría ser una forma de protegerse del exceso de combustible. Probable. 🟡
 
 **Dónde discrepan los expertos.** Benjamin Bikman y Robert Lustig ponen en el origen los carbohidratos refinados y la insulina crónicamente alta. 🔴 Es una postura que defienden, más allá de la evidencia actual. Las revisiones más aceptadas dan más peso al exceso de energía, la inactividad, la genética y la grasa fuera de lugar. La lectura equilibrada es que los tres mecanismos participan.
 
@@ -68,7 +68,7 @@ La dieta y el ejercicio se llevan la atención. Las horas entre la cena y el des
 ### Y la resistencia a la insulina daña la noche
 - **Apnea.** En tres estudios grandes de Estados Unidos, la quinta parte de las personas con la insulina en ayunas más alta tuvo unas 3.6 veces la probabilidad de desarrollar apnea del sueño que la quinta parte con la más baja, y 1.7 veces después de descontar el peso y la cintura (Huang 2022). 🟢 para la asociación.
 - **Idas al baño.** La insulina hace que el riñón retenga sodio y agua (DeFronzo 1975), que pueden liberarse en la noche. 🟡 Cuando la glucosa es tan alta que llega a la orina, arrastra agua. 🟢 El síndrome metabólico va con unas 1.4 veces la probabilidad de levantarse a orinar (Kim 2026).
-- **Reflujo,** por la presión abdominal, y posiblemente **despertar hacia las 3 de la mañana** tras variaciones grandes del azúcar. 🔴 Lo segundo es plausible, no demostrado.
+- **Reflujo,** por la presión abdominal, y posiblemente **despertar hacia las 3 de la mañana** tras variaciones grandes del azúcar. 🟡 Lo segundo es probable.
 
 Cada una acorta o interrumpe el sueño, y al día siguiente la insulina funciona menos. Completo: [cómo la resistencia a la insulina daña el sueño](../perfect-sleep/#es/00b/como-la-resistencia-a-la-insulina-dana-el-sueno).
 
@@ -158,7 +158,7 @@ Ninguno sustituye a los tres anteriores, y la ADA no recomienda suplementos para
 - **"Todo es cuestión de carbohidratos."** Cuentan el exceso de energía, la inactividad, la grasa fuera de lugar y el mal sueño.
 - **"Todo es cuestión de comida."** Una sola noche corta cambia la sensibilidad a la insulina.
 - **"La proteína no eleva la insulina."** Sí la eleva, junto con el glucagón y sin el pico de glucosa, por lo que no alimenta el mismo ciclo.
-- **"Causa la mayoría de los cánceres."** Se asocia con varios; no se ha demostrado que los cause.
+- **"Causa la mayoría de los cánceres."** Se asocia con varios; es probable que contribuya en algunos, no en la mayoría.
 
 ## Conecta Con
 - [El Costo de Dormir Mal](../perfect-sleep/#es/00b) — la nota compañera. Conviene leer las dos juntas.

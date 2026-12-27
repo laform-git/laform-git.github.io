@@ -3,14 +3,14 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 1 (transcript). Same lecturer as the "Why We Get Sick" series (six chapters, Metabolic Science folder) but this is a separate, distinct course — foundational hormone biology rather than insulin resistance specifically. New series, new note thread.*
 
-**In plain words:** hormones are chemical messages that cells send to other cells. Today scientists know that almost every tissue sends them, not just a few glands. This lecture sorts hormones into three types (built from protein pieces, from single amino acids, or from cholesterol), explains how each one travels in the blood and delivers its message, and shows why a lab test should often look at the "free" hormone, not just the total.
+**In brief:** hormones are chemical messages that cells send to other cells. Today scientists know that almost every tissue sends them, not just a few glands. This lecture sorts hormones into three types (built from protein pieces, from single amino acids, or from cholesterol), explains how each one travels in the blood and delivers its message, and shows why a lab test should often look at the "free" hormone, not just the total.
 
 **Words in this note:**
 - **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **TRT**: testosterone replacement therapy
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
 - **HDL**: high-density lipoprotein, the "good" cholesterol carrier
-- **StAR**: a protein that carries cholesterol into the cell's hormone factory
+- **StAR**: a protein that carries cholesterol into the cell's hormone-producing machinery
 - **IRS-1**: insulin receptor substrate 1, the first relay in insulin's signal inside the cell
 - **PI3K**: an enzyme that passes insulin's signal along inside the cell
 - **AMP**: adenosine monophosphate, a sign the cell is low on energy
@@ -94,13 +94,6 @@ A. Steroid hormones change more slowly than protein hormones because they take l
 B. \* Since steroid hormones have no ready-made reserve sitting in storage bubbles (unlike insulin), their blood levels depend entirely on how fast they are being made at that moment; so a sudden change in signal (for example ACTH driving cortisol) becomes a sudden change in hormone output, with no stored buffer smoothing it out the way insulin's storage does
 C. There is no real difference in response speed between steroid and protein hormones
 *Why B: this follows directly from the storage difference set out in this lecture. No stored reserve means output follows the signal to make more more directly and immediately.*
-
-## Open Threads
-- **How positive feedback works in the ovulation cycle and pregnancy:** named but not explained in this lecture; flagged as a later topic in this series.
-- **The thyroid gland lecture:** named as the next major topic; it will apply the bound and free hormone idea from this lecture directly.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's band-member-by-band-member narration of the jazz picture, and his reference to his own earlier "Basics in Biology" course.
 
 **The point to remember: almost every tissue sends hormones, each hormone type travels and signals in its own way, and only the free, unattached part of a hormone actually does the work.**
 

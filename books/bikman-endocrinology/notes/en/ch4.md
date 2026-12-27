@@ -4,7 +4,7 @@
 
 *Source: Peterson Academy, Lecture 4 + Q&A. Applies Ch.2's HPA framework to cortisol, plus adrenal medulla catecholamines.*
 
-**In plain words:** the adrenal glands sit on top of the kidneys and are really two glands in one. The outer layer makes three kinds of steroid hormone: one that balances salt and blood pressure (aldosterone), one that raises blood sugar under stress (cortisol), and weak male-type hormones. The inner core makes adrenaline for sudden emergencies. This lecture explains how each is controlled, what happens with too much or too little, and why "adrenal fatigue" is not a real condition.
+**In brief:** the adrenal glands sit on top of the kidneys and are really two glands in one. The outer layer makes three kinds of steroid hormone: one that balances salt and blood pressure (aldosterone), one that raises blood sugar under stress (cortisol), and weak male-type hormones. The inner core makes adrenaline for sudden emergencies. This lecture explains how each is controlled, what happens with too much or too little, and why "adrenal fatigue" is not a real condition.
 
 **Words in this note:**
 - **HPA**: the hypothalamus-pituitary-adrenal axis, the body's stress system
@@ -149,16 +149,6 @@ A. The body always uses one efficient pathway to save resources
 B. \* For high-stakes threats like low blood pressure, the body runs several overlapping systems rather than relying on one that could fail
 C. This overlap is a design flaw
 *Why B: a useful pattern: the body's most critical jobs tend to have built-in backups.*
-
-## Open Threads
-- **The testes and ovaries lecture:** the next topic; it will build on the zona reticularis and Ch.2's brain-to-sex-gland (HPG) chain.
-- **The puberty lecture:** will explain the drop in SHBG in detail.
-- The cortisol response to a ketogenic diet in women: flagged as a topic that could use deeper follow-up.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's acted-out description of aldosterone, and the long orange-picture description of the gland's layout.
-- The details of how congenital adrenal hyperplasia shows up in the genitals, cut down to its medical importance rather than described in full.
-- The repeated GPCR and cyclic AMP mechanism (already in Ch.1 and used in Ch.3); only the table of receptors by tissue is new here.
 
 **The point to remember: the adrenal glands make salt, sugar and sex hormones in the outer layer and adrenaline in the core, and both cortisol and adrenaline raise blood sugar against insulin.**
 

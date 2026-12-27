@@ -2,7 +2,7 @@
 
 *Five separate problems people blame on wheat, and how strong the evidence is for each.*
 
-**In plain words:** "wheat is bad" mixes up five different things. Celiac disease is a real immune disease in about 1 in 100 people. "Gluten sensitivity" is real for some people, but the trigger is often a wheat carbohydrate (fructans), not gluten. Modern bread, white or whole wheat, raises blood sugar fast. Wheat bran holds back some minerals. And links to brain conditions exist but are not proven causes. For most people the strongest reason to eat less refined wheat is blood sugar, not gluten.
+**In brief:** "wheat is bad" mixes up five different things. Celiac disease is a real immune disease in about 1 in 100 people. "Gluten sensitivity" is real for some people, but the trigger is often a wheat carbohydrate (fructans), not gluten. Modern bread, white or whole wheat, raises blood sugar fast. Wheat bran holds back some minerals. And links to brain conditions exist but are not proven causes. For most people the strongest reason to eat less refined wheat is blood sugar, not gluten.
 
 ## Five separate problems
 

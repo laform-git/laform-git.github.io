@@ -3,7 +3,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry" (he calls it "The Secrets of Big Pharma: How To Be a Better Patient"), Lecture 5 (transcript). Fifth of eight lectures; it steps back from the 1962 Kefauver endpoint of Ch.4 into the 1950s "chemical calm" and runs forward to the opioid era, then hands off to Ch.6 on political capture. Transcript complete: it ends on Posner's preview of the next lecture.*
 
-**In plain words:** from the 1950s to the 1970s, drug companies learned to turn everyday feelings (stress, tiredness, weight, getting older) into medical problems and sell a pill for each one, mostly to women, through a profession that was almost all men. Miltown, diet amphetamines, Librium, Valium and menopause hormones each looked safe at first; dependence and harm came out later. Posner shows the same method being used again in the 1990s to sell the painkiller OxyContin, which helped start the opioid crisis. His facts are marked ✅ and his opinions 🟡; many of his numbers have no source given.
+**In brief:** from the 1950s to the 1970s, drug companies learned to turn everyday feelings (stress, tiredness, weight, getting older) into medical problems and sell a pill for each one, mostly to women, through a profession that was almost all men. Miltown, diet amphetamines, Librium, Valium and menopause hormones each looked safe at first; dependence and harm came out later. Posner shows the same method being used again in the 1990s to sell the painkiller OxyContin, which helped start the opioid crisis. His facts are marked ✅ and his opinions 🟡; many of his numbers have no source given.
 
 **Words in this note:**
 - **DNA**: the genetic code inside each cell
@@ -156,20 +156,6 @@ A. Books by prominent specialists can be trusted without question
 B. \* Check funding: Wyeth paid for the book, office and tours, and the family hid a breast-cancer diagnosis that might have hurt sales
 C. Menopause symptoms are always best treated with lifelong HRT
 *Why B: the hidden sponsor and the hidden harm are Posner's point; today's practice limits how long HRT is taken rather than "forever."*
-
-## Open Threads
-- ✅ **Transcript complete:** it ends on Posner's preview of the next lecture (political capture, the wearing away of safeguards). The Dropbox file for Lecture 6 holds the same text as Lecture 5, so Ch.6 still needs its own transcript.
-- **The opioid-addiction letter:** checked: Porter and Jick, NEJM 1980, 4 addictions among 11,882 patients given opioids (39,946 records reviewed) (see evidence check above).
-- **Where Thorazine came from:** checked: antihistamine research at Rhône-Poulenc (1950); Laborit was the surgeon; phenothiazines had earlier been used against malaria.
-- **The benzo dependence numbers** (70%, 65%, over half) come without named studies.
-- **Political capture** (the FDA official who joined Purdue, the revolving door) is promised for Ch.6.
-
-## What Was Deliberately Cut (Self-Audit)
-- Posner's opening aside about the 23-hour audiobook and how selective the course is.
-- The aside about Getty photo rights for the Dalí display and the guessing about "multimillion-dollar art."
-- Trisha's reaction to the Valium ads and Posner's Marcus Welby joke.
-- Repeated restatements of the "medicalize discomfort" argument; kept once in the Playbook.
-- Personal stories of parents who lost children to OxyContin, beyond the death-toll line.
 
 **The point to remember: when a pill is sold to fix a normal part of life, ask who defined the problem, what the evidence is, and what happens when you try to stop taking it.**
 

@@ -2,7 +2,7 @@
 
 *Cinco problemas distintos que se le atribuyen al trigo, y qué tan fuerte es la evidencia de cada uno.*
 
-**En palabras sencillas:** "el trigo es malo" mezcla cinco cosas distintas. La enfermedad celíaca es una enfermedad inmune real en más o menos 1 de cada 100 personas. La "sensibilidad al gluten" es real para algunas personas, pero muchas veces el culpable es un carbohidrato del trigo (los fructanos), no el gluten. El pan moderno, blanco o integral, sube rápido el azúcar en sangre. El salvado de trigo retiene algunos minerales. Y hay vínculos con enfermedades del cerebro, pero no están probados como causa. Para la mayoría, la razón más fuerte para comer menos trigo refinado es el azúcar en sangre, no el gluten.
+**En resumen:** "el trigo es malo" mezcla cinco cosas distintas. La enfermedad celíaca es una enfermedad inmune real en más o menos 1 de cada 100 personas. La "sensibilidad al gluten" es real para algunas personas, pero muchas veces el culpable es un carbohidrato del trigo (los fructanos), no el gluten. El pan moderno, blanco o integral, sube rápido el azúcar en sangre. El salvado de trigo retiene algunos minerales. Y hay vínculos con enfermedades del cerebro, pero no están probados como causa. Para la mayoría, la razón más fuerte para comer menos trigo refinado es el azúcar en sangre, no el gluten.
 
 ## Cinco problemas distintos
 

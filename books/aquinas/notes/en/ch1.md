@@ -151,16 +151,3 @@ A. Aquinas judged his theology false and retracted it
 B. \* It marks the limit of words before what was revealed to him; Barron reads it as likely mystical, possibly with a physical cause, and admits we do not know
 C. It shows simple exhaustion from overwork, nothing more
 *Why B: "straw" is relative to what was revealed, not a retraction; Barron mentions a possible stroke (Theodora's "stupefactus") and a mystical experience.*
-
-## Open Threads
-- **Which argument for God** grabbed Barron at 14 is not named; Ch.2 covers the arguments.
-- **Peter of Ireland and the papal bans on Aristotle:** named, not detailed.
-- **The anti-Manichee argument** at St Louis's table is not given; Ch.6 on evil may touch Manichaean dualism.
-- **The Cistercian monastery** where he died is not named in the lecture.
-
-## Left Out of This Note
-- Travel color: the walk up to Roccasecca, Naples's "edgy" reputation, the origin of Cologne's name.
-- Asides on memorizing the Quran and Dante's 33 cantos and tercets.
-- The classmate who tried to help Thomas with logic and got corrected.
-- Barron's Irish connection joke about Peter of Ireland and his humor around Solomon's "right answer."
-

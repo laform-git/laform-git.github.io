@@ -125,14 +125,6 @@ The entire six-lecture arc, from "I AM WHO AM" at the burning bush to the empty 
 
 **Barron's point in one line: this love has no floor, and without the Resurrection none of it would be worth preaching.**
 
-## 10 · Open Threads
-
-- This closes the series (6 of 6). The single thread across all six lectures: right worship → freedom → love → cross → resurrection.
-- Possible side note: a closer look at the scholarly debate on the meaning of the cry of dereliction (Mark 15:34), since Chesterton's reading is evocative but contested among theologians.
-- Faith Journal: in a week, revisit which Beatitude (poor in spirit, meek, mourning, persecuted) names your own most active addiction among wealth, pleasure, power and honor.
-
-**Socratic question:** If love of enemies is the one proof that God's own love has entered me, who is the person this week whose good I have not yet willed?
-
 ## 11 · Series Navigation
 
 Hub: [[GBH-0 God, the Bible and Humanity (Series Hub)]] · Previous: [[GBH-5 Contrasting Powers]] · Series complete (6 of 6)

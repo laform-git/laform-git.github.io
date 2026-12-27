@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 1 (transcript). Bikman is a metabolic scientist/professor (BYU) — credentialed academic source, not a media personality.*
 
-**In plain words:** when the body stops responding well to insulin (insulin resistance), it makes more and more insulin to compensate, often for years before blood sugar rises. Bikman argues this starts in fat cells that grow too big, run short of oxygen and send out inflammation signals, and that stress, inflammation and too much insulin are the three main causes. He links it to type 2 diabetes, heart disease, fatty liver and more; the strength of the evidence for each link is marked below.
+**In brief:** when the body stops responding well to insulin (insulin resistance), it makes more and more insulin to compensate, often for years before blood sugar rises. Bikman argues this starts in fat cells that grow too big, run short of oxygen and send out inflammation signals, and that stress, inflammation and too much insulin are the three main causes. He links it to type 2 diabetes, heart disease, fatty liver and more; the strength of the evidence for each link is marked below.
 
 **Words in this note:**
 - **NHANES**: a large U.S. government health and nutrition survey
@@ -13,7 +13,7 @@
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **HbA1c**: a blood test showing average blood sugar over about three months
 - **TG**: triglycerides, the main fat in the blood
-- **AMPK**: the cell's fuel-gauge switch, turned on when energy is low
+- **AMPK**: the cell's energy sensor, activated when energy is low
 
 ## Why This Matters
 
@@ -27,7 +27,7 @@ Bikman says plainly that insulin resistance is either the direct cause or a majo
 - **Major driver or worsening factor:** heart disease, certain cancers, fatty liver disease (the most common liver disease), obesity (fat tissue growing out of control)
 - **Less recognized, but still linked to insulin resistance:** infertility in men and women, joint and bone problems like arthritis, and brain disease, including dementia and Alzheimer's disease
 
-This is the big claim behind the whole course. Insulin resistance is not just a diabetes topic. It is presented as a common root cause across heart and blood vessel disease, cancer, fertility, bones and joints, and the brain. Some of these links are well established (type 2 diabetes, heart disease, fatty liver). Others (infertility, arthritis, dementia) are described as influenced by or connected to insulin resistance, not directly caused by it. That difference is real and worth keeping in mind as the course reaches each one. 🟢 Strong evidence for type 2 diabetes, fatty liver and heart and blood vessel risk; 🟡 a link with believable mechanisms, not a proven cause, for most of the others.
+This is the big claim behind the whole course. Insulin resistance is not just a diabetes topic. It is presented as a common root cause across heart and blood vessel disease, cancer, fertility, bones and joints, and the brain. Some of these links are well established (type 2 diabetes, heart disease, fatty liver). Others (infertility, arthritis, dementia) are described as influenced by or connected to insulin resistance, not directly caused by it. That difference is real and worth keeping in mind as the course reaches each one. 🟢 Strong evidence for type 2 diabetes, fatty liver and heart and blood vessel risk; 🟡 a link with plausible mechanisms, not a proven cause, for most of the others.
 
 ## Punchlines & Quotable Facts (Lecture 1)
 
@@ -116,7 +116,7 @@ Bikman's standard for calling a cause "primary": it has been shown in cells grow
 - Cytokines are small signal proteins, made mainly by immune cells, that switch on inflammation throughout the body. Any source of inflammation quickly worsens insulin sensitivity: an infection, a flare of an autoimmune disease, air pollution, or the fat cells themselves.
 - A notable example he cited: people with rheumatoid arthritis show clearly worse insulin resistance during active flares than when the disease is calm. This is real-time evidence that inflammation and insulin resistance move together, not just that they are linked over the long run. 🟡 The specific study was not verified; 🟢 that inflammatory cytokines interfere with insulin's signal is well established (Hotamisligil 2006).
 - **Illness in real time:** people wearing continuous glucose monitors (small sensors that track blood sugar all day) can often tell they are getting sick before they feel symptoms. Their blood sugar becomes jumpy and high as cytokines rise to fight the infection. This is a practical, visible link between inflammation and insulin resistance.
-- **How air pollution does it:** there are only two ways for things in the environment to get into the bloodstream. One is the skin, which is rare, because skin is built to keep things out. The other is swallowing or breathing them in. Fine particles that are breathed in build up in lung tissue and set off local inflammation there. The lungs respond by making cytokines, which then travel through the whole body and worsen insulin sensitivity everywhere, from something that only entered through breathing. 🟡 A believable mechanism with some support from animal and human studies; how big the effect is in people is uncertain.
+- **How air pollution does it:** there are only two ways for things in the environment to get into the bloodstream. One is the skin, which is rare, because skin is built to keep things out. The other is swallowing or breathing them in. Fine particles that are breathed in build up in lung tissue and set off local inflammation there. The lungs respond by making cytokines, which then travel through the whole body and worsen insulin sensitivity everywhere, from something that only entered through breathing. 🟡 A plausible mechanism with some support from animal and human studies; how big the effect is in people is uncertain.
 
 **3. Hyperinsulinemia itself (too much insulin, a vicious circle)**
 
@@ -175,7 +175,7 @@ If insulin is kept low even while a lot of energy comes in, fat cells shrink ins
 
 ## The Reversibility Claim
 
-Bikman describes the whole course as "a horror story with a happy ending," and says clearly that the fix is **"very real and very immediate."** Worth holding as his stated position, to test against the evidence as later lectures give the treatment material, not as something already proven. The reasoning behind it is believable: insulin levels respond quickly to changes in food and activity, and the chain above is driven by signals rather than by permanent damage. But "immediate" is a strong word, and how much and how fast things reverse probably depends on how far the spread through the tissues has gone. Noted as an open claim, not a conclusion.
+Bikman describes the whole course as "a horror story with a happy ending," and says clearly that the fix is **"very real and very immediate."** Worth holding as his stated position, to test against the evidence as later lectures give the treatment material, not as something already proven. The reasoning behind it is plausible: insulin levels respond quickly to changes in food and activity, and the chain above is driven by signals rather than by permanent damage. But "immediate" is a strong word, and how much and how fast things reverse probably depends on how far the spread through the tissues has gone. Noted as an open claim, not a conclusion.
 
 ## Key Corrections to Carry Forward
 
@@ -186,12 +186,6 @@ Bikman describes the whole course as "a horror story with a happy ending," and s
 ## Practical Takeaway
 
 The chain of oversized fat cells, lack of oxygen and ceramides gives a second, separate reason (beyond the liver and blood-fat pathway already covered) why strength training and avoiding a constant calorie surplus matter. Both directly take pressure off single fat cells, so they do not swell into the oversized, oxygen-starved, inflammation-making state.
-
-## Open Threads
-
-- The full course has more lectures to come (Lecture 2, "Understanding Insulin Resistance," covers too much insulin, inflammation and the personal fat threshold in more depth); continue as chapters arrive.
-- Whether ceramides can be tested in a lab: unresolved, worth looking into.
-- The personal fat threshold idea (announced for Lecture 2): not yet covered, flagged for the next chapter.
 
 **The point to remember: insulin resistance starts quietly in overstuffed fat cells years before blood sugar rises, and stress, inflammation and too much insulin are the three switches that drive it.**
 

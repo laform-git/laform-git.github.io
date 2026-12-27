@@ -4,14 +4,14 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 1 (transcript). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series, but a separate course — whole-body function built up from the cell. New series, new note thread.*
 
-**In plain words:** the body is always correcting itself to stay within safe limits, like a thermostat keeping a room warm. Cells also keep different amounts of salts inside and outside, and they spend energy to keep it that way. When those salts rush in and out, they create the tiny electrical signals that run nerves, muscles and the heart. This lecture teaches those three ideas, which the rest of the course builds on.
+**In brief:** the body is always correcting itself to stay within safe limits, like a thermostat keeping a room warm. Cells also keep different amounts of salts inside and outside, and they spend energy to keep it that way. When those salts rush in and out, they create the tiny electrical signals that run nerves, muscles and the heart. This lecture teaches those three ideas, which the rest of the course builds on.
 
 **Words in this note:**
 - **ATP**: adenosine triphosphate, the cell's energy currency
 - **ADA**: American Diabetes Association
 - **AHA**: American Heart Association
 - **ATPase**: an enzyme that uses ATP for energy
-- **GLUT4**: the sugar door in muscle and fat cells that insulin opens
+- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **TRT**: testosterone replacement therapy
 - **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
@@ -72,7 +72,7 @@ The cell membrane is a **double layer of fat molecules (lipid bilayer)**. Bikman
 
 **Key points worth keeping:**
 - **The stone on the hill:** passive transport is a stone rolling down; active transport is pushing the stone up. Even "passive" transport depended on energy spent earlier to build the gradient. ✅
-- **Surface area:** more membrane means faster simple diffusion. Bikman's example: bigger muscles pull in glucose faster simply because they have more entry points, one reason building muscle helps control blood sugar. ✅ 🟡 The lecture ties this to surface area and does not say exactly how glucose gets into muscle. ✅ Evidence check: glucose enters muscle by facilitated diffusion through GLUT4 sugar doors (insulin and exercise bring more of them to the surface), not by simple diffusion. Muscle takes up most of the glucose cleared from the blood under insulin (DeFronzo 1981), and having more muscle relative to body size goes with less insulin resistance and prediabetes (Srikanthan & Karlamangla 2011).
+- **Surface area:** more membrane means faster simple diffusion. Bikman's example: bigger muscles pull in glucose faster simply because they have more entry points, one reason building muscle helps control blood sugar. ✅ 🟡 The lecture ties this to surface area and does not say exactly how glucose gets into muscle. ✅ Evidence check: glucose enters muscle by facilitated diffusion through GLUT4 glucose transporters (insulin and exercise bring more of them to the surface), not by simple diffusion. Muscle takes up most of the glucose cleared from the blood under insulin (DeFronzo 1981), and having more muscle relative to body size goes with less insulin resistance and prediabetes (Srikanthan & Karlamangla 2011).
 - **Water follows ions:** doctors can push salts into the urine so water follows, lowering blood pressure in people who hold too much water. ✅ (kidney details deliberately not covered)
 - **ATP** (adenosine triphosphate): breaking its high-energy phosphate bonds (a reaction called hydrolysis) releases energy the cell "pays" for work. ATP is made by mitochondria from fats and glucose. The ending **-ase** marks an enzyme. ✅
 - **The sodium-potassium pump (ATPase):** pushes sodium out and potassium in, each against its gradient, using one ATP-powered protein (3 sodium out and 2 potassium in per ATP). ✅ (Clausen 2017) It restores the imbalance after each signal.
@@ -148,17 +148,6 @@ A. It uses no energy at all, like simple diffusion
 B. It burns ATP directly at the transporter, like the sodium-potassium pump
 C. \* It uses a gradient that was built earlier with energy, letting one ion run downhill to move another uphill (symport or antiport)
 *Why C: the stone was already pushed uphill by a primary pump; symport and antiport simply use that stored gradient.*
-
-## Open Threads
-- **The peripheral nervous system (Lecture 2):** will apply action potentials, signal travel and synapses directly.
-- **Skeletal muscle and heart (Lectures 3–4):** voltage-gated channels, calcium and the breaking of ATP come back here.
-- **The hormone (endocrine) system (Lecture 6):** the feedback framework and the hypothalamus both reappear.
-- **The kidney and how it handles water and salts:** mentioned only in passing in this lecture.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal comments: asides about thermostats in Canada versus Florida, his PhD background in bioenergetics, and his acted-out descriptions of nerve cells.
-- Repeated restatements of the sodium and potassium ratios and the stone-on-the-hill picture after their first clear use.
-- Course roadmap details beyond one line (covered in each upcoming lecture note).
 
 **The point to remember: the body is always pulling itself back to normal, and cells spend energy keeping salts unbalanced, because those salts rushing in and out are what make nerves, muscles and the heart work.**
 

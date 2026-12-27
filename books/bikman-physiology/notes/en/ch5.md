@@ -4,14 +4,14 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 5 (transcript). Follows Cardiopulmonary Physiology (Ch.4); the pancreas and glucagon are explicitly handed off to the Endocrine lecture (Ch.6).*
 
-**In plain words:** the gut is a long tube that moves food along, adds juices, breaks food into tiny pieces, and lets those pieces into the body. Most of that work happens in the small intestine, with help from the pancreas and the liver. Each type of food takes a different road in: sugar and protein go into the blood and straight to the liver, while most fat takes a side road through the lymph. This lecture also explains why gastric bypass surgery and the new weight-loss drugs affect diabetes and digestion.
+**In brief:** the gut is a long tube that moves food along, adds juices, breaks food into tiny pieces, and lets those pieces into the body. Most of that work happens in the small intestine, with help from the pancreas and the liver. Each type of food takes a different road in: sugar and protein go into the blood and straight to the liver, while most fat takes a side road through the lymph. This lecture also explains why gastric bypass surgery and the new weight-loss drugs affect diabetes and digestion.
 
 **Words in this note:**
 - **GLP-1**: a gut hormone that lowers appetite and blood sugar; also a class of drugs (such as semaglutide)
 - **ATP**: adenosine triphosphate, the cell's energy currency
 - **NIH**: U.S. National Institutes of Health
 - **SGLT1**: a pump that pulls sugar in from the gut
-- **GLUT5**: the gut's door for fructose
+- **GLUT5**: the gut's transporter for fructose
 - **SGLT2**: a pump in the kidney that takes sugar back into the blood; also a class of diabetes drugs that block it
 - **FDA**: U.S. Food and Drug Administration
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
@@ -132,18 +132,6 @@ A. Bypass patients absorb more glucose, which raises GLP-1 and cures diabetes
 B. GLP-1 drugs speed up the gut's squeezing waves, which is why they cause diarrhea
 C. \* Bypass removes the part of the stomach that makes intrinsic factor (so B12 injections are needed) and reroutes the gut, revealing gut-hormone changes such as GLP-1, which slows gut movement, boosts fullness and lowers glucagon
 *Why C: the lecture links (1) the loss of parietal cells and intrinsic factor, and (2) the discovery of incretins in these patients. GLP-1 slows the gut rather than speeding it up, and nothing in the lecture says bypass patients absorb more glucose.*
-
-## Open Threads
-- **The hormone-making pancreas, glucagon and insulin:** promised for Lecture 6; the second portal system is also saved for then.
-- **The benefits of short-chain fatty acids from fermented foods:** claimed ("punch well above their molecular weight") but not explained.
-- **How safe GLP-1 drugs are, in numbers:** the lecture gives no rates for stomach-paralysis-type effects.
-- **The bacteria of the large intestine (microbiome):** the colon is described only as absorbing water; the "one brief exception" he mentions is not explained.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal comments: the "eat it the way God intended" framing, jokes about embarrassing drug side effects, the red-carpet celebrity aside.
-- Details of anemia from B12 deficiency (Bikman himself chose not to go into it).
-- Repeated cell-biology ideas (active transport, symport) beyond a one-line reminder.
-- Names of specific weight-loss drugs (Bikman deliberately did not name them).
 
 **The point to remember: most digestion happens in the small intestine thanks to the pancreas and liver, and sugar, protein and fat each take their own road into the body.**
 

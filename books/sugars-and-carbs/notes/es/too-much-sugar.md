@@ -1,21 +1,8 @@
----
-notion_id: 42596425-0866-81a5-a965-d52e4d4e03f8
-Open in Notion: https://app.notion.com/p/42596425086681a5a965d52e4d4e03f8
-topic: NUTRITION
-date: 2026-11-27
-source: "Huang 2023 BMJ (revisión paraguas); OMS 2015; Imamura 2015; Yang 2014; Jayalath 2015; Lauby-Secretan 2016; Goncalves 2019; Chazelas 2019; Knüppel 2017; Xiong 2024; Mantantzis 2019; Choi 2008; consenso PMOS (Lancet 2026); IARC alcohol"
-destination: 04-HEALTH/NUTRITION/02 SUGARS & CARBS
-reviewed: false
-tags: [nutrition, sugar, fructose, insulin-resistance, diabetes, fatty-liver, heart-disease, blood-pressure, cancer, depression, PMOS, gout, children, es]
-aliases:
-  - "Azúcar y enfermedad"
-  - "Demasiada azúcar — enfermedades principales"
----
 # Demasiada azúcar — lo que le hace al cuerpo
 
 *Las enfermedades principales ligadas al exceso de azúcar añadida, qué tan fuerte es la evidencia de cada una, cómo se cree que el azúcar las causa y dónde se exagera.*
 
-**En palabras sencillas:** el azúcar añadida, sobre todo en bebidas, se asocia con una lista larga de enfermedades: diabetes, hígado graso, enfermedad del corazón, presión alta, gota, caries, algunos cánceres y depresión. La evidencia más fuerte es para los dientes, el peso, la diabetes y el hígado graso. Para el cáncer y la depresión el vínculo es real pero más débil, y en parte pasa por el peso y la insulina. La dosis y la velocidad hacen el daño: un refresco no es lo mismo que una manzana.
+**En resumen:** el azúcar añadida, sobre todo en bebidas, se asocia con una lista larga de enfermedades: diabetes, hígado graso, enfermedad del corazón, presión alta, gota, caries, algunos cánceres y depresión. La evidencia más fuerte es para los dientes, el peso, la diabetes y el hígado graso. Para el cáncer y la depresión el vínculo es real pero más débil, y en parte pasa por el peso y la insulina. La dosis y la velocidad hacen el daño: un refresco no es lo mismo que una manzana.
 
 > **Azúcares libres o añadidos** = azúcares que se agregan a comidas y bebidas, más la miel, los jarabes y los jugos de fruta. No el azúcar dentro de la fruta entera, las verduras o la leche sola (OMS).
 
@@ -111,7 +98,7 @@ Tres caminos, tres niveles de evidencia:
 ## 10 · Niños: los primeros años cuentan
 
 - ✅ La caries es la enfermedad más común ligada a los azúcares libres (OMS).
-- 🟢 Las bebidas azucaradas desde chicos → aumento de peso infantil, resistencia a la insulina temprana e hígado graso.
+- 🟢 Las bebidas azucaradas desde pequeños → aumento de peso infantil, resistencia a la insulina temprana e hígado graso.
 - 🟡 El gusto por lo dulce se forma temprano.
 - ✅ AHA: nada de azúcar añadida antes de los 2 años; menos de 25 g al día después.
 

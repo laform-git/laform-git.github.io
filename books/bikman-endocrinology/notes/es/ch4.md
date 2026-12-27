@@ -3,7 +3,7 @@
 
 *Fuente: Peterson Academy, Clase 4 + preguntas y respuestas. Aplica al cortisol la cadena de mando del Cap. 2 (hipotálamo, hipófisis, suprarrenal), y suma las hormonas del centro de la glándula.*
 
-**En palabras sencillas:** esta clase explica las glándulas suprarrenales, que están encima de los riñones. Cada una son en realidad dos glándulas: la capa de afuera hace hormonas de colesterol (una que guarda sal, el cortisol que sube el azúcar, y hormonas sexuales), y el centro hace adrenalina. El cortisol y la adrenalina suben el azúcar en la sangre, y por eso trabajan en contra de la insulina. También repasa las enfermedades de estas glándulas y aclara que la "fatiga suprarrenal" no está comprobada. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica las glándulas suprarrenales, que están encima de los riñones. Cada una son en realidad dos glándulas: la capa de afuera hace hormonas de colesterol (una que guarda sal, el cortisol que sube el azúcar, y hormonas sexuales), y el centro hace adrenalina. El cortisol y la adrenalina suben el azúcar en la sangre, y por eso trabajan en contra de la insulina. También repasa las enfermedades de estas glándulas y aclara que la "fatiga suprarrenal" no está comprobada. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **HPA**: eje hipotálamo-hipófisis-suprarrenal, el sistema del estrés
@@ -12,7 +12,7 @@
 - **MSH**: hormona estimulante de los melanocitos, que influye en el color de la piel y el apetito
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **DHEA-S**: la forma almacenada de la DHEA que se mide en sangre
-- **StAR**: proteína que lleva el colesterol a la fábrica de hormonas de la célula
+- **StAR**: proteína que lleva el colesterol a la maquinaria hormonal de la célula
 - **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
 - **AVP**: arginina vasopresina, la misma hormona que la ADH
 - **CRH**: hormona liberadora de corticotropina, la primera señal de estrés del cerebro
@@ -61,7 +61,7 @@ Las tres capas usan exactamente el mismo camino del Cap. 1 para fabricar esteroi
 
 **Qué hace la aldosterona en el riñón:** guarda sodio y agua y saca potasio por la orina. Así se recupera el volumen de la sangre y la presión, y el sistema se apaga solo (retroalimentación negativa). ✅
 
-🟢 **Es un respaldo directo del sistema de la ADH del Cap. 2**: los dos se prenden con la misma señal de presión baja, y la angiotensina II llama a propósito a la ADH como segundo mecanismo para lo mismo.
+🟢 **Es un respaldo directo del sistema de la ADH del Cap. 2**: los dos se activan con la misma señal de presión baja, y la angiotensina II llama a propósito a la ADH como segundo mecanismo para lo mismo.
 
 ## Cortisol — la cadena completa
 **Cadena:** hipotálamo (CRH) → hipófisis anterior (ACTH) → capa fascicular de la suprarrenal (cortisol). El cortisol apaga la cadena cuando ya hay suficiente (retroalimentación negativa). ✅
@@ -78,19 +78,19 @@ Las tres capas usan exactamente el mismo camino del Cap. 1 para fabricar esteroi
 **Lo principal que hace el cortisol:**
 - **Fabricar azúcar:** pone al hígado a fabricar azúcar nueva (sobre todo a partir del lactato) y a soltar el azúcar guardado. ✅
 - **Desarmar proteína:** deshace la proteína del músculo en aminoácidos para que el hígado fabrique azúcar; Bikman lo describe como el cuerpo "destruyéndose a sí mismo" para mantener el azúcar en la sangre. ✅
-- **Mover la grasa de lugar:** quema grasa de brazos, piernas, caderas y glúteos, mientras guarda grasa en el centro (panza, cara, cuello): el patrón típico de "obesidad central". ✅
+- **Mover la grasa de lugar:** quema grasa de brazos, piernas, caderas y glúteos, mientras guarda grasa en el centro (abdomen, cara, cuello): el patrón típico de "obesidad central". ✅
 - **Bajar las defensas:** reduce la actividad de las defensas y la inflamación; por eso los corticoides (como la prednisona) se usan para tratar enfermedades autoinmunes. ✅
 
 ## El centro de la glándula (médula) — adrenalina y noradrenalina
 - Se fabrican a partir de **tirosina** (la misma base de aminoácido que la hormona tiroidea del Cap. 3): tirosina → pasos intermedios → **dopamina** (un poco pasa a la sangre) → más pasos → **adrenalina** (el producto final principal). ✅
-- **Se prende por los nervios:** dolor, frío, sangrado, presión baja o azúcar bajo → un nervio (el esplácnico, que va a los órganos de la panza) → suelta acetilcolina → entra calcio a las células del centro de la glándula → sale la adrenalina que estaba guardada en bolsitas. ✅
+- **Se activa por los nervios:** dolor, frío, sangrado, presión baja o azúcar bajo → un nervio (el esplácnico, que va a los órganos del abdomen) → suelta acetilcolina → entra calcio a las células del centro de la glándula → sale la adrenalina que estaba guardada en bolsitas. ✅
 - **Dura muy poco en la sangre**: se elimina en minutos. Por eso el efecto de una inyección de adrenalina (EpiPen) es rápido, fuerte y corto. ✅
 
 **Qué hace según el receptor:**
 
 | Receptor | Tejido | Efecto |
 |---|---|---|
-| Beta-3 | Células de grasa | Prende la enzima que suelta grasa (lipasa sensible a hormonas) → salen grasas libres a la sangre |
+| Beta-3 | Células de grasa | Activa la enzima que suelta grasa (lipasa sensible a hormonas) → salen grasas libres a la sangre |
 | Beta-1 | Corazón | Entra calcio → el corazón late más fuerte y más rápido |
 | Alfa-1 | Vasos sanguíneos | Se aprietan (sube la presión) |
 | Beta-2 + Alfa-1 | Hígado | Suelta el azúcar guardado → el azúcar sube rápido (en cerca de 1 minuto después de una inyección) |
@@ -149,16 +149,6 @@ A. El cuerpo siempre usa un solo camino eficiente para ahorrar recursos
 B. \* Ante peligros graves como la presión baja, el cuerpo usa varios sistemas que se cubren entre sí, en vez de depender de uno solo que podría fallar
 C. Esa doble protección es un error de diseño
 *Por qué B: es un patrón útil; las funciones más importantes del cuerpo suelen tener respaldo incorporado.*
-
-## Temas abiertos
-- **Clase de los órganos sexuales (testículos y ovarios)**: el siguiente tema; se apoyará en la capa reticular y en la cadena hipotálamo-hipófisis-órganos sexuales del Cap. 2.
-- **Clase sobre la pubertad**: explicará cómo baja la SHBG.
-- La subida de cortisol con la dieta cetogénica que solo se vio en mujeres: un tema que merece investigarse más.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: la mímica de Bikman al explicar la aldosterona, y la descripción larga de la comparación con la naranja.
-- El detalle de cómo se ven los genitales en la hiperplasia suprarrenal congénita, resumido a lo importante para la salud en vez de la descripción completa.
-- Volver a explicar los receptores GPCR y el AMP cíclico (ya en el Cap. 1 y aplicado en el Cap. 3); aquí solo es nueva la tabla de receptores por tejido.
 
 **La idea para recordar: el cortisol y la adrenalina suben el azúcar para ayudarnos en momentos de esfuerzo, pero altos por mucho tiempo traen resistencia a la insulina.**
 

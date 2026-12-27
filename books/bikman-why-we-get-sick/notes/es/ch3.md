@@ -4,13 +4,13 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" (Por qué enfermamos), Clase 3 (transcripción). Sigue de los Cap.1–2: este capítulo pasa de "qué es la resistencia a la insulina" a "qué enfermedades causa de verdad", empezando por la diabetes tipo 2 y las enfermedades del corazón.*
 
-**En palabras sencillas:** esta clase explica por qué casi nunca se detecta la resistencia a la insulina: desde siempre medimos el azúcar, que es fácil, y no la insulina. Luego muestra, órgano por órgano (músculo, hígado y páncreas), cómo la resistencia a la insulina se convierte en diabetes tipo 2. Después Bikman critica la idea común de que el colesterol LDL causa las enfermedades del corazón; esa es una postura de minoría, y la revisión de fuentes lo señala. Al final explica tres formas en que la insulina alta sube la presión. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica por qué casi nunca se detecta la resistencia a la insulina: desde siempre medimos el azúcar, que es fácil, y no la insulina. Luego muestra, órgano por órgano (músculo, hígado y páncreas), cómo la resistencia a la insulina se convierte en diabetes tipo 2. Después Bikman critica la idea común de que el colesterol LDL causa las enfermedades del corazón; esa es una postura de minoría, y la revisión de fuentes lo señala. Al final explica tres formas en que la insulina alta sube la presión. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
 - **NHANES**: gran encuesta de salud y nutrición del gobierno de EE. UU.
 - **HOMA-IR**: puntaje calculado con el azúcar y la insulina en ayunas para estimar la resistencia a la insulina
-- **GLUT4**: la puerta del azúcar en músculo y grasa que abre la insulina
+- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
 - **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
 - **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
@@ -83,7 +83,7 @@ Los Cap.1–2 explicaron el mecanismo y la idea del límite personal de grasa. E
 
 - Una revisión publicada en el Journal of the American College of Cardiology (escrita por los propios cardiólogos) no encontró un beneficio claro en comer menos grasa saturada, y señaló que la grasa saturada tiende a pasar el LDL al tipo A, el más inofensivo (Astrup 2020). 🟡 Revisión de la evidencia: una revisión Cochrane de 15 estudios con sorteo al azar encontró que comer menos grasa saturada bajó 17% los problemas del corazón y las arterias en total, con poco o ningún efecto en las muertes (Hooper 2020).
 - **Sydney Diet Heart Study** y **Minnesota Coronary Experiment** (los dos, estudios con sorteo al azar de los años sesenta; los dos se quedaron sin publicar por décadas y se recuperaron y volvieron a analizar en los últimos 10 años, más o menos): cambiar la grasa saturada por aceites de semillas poliinsaturados **bajó el LDL pero subió las muertes por cualquier causa**. Hubo 22% más riesgo de morir por cada 30 mg/dL que bajaba el colesterol (total) en el estudio de Minnesota. Son estudios con sorteo al azar de verdad, no de observación: la evidencia más fuerte de este capítulo, y de verdad incómoda para la idea simple de "menos LDL = mejor". 🟡 Revisión de la evidencia: Sydney (1966–73) encontró más muertes por cualquier causa en el grupo de aceite de cártamo (Ramsden 2013). Minnesota (1968–73) no encontró menos muertes al comparar los grupos sorteados; la cifra de 22% es una relación dentro del estudio, no un resultado del sorteo, y solo cerca de una cuarta parte de las personas siguió las dietas un año o más (Ramsden 2016). Los análisis que juntan muchos estudios encuentran que comer menos grasa saturada baja un poco los problemas del corazón y las arterias (Hooper 2020).
-- **Posible explicación:** los aceites de semillas refinados (poliinsaturados, procesados en fábricas, que se echan a perder y se oxidan fácilmente) podrían hacer que los macrófagos (células de defensa) reaccionen distinto al LDL que los lleva: una "carga podrida" que convierte a un macrófago normal en una "célula espumosa" (la que forma la placa), en vez de la reacción normal e inofensiva con el LDL que lleva grasa saturada. Bikman lo presenta como algo razonable, pero no demostrado del todo; marcado como interpretación. 🔴
+- **Posible explicación:** los aceites de semillas refinados (poliinsaturados, procesados en fábricas, que se deterioran y se oxidan fácilmente) podrían hacer que los macrófagos (células de defensa) reaccionen distinto al LDL que los lleva: una "carga podrida" que convierte a un macrófago normal en una "célula espumosa" (la que forma la placa), en vez de la reacción normal e inofensiva con el LDL que lleva grasa saturada. Bikman lo presenta como algo razonable, pero no demostrado del todo; marcado como interpretación. 🔴
 
 **La idea de la infección / el LDL como el que llega primero a ayudar:**
 
@@ -144,17 +144,6 @@ B. *Cuando las propias células alfa se vuelven resistentes a la insulina (no so
 C. El glucagón en realidad no responde para nada a la insulina, así que esto nunca fue posible
 
 *Por qué B: así se distingue un problema que se puede compensar (no llega suficiente insulina a un tejido que todavía responde) de uno de fondo (el tejido ya no responde, sin importar la dosis de insulina).*
-
-## Temas abiertos
-
-- **Enfermedades que todavía no se ven:** el cáncer, la infertilidad y el Alzheimer se mencionaron como próximos temas en el plan de esta misma clase, pero no se alcanzaron en esta parte de la transcripción; lo más importante para el Cap.4.
-- Por qué exactamente el LDL que lleva aceites de semillas se convierte más fácilmente en célula espumosa (cómo afecta la oxidación a los macrófagos); Bikman lo marca como razonable, pero no demostrado del todo.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-
-- Historias personales: el apodo cariñoso persa "hígado de oro", cuando Bikman se hace pasar por presentador de concurso ("la rueda de la desgracia"), su comentario sobre el juego de palabras de Isaías/Antiguo Testamento sobre la grasa saturada
-- Lo que ya se vio completo en los Cap.1–2: cómo funcionan las ceramidas en general, qué es agrandar células y hacer células nuevas (solo se conservó lo nuevo para cada órgano)
-- Las comparaciones completas del LDL como "autobús" y de la "pelota de playa contra pelota de golf" se resumieron a los datos (tipo A/B, qué tanto se meten en la arteria) en vez de contarlas completas, porque lo que había que aprender era el mecanismo, no las palabras de la comparación
 
 **La idea para recordar: la insulina alta daña mucho antes de que suba el azúcar, y también sube la presión por tres caminos distintos.**
 

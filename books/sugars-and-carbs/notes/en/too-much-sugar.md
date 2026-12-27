@@ -1,21 +1,8 @@
----
-notion_id: 42596425-0866-8150-8223-f1d9d8d4e436
-Open in Notion: https://app.notion.com/p/42596425086681508223f1d9d8d4e436
-topic: NUTRITION
-date: 2026-11-27
-source: "Huang 2023 BMJ umbrella review; WHO 2015; Imamura 2015; Yang 2014; Jayalath 2015; Lauby-Secretan 2016; Goncalves 2019; Chazelas 2019; Knüppel 2017; Xiong 2024; Mantantzis 2019; Choi 2008; PMOS consensus (Lancet 2026); IARC alcohol"
-destination: 04-HEALTH/NUTRITION/02 SUGARS & CARBS
-reviewed: false
-tags: [nutrition, sugar, fructose, insulin-resistance, diabetes, fatty-liver, heart-disease, blood-pressure, cancer, depression, PMOS, gout, children]
-aliases:
-  - "Sugar and Disease"
-  - "Too Much Sugar — Major Conditions"
----
 # Too Much Sugar — What It Does to the Body
 
 *The major illnesses linked to too much added sugar, how strong the evidence is for each, how sugar is thought to cause them, and where the claims go too far.*
 
-**In plain words:** added sugar, especially in drinks, is linked to a long list of illnesses: diabetes, fatty liver, heart disease, high blood pressure, gout, tooth decay, some cancers and depression. The strongest evidence is for teeth, weight, diabetes and fatty liver. For cancer and depression the link is real but weaker, and part of it runs through weight and insulin. The dose and the speed make the harm: a soda is not the same as an apple.
+**In brief:** added sugar, especially in drinks, is linked to a long list of illnesses: diabetes, fatty liver, heart disease, high blood pressure, gout, tooth decay, some cancers and depression. The strongest evidence is for teeth, weight, diabetes and fatty liver. For cancer and depression the link is real but weaker, and part of it runs through weight and insulin. The dose and the speed make the harm: a soda is not the same as an apple.
 
 > **Free / added sugars** = sugars added to food and drinks, plus honey, syrups and fruit juice. Not the sugar inside whole fruit, vegetables or plain milk (WHO).
 

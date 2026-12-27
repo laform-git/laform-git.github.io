@@ -124,11 +124,6 @@ B. \* Most lactose is removed with the whey or fermented away during cheese maki
 
 C. Cheese has no galactose bond
 
-## Open Threads
-
-- Effect size of normal-diet fructose (vs overfeeding) on ApoB in humans.
-- Does cooking-and-cooling meaningfully change your glucose response? A CGM test would answer it personally.
-
 ---
 
 *Date: 2026-11-05 | Source: standard biochemistry. Diagrams original.*

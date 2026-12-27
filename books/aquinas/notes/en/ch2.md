@@ -163,15 +163,3 @@ A. A claim that Thomas proved there is exactly one designer by counting effects
 B. \* A deeper grounding in formal causality: purpose rests on intelligibility, which every science presupposes, and objective intelligibility points to a primordial intelligence (Ratzinger, Wigner)
 C. A retreat to faith alone, since reason cannot address design
 *Why B: Barron moves from "things act for ends" to "the world is intelligible at every level," which a local designer would not explain.*
-
-## Open Threads
-- **What the unmoved mover, necessary being and governing intelligence must be like** (pure act, and why it deserves the name "God") is promised for Ch.3 The Attributes of God.
-- **Jung and consensus gentium:** check where Jung uses the phrase; it predates him.
-- **Gödel's proof** is only sketched; the actual formal version uses modal logic and is more technical than presented.
-- **Source for "Whatever can be known or understood is less than God Himself":** not cited in the lecture.
-
-## Left Out of This Note
-- Most of the skull and pulpit anecdotes (kept only the conclusions), the Liam Neeson joke, and the psychological "why are we here" chain beyond one line.
-- Repetitions of Hitchens as foil and of "we could do a whole course on this."
-- Extra causal links in the coffee and studio examples (engineers, cameras' makers) beyond what shows the structure.
-

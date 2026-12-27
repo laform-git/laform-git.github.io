@@ -1,10 +1,10 @@
 # Lugavere — Introducción a la nutrición, Cap. 2: Superestrellas de la saciedad
 
-*Cómo armar una dieta sana alrededor del equilibrio de energía, los nutrientes chiquitos que hacen falta (micronutrientes) y tres "superestrellas de la saciedad" (proteína, fibra, agua) — y por qué las cantidades diarias oficiales son el mínimo para no tener faltas, no la meta para estar lo mejor posible.*
+*Cómo armar una dieta sana alrededor del equilibrio de energía, los nutrientes diminutos que hacen falta (micronutrientes) y tres "superestrellas de la saciedad" (proteína, fibra, agua) — y por qué las cantidades diarias oficiales son el mínimo para no tener faltas, no la meta para estar lo mejor posible.*
 
 *Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Clase 2 (transcripción). Segundo capítulo de una serie de ocho clases; el Cap. 1 ve las bases de la nutrición (aquí se da por sabido qué son los macronutrientes).*
 
-**En palabras sencillas:** esta clase da el modelo práctico de una dieta sana en cinco partes: las calorías, la mezcla de nutrientes, las vitaminas y minerales, comer poca comida ultraprocesada y la saciedad (qué tanto llena la comida). La idea central: casi todos comemos hasta llenarnos, así que en vez de "comer menos" conviene llenar el plato con comida que llena más con menos calorías. Las tres palancas son la proteína, la fibra y el agua. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase da el modelo práctico de una dieta sana en cinco partes: las calorías, la mezcla de nutrientes, las vitaminas y minerales, comer poca comida ultraprocesada y la saciedad (qué tanto llena la comida). La idea central: casi todos comemos hasta llenarnos, así que en vez de "comer menos" conviene llenar el plato con comida que llena más con menos calorías. Las tres palancas son la proteína, la fibra y el agua. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
@@ -62,7 +62,7 @@ Lo que más dice: no hay una dieta igual para todos; ninguna comida por sí sola
 
 ## Las guías son el piso, no la meta
 - Las cantidades recomendadas se ponen "para que la población no tenga faltas", **no para que las personas estén lo mejor posible**. Las vitaminas se descubrieron por las enfermedades que da su falta (raquitismo/vitamina D, escorbuto/vitamina C — una falla para fabricar colágeno). ✅
-- **La vitamina D** se describe como una hormona que ayuda a prender y apagar genes y que controla por lo menos el **5% de los genes humanos**; las vitaminas C y D tienen muchos trabajos que las cantidades recomendadas (IDR) no buscan mejorar, porque no se sabe cuánto es lo mejor. ✅ Revisión de la evidencia: lo que se suele calcular es que la vitamina D controla cerca del 3% de los genes, directo o indirecto (Bouillon 2008), así que "por lo menos el 5%" es una cifra alta.
+- **La vitamina D** se describe como una hormona que ayuda a activar y apagar genes y que controla por lo menos el **5% de los genes humanos**; las vitaminas C y D tienen muchos trabajos que las cantidades recomendadas (IDR) no buscan mejorar, porque no se sabe cuánto es lo mejor. ✅ Revisión de la evidencia: lo que se suele calcular es que la vitamina D controla cerca del 3% de los genes, directo o indirecto (Bouillon 2008), así que "por lo menos el 5%" es una cifra alta.
 - Lo que se necesita cambia: tomar mucho café puede subir lo que se necesita de magnesio; las dietas para bajar grasa pueden subir lo que se necesita de riboflavina (vitamina B2); las mujeres que todavía reglan necesitan más hierro que los hombres (todo según el maestro). 🟡
 - **La proteína** sigue la misma lógica: la IDR evita la falta, que casi nadie en Occidente tiene — no quiere decir que se coma suficiente. ✅
 
@@ -81,7 +81,7 @@ Lo que más dice: no hay una dieta igual para todos; ninguna comida por sí sola
 
 ## La fibra, más allá de llenar
 - Le baja el golpe de azúcar en la sangre a los carbohidratos porque hace más lento que el azúcar llegue al intestino delgado. ✅
-- Va junto con menos inflamación, en parte por lo que fabrican las bacterias del intestino, como el **butirato** (una grasa de cadena corta que alimenta al intestino) (el intestino como "fábrica de medicinas"). Ojo: fíjate qué plantas y cuánto aguantas *tú*. ✅
+- Se asocia con menos inflamación, en parte por lo que fabrican las bacterias del intestino, como el **butirato** (una grasa de cadena corta que alimenta al intestino) (el intestino como "fábrica de medicinas"). Atención: fíjate qué plantas y cuánto aguantas *tú*. ✅
 - **Atrapa el estrógeno y el colesterol** en el intestino, y ayuda a mantenerlos en equilibrio. ✅ (Es lo que dice el maestro, de pasada; deja lo del colesterol para después.) 🟢 En el caso del colesterol, las fibras espesas como el psyllium atrapan los ácidos de la bilis; un análisis de 28 estudios encontró que unos 10 g al día bajaron el colesterol LDL, el colesterol no HDL y la apoB (Jovanovski 2018).
 - **Súbela poco a poco:** no somos rumiantes; dependemos de las bacterias del intestino para fermentar la fibra y hacer cosas útiles como los ácidos grasos de cadena corta. ✅
 
@@ -129,17 +129,6 @@ A. \* Hace más lento que el estómago se vacíe y se hincha con el agua, estira
 B. Se absorbe rápido y sube el azúcar en la sangre
 C. Da más calorías por gramo que cualquier otro macronutriente
 *Por qué A: es lo que dice; aparte, la fibra le baja el golpe de azúcar a la sangre porque hace más lento que el azúcar llegue al intestino delgado.*
-
-## Temas abiertos
-- **Proteína, grasa y grasas agregadas** — se dejan claramente para después ("vamos a entrar más a fondo").
-- **Fitoquímicos (sustancias de las plantas)** — se mencionan como buenos pero no indispensables; "más adelante".
-- 🟡 **Cifras sin fuente** (90% con falta de micronutrientes; ~50% en magnesio; efecto del agua de 100–150 kcal; peso × 15) — ya revisadas: lo del 90% es exagerado, lo del ~50% de magnesio se sostiene, el efecto del agua fue de unas 75 kcal en el estudio principal, y peso × 15 es solo una regla práctica. La parte de la fibra termina donde termina la grabación; la plática es seguida con pausas cortas, así que ese es su final natural.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios de la clase: agradecimientos por las diapositivas, el gato que saca el agua de la comida, la pregunta al público de "nadie come pavo de más".
-- La explicación larga sobre la hemoglobina y la clorofila más allá de la comparación de una línea.
-- Repasos generales de qué son los macronutrientes del Cap. 1.
-- Lo del magnesio en el caldo de huesos, que ni el propio maestro tenía claro.
 
 **La idea para recordar: llena el plato con proteína, fibra y comida con agua; así te llenas con menos calorías sin pelear contra el hambre.**
 

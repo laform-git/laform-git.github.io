@@ -37,4 +37,3 @@ Conocer esta historia es esencial para la apologética católica. La narrativa d
 - ¿Cómo ilumina esta historia las cuestiones actuales sobre el islam y Occidente?
 
 ---
-*Fecha: 2026-06-25 | Fuente: Claude.ai — Importación de Apple Notes*

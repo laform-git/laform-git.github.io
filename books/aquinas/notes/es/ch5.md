@@ -145,13 +145,3 @@ A. Porque los enemigos en realidad no son enemigos
 B. \* Porque en el nivel más profundo cada criatura está brotando aquí y ahora de Dios, de modo que incluso un enemigo real es un "hermano ontológico", y amarlo señala ese vínculo más profundo
 C. Porque la moral es lo que Dios manda, encaje o no con la realidad
 *Por qué B: Barron reconoce que la enemistad es real en la superficie, pero fundamenta el Sermón de la Montaña en una relación compartida con el Creador. La respuesta C es el voluntarismo que la lección rechaza.*
-
-## Hilos abiertos
-- **Providencia y mal:** "por qué Dios permite incluso grandes males y sufrimientos" en una creación bella se pospone explícitamente al Cap. 6.
-- **Dios como general de un ejército:** Barron dice "volveré sobre eso"; probablemente en el Cap. 6.
-- **Citas por verificar:** el argumento de la tertia pars sobre la Encarnación y las cuestiones de la Suma posteriores a la q.44 no tienen número; el resumen de Barron sobre Descartes está comprimido y su datación de De Caussade parece errónea 🟡.
-- **Referencias previas:** el Salmo 139, Ireneo y una historia de la infancia de Teilhard se citaron en lecciones anteriores; la historia de Teilhard no se vuelve a contar aquí.
-
-## Lo que se dejó fuera de esta nota
-- Comentarios personales (recuerdos de París, su swing de golf, mitos de la infancia), los estribillos repetidos de "sentarse y hundirse", la alegoría completa de la caverna y el ejemplo de la atrapada de fútbol americano.
-- La comparación sobre el islam en el Discurso de Ratisbona, más allá del comentario de una línea de Barron, porque la lección la deja explícitamente de lado.

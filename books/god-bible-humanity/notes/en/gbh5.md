@@ -99,14 +99,6 @@ The nativity's contrast with Caesar turns around the reader's whole sense of whe
 
 **Barron's reading of Luke in one line: the best-guarded man in the world was Caesar. The true king lay in a feeding trough.**
 
-## 10 · Open Threads
-
-- Lecture 6, "God's Transformative Word," moves into the Sermon on the Mount, the Passion and the Resurrection.
-- Possible side note: C.S. Lewis's image, quoted by Barron, of the Incarnation as God slipping "behind enemy lines," and its place in Lewis's wider argument in Mere Christianity.
-- Faith Journal: in a week, name one person toward whom you would rather see judgment than mercy, and sit with that honestly.
-
-**Socratic question:** If God's mercy toward my worst enemy would frustrate me the way Nineveh's repentance frustrated Jonah, what does that reveal about whether I actually want the God I say I believe in?
-
 ## 11 · Series Navigation
 
 Hub: [[GBH-0 God, the Bible and Humanity (Series Hub)]] · Previous: [[GBH-4 Grace and Mission]] · Next: [[GBH-6 God's Transformative Word]]

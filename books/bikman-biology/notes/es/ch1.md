@@ -4,13 +4,13 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 1 (transcripción). Es el mismo profesor de las series "Essentials of Endocrinology" y "Why We Get Sick"; este es el curso básico en el que se apoyan los demás. Serie nueva, notas nuevas (seis capítulos: la célula, cómo entran y salen cosas de la célula, las moléculas de la vida, del ADN a la proteína, cómo se dividen las células, cómo sacan energía).*
 
-**En palabras sencillas:** esta primera clase explica qué quiere decir estar vivo y cómo es una célula por dentro. Todo ser vivo está hecho de células. Cada célula tiene partes con trabajos distintos, como una pequeña fábrica, y una cubierta de grasa que escoge qué entra y qué sale. El colesterol es una pieza necesaria de esa cubierta. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta primera clase explica qué quiere decir estar vivo y cómo es una célula por dentro. Todo ser vivo está hecho de células. Cada célula tiene partes con trabajos distintos, como una pequeña fábrica, y una cubierta de grasa que escoge qué entra y qué sale. El colesterol es una pieza necesaria de esa cubierta. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
 - **ADN**: el código genético dentro de cada célula
 - **ARN**: una copia de trabajo del código genético
-- **GLUT4**: la puerta del azúcar en músculo y grasa que abre la insulina
+- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
 - **TRT**: terapia de reemplazo de testosterona
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
@@ -31,7 +31,7 @@ Bikman quiere una lista para revisar, no una corazonada. Algo está vivo solo si
 | 6 | **Responder a lo que pasa** | Se da cuenta de los cambios a su alrededor y reacciona (eso es lo que, con el tiempo, lleva a adaptarse) |
 | 7 | **Homeostasis** | Ajusta algo de sí mismo para mantener estable su interior |
 
-✅ **Homeostasis, en tres comparaciones.** Un termostato: detecta frío y prende la calefacción; detecta calor y prende el aire acondicionado. El cuerpo metido en agua fría: tirita para no perder temperatura (si el cuerpo quedara a la misma temperatura que el agua, morirías). Y sudar con el calor: el sudor, al evaporarse, enfría la piel. Otra imagen es la de un director de banda que le pide a las trompetas que toquen más bajito. Bikman aclara que el termostato es una comparación, no algo vivo.
+✅ **Homeostasis, en tres comparaciones.** Un termostato: detecta frío y activa la calefacción; detecta calor y activa el aire acondicionado. El cuerpo metido en agua fría: tirita para no perder temperatura (si el cuerpo quedara a la misma temperatura que el agua, morirías). Y sudar con el calor: el sudor, al evaporarse, enfría la piel. Otra imagen es la de un director de banda que le pide a las trompetas que toquen más bajito. Bikman aclara que el termostato es una comparación, no algo vivo.
 
 ✅ **Qué está vivo y qué no:** una célula está viva; los animales y las plantas están vivos; una **semilla está viva** (responde al agua y a las condiciones, y crece); un **virus no está vivo** (no crece, no mantiene su interior estable, no puede reproducirse solo; solo parece vivo porque se apodera de una célula viva); las piedras y las paredes no están vivas. 🟡 Revisión de la evidencia: si los virus cuentan o no como seres vivos depende de cómo se defina la vida, y los biólogos no se ponen de acuerdo. La lista de Bikman coincide con una postura (Moreira 2009); otros defienden una definición más amplia que sí incluye a los virus (Forterre 2010).
 
@@ -59,7 +59,7 @@ Cinco cosas de una fábrica: instrucciones (manuales), herramientas para armar m
 
 | Parte (organelo) | Qué hace, según la clase |
 | --- | --- |
-| **Núcleo** | Guarda el ADN (las instrucciones de los genes) y empieza a fabricar ARN (una copia de trabajo); sus poros diminutos son muy chicos para que salga el ADN, pero dejan salir el ARN |
+| **Núcleo** | Guarda el ADN (las instrucciones de los genes) y empieza a fabricar ARN (una copia de trabajo); sus poros diminutos son muy pequeños para que salga el ADN, pero dejan salir el ARN |
 | **Retículo endoplásmico (RE)** | Una red de membranas planas y dobladas alrededor del núcleo; la información de los genes pasa por ahí al salir del núcleo. **RE liso:** fabrica grasas, guarda calcio (sobre todo en las células del músculo y de los nervios) y ayuda a quitar tóxicos. **RE rugoso:** lleno de ribosomas (pequeñas máquinas que arman proteínas), que convierten la información del ARN en proteína |
 | **Aparato de Golgi** | Junto al RE; termina de arreglar y empaqueta los productos para que lleguen a la orilla de la célula y salgan |
 | **Mitocondrias** | La "planta de energía"; fabrican las principales moléculas de energía (aquí pasan el ciclo de Krebs y la cadena que mueve electrones, los pasos con que la célula saca energía de la comida) |
@@ -81,7 +81,7 @@ Cinco cosas de una fábrica: instrucciones (manuales), herramientas para armar m
 
 | Pieza | Qué hace |
 | --- | --- |
-| **Transportadores** | Porteros que dejan pasar moléculas específicas ("pueden pasar dos, nada más") |
+| **Transportadores** | Transportadores que dejan pasar moléculas específicas ("pueden pasar dos, nada más") |
 | **Enzimas** | Convierten una molécula en otra; pueden estar en la cara de adentro de la cubierta o flotar sueltas en el citosol |
 | **Receptores en la superficie** | "Antenas" que dejan que la célula detecte señales de otras células |
 | **Marcas de identidad** | Señales de "somos del mismo equipo"; cuando las células de defensa no las reconocen, aparece una enfermedad en la que las defensas atacan al propio cuerpo (autoinmune) |
@@ -107,7 +107,7 @@ Las plantas son eucariotas y cumplen todos los requisitos de la vida. Sus célul
 - **Una semilla está viva; un virus no.** — el uso más claro de la lista de siete requisitos.
 - **Unos 30 billones de células humanas, más o menos 38 billones de bacterias.** — la proporción corregida de una por una, en lugar de la vieja de 10 a 1.
 - **La mitocondria fue alguna vez una bacteria que vivía sola (teoría de la célula tragada).** — por qué tiene su propio ADN.
-- **Los poros del núcleo son muy chicos para el ADN pero dejan pasar el ARN.** — la base física de "del ADN a la proteína" de la siguiente clase.
+- **Los poros del núcleo son muy pequeños para el ADN pero dejan pasar el ARN.** — la base física de "del ADN a la proteína" de la siguiente clase.
 - **"Lo parecido se junta con lo parecido."** — por qué las grasas y las hormonas esteroides atraviesan una cubierta de grasa.
 - **"Gracias a Dios por el colesterol."** — el argumento, basado en la cubierta y las hormonas, contra ver el colesterol como el villano.
 
@@ -138,25 +138,13 @@ C. Las colas poliinsaturadas aman el agua y quedarían viendo hacia adentro de l
 A. El azúcar y el sodio pasan libremente; la testosterona necesita un transportador
 B. \* La testosterona y el agua pasan fácil; el azúcar y el sodio, por ser grandes o tener carga, necesitan caminos con permiso
 C. Todo pasa igual si hay suficiente tiempo
-*Por qué B: las moléculas pequeñas, sin carga y hechas de grasa se escurren por una cubierta de grasa; las grandes o con carga necesitan porteros específicos.*
+*Por qué B: las moléculas pequeñas, sin carga y hechas de grasa se escurren por una cubierta de grasa; las grandes o con carga necesitan transportadores específicos.*
 
 **4. Según la teoría de la célula tragada, ¿por qué la mitocondria tiene su propio ADN?**
 A. Copia el ADN del núcleo para poder dividirse por su cuenta
 B. Es un cloroplasto que perdió la capacidad de usar la luz
 C. \* Probablemente viene de una bacteria que una célula primitiva sin núcleo se tragó y se quedó con ella porque les convenía a las dos
 *Por qué C: la clase presenta el ADN propio de la mitocondria como una huella de ese origen, y aclara que es una teoría y no un hecho comprobado.*
-
-## Temas abiertos
-- **Ósmosis, difusión y diferencias de concentración:** se planteó como el cuarto objetivo de la clase, pero no se ve aquí. ✅ Se confirmó que la transcripción está completa (termina después de la cubierta y la pared de las plantas); este tema se enseña en el Cap. 2 (Crossing the Cell Wall).
-- **Del ADN al ARN a la proteína:** los poros del núcleo, el RE y los ribosomas, y lo que hace el Golgi se adelantan aquí y se explican más en el Cap. 4.
-- **La energía de la mitocondria (ciclo de Krebs, la cadena que mueve electrones) y el cloroplasto:** quedan para la clase de energía de la célula, Cap. 6.
-- **Mitosis, citocinesis, centrosoma y microfilamentos:** quedan para el Cap. 5.
-- **Cómo están hechos los fosfolípidos y las enzimas:** Bikman dice que los dos se verán más adelante (las moléculas de la vida, Cap. 3).
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: que tocaba la trompeta de niño y su banda, que grabó en Florida después de venir de las montañas de Utah, y su comentario sobre lo populares que se volvieron los baños de agua fría.
-- Detalles del plan del curso que ya están en la descripción de la serie (los cuatro temas y la lista de objetivos, menos el que se señaló como faltante).
-- Repeticiones de la comparación con la fábrica y de la explicación de cabeza y colas, una vez que quedó clara.
 
 **La idea para recordar: la célula es la unidad básica de la vida, y su cubierta de grasa y colesterol decide qué entra y qué sale.**
 

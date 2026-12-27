@@ -146,16 +146,3 @@ A. Tienen mentes distintas que concuerdan perfectamente
 B. \* Solo su relación: el Padre es el que engendra, el Hijo el engendrado, mientras ambos comparten la única esencia divina
 C. Son modos distintos en que el único Dios se nos manifiesta
 *Por qué B: una diferencia en el ser o en la mente haría dos dioses (triteísmo), y los meros modos serían modalismo; Tomás sitúa la distinción puramente en la relación.*
-
-## Hilos abiertos
-- **La creación como acto de voluntad vs. la procesión del Hijo como no querida:** Barron deja la creación para la próxima lección (Cap. 5 La doctrina de la creación).
-- **Grados de ser** (por qué Dios quiere para un ángel más bien que para un perro, y por qué a Tomás "le gusta la variedad en la creación"): prometido para más adelante.
-- **Ángeles:** presentados brevemente como intelectos puros; Tomás como *Doctor Angelicus* y *Doctor Communis*.
-- **Filioque y Oriente:** la procesión "del Padre y del Hijo" se afirma sin la controversia histórica.
-- **Fuentes de las citas atribuidas** ("Se goza a sí mismo", *si comprehendis*): no se dan en la lección; verificar antes de citar.
-
-## Lo que se dejó fuera de esta nota
-- Repaso del Cap. 3 (simplicidad, inmutabilidad, eternidad, conocimiento) más allá de una línea.
-- Apartes: la pausa de Barron para tomar agua, el "si tienes un año" sobre el *De Trinitate*, las digresiones extensas sobre el golf y la ropa para cenar, la ilustración de "saldrías de la sala" completa.
-- Repeticiones del principio de la formación de imágenes (lo reformula tres o cuatro veces).
-- La frase de Dante se conservó solo como imagen de cierre, sin analizarla.

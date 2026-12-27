@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" (Por qué enfermamos), Clase 1 (transcripción). Bikman es científico y profesor de metabolismo (BYU): una fuente académica seria, no una figura de los medios.*
 
-**En palabras sencillas:** esta primera clase presenta la resistencia a la insulina: cuando el cuerpo deja de hacerle caso a la insulina y la fabrica de más para compensar. Bikman la ve como la raíz común de muchas enfermedades crónicas, desde la diabetes tipo 2 hasta problemas del corazón y del cerebro. Explica tres causas principales (el estrés, la inflamación y la misma insulina alta) y cómo una célula de grasa que crece demasiado empieza a dañar al resto del cuerpo. La insulina sube años antes que el azúcar, y casi nunca se mide. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta primera clase presenta la resistencia a la insulina: cuando el cuerpo deja de hacerle caso a la insulina y la fabrica de más para compensar. Bikman la ve como la raíz común de muchas enfermedades crónicas, desde la diabetes tipo 2 hasta problemas del corazón y del cerebro. Explica tres causas principales (el estrés, la inflamación y la misma insulina alta) y cómo una célula de grasa que crece demasiado empieza a dañar al resto del cuerpo. La insulina sube años antes que el azúcar, y casi nunca se mide. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **NHANES**: gran encuesta de salud y nutrición del gobierno de EE. UU.
@@ -186,12 +186,6 @@ Bikman presenta todo el curso como "una historia de terror con final feliz", y d
 ## Conclusión práctica
 
 La cadena de la célula de grasa (crece demasiado, se queda sin oxígeno, fabrica ceramidas) da un segundo argumento, independiente del camino del hígado y de los tres marcadores de grasas en la sangre ya explicado. Explica por qué importan el ejercicio de fuerza y no comer de más todo el tiempo: los dos quitan presión directamente a cada célula de grasa para que no crezca de más hasta llegar al estado de célula demasiado grande, sin oxígeno y que fabrica citocinas.
-
-## Temas abiertos
-
-- Al curso le faltan más clases (la Clase 2: "Understanding Insulin Resistance" explica más a fondo la insulina alta, la inflamación y el límite personal de grasa); seguir a medida que lleguen los capítulos.
-- Si se pueden medir las ceramidas en un laboratorio: sin resolver, vale la pena investigarlo.
-- La idea del límite personal de grasa (se mencionó para la Clase 2): todavía no se ha visto, queda anotada para la siguiente entrega.
 
 **La idea para recordar: la resistencia a la insulina empieza años antes que el azúcar alto, y el estrés, la inflamación y la insulina alta la alimentan.**
 

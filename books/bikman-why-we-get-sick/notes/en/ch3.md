@@ -4,13 +4,13 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 3 (transcript). Continuation of Ch.1–2 — this chapter moves from "what insulin resistance is" into "what diseases it actually causes," starting with type 2 diabetes and heart disease.*
 
-**In plain words:** doctors usually test blood sugar, but insulin rises first, often years earlier, so insulin resistance is missed until it has become type 2 diabetes. This chapter shows how muscle, liver and pancreas become resistant one after another, how high insulin raises blood pressure in three ways, and why salt seems to matter more for people who are insulin resistant. It also presents Bikman's challenge to the standard view that LDL cholesterol causes heart disease, a minority view, with the mainstream evidence marked next to each claim.
+**In brief:** doctors usually test blood sugar, but insulin rises first, often years earlier, so insulin resistance is missed until it has become type 2 diabetes. This chapter shows how muscle, liver and pancreas become resistant one after another, how high insulin raises blood pressure in three ways, and why salt seems to matter more for people who are insulin resistant. It also presents Bikman's challenge to the standard view that LDL cholesterol causes heart disease, a minority view, with the mainstream evidence marked next to each claim.
 
 **Words in this note:**
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
 - **NHANES**: a large U.S. government health and nutrition survey
 - **HOMA-IR**: a score calculated from fasting sugar and fasting insulin to estimate insulin resistance
-- **GLUT4**: the sugar door in muscle and fat cells that insulin opens
+- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **HDL**: high-density lipoprotein, the "good" cholesterol carrier
 - **RCT**: randomized controlled trial, the strongest kind of study for testing a treatment
@@ -84,7 +84,7 @@ Ch.1–2 built the mechanism and the idea of the fat threshold. This chapter ans
 
 - A review in the Journal of the American College of Cardiology (written by heart doctors themselves) found no clear benefit from cutting saturated fat, and noted that saturated fat tends to shift LDL toward the harmless pattern A (Astrup 2020). 🟡 Evidence check: a Cochrane review of 15 randomized trials found that cutting saturated fat lowered heart and blood vessel events combined by 17%, with little or no effect on deaths (Hooper 2020).
 - **The Sydney Diet Heart Study** and the **Minnesota Coronary Experiment** were both randomized trials from the 1960s, both left unpublished for decades, then recovered and reanalyzed within roughly the last 10 years. Replacing saturated fat with polyunsaturated seed oils **lowered LDL but increased deaths from all causes**: 22% higher risk of death for each 30 mg/dL drop in blood (total) cholesterol in the Minnesota trial. These are real randomized trials, not observational data, the strongest kind of evidence in this chapter, and truly uncomfortable for the simple "lower LDL = better" model. 🟡 Evidence check: Sydney (1966–73) found more deaths from all causes in the safflower-oil group (Ramsden 2013). Minnesota (1968–73) found no benefit in deaths in the randomized comparison; the 22% figure is a link seen within the trial, not a randomized result, and only about a quarter of the participants stayed on the diets for a year or more (Ramsden 2016). Larger combined analyses find that cutting saturated fat slightly lowers heart and blood vessel events (Hooper 2020).
-- **His proposed explanation:** refined seed oils (polyunsaturated, made in factories, prone to going rancid, or peroxidation) may change how macrophages (immune cells that clean up debris) react to the LDL carrying them. The "rotten cargo" turns a normal macrophage into a foam cell (a fat-stuffed cell that builds plaque), unlike the normal, harmless contact with LDL carrying saturated fat. Bikman presents this as a believable mechanism, not yet fully proven; flagged as interpretation. 🔴
+- **His proposed explanation:** refined seed oils (polyunsaturated, made in factories, prone to going rancid, or peroxidation) may change how macrophages (immune cells that clean up debris) react to the LDL carrying them. The "rotten cargo" turns a normal macrophage into a foam cell (a fat-stuffed cell that builds plaque), unlike the normal, harmless contact with LDL carrying saturated fat. Bikman presents this as a plausible mechanism, not yet fully proven; flagged as interpretation. 🔴
 
 **The idea that LDL is an infection "first responder":**
 
@@ -147,17 +147,6 @@ B. *Once the alpha cells themselves become insulin resistant (not just muscle or
 C. Glucagon does not respond to insulin at all, so this was never possible
 
 *Why B: this separates a problem the body can make up for (not enough insulin reaching a tissue that still responds) from a structural one (the tissue itself no longer responds, however much insulin there is).*
-
-## Open Threads
-
-- **Diseases not yet covered:** cancer, infertility and Alzheimer's disease were listed as coming topics in this lecture's plan but were not reached in this part of the transcript; top priority for Ch.4.
-- Exactly how LDL carrying seed oils is more likely to create a foam cell (the effect of rancid, peroxidized fat on macrophage behavior): flagged by Bikman as a believable mechanism, not fully proven.
-
-## Left Out of This Note
-
-- Personal stories: the "golden liver" Persian term of affection, Bikman's game-show-host framing ("wheel of misfortune"), and his comments on Isaiah and Old Testament wordplay about saturated fat.
-- Material already fully covered in Ch.1–2: the general ceramide mechanism and the general definitions of fat cells swelling vs. multiplying (only new, tissue-specific applications were kept).
-- The full LDL "bus" and "beach ball vs. golf ball" pictures were cut down to their facts (pattern A/B, how easily they get into the artery wall) rather than told in full, since the mechanism was the thing to learn, not the exact wording of the comparison.
 
 **The point to remember: we test blood sugar, but insulin rises first; by the time blood sugar is high, muscle, liver and pancreas have already become resistant one after another.**
 

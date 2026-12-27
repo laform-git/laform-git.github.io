@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 6 (transcript). Sixth of eight chapters. This is an opinionated lecture: where Lugavere's claims go beyond the evidence he cites in the talk, they are flagged 🟡.*
 
-**In plain words:** before believing a food headline, ask whether the study shows cause or only a link, whether the risk is relative or absolute, and whether other habits could explain it. Red meat is a small source of saturated fat in the American diet; desserts and mixed dishes are bigger ones. Food is more than a list of nutrients, and both animal and plant foods bring things the other lacks. Lugavere's views on veganism and dairy are his own and are checked against the evidence below.
+**In brief:** before believing a food headline, ask whether the study shows cause or only a link, whether the risk is relative or absolute, and whether other habits could explain it. Red meat is a small source of saturated fat in the American diet; desserts and mixed dishes are bigger ones. Food is more than a list of nutrients, and both animal and plant foods bring things the other lacks. Lugavere's views on veganism and dairy are his own and are checked against the evidence below.
 
 **Words in this note:**
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
@@ -131,18 +131,6 @@ A. Counting calories to lose weight, which he says never works
 B. Eating only foods with nutrition labels
 C. \* Reducing food to its known isolated nutrients, forgetting unnamed compounds and the whole-food matrix we co-evolved with
 *Why C: Soylent and "vegan plus B12" are his examples; he credits the approach with curing rickets and scurvy but says it has been taken too far.*
-
-## Open Threads
-- **Types of fiber** and the gut bacteria: promised for a later talk (Ch.8 Microbiome Mastery is the likely place).
-- **The Ty Beal paper:** date remembered as "I believe, 2020"; found: Beal & Ortenzi, *Frontiers in Nutrition* 2022. The top sources of key micronutrients were organ meats, small fish, dark green leafy vegetables, shellfish such as clams and mussels, crustaceans, goat, beef, eggs, milk and lamb, which supports his point. 🟢
-- **The milk fat coating and dairy:** referred back to Ch.5 ("yesterday"); the lecture claims a benefit without data. 🟡
-- **The erythritol study:** details of how it was done are not given beyond "purely correlational."
-
-## What Was Deliberately Cut (Self-Audit)
-- The opening list of topics and asides like "I rest my case" and "Did I make the case?".
-- Repeated statements of the correlation-versus-causation point and the smartphone example beyond one mention.
-- Transcript typos and a line break in the middle of a sentence around the Ty Beal passage (the meaning was clear and is not affected).
-- Detail on the concern about the carnivore diet: only a one-line mention in the lecture.
 
 **The point to remember: read every food headline with healthy doubt, and eat a varied diet of whole foods from both plants and animals instead of fearing single nutrients.**
 

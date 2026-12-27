@@ -2,7 +2,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology" (Esenciales de Endocrinología), Clase 2 (transcripción). Se apoya directamente en la clasificación de hormonas del Cap. 1.*
 
-**En palabras sencillas:** esta clase explica la cadena de mando de las hormonas: el hipotálamo, en el cerebro, da la orden; la hipófisis la pasa; y la glándula final hace la hormona. Si se mide qué parte de la cadena está alta o baja, se puede saber dónde empieza el problema. También explica las dos hormonas de la parte de atrás de la hipófisis (la del parto y la que guarda agua) y las cinco líneas de la parte de adelante. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica la cadena de mando de las hormonas: el hipotálamo, en el cerebro, da la orden; la hipófisis la pasa; y la glándula final hace la hormona. Si se mide qué parte de la cadena está alta o baja, se puede saber dónde empieza el problema. También explica las dos hormonas de la parte de atrás de la hipófisis (la del parto y la que guarda agua) y las cinco líneas de la parte de adelante. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **LH**: hormona luteinizante, señal del cerebro para que testículos u ovarios produzcan hormonas sexuales
@@ -30,7 +30,7 @@ El Cap. 1 dijo que casi toda la comunicación entre hormonas no necesita un dire
 - **"El hipotálamo es como el director general… la hipófisis anterior es como su mano derecha."** Es la comparación que ordena todo el capítulo.
 - **La diabetes insípida puede hacer orinar hasta 20 litros al día.** Una cifra impresionante, causada solo por la pérdida de agua (el azúcar no tiene nada que ver), y muy distinta de la diabetes mellitus (la del azúcar). ✅ Revisión de la evidencia: en 2022 un grupo internacional de expertos propuso cambiarle el nombre a "deficiencia de arginina vasopresina (AVP, la hormona que hace que el riñón guarde agua)" (cuando falla el cerebro) o "resistencia a la AVP" (cuando falla el riñón), para que ya no se confunda con la diabetes mellitus (Arima 2022).
 - **"Diabetes mellitus… orina con sabor a miel… diabetes insípida… no sabe a nada."** Es el chiste de Bikman sobre el origen de las palabras, como en el Cap. 1, para aclarar que son dos enfermedades que solo comparten la palabra "diabetes".
-- **La prolactina es la única hormona de la hipófisis anterior a la que hay que decirle que PARE, no que empiece.** Todas las demás necesitan una señal de "prender"; la prolactina sale sola a menos que la dopamina la frene.
+- **La prolactina es la única hormona de la hipófisis anterior a la que hay que decirle que PARE, no que empiece.** Todas las demás necesitan una señal de "activar"; la prolactina sale sola a menos que la dopamina la frene.
 - **La hipófisis posterior es literalmente una prolongación del hipotálamo**, no una glándula aparte conectada por vasos sanguíneos como la hipófisis anterior. Por eso no encaja en el esquema de los tres niveles.
 - **Los tumores de la hipófisis se sacan entrando por la nariz.** Como la glándula está en la base del cráneo, esto es mucho menos agresivo de lo que suena.
 - **La leptina (la hormona de las células de grasa, de la serie de metabolismo de Bikman) es necesaria para que salga la GnRH**: "si quitas la leptina, quitas la GnRH". 🟢 Revisión de la evidencia: las personas que nacen sin leptina tienen la LH y la FSH bajas y no pasan por una pubertad normal, y el tratamiento con leptina devuelve las hormonas de la pubertad (Farooqi 1999; Farooqi 2002).
@@ -69,13 +69,13 @@ El Cap. 1 dijo que casi toda la comunicación entre hormonas no necesita un dire
 
 ## La hipófisis anterior — Cinco líneas de hormonas
 
-| Señal del hipotálamo | Células de la hipófisis | Hormona de la hipófisis | A dónde va | Qué la prende o la apaga |
+| Señal del hipotálamo | Células de la hipófisis | Hormona de la hipófisis | A dónde va | Qué la activa o la apaga |
 |---|---|---|---|---|
 | GnRH | Gonadotropas | LH, FSH | Órganos sexuales | **Necesita leptina**: sin leptina, la GnRH se detiene |
-| TRH | Tirotropas | TSH | Tiroides | El frío la PRENDE; el estrés y la falta de sueño la APAGAN |
-| CRH | Corticotropas | ACTH | Capa externa de las suprarrenales | El azúcar bajo y el estrés la PRENDEN |
+| TRH | Tirotropas | TSH | Tiroides | El frío la ACTIVA; el estrés y la falta de sueño la APAGAN |
+| CRH | Corticotropas | ACTH | Capa externa de las suprarrenales | El azúcar bajo y el estrés la ACTIVAN |
 | GHRH (la estimula); somatostatina (la frena) | Somatotropas | Hormona del crecimiento | Todo el cuerpo (actúa directamente) | En la pubertad, la subida de las hormonas sexuales (estradiol y testosterona) acelera esta línea |
-| PIF (factor que frena la prolactina, = dopamina) | Lactotropas | Prolactina | Tejido del pecho (actúa directamente) | **La única que necesita una señal para APAGARSE, no para PRENDERSE**: sale sola si no la frenan |
+| PIF (factor que frena la prolactina, = dopamina) | Lactotropas | Prolactina | Tejido del pecho (actúa directamente) | **La única que necesita una señal para APAGARSE, no para ACTIVARSE**: sale sola si no la frenan |
 
 🟢 **Vale la pena subrayar la relación entre la leptina y la GnRH.** La leptina no es solo una señal de "ya comí suficiente": hace falta para que funcione toda la cadena de las hormonas sexuales.
 
@@ -92,7 +92,7 @@ El Cap. 1 dijo que casi toda la comunicación entre hormonas no necesita un dire
 - **Tratamiento:** cirugía por la nariz (transesfenoidal), mucho menos agresiva de lo que uno esperaría, porque la hipófisis está en la base del cráneo. ✅
 
 ## Correcciones clave para recordar
-- 🔴 Pensar que todas las hormonas de la hipófisis anterior funcionan igual (que necesitan una señal para prenderse): la prolactina es la excepción; sale sola y hay que frenarla (con dopamina, también llamada PIF).
+- 🔴 Pensar que todas las hormonas de la hipófisis anterior funcionan igual (que necesitan una señal para activarse): la prolactina es la excepción; sale sola y hay que frenarla (con dopamina, también llamada PIF).
 - 🔴 Pensar que la diabetes insípida tiene que ver con la diabetes mellitus: solo comparten la raíz griega de "orinar mucho"; las hormonas, el funcionamiento y las causas son totalmente distintos.
 - 🔴 Pensar que la leptina es solo una hormona del metabolismo o del hambre: también hace falta para que salga la GnRH, y así une directamente las hormonas del metabolismo con las de la reproducción.
 
@@ -105,16 +105,6 @@ A. Se podría medir directamente, pero sale demasiado caro
 B. \* Estas hormonas del hipotálamo solo existen en un vasito diminuto entre el hipotálamo y la hipófisis; nunca llegan al resto de la sangre en cantidades que se puedan medir. Por eso un análisis de sangre normal del brazo no puede detectarlas, por más moderno o caro que sea
 C. La GnRH, la TRH y la CRH se guardan en bolsitas y salen demasiado despacio para medirlas
 *Por qué B: es una limitación del cuerpo mismo, explicada directamente en la clase; no es un problema de tecnología ni de dinero, sino de cómo circula la sangre.*
-
-## Temas abiertos
-- **Clase sobre la pubertad**: ahí se verá a fondo la relación entre la hormona del crecimiento y la subida de las hormonas sexuales.
-- **Sección sobre embarazo y lactancia**: ahí se explicará todo lo que hace la prolactina.
-- **Clases sobre tiroides, suprarrenales y órganos sexuales**: todas se apoyan en la cadena de este capítulo; la lógica de los tres niveles (terciario, secundario, primario) va a volver a aparecer en cada glándula.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: el chiste de Bikman sobre lo mal que se visten los profesores (el juego de palabras con "insípida", sin sabor) y su comentario sobre sus propias referencias a clases de fisiología.
-- Los casos clínicos en forma de diálogo (guiones de pacientes) se resumieron a la lógica del diagnóstico, en vez de copiarlos como conversación.
-- La explicación general de los receptores GPCR (ya vista completa en el Cap. 1); aquí solo se menciona aplicada a los receptores V1 y V2, sin volver a explicarla.
 
 **La idea para recordar: si la hormona final está baja y la de la hipófisis alta, falla la glándula; si las dos están bajas, falla la orden que viene del cerebro.**
 

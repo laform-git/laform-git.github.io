@@ -4,7 +4,7 @@
 
 *Source: Gerald Posner, Peterson Academy course "The Pharmaceutical Industry," Lecture 7 (transcript). Seventh of eight lectures; follows Ch.6 on political capture and sets up Ch.8 on pandemic profits. Posner is an investigative journalist (author of "Pharma"), not a scientist: his historical facts are marked ✅ when clearly stated, his interpretations 🟡. Transcript reads as complete; it ends on his "smarter patient" checklist.*
 
-**In plain words:** in 1983 the US passed a law to encourage drugs for rare ("orphan") diseases, with tax breaks, grants and seven years with no competition. It worked, but it also became the industry's most profitable model: a drug for a few thousand people can be priced at hundreds of thousands or millions of dollars. Posner shows this with AZT, Truvada, Botox, Acthar and Daraprim, then explains the middlemen (PBMs) who quietly decide which drugs your insurance covers and why high list prices can suit them. His facts are marked ✅, his opinions 🟡, with a 2026 source check where the record differs.
+**In brief:** in 1983 the US passed a law to encourage drugs for rare ("orphan") diseases, with tax breaks, grants and seven years with no competition. It worked, but it also became the industry's most profitable model: a drug for a few thousand people can be priced at hundreds of thousands or millions of dollars. Posner shows this with AZT, Truvada, Botox, Acthar and Daraprim, then explains the middlemen (PBMs) who quietly decide which drugs your insurance covers and why high list prices can suit them. His facts are marked ✅, his opinions 🟡, with a 2026 source check where the record differs.
 
 **Words in this note:**
 - **PBM**: pharmacy benefit manager, a middleman that handles drug prices for insurers
@@ -168,18 +168,6 @@ A. Because a higher list price signals better quality
 B. \* Because higher list prices support bigger confidential rebates to the PBM, while patients' cost-sharing is based on the inflated list price
 C. Because federal law requires formularies to favor expensive drugs
 *Why B: PBMs prefer bigger rebates to lower real prices, and the rebate pot grows with the list price.*
-
-## Open Threads
-- ✅ **Transcript complete:** it ends on his "smarter patient" checklist with no formal wrap-up, in keeping with Posner's continuous style.
-- **Unclear numbers to check before relying on them:** the AZT help figures ($300M then $400M), the Truvada markup percentage, the Botox revenue split, and an unexplained slide (80/85/90/92% of companies "manipulate" channels, exploit incentives, outsource responsibility, leverage loopholes).
-- **The AZT court path:** checked: decided by the Federal Circuit in 1994 (*Burroughs Wellcome v. Barr*), not the Supreme Court.
-- **The unnamed Novartis therapy** priced at $2.1 million with an installment plan: almost certainly Zolgensma ($2.125 million, spinal muscular atrophy, a genetic muscle-wasting disease: Drugs.com).
-
-## What Was Deliberately Cut (Self-Audit)
-- The full Claritin ad script and the list of odd early consumer drug ads (Abe Lincoln with beavers, talking stomachs, toenail-fungus characters), kept to one line.
-- Asides: the Sex and the City line, the Valium/Xerox comparison, Sackler's 1987 death, the "Heinz 57" comparison.
-- Repeated restatements of the $300,000 to $3 million price range and of "nobody has heard of orphan drugs."
-- The social background of early AIDS, the detail of the 1960s "gateway drug" story, and the note that specialty marketing still targets women (the Ch.5 pattern).
 
 **The point to remember: a law meant to help people with rare diseases turned scarcity into the industry's best business, so always ask what a drug really costs you, why it is priced that way, and whether a cheaper option works as well.**
 

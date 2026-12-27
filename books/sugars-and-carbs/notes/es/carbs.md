@@ -2,7 +2,7 @@
 
 *Qué son los carbohidratos, cómo el largo de la cadena decide qué tan rápido llegan a la sangre, y por qué la fructosa —no la glucosa— es el azúcar más ligado a la grasa en el hígado y a la ApoB.*
 
-**En palabras sencillas:** esta nota explica qué son los carbohidratos. Todos están hechos de azúcares pequeños unidos en cadenas; mientras más cortas las cadenas, más rápido llegan a la sangre. La fibra es una cadena que no podemos cortar. La gran diferencia está entre la glucosa, que se usa en todo el cuerpo, y la fructosa, que maneja sobre todo el hígado y que, en exceso, se liga más a la grasa en el hígado. Lo comprobado va marcado ✅ y lo que se discute 🟡.
+**En resumen:** esta nota explica qué son los carbohidratos. Todos están hechos de azúcares pequeños unidos en cadenas; mientras más cortas las cadenas, más rápido llegan a la sangre. La fibra es una cadena que no podemos cortar. La gran diferencia está entre la glucosa, que se usa en todo el cuerpo, y la fructosa, que maneja sobre todo el hígado y que, en exceso, se liga más a la grasa en el hígado. Lo comprobado va marcado ✅ y lo que se discute 🟡.
 
 ## Por qué importa
 
@@ -125,11 +125,6 @@ A. El queso tiene más lactasa
 B. \* Casi toda la lactosa se va con el suero o se fermenta al hacer el queso
 
 C. El queso no tiene el enlace de la galactosa
-
-## Temas abiertos
-
-- Tamaño del efecto de la fructosa en una dieta normal (no en sobrealimentación) sobre la ApoB en humanos.
-- ¿Cocer y enfriar cambia de verdad la respuesta de la glucosa? Una prueba con monitor continuo de glucosa lo respondería a nivel personal.
 
 ---
 

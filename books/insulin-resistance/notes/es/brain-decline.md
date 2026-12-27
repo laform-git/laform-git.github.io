@@ -8,14 +8,14 @@
 > 🔴 **Evidencia débil o inexistente** — se estudió y no se encontró un beneficio importante, o el resultado fue en contra.
 
 ---
-**En palabras sencillas:** esta nota explica cómo la resistencia a la insulina se relaciona con la pérdida de memoria y el riesgo de Alzheimer. Primero repasa cómo se forma y las enfermedades que empuja en todo el cuerpo. Luego se enfoca en el cerebro: cuando le cuesta usar el azúcar, se proponen varias formas de daño. También explica cómo revisar tu propio nivel con el HOMA-IR, una cuenta con el azúcar y la insulina en ayunas. La relación con el Alzheimer es real, pero no está claro qué causa qué. Lo comprobado va marcado ✅ y lo que se discute 🟡.
+**En resumen:** esta nota explica cómo la resistencia a la insulina se relaciona con la pérdida de memoria y el riesgo de Alzheimer. Primero repasa cómo se forma y las enfermedades que empuja en todo el cuerpo. Luego se enfoca en el cerebro: cuando le cuesta usar el azúcar, se proponen varias formas de daño. También explica cómo revisar tu propio nivel con el HOMA-IR, una cuenta con el azúcar y la insulina en ayunas. La relación con el Alzheimer es real, pero no está claro qué causa qué. Lo comprobado va marcado ✅ y lo que se discute 🟡.
 
 ## Parte 1 — Cómo se Desarrolla la Resistencia a la Insulina
 
 **El punto de partida es lo que comemos y movernos poco, no solo la herencia.**
 
 - **Comidas frecuentes con alto contenido de glucosa.** Las bebidas azucaradas, los carbohidratos refinados y los refrigerios frecuentes provocan picos repetidos de azúcar en sangre. Cada pico desencadena una liberación de insulina para eliminarlo. ✅ Sólido como una roca.
-- **Tanta insulina por tanto tiempo cansa la respuesta.** Las células que reciben insulina alta todo el tiempo quitan antenas (receptores) y escuchan menos a la insulina — de forma similar a como los oídos "desconectan" un sonido que nunca cesa. Que la insulina alta hace perder receptores está bien comprobado. Lo que se debate es si la insulina alta es *el* punto de partida de la resistencia a la insulina: la visión de "primero la hiperinsulinemia" (popularizada por conferencistas como Benjamin Bikman) va más allá de lo comprobado, y muchos investigadores ubican primero la acumulación de grasa dentro de las células del hígado y del músculo. 🟡 Cuestionado como punto de partida.
+- **Tanta insulina por tanto tiempo cansa la respuesta.** Las células que reciben insulina alta todo el tiempo reducen sus receptores y responden menos a la insulina. Que la insulina alta hace perder receptores está bien comprobado. Lo que se debate es si la insulina alta es *el* punto de partida de la resistencia a la insulina: la visión de "primero la hiperinsulinemia" (popularizada por conferencistas como Benjamin Bikman) va más allá de lo comprobado, y muchos investigadores ubican primero la acumulación de grasa dentro de las células del hígado y del músculo. 🟡 Cuestionado como punto de partida.
 - **No hacer ejercicio quita un camino importante para que la insulina funcione mejor.** Cuando el músculo trabaja, mete azúcar en sus células por un camino aparte que casi no necesita insulina. Sin actividad regular, ese camino no se usa, y las células dependen más de la insulina, que ya está funcionando peor. 🟢 Evidencia sólida.
 - **Dormir mal y el estrés crónico empeoran por sí mismos la sensibilidad a la insulina**, en parte porque sube el cortisol (la hormona del estrés) en la tarde-noche y el cuerpo se queda en modo alerta ("pelear o huir"); así suman al mismo problema por otro lado. Seis noches limitadas a 4 horas en cama redujeron de forma medible la tolerancia a la glucosa en hombres jóvenes sanos (Spiegel 1999). 🟢 Evidencia sólida.
 - **El páncreas compensa fabricando más insulina (insulina alta o "hiperinsulinemia").** El azúcar en la sangre puede salir totalmente normal en un análisis de rutina durante años, mientras la insulina se mantiene alta por detrás, obligando en silencio a las células resistentes a responder. Esta fase oculta es la razón por la que la resistencia a la insulina suele estar presente mucho antes de cualquier diagnóstico. 🟢 Evidencia sólida.
@@ -30,7 +30,7 @@
 - Colesterol HDL bajo 🟢
 - Colesterol LDL en partículas pequeñas y apretadas (llamado Patrón B) 🟢
 - Presión arterial alta / hipertensión 🟢
-- Grasa en la panza / alrededor de los órganos 🟢
+- Grasa abdominal / alrededor de los órganos 🟢
 - Síndrome metabólico ✅
 - Arterias tapadas (aterosclerosis) / enfermedad del corazón 🟢
 - Riesgo de derrame cerebral 🟢
@@ -65,7 +65,7 @@
 - Mala memoria 🟢
 - Deterioro cognitivo / enfermedad de Alzheimer (ver Parte 3) 🟢
 
-La resistencia a la insulina contribuye a todas estas condiciones, y por eso suelen aparecer juntas. Eso no significa que sea su única causa: la mayoría también tiene otras causas (genética, edad, tabaquismo, infecciones, hormonas), y en varias de ellas el vínculo es una asociación, no una causalidad comprobada. 🔴 La idea de que todas son una sola enfermedad con una sola causa de fondo es una interpretación, no un hecho comprobado.
+La resistencia a la insulina contribuye a todas estas condiciones, y por eso suelen aparecer juntas. Eso no significa que sea su única causa: la mayoría también tiene otras causas (genética, edad, tabaquismo, infecciones, hormonas), y en varias de ellas el vínculo es una asociación en la que un papel causal es probable, pero no definitivo. 🔴 La idea de que todas son una sola enfermedad con una sola causa de fondo es una interpretación, no un hecho comprobado.
 
 ---
 ## Parte 3 — El Cerebro (Enfoque Principal)
@@ -100,7 +100,7 @@ Si la resistencia a la insulina es una causa primaria del Alzheimer, o uno de va
 ---
 ## Parte 3.5 — ¿Es Esta la Causa Más Común del Deterioro de la Memoria?
 
-**Respuesta corta: No. La edad es el mayor factor de riesgo, y la genética (como el APOE ε4, una variante de un gen que lleva grasas en el cerebro) pesa en algunas personas. La resistencia a la insulina es uno de varios factores modificables — importante, pero no está comprobado que sea el mayor.**
+**Respuesta corta: No. La edad es el mayor factor de riesgo, y la genética (como el APOE ε4, una variante de un gen que lleva grasas en el cerebro) pesa en algunas personas. La resistencia a la insulina es uno de varios factores modificables — importante, probablemente no el mayor.**
 
 - **La edad es el factor de riesgo más fuerte para el deterioro cognitivo en general.** Simplemente envejecer aumenta el riesgo más que cualquier otro factor individual. Esto no es algo sobre lo que alguien pueda actuar, así que aquí es solo contexto, no un área de enfoque. ✅ Sólido como una roca.
 - **Entre los factores que una persona sí puede cambiar**, la Comisión Lancet de 2024 estima que 14 factores de riesgo modificables explican en conjunto cerca del 45% de los casos de demencia. Las mayores proporciones individuales son la pérdida auditiva y el colesterol LDL alto (cerca de 7% cada uno). La diabetes explica cerca del 2%. La resistencia a la insulina en sí no está entre los 14. El grupo metabólico y vascular (diabetes, LDL alto, hipertensión, obesidad, tabaquismo, sedentarismo, exceso de alcohol) explica cerca del 17% en conjunto (Livingston 2024). 🟢 Evidencia sólida para estas estimaciones.
@@ -110,7 +110,7 @@ Si la resistencia a la insulina es una causa primaria del Alzheimer, o uno de va
 ---
 ## Parte 4 — La Conclusión para el Cerebro
 
-La resistencia a la insulina en el cerebro no es una enfermedad separada que sucede cerca de la demencia. Según lo que se sabe hoy, probablemente contribuye, y hay varias explicaciones propuestas: menor uso de combustible en el cerebro, pérdida de un efecto protector que la insulina normalmente proporciona, acumulación de proteínas tóxicas y una barrera hematoencefálica más débil. 🟡 La mayoría de estos mecanismos vienen de estudios de laboratorio y en animales y de estudios pequeños en personas, y no está comprobado que cause la demencia en las personas. La resistencia a la insulina de todo el cuerpo se puede medir con años de anticipación (HOMA-IR, TyG) y es modificable a través de la dieta, el ejercicio, el sueño y el manejo del estrés — los mismos cambios que mejoran la resistencia a la insulina en el resto del cuerpo. La resistencia a la insulina cerebral en sí todavía no se puede medir en la consulta de rutina.
+La resistencia a la insulina en el cerebro no es una enfermedad separada que sucede cerca de la demencia. Según lo que se sabe hoy, probablemente contribuye, y hay varias explicaciones propuestas: menor uso de combustible en el cerebro, pérdida de un efecto protector que la insulina normalmente proporciona, acumulación de proteínas tóxicas y una barrera hematoencefálica más débil. 🟡 La mayoría de estos mecanismos vienen de estudios de laboratorio y en animales y de estudios pequeños en personas, y es probable que contribuya a la demencia en las personas. La resistencia a la insulina de todo el cuerpo se puede medir con años de anticipación (HOMA-IR, TyG) y es modificable a través de la dieta, el ejercicio, el sueño y el manejo del estrés — los mismos cambios que mejoran la resistencia a la insulina en el resto del cuerpo. La resistencia a la insulina cerebral en sí todavía no se puede medir en la consulta de rutina.
 
 ---
 ## Cómo Revisar tu Propio Nivel de Resistencia a la Insulina (HOMA-IR)

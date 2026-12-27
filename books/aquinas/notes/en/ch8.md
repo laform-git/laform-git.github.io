@@ -135,15 +135,3 @@ A. Because positive law has no authority at all
 B. \* Because the Jim Crow laws contradicted the natural law, and therefore the eternal law, so they lacked the grounding that makes positive law just
 C. Because Aquinas taught that any unpopular law may be ignored
 *Why B: on the cascade Barron describes, positive law is just only when it reflects natural law, which rests on eternal law; King appealed to Aquinas on exactly this point.*
-
-## Open Threads
-- **Grace and the supernatural end:** Barron says beatitudo is reached "only through the grace of God" but does not develop grace, the theological virtues (faith, hope, charity), or how they relate to the cardinal ones. Worth reading alongside Thomas's own treatise.
-- **Natural law list:** Barron's basic goods (knowledge, sociability, religion, arts, friendship) are a quick sketch, not Thomas's full enumeration. 🟡 Check against the *Summa* (I-II, Q.94) before relying on it.
-- **Final-cause argument for God:** stated briefly; how it relates to the earlier "ways" from the Ch.2 lecture is not spelled out.
-
-## Left Out of This Note
-- Extra golf and fundraising detail, the 25th-anniversary *Lord of the Rings* remark, and Barron's comments about his own generation and the internet.
-- Repeated passes through the addiction rhythm (wealth, honor, pleasure, power each restated); kept once with the key quotes.
-- The breakfast-cereal and "why are you here" chains beyond one example each.
-- Library of Congress anecdote reduced to a clause.
-

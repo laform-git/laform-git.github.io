@@ -3,7 +3,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry", Clase 3 (transcripción). Tercera de ocho clases; empieza con dos agregados al Cap. 2 (patentes de cómo fabricar la penicilina, antibióticos en las granjas) y termina con un adelanto del Cap. 4 (la investigación y el proyecto de ley de 1959–62). Transcripción leída completa: termina con el adelanto de la Clase 4.*
 
-**En palabras sencillas:** esta clase cuenta cómo la industria aprendió a vender sus medicinas. Ahí nacieron los vendedores que visitan al médico, las muestras gratis, los artículos escritos por encargo y los cursos para médicos pagados por las compañías. También nacieron los trucos para alargar una patente con un cambio mínimo, y la costumbre de ampliar lo que cuenta como enfermedad. Posner es periodista, no científico, y la revisión de fuentes corrige varios datos. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase cuenta cómo la industria aprendió a vender sus medicinas. Ahí nacieron los vendedores que visitan al médico, las muestras gratis, los artículos escritos por encargo y los cursos para médicos pagados por las compañías. También nacieron los trucos para alargar una patente con un cambio mínimo, y la costumbre de ampliar lo que cuenta como enfermedad. Posner es periodista, no científico, y la revisión de fuentes corrige varios datos. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
@@ -143,20 +143,6 @@ A. Con una ley nacional aprobada por el Congreso en los años cincuenta
 B. Pagándoles a los farmacéuticos para que solo tuvieran sus marcas
 C. \* Presionando a los congresos de cada estado, uno por uno, con el apoyo de la AMA, hasta que 44 estados prohibieron el cambio, presentado como una forma de proteger el criterio del médico
 *Por qué C: Posner dice que en Washington no les interesó, así que la industria fue estado por estado y usó el argumento de proteger al paciente.*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** termina con el adelanto de la Clase 4.
-- **Las revistas propias de Sackler** ("como verán") y las "tribunas" médicas: prometidas para clases posteriores.
-- **El punto más alto de las benzodiazepinas** (Librium, Valium, ansiedad leve): Cap. 5 Mother's Little Helper.
-- **La investigación de 1959–62 y el proyecto de ley** que "habría revolucionado" la industria: Cap. 4.
-- **Cifras confusas** (Pfizer dos tercios o 80%, mezclas 25%/40%, 240 empresas, 35,000 médicos): siguen sin verificar después de la revisión de octubre de 2026; hay que verificarlas en *Pharma* antes de citarlas. Lo del átomo y la antigüedad de la AMA sí se verificaron (ver las revisiones de la evidencia).
-- **La epidemia de opioides**, mencionada de pasada como el caso extremo del daño de la publicidad: clases posteriores.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Los resúmenes repetidos y las "conclusiones" que se repiten al final de la clase.
-- Los comentarios personales de Posner (la comparación del consumismo con las aspiradoras, el chiste de la búsqueda en Google más allá de una línea).
-- El repaso repetido de "cómo estaban las cosas antes de 1906" (jarabes para la tos con heroína, inhaladores de cocaína), que ya se vio en el Cap. 1.
-- El diálogo detallado de cómo el vendedor presentaba la medicina ("esta me deja con la boca abierta"), que solo se conserva como ejemplo de la buena relación.
 
 **La idea para recordar: muchas de las formas de vender medicinas que vemos hoy nacieron aquí, y conviene preguntar qué pruebas hay detrás de cada anuncio.**
 

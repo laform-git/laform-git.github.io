@@ -4,14 +4,14 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 3 (transcript). Third lecture of a seven-lecture systems course; it builds directly on the electrophysiology (Ch.1) and peripheral nervous system (Ch.2) lectures. Ends with a short student Q&A on brain fuel, lactate, and ketones.*
 
-**In plain words:** muscles move because tiny protein threads inside each muscle cell grab onto each other and pull. A nerve signal releases calcium inside the muscle, the calcium lets the threads grab, and ATP, the cell's energy molecule, lets them let go again. This lecture walks through those steps, explains the different types of muscle fiber, and corrects two common myths: that "lactic acid" causes the burn, and that muscles grow by adding new cells.
+**In brief:** muscles move because tiny protein threads inside each muscle cell grab onto each other and pull. A nerve signal releases calcium inside the muscle, the calcium lets the threads grab, and ATP, the cell's energy molecule, lets them let go again. This lecture walks through those steps, explains the different types of muscle fiber, and corrects two common myths: that "lactic acid" causes the burn, and that muscles grow by adding new cells.
 
 **Words in this note:**
 - **ATP**: adenosine triphosphate, the cell's energy currency
 - **ATPase**: an enzyme that uses ATP for energy
 - **ADP**: adenosine diphosphate, "spent" ATP
 - **SERCA**: a pump that pulls calcium back so a muscle can relax
-- **GLUT4**: the sugar door in muscle and fat cells that insulin opens
+- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **TRT**: testosterone replacement therapy
 - **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 
@@ -152,17 +152,6 @@ A. It has fewer myosin heads, which saves energy
 B. It stores more calcium, which delays tiredness
 C. \* Its myosin enzyme and calcium handling are faster, so it cycles the grab-and-pull and burns fuel much faster, giving high power and speed but quick tiredness
 *Why C: the lecture links twitch speed to how fast the enzyme works and how fast calcium is cleared, and describes type IIX as high power, high speed and quick to tire, against type I as low power but able to go all day.*
-
-## Open Threads
-- 🟡 **What triggers muscle growth:** the lecture gives only the result; the signals that drive the extra protein are not covered.
-- **Fuel details for each fiber type:** only broad labels; the underlying chemistry of sugar-burning versus oxygen-using fibers would be worth linking to the later metabolism and fat lectures.
-- **Muscle as a hormone-making organ and a major glucose user:** not discussed here, but likely to connect to the hormone and fat lectures later in this course.
-- 🟡 **Ketones in brain disorders:** the Q&A claims are stated confidently without sources; worth checking against the Why We Get Sick material.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: hand and arm demonstrations (fingers as nerves, fist as the myosin head), joking asides about Botox and wrinkles, plugs for his earlier course.
-- The long end-of-lecture summary of the three processes, which repeated the signal, calcium and grab-and-pull sections already covered above.
-- Slips in the transcript corrected rather than copied: one line named the receptor as "nicotinic, muscarinic, or the nicotinic," which he corrected to nicotinic; one line gave "type IIA slow contraction," which from the context he meant for type I.
 
 **The point to remember: calcium lets the muscle's protein threads grab and pull, ATP lets them let go, and muscles grow by making each cell bigger, not by adding new ones.**
 

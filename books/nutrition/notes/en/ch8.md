@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 8 (transcript). Final lecture of the 8-part series; it recaps threads from earlier chapters (nitrates in greens, fiber, supplemental HCl, vitamin D as a hormone) rather than introducing a wholly new framework.*
 
-**In plain words:** the body relies on its microbes (bacteria and other tiny organisms) to turn food into health. Bacteria in the mouth turn nitrates from leafy greens into a step toward nitric oxide, which helps blood vessels, and bacteria in the colon turn fiber into helpful compounds such as butyrate. Feed them a wide variety of plants and fermented foods, add fiber slowly, and sit down and chew calmly so you digest well. Lugavere's supplement choices are his own and are checked against the evidence below.
+**In brief:** the body relies on its microbes (bacteria and other tiny organisms) to turn food into health. Bacteria in the mouth turn nitrates from leafy greens into a step toward nitric oxide, which helps blood vessels, and bacteria in the colon turn fiber into helpful compounds such as butyrate. Feed them a wide variety of plants and fermented foods, add fiber slowly, and sit down and chew calmly so you digest well. Lugavere's supplement choices are his own and are checked against the evidence below.
 
 **Words in this note:**
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
@@ -40,7 +40,7 @@ This lecture explains how food is turned into the body's working parts. Bacteria
 - Leafy greens (arugula, kale) and beets are rich in **nitrate**. Humans **lack the enzymes to turn nitrate into nitrite**; bacteria in the mouth do it, and nitrite feeds the **nitric oxide pathway**. ✅
 - **Antiseptic (germ-killing) mouthwash:** frequent users show a higher risk of high blood pressure (one study: **double**) and about **50% higher type 2 diabetes risk** (nitric oxide also plays a part in how insulin works). 🟡 Lugavere says plainly that few studies exist and "more research needs to be done"; these are links seen in groups of people, not proof of cause. Studies found: in a group of overweight adults in Puerto Rico, using mouthwash twice a day or more was linked to 85% higher risk of high blood pressure (Joshipura 2020) and 55% higher risk of pre-diabetes or diabetes (Joshipura 2017).
 - His own practice: no antiseptic mouthwash unless there is a risk of infection (he says no to Listerine at the dentist), and he avoids fluoride toothpaste after talking with an expert on nitric oxide. 🟡 A personal choice and reasoning from one conversation with an expert, not advice backed by data in the lecture. Evidence check: fluoride toothpaste clearly reduces tooth decay in randomized trials (Walsh 2019); dropping it trades a proven benefit for a theoretical one. For healthy teeth he stresses: avoid sticky foods that bacteria ferment easily and that cause decay (cariogenic foods), floss regularly, then brush.
-- Artificial sweeteners: some evidence that they change the gut bacteria, though whether for better or worse is unknown; an effect in the mouth is believable, but "the jury is still out." 🟡 (Saccharin and other sweeteners changed gut bacteria and made mice handle sugar worse, with similar changes in some healthy volunteers; Suez 2014.)
+- Artificial sweeteners: some evidence that they change the gut bacteria, though whether for better or worse is unknown; an effect in the mouth is plausible, but "the jury is still out." 🟡 (Saccharin and other sweeteners changed gut bacteria and made mice handle sugar worse, with similar changes in some healthy volunteers; Suez 2014.)
 
 ## Gut Playbook — Feed, Protect, Pace
 - **Many different plant fibers:** "what you feed, you breed." A big kale salad every day favours the bacteria that love kale; think of a city that does well with "a plurality of voices." ✅
@@ -137,18 +137,6 @@ A. Digestion begins before food enters the stomach (cephalic phase)
 B. \* Avoiding fluoride toothpaste and using betaine HCl, which rest on his personal reasoning and anecdote
 C. Insoluble fiber adds bulk to stool
 *Why B: he clearly says there is "not a ton of evidence" for digestive enzymes and bases his fluoride choice on a conversation with one expert, whereas A and C are standard body science he presents as such.*
-
-## Open Threads
-- **Mouthwash and diabetes or high blood pressure:** only a couple of studies are cited (double the risk of high blood pressure; 50% higher type 2 diabetes risk), with no details in the transcript. Found: Joshipura 2020 (85% higher risk of high blood pressure) and Joshipura 2017 (55% higher risk of pre-diabetes or diabetes), both from the same group of people.
-- **Do psyllium or oats lower ApoB** as well as total cholesterol? Not covered in the lecture; pooled studies show both lower apoB a little (Jovanovski 2018; Ho 2016).
-- **Artificial sweeteners and the gut:** whether the effect is good or bad is unknown, according to Lugavere.
-- **Fluoride and the mouth's bacteria:** a trade-off with preventing tooth decay that the lecture raises but does not settle.
-- **Testing magnesium levels:** he says blood tests are poor; other tests are not discussed.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal asides: his love of unripe mango and friendly arguments about it, the aside about pasta salad, his whey shake recipes (stevia, vanilla, frozen berries).
-- Repeated points: slow chewing and building fiber up slowly were each stressed several times; kept once.
-- No transcript passages were unclear apart from small typos (for example, "nitrate to nitrate" read as nitrate to nitrite; "karyogenic" read as cariogenic).
 
 **The point to remember: feed your gut many kinds of plants and some fermented food, raise fiber slowly, and eat sitting down, calmly and slowly.**
 

@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 3 (transcript). First specific gland lecture, directly applying Ch.2's tertiary/secondary/primary framework and Ch.1's hormone classification system to the thyroid.*
 
-**In plain words:** the thyroid, a gland in the front of the neck, uses iodine from food to make thyroid hormone, which sets the "idle speed" of every cell in the body. It mostly makes a storage form (T4) that tissues turn into the active form (T3) when needed. This lecture explains how the hormone is made, how a TSH blood test and a thyroid hormone test together show where a problem lies, and the main disorders: an overactive thyroid (often Graves disease), an underactive one (often Hashimoto's), and an enlarged gland (goiter).
+**In brief:** the thyroid, a gland in the front of the neck, uses iodine from food to make thyroid hormone, which sets the "idle speed" of every cell in the body. It mostly makes a storage form (T4) that tissues turn into the active form (T3) when needed. This lecture explains how the hormone is made, how a TSH blood test and a thyroid hormone test together show where a problem lies, and the main disorders: an overactive thyroid (often Graves disease), an underactive one (often Hashimoto's), and an enlarged gland (goiter).
 
 **Words in this note:**
 - **TSH**: thyroid-stimulating hormone, the brain's signal to the thyroid
@@ -130,15 +130,6 @@ A. T4 is a useless by-product with no real function
 B. \* T4 works mainly as a circulating reserve and starting material that tissues (muscle, fat, liver and so on) can turn into active T3 when and where they need it; this explains why so much more of it is made compared with how active it is itself
 C. T4 and T3 work the same way and the difference in amounts does not matter
 *Why B: this turns the 20-to-1 production ratio into a deliberate design (activation spread out across the tissues) rather than a puzzle or a waste. It also explains why T4 in the blood matters even though T4 itself is barely active.*
-
-## Open Threads
-- **The adrenal gland lecture:** named as the next gland topic; it will apply the same three-level reasoning to cortisol, ACTH and CRH.
-- Dr. Stephen Cunnane's "shore-based" theory of human evolution (iodide plus omega-3 fats driving the growth of the human brain): mentioned as an aside, clearly labeled as a theory, and not taken further in this transcript.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's story about his own fat biopsy (students removing some of his belly fat), his Canadian/Jordan Peterson joke, and his long patient-story style of narration.
-- The seasonal overactive-thyroid-from-hamburger case, cut down to its key facts rather than told as a full story.
-- Content repeated from Ch.1–2: how GPCRs work in general (only mentioned for the TSH receptor), and the general bound and free hormone principle (only mentioned for thyroid-binding globulin, with the new 80/10/10 split of carrier proteins added as genuinely new detail).
 
 **The point to remember: the thyroid needs iodine to make its hormone, the body turns the stored form T4 into the active form T3 where it is needed, and blood tests, not gland size, show whether the thyroid is working too hard or too little.**
 

@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 5.*
 
-**In plain words:** this lecture is about the testes and ovaries (the gonads) and puberty. In the womb, a baby develops as female unless specific signals switch on the male path. At puberty, a signal from the brain starts pulsing, and that rhythm, not just the amount of hormone, is what starts the body's changes; the fat hormone leptin has to be present for it to happen. The lecture also covers growth hormone, how diet fat may affect testosterone, puberty blockers, and rare conditions where chromosomes and body development do not match.
+**In brief:** this lecture is about the testes and ovaries (the gonads) and puberty. In the womb, a baby develops as female unless specific signals switch on the male path. At puberty, a signal from the brain starts pulsing, and that rhythm, not just the amount of hormone, is what starts the body's changes; the fat hormone leptin has to be present for it to happen. The lecture also covers growth hormone, how diet fat may affect testosterone, puberty blockers, and rare conditions where chromosomes and body development do not match.
 
 **Words in this note:**
 - **HPG**: the hypothalamus-pituitary-gonad axis, the system that controls sex hormones
@@ -18,7 +18,7 @@
 - **AMH**: anti-Müllerian hormone, which reflects egg supply in women
 - **FSH**: follicle-stimulating hormone, a brain hormone that drives sperm and egg development
 - **SHBG**: sex hormone binding globulin, a protein that holds sex hormones in the blood
-- **StAR**: a protein that carries cholesterol into the cell's hormone factory
+- **StAR**: a protein that carries cholesterol into the cell's hormone-producing machinery
 - **IGF-1**: insulin-like growth factor 1, the hormone growth hormone works through
 - **LPL**: lipoprotein lipase, the enzyme that unloads fat from the blood into tissues
 - **GPCR**: a receptor on the cell surface that passes signals inside
@@ -60,7 +60,7 @@ This chapter gives the actual cell-level mechanism behind testosterone productio
 ## Diet and Testosterone — Directly Cited Human Data
 - **2005 study:** men put on a lower-fat diet saw testosterone drop **12% within weeks**. ✅
 - **2016 study:** sperm movement and function also declined on low-fat diets. ✅
-- **Bikman's interpretation:** since cholesterol is the actual building block of testosterone (the same StAR/pregnenolone pathway from Ch.1 and Ch.4), cutting dietary fat may directly limit the raw material for making testosterone. 🟡 A believable explanation, though the cited studies show the result (lower testosterone on low-fat diets) more firmly than they prove that a shortage of raw material is the reason.
+- **Bikman's interpretation:** since cholesterol is the actual building block of testosterone (the same StAR/pregnenolone pathway from Ch.1 and Ch.4), cutting dietary fat may directly limit the raw material for making testosterone. 🟡 A plausible explanation, though the cited studies show the result (lower testosterone on low-fat diets) more firmly than they prove that a shortage of raw material is the reason.
 
 ## The Female Brain-to-Ovary Chain — A More Complex Two-Cell System
 - **LH** → **theca cells** → make **androgens** (mainly testosterone, plus androstenedione).
@@ -163,15 +163,6 @@ A. LH and FSH could be targeted directly just as well; the pulsing mechanism is 
 B. \* The pituitary's LH and FSH response is specifically tuned to pulsing GnRH. A continuous (non-pulsing) GnRH signal, even at a high level, fails to trigger the LH and FSH release that a properly timed pulse does, so the pulsing pattern (not just whether the hormone is present) is the actual control the pituitary reads
 C. LH and FSH cannot be measured directly, so pulsing is used as an indirect stand-in
 *Why B: this is the specific drug mechanism described in the lecture: the pituitary cells that release LH and FSH respond to the pattern of GnRH signaling, not simply to how much is present overall.*
-
-## Open Threads
-- **Lectures on the sex hormones and reproduction:** likely coming next; they would explain the menstrual cycle and the hormone changes of pregnancy mentioned briefly here.
-- **The Ch.4 zona reticularis link:** this chapter confirmed that the adrenal cortex's small contribution of sex hormones matters more at certain life stages (puberty, menopause); watch for a chapter on menopause and andropause.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's long narration through each DSD scenario, his aside about being "chivalrous" in covering male anatomy first, and the historical castrati commentary beyond the core point about the body.
-- The detailed descriptions of how the genitals look in each DSD condition, cut down to the structural and functional result rather than reproduced in full anatomical detail.
-- The general GPCR/StAR/pregnenolone mechanism (already fully covered in Ch.1 and Ch.4), only mentioned here as it applies to making sex steroids in the gonads.
 
 **The point to remember: male development needs active signals layered on a female default, and puberty starts when a leptin-dependent brain signal begins to pulse.**
 

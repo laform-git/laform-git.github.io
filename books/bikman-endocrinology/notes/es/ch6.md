@@ -3,7 +3,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology", Clase 6 (la última). Completa la serie de seis capítulos.*
 
-**En palabras sencillas:** esta clase compara la reproducción del hombre, que es sencilla, con la de la mujer, que es mucho más compleja. Explica el ciclo menstrual, el embarazo, el parto, la lactancia y la menopausia. También explica cómo la grasa del cuerpo, por medio de la leptina y de una enzima llamada aromatasa, adelanta la pubertad y puede bajar la testosterona en el hombre. Al final, Bikman da su explicación del SOP (un problema hormonal frecuente en mujeres) ligada a la insulina; en ese punto las revisiones serias no coinciden con él. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase compara la reproducción del hombre, que es sencilla, con la de la mujer, que es mucho más compleja. Explica el ciclo menstrual, el embarazo, el parto, la lactancia y la menopausia. También explica cómo la grasa del cuerpo, por medio de la leptina y de una enzima llamada aromatasa, adelanta la pubertad y puede bajar la testosterona en el hombre. Al final, Bikman da su explicación del SOP (un problema hormonal frecuente en mujeres) ligada a la insulina; en ese punto las revisiones serias no coinciden con él. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **TRT**: terapia de reemplazo de testosterona
@@ -73,7 +73,7 @@ Este capítulo da la explicación completa de cómo funciona el SOP (síndrome d
 - **Qué la provoca:** se acaban los folículos y óvulos del ovario → quedan menos células de la granulosa (las que fabrican estradiol); las células de la teca (las que fabrican hormonas masculinas) siguen casi enteras. ✅
 - **El resultado:** el ovario sigue fabricando testosterona, pero pierde gran parte de su capacidad de convertirla en estradiol. No es que deje de fabricar todas las hormonas, sino que cambia lo que fabrica.
 - **De dónde sale el estradiol que queda después de la menopausia:** sobre todo de la **aromatasa de la grasa del cuerpo**.
-- **Por qué perder estradiol importa tanto para el metabolismo (como lo dice Bikman):** al estradiol se le atribuye buena parte de que las mujeres antes de la menopausia suelan resistir mejor los problemas del metabolismo que los hombres con la misma grasa: guardan y queman grasa de forma más sana, protege el cerebro y ayuda a formar mitocondrias (las "fábricas de energía" de las células). Después de la menopausia, sin esa ayuda del estradiol, las mujeres quedan tan expuestas como los hombres toda su vida. 🟡 Bikman lo afirma directamente; es un patrón real e importante que ven los médicos, aunque todavía se investiga cuánto pesa exactamente frente a otros efectos de la edad.
+- **Por qué perder estradiol importa tanto para el metabolismo (como lo dice Bikman):** al estradiol se le atribuye buena parte de que las mujeres antes de la menopausia suelan resistir mejor los problemas del metabolismo que los hombres con la misma grasa: guardan y queman grasa de forma más sana, protege el cerebro y ayuda a formar mitocondrias (las productoras de energía de la célula). Después de la menopausia, sin esa ayuda del estradiol, las mujeres quedan tan expuestas como los hombres toda su vida. 🟡 Bikman lo afirma directamente; es un patrón real e importante que ven los médicos, aunque todavía se investiga cuánto pesa exactamente frente a otros efectos de la edad.
 
 ## Pubertad adelantada — la leptina como causa principal
 - Es la misma cadena del Cap. 5 (leptina → kisspeptina → GnRH en pulsos): más grasa en el cuerpo de los niños → más leptina → la GnRH empieza antes su ritmo de pulsos → la pubertad empieza antes. 🟢
@@ -84,7 +84,7 @@ Este capítulo da la explicación completa de cómo funciona el SOP (síndrome d
 ## Testosterona baja en el hombre
 **Lo que dice la publicidad de la "testosterona baja":** la testosterona baja te hace engordar → compra testosterona para arreglarlo.
 
-**La respuesta de Bikman, dicha directamente:** en el hombre *promedio* de hoy, los testículos muchas veces fabrican una cantidad de testosterona perfectamente normal; el problema es que la grasa de más tiene aromatasa y convierte esa testosterona en estradiol antes de que pueda actuar. 🟡 Revisión de la evidencia: la obesidad es lo que más va junto con la testosterona baja en los hombres, y bajar de peso la sube en proporción a lo que se baja (Corona 2013). Pero las causas principales son que baja la SHBG (y con ella la testosterona total) y, en la obesidad más fuerte, que la inflamación y una señal de leptina alterada frenan la cadena cerebro–testículo; que el estradiol fabricado en la grasa sea la causa todavía no está demostrado (Grossmann 2018).
+**La respuesta de Bikman, dicha directamente:** en el hombre *promedio* de hoy, los testículos muchas veces fabrican una cantidad de testosterona perfectamente normal; el problema es que la grasa de más tiene aromatasa y convierte esa testosterona en estradiol antes de que pueda actuar. 🟡 Revisión de la evidencia: la obesidad es lo que más se asocia con la testosterona baja en los hombres, y bajar de peso la sube en proporción a lo que se baja (Corona 2013). Pero las causas principales son que baja la SHBG (y con ella la testosterona total) y, en la obesidad más fuerte, que la inflamación y una señal de leptina alterada frenan la cadena cerebro–testículo; que el estradiol fabricado en la grasa sea la causa todavía no está demostrado (Grossmann 2018).
 
 **Por qué importa la dirección de la causa, y no es un simple detalle:**
 - Bikman reconoce que lo contrario *también* es real: cuando de verdad hay testosterona baja (hipogonadismo), es más fácil guardar grasa, porque la testosterona normalmente sube la enzima LPL en el músculo (lo que favorece quemar grasa en vez de guardarla), según lo visto en el Cap. 5.
@@ -126,14 +126,6 @@ A. Toda disfunción eréctil tiene una sola causa y se trata igual
 B. \* Hay por lo menos dos caminos del metabolismo distintos que pueden dañar la erección cada uno por su lado: la resistencia a la insulina (por el óxido nítrico) y la testosterona baja con estradiol alto (por la aromatasa). Por eso una revisión completa debería medir tanto la respuesta a la insulina como las hormonas sexuales, en vez de suponer que una sola lo explica todo
 C. La disfunción eréctil siempre es solo psicológica y no tiene nada que ver con el metabolismo
 *Por qué B: este capítulo presenta dos mecanismos separados para el mismo síntoma; sirve para no echarle toda la culpa a un solo camino cuando las causas pueden ser varias.*
-
-## Temas abiertos (de toda la serie, ya terminada)
-Esta es la sexta y última clase de la serie "Essentials of Endocrinology". Temas ya cerrados: los tipos de hormonas (Cap. 1), la cadena hipotálamo-hipófisis (Cap. 2), la tiroides (Cap. 3), las suprarrenales (Cap. 4), las glándulas sexuales y la pubertad (Cap. 5) y la reproducción, el embarazo y la menopausia (Cap. 6). En esta clase no se mencionaron más capítulos de la serie.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: la comparación larga de Bikman entre el "cuarteto de barbería y la orquesta", y su comentario sobre el nombre "somatomamotropina coriónica humana".
-- El recorrido completo por la anatomía del ovario y el útero se resumió a lo que importa para el ciclo de las hormonas, en vez de repetirlo como una clase de anatomía.
-- Volver a explicar los receptores GPCR y la contracción por calcio (ya en el Cap. 1 y el Cap. 4); aquí solo se menciona aplicado a la oxitocina y al músculo del útero.
 
 **La idea para recordar: la grasa del cuerpo y la insulina pesan mucho en las hormonas sexuales, en la pubertad, en la testosterona del hombre y en el SOP.**
 

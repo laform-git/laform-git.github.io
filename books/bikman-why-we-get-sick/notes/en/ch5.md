@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 5 (transcript). This is the "solutions" lecture referenced as an open thread across Ch.1–4 — diagnostic tests, then the four intervention levers: drugs, exercise, surgery, and diet.*
 
-**In plain words:** this is the "what to do" chapter. It lists the tests that can show insulin resistance, from simple home checks (a tape measure, certain skin changes) to blood tests, and gives Bikman's number targets. It then ranks the diabetes drugs as he sees them, covers exercise and surgery, and argues that cutting carbohydrate is the most effective single step for people who are insulin resistant. Where large studies disagree with him, that is marked next to the claim.
+**In brief:** this is the "what to do" chapter. It lists the tests that can show insulin resistance, from simple home checks (a tape measure, certain skin changes) to blood tests, and gives Bikman's number targets. It then ranks the diabetes drugs as he sees them, covers exercise and surgery, and argues that cutting carbohydrate is the most effective single step for people who are insulin resistant. Where large studies disagree with him, that is marked next to the claim.
 
 **Words in this note:**
 - **HOMA-IR**: a score calculated from fasting sugar and fasting insulin to estimate insulin resistance
@@ -76,7 +76,7 @@ Of Ch.1's three primary causes (stress, inflammation and too much insulin), Bikm
 **Metformin** (mixed)
 
 - Truly improves insulin sensitivity (muscles take up more sugar, the liver puts out less).
-- **But:** it works partly by slightly impairing the mitochondria (the cell's power plants). In someone who exercises regularly, it directly blunts what exercise does for both mitochondrial health AND insulin sensitivity. A real tension: the drug and the best lifestyle step partly cancel each other out. 🟢 In older adults, metformin blunted the gains in insulin sensitivity and in muscle mitochondrial function that exercise brings (Konopka 2019).
+- **But:** it works partly by slightly impairing the mitochondria (the cell's energy producers). In someone who exercises regularly, it directly blunts what exercise does for both mitochondrial health AND insulin sensitivity. A real tension: the drug and the best lifestyle step partly cancel each other out. 🟢 In older adults, metformin blunted the gains in insulin sensitivity and in muscle mitochondrial function that exercise brings (Konopka 2019).
 - Lifestyle change alone works more than 2 times better in randomized trial data. Bikman gives this as a reason to seriously question making this drug the default for an active person.
 
 **GLP-1 agonists (semaglutide/Ozempic, liraglutide and others)** (mixed, depends on the dose)
@@ -120,8 +120,8 @@ Of Ch.1's three primary causes (stress, inflammation and too much insulin), Bikm
 
 **Liposuction, with a specific study that extends the Ch.2 finding:**
 
-- Removing up to **44%** of the belly fat under the skin produced **no improvement in any measure of metabolic health.** This supports the idea that the *size* of fat cells, not their number, is what really matters. 🟢 In 15 obese women, belly liposuction did not change insulin sensitivity, blood pressure, blood fats or inflammation markers 10–12 weeks later (Klein 2004); 🟡 the explanation about fat cell size is interpretation.
-- The same logic of fat moving elsewhere as before: fat grows back in other places (arms, buttocks, hips) if eating habits do not change, because the underlying insulin and energy pressure to store fat somewhere has not been dealt with. 🟡 In the one randomized trial, fat came back mainly in the belly (Hernandez 2011).
+- Removing up to **44%** of the abdominal fat under the skin produced **no improvement in any measure of metabolic health.** This supports the idea that the *size* of fat cells, not their number, is what really matters. 🟢 In 15 obese women, abdomen liposuction did not change insulin sensitivity, blood pressure, blood fats or inflammation markers 10–12 weeks later (Klein 2004); 🟡 the explanation about fat cell size is interpretation.
+- The same logic of fat moving elsewhere as before: fat grows back in other places (arms, buttocks, hips) if eating habits do not change, because the underlying insulin and energy pressure to store fat somewhere has not been dealt with. 🟡 In the one randomized trial, fat came back mainly in the abdomen (Hernandez 2011).
 
 ## Diet — The Core Intervention
 
@@ -181,17 +181,6 @@ B. *The two can partly work against each other at the level of mechanism describ
 C. Metformin should always come before exercise, since it is a more "precise" treatment
 
 *Why B: this is a real, specific tension in the mechanism that Bikman raises.*
-
-## Open Threads
-
-- **Intermittent fasting** (eating only within set hours, or skipping meals on purpose) was mentioned as combining low energy and low insulin, but was only briefly introduced at the end of this part of the transcript; probably expanded in a later part not yet provided.
-- Whether fasting free fatty acid tests (FFA, also called NEFA) are available.
-
-## Left Out of This Note
-
-- Personal stories: Bikman's example of cross-country skiing and mountain life in Utah, and his comments on being a "religious man" who studies the Old Testament.
-- The full story of Daniel from the Old Testament was cut down to its factual claim, with a fitting caution (not randomized; people chose for themselves, so it is not a real "study"), rather than retold in full.
-- Material repeated from Ch.1–4: the general definitions of fat cells swelling vs. multiplying, and the general nitric oxide and fight-or-flight mechanisms (only referred to where they bear directly on the 3-hour and 6-hour timing advice).
 
 **The point to remember: the simplest tests can show insulin resistance early, and the most powerful single fix is eating in a way that keeps insulin low.**
 

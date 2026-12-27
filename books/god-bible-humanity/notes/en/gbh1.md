@@ -100,14 +100,6 @@ If God is an object, he becomes optional, and then easy to dismiss. If God is th
 
 **Barron's point in one line: God is not the biggest thing in the room. He is the reason there is a room.**
 
-## 10 · Open Threads
-
-- Lecture 2 picks up right worship: if God needs nothing, why sacrifice?
-- Possible side note: the Septuagint rendering ho on in Exodus 3:14 and its place in the Fathers.
-- Faith Journal: revisit the "anti-grasping / anti-hiding" pair in a week and ask which one you do more.
-
-**Socratic question:** If God does not need you, why does the Bible say he calls you by name?
-
 ## 11 · Series Navigation
 
 Hub: [[GBH-0 God, the Bible and Humanity (Series Hub)]] · Next: [[GBH-2 Right Praise and Sacrifice]]

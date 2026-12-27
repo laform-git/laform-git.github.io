@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology" (Esenciales de Endocrinología), Clase 3 (transcripción). Es la primera clase dedicada a una sola glándula; aplica directamente a la tiroides el esquema de los tres niveles del Cap. 2 y la clasificación de hormonas del Cap. 1.*
 
-**En palabras sencillas:** esta clase explica la tiroides, la glándula del cuello cuya hormona llega a todas las células y marca qué tan rápido trabajan. La tiroides necesita yodo de la comida para fabricar su hormona. Fabrica sobre todo T4, que los tejidos convierten en T3, la forma activa. Con la TSH y la hormona de tiroides se puede saber si la glándula va acelerada o lenta, y dónde está la falla. También explica Graves, Hashimoto y el bocio. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica la tiroides, la glándula del cuello cuya hormona llega a todas las células y marca qué tan rápido trabajan. La tiroides necesita yodo de la comida para fabricar su hormona. Fabrica sobre todo T4, que los tejidos convierten en T3, la forma activa. Con la TSH y la hormona de tiroides se puede saber si la glándula va acelerada o lenta, y dónde está la falla. También explica Graves, Hashimoto y el bocio. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **TPO**: tiroperoxidasa, una enzima que la tiroides usa para fabricar su hormona
@@ -130,15 +130,6 @@ A. La T4 es un desecho del metabolismo que no sirve para nada
 B. \* La T4 funciona sobre todo como una reserva que circula en la sangre y que los tejidos (músculo, grasa, hígado, etc.) pueden convertir en T3 activa ahí mismo, según lo que necesiten. Eso explica por qué se fabrica tanta en comparación con lo poco que hace por sí sola
 C. La T4 y la T3 hacen exactamente lo mismo y la diferencia de cantidad no importa
 *Por qué B: así la proporción de 20 a 1 se entiende como un diseño a propósito (un sistema de activación repartido en los tejidos) y no como una paradoja o un desperdicio; también explica por qué importa medir la T4 en la sangre aunque por sí sola casi no actúe.*
-
-## Temas abiertos
-- **Clase sobre las glándulas suprarrenales**: es la siguiente glándula; usará la misma tabla de los tres niveles con el cortisol, la ACTH y la CRH.
-- La teoría "costera" del Dr. Stephen Cunnane (el yoduro y los omega-3 habrían impulsado la evolución del cerebro humano): se menciona de pasada, él mismo dice que es teórica, y no se desarrolla más en esta clase.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: la anécdota de Bikman sobre su propia biopsia de grasa (sus estudiantes le sacaron grasa de la panza), su chiste sobre Canadá y Jordan Peterson, y la forma larga de contar los casos clínicos.
-- El caso de la tiroides acelerada por la carne molida se resumió a sus datos clave, en vez de contarse completo.
-- Lo que ya se vio en los Cap. 1–2: cómo funcionan los receptores GPCR en general (aquí solo se menciona para el receptor de TSH) y la idea general de hormona pegada y suelta (aquí solo se aplica a la proteína que transporta la tiroxina, añadiendo como dato nuevo el reparto 80/10/10 entre las proteínas transportadoras).
 
 **La idea para recordar: la hormona de tiroides marca el ritmo de cada célula, y sin yodo en la comida la tiroides no puede fabricarla.**
 

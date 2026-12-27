@@ -4,7 +4,7 @@
 
 *Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Clase 4 (transcripción). Nota de la serie: Cap. 1 a Cap. 8 del mismo curso; aquí Lugavere pasa de los nutrientes a las cosas de fuera alrededor de la comida.*
 
-**En palabras sencillas:** esta clase pasa de qué comer a cuándo comerlo. Lo primero sigue siendo la calidad de la comida; la hora es solo un ajuste fino. El cuerpo tiene relojes que se ponen a tiempo con la luz y con la hora de comer, y comer más temprano en el día parece ayudar al azúcar y a la presión. El ayuno no es mágico para bajar grasa y tiene costos reales (músculo, vida social). Para la proteína importa sobre todo la cantidad total del día, no la hora exacta. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase pasa de qué comer a cuándo comerlo. Lo primero sigue siendo la calidad de la comida; la hora es solo un ajuste fino. El cuerpo tiene relojes que se ponen a tiempo con la luz y con la hora de comer, y comer más temprano en el día parece ayudar al azúcar y a la presión. El ayuno no es mágico para bajar grasa y tiene costos reales (músculo, vida social). Para la proteína importa sobre todo la cantidad total del día, no la hora exacta. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **IGF-1**: factor de crecimiento similar a la insulina tipo 1, por medio del cual actúa la hormona del crecimiento
@@ -44,7 +44,7 @@ Esta clase es el puente práctico entre "qué comer" (Cap. 1 a Cap. 3) y "cuánd
 - ✅ Los estudios compararon horarios como de 2 PM a 10 PM con horarios más tempranos; la ART temprana parece dar lo más.
 
 ## Lo que la ART temprana parece hacer (y no hacer)
-- ✅ Con las mismas calorías, cenar más temprano va junto con mejor control del azúcar y menos presión (la de arriba). (El estudio más conocido: en hombres con prediabetes, 5 semanas comiendo en un rato temprano de 6 horas, cenando antes de las 3 p. m. y con comida calculada para no cambiar de peso, mejoraron cómo funcionaba la insulina, la presión y el daño por oxidación; Sutton 2018.)
+- ✅ Con las mismas calorías, cenar más temprano se asocia con mejor control del azúcar y menos presión (la de arriba). (El estudio más conocido: en hombres con prediabetes, 5 semanas comiendo en un rato temprano de 6 horas, cenando antes de las 3 p. m. y con comida calculada para no cambiar de peso, mejoraron cómo funcionaba la insulina, la presión y el daño por oxidación; Sutton 2018.)
 - 🟢 Lo de Lugavere sobre lo justo: "cenar más temprano" es algo sencillo, que no depende del idioma, para personas que no tienen acceso a comida más sana.
 - ✅ **Peso y cómo está hecho el cuerpo: no le gana a controlar las calorías normal.** El AI no es un método mágico para bajar grasa y los estudios no apoyan venderlo así; lo que vale es que sirve como una barrera que controla las calorías con poco esfuerzo. (En un estudio al azar de 12 meses, comer menos calorías en un horario de 8 a. m. a 4 p. m. no hizo bajar de peso bastante más que comer las mismas pocas calorías sin horario; Liu 2022.)
 - ✅ Comer muy de noche: da más hambre al día siguiente y, poquito pero de forma clara, baja la energía que se gasta al día siguiente (un estudio "del año pasado"; no se nombra; lo más seguro es que sea Vujović 2022, un estudio muy controlado en el que las mismas personas probaron los dos horarios, en adultos con sobrepeso u obesidad, que encontró que cenar tarde dio más hambre y bajó la energía gastada estando despierto).
@@ -64,7 +64,7 @@ Esta clase es el puente práctico entre "qué comer" (Cap. 1 a Cap. 3) y "cuánd
 
 ## El ayuno como un estrés que fortalece (hormesis)
 - ✅ **Hormesis**: un estrés que hace daño en dosis altas pero fortalece en dosis bajas. Sus ejemplos: el ejercicio, el calor del sauna, las sustancias con que se defienden las plantas en la comida fresca ("lo que no te mata te hace más fuerte").
-- ✅ El ayuno se presenta como hormesis: prende genes y caminos que van con comer menos calorías y con vivir más.
+- ✅ El ayuno se presenta como hormesis: activa genes y caminos que van con comer menos calorías y con vivir más.
 - 🟡 Lo del cerebro se basa en el investigador de los NIH "Mark Matson" (así escrito en la transcripción; es Mark Mattson, quien por años dirigió un laboratorio de neurociencias del Instituto Nacional sobre el Envejecimiento de EE. UU.; vea de Cabo y Mattson 2019): en animales, el ayuno sube el BDNF (una proteína que ayuda a las neuronas a crecer) y otras proteínas que ayudan a que nazcan neuronas y a que el cerebro cambie y se adapte. Lugavere insiste en que mucho de esto es trabajo en animales.
 - 🟢 Cuidado: el estrés total que se aguanta tiene un límite (estrés que no se quita, mucho café, poco sueño, ejercicio seguido); agrega el ayuno sabiendo eso y decide primero si tu meta es bajar grasa o ganar músculo.
 
@@ -89,7 +89,7 @@ Esta clase es el puente práctico entre "qué comer" (Cap. 1 a Cap. 3) y "cuánd
 - 🟢 La proteína llena y cuesta llegar a la meta, así que los licuados son una herramienta válida.
 
 ## La hora y el sueño
-- ✅ No comas muy cerca de la hora de dormir; puede estorbar el sueño. Las dietas que bajan la inflamación y con poca comida procesada van junto con dormir mejor.
+- ✅ No comas muy cerca de la hora de dormir; puede estorbar el sueño. Las dietas que bajan la inflamación y con poca comida procesada se asocian con dormir mejor.
 - 🟢 La proteína antes de dormir (por ejemplo, un licuado) parece ayudar a recuperarse a los que compiten en fitness, pero para casi toda la gente él lo llama "buscarle tres pies al gato".
 - 🟡 **El calor de digerir la proteína:** cerca del 30 % de las calorías de la proteína se gastan en digerirla, y eso da calor, mientras el cuerpo quiere enfriarse para dormir. Es la idea de Satchin Panda; Lugavere dice que no ha visto pruebas que la apoyen.
 
@@ -136,19 +136,6 @@ A. El cuerpo solo puede usar unos 30 g a la vez, así que lo demás se desperdic
 B. Lo mejor es comer la proteína en una sola comida en la noche
 C. \* El límite de 30 g es un mito; lo que más importa es la proteína total del día (por lo menos cerca de 1.6 g/kg para los que entrenan), mejor repartida igual
 *Por qué C: dice que el tope de 30 g es un mito, que el cuerpo usa cualquier cantidad y pone el total como lo más importante.*
-
-## Temas abiertos
-- **Pruebas de los estudios de ART temprana:** se mencionan estudios en general, ninguno con nombre en la clase; arriba ya se citan los estudios clave (Sutton 2018; Liu 2022).
-- **AI y testosterona en hombres:** un solo estudio sin nombre, lo más seguro Moro 2016 (34 hombres que hacían pesas, 8 semanas); chico y sin repetir, así que sigue sin resolverse.
-- **Proteína antes de dormir contra la temperatura del sueño (idea de Panda):** no ha visto pruebas; sin resolver.
-- **Datos de Mattson en animales sobre el BDNF:** no se ve qué tanto sirven para personas.
-- **Clases que siguen:** el Cap. 5 Dietary Tailoring y el Cap. 6 Nutrition Controversies podrían volver a la proteína y el ayuno.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: su desvío sobre el bocadito de entrada (amuse-bouche) de la cocina francesa, su propia historia entrenando en ayunas, lo de los lugares sin comida sana y de quienes no hablan inglés más allá del único punto sobre lo justo.
-- Recordatorios repetidos sobre la proteína y el ir y venir entre libras y kilos.
-- Explicaciones generales del reloj del cuerpo y la hormesis más allá de lo que dijo la clase.
-- El sauna como ejemplo de hormesis se dejó en una línea; el lenguaje de vista general "a 30,000 pies".
 
 **La idea para recordar: primero qué comes y cuánta proteína; después, comer más temprano y de forma constante es un buen ajuste.**
 

@@ -1,6 +1,6 @@
 # Magnesium and Glucose
 
-*Magnesium is a required helper for insulin to work. Low magnesium worsens insulin resistance, and high blood sugar drains magnesium — a loop. Topping up helps mainly if you're low.*
+*Insulin cannot work properly without magnesium. Low magnesium worsens insulin resistance, and high blood sugar drains magnesium — a loop. Supplementing helps mainly when there is a deficiency.*
 
 ## Why This Matters
 
@@ -111,11 +111,6 @@ A. \* It delivers very little elemental magnesium per dose; it's designed for br
 B. It raises blood sugar
 
 C. It isn't absorbed at all
-
-## Open Threads
-
-- Would an RBC magnesium test be worth adding at a future draw?
-- Does a citrate/malate form add anything on top of berberine + diet for HbA1c?
 
 ---
 

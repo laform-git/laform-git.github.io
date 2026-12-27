@@ -163,14 +163,3 @@ A. La afirmación de que Tomás probó que hay exactamente un diseñador contand
 B. \* Un fundamento más profundo en la causalidad formal: el propósito se apoya en la inteligibilidad, que toda ciencia presupone, y la inteligibilidad objetiva apunta a una inteligencia primordial (Ratzinger, Wigner)
 C. Un repliegue a la sola fe, ya que la razón no puede tratar el diseño
 *Por qué B: Barron pasa de "las cosas actúan hacia fines" a "el mundo es inteligible en todos los niveles", algo que un diseñador local no explicaría.*
-
-## Hilos abiertos
-- **Cómo deben ser el motor inmóvil, el ser necesario y la inteligencia que gobierna** (acto puro, y por qué merece el nombre de "Dios") se promete para el Cap. 3 Los atributos de Dios.
-- **Jung y el consensus gentium:** verificar dónde usa Jung la frase; es anterior a él.
-- **La prueba de Gödel** solo se esboza; la versión formal real usa lógica modal y es más técnica de lo que se presenta.
-- **Fuente de "Todo lo que puede ser conocido o entendido es menos que Dios mismo":** no se cita en la lección.
-
-## Lo que se dejó fuera de esta nota
-- La mayor parte de las anécdotas del cráneo y del púlpito (se conservaron solo las conclusiones), el chiste sobre Liam Neeson y la cadena psicológica de "por qué estamos aquí" más allá de una línea.
-- Las repeticiones de Hitchens como contrapunto y de "podríamos hacer un curso entero sobre esto".
-- Eslabones causales adicionales en los ejemplos del café y del estudio (ingenieros, fabricantes de las cámaras) más allá de lo que muestra la estructura.

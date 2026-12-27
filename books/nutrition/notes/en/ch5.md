@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 5 (transcript). Fifth of eight chapters; builds on the protein, satiety, and ultra-processed-food material from earlier lectures and shifts from "what to eat" to "how to fit it to your goal."*
 
-**In plain words:** no single food and no named diet is the secret; the eating pattern you can keep up for most of your life is. Lugavere reviews the popular diets (carnivore, paleo, vegan, Mediterranean, keto, DASH, MIND) and the evidence for each. For losing fat, he gives a simple way to work out a calorie target and a protein floor, and stresses losing slowly, keeping up strength training, and moving more during the day so you lose fat and not muscle.
+**In brief:** no single food and no named diet is the secret; the eating pattern you can keep up for most of your life is. Lugavere reviews the popular diets (carnivore, paleo, vegan, Mediterranean, keto, DASH, MIND) and the evidence for each. For losing fat, he gives a simple way to work out a calorie target and a protein floor, and stresses losing slowly, keeping up strength training, and moving more during the day so you lose fat and not muscle.
 
 **Words in this note:**
 - **DASH**: a diet designed to lower blood pressure
@@ -147,19 +147,6 @@ A. Replace lifting with long cardio sessions to maximize calorie burn
 B. Drop carbohydrates to near zero so the body burns fat faster
 C. \* Keep resistance training as hard as when building muscle, keep carbs and some fat in the diet, and raise daily NEAT such as walking
 *Why C: strength training tells the body to hold on to muscle, carbs fuel the lifting, and everyday movement burns calories without taking energy away from training.*
-
-## Open Threads
-- **The "significant risks" of a vegetarian diet** are promised "which we'll get into" but not explained here; probably a later chapter (check Ch.6 Nutrition Controversies).
-- **DASH details:** he says "we'll talk a little bit about what the DASH diet entails," but the transcript does not give details. 🟡
-- **Evidence for the "98 to 99% of diets fail" figure** is not given.
-- **The hormone effect of refeeds** is described as thin evidence; no study named.
-- **Possible links to Ch.4 Nutrient Timing and Ch.6 Nutrition Controversies** on carbs, spreading protein through the day, and oils.
-
-## What Was Deliberately Cut (Self-Audit)
-- Side-tracks: the comparison with the porn industry and with fitness "bro science," the aside about gym memberships, being "not great at math on the fly," and the polite questions and check-ins with the audience
-- Repeated points: "slower is better" and "adherence," said several times, are folded into single sections
-- Personal stories beyond the n=1 body-fat experiment: his age when he got interested in keto (16), and his friendship and meetings with Martha Clare Morris
-- The calculator step done with the audience; the arithmetic is kept in the table instead
 
 **The point to remember: pick a healthy way of eating you can enjoy for life, lose fat slowly with enough protein and strength training, and judge by results, not by rules.**
 

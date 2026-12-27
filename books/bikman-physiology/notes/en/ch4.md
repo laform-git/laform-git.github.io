@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 4 (transcript). Same lecturer and same course thread as Ch.1 to Ch.3; this lecture builds on the ion/calcium and skeletal-muscle machinery from earlier chapters and hands off to the endocrine lecture next.*
 
-**In plain words:** the heart is a pump with two sides: the right side sends blood to the lungs to pick up oxygen, and the left side sends that fresh blood to the whole body. The lungs work like bellows, pulling air in by changing pressure, and the blood carries oxygen out and carbon dioxide back. This lecture explains heart sounds, blood pressure numbers, what makes us breathe faster, and how a breathing test (spirometry) tells two kinds of lung problems apart.
+**In brief:** the heart is a pump with two sides: the right side sends blood to the lungs to pick up oxygen, and the left side sends that fresh blood to the whole body. The lungs work like bellows, pulling air in by changing pressure, and the blood carries oxygen out and carbon dioxide back. This lecture explains heart sounds, blood pressure numbers, what makes us breathe faster, and how a breathing test (spirometry) tells two kinds of lung problems apart.
 
 **Words in this note:**
 - **SERCA**: a pump that pulls calcium back so a muscle can relax
@@ -159,19 +159,6 @@ A. Stroke volume falls because the ventricle is overfilled, so cardiac output dr
 B. Only heart rate changes; stroke volume is fixed by the valves
 C. \* The extra stretch produces a stronger squeeze, so stroke volume rises, and with a higher heart rate, cardiac output (stroke volume × heart rate) goes up
 *Why C: Frank-Starling says "the more the filling, the stronger the squeeze," which automatically matches what goes out to what comes in.*
-
-## Open Threads
-- **The hormone disorders lecture:** Bikman says it comes next ("tomorrow") and will come back to autocrine signaling; it should expand on the signal types used in the preeclampsia example.
-- **Why the placenta releases free-floating VEGF receptors:** stated as unknown; no explanation offered.
-- **Other spirogram measures:** about a dozen exist; only vital capacity and FEV1 were covered. Residual volume is named but not explained.
-- **The shape of the oxygen-hemoglobin curve:** described in words only; no numbers (such as oxygen saturation values) given.
-
-## What Was Deliberately Cut (Self-Audit)
-- Repeated verbal scaffolding: restated learning goals, the "I'm invoking the lungs a lot" asides, and several retellings of the blood circuit.
-- Details of the grab-and-pull cycle: only referred to, since it was covered in Ch.3 (skeletal muscle).
-- Details of the comparisons: the fist-in-balloon and plate-on-wet-counter demonstrations were kept to one line each.
-- Detail on the automatic nervous system beyond its effects on the airways and heart rate, covered in Ch.2.
-- 🟡 Transcript slip: Bikman says "autonomic stimulation" for the placenta's VEGF effect, then describes it correctly as autocrine; treated here as autocrine.
 
 **The point to remember: the heart and lungs are one system that adjusts itself automatically, pumping harder when it fills more and breathing faster when the blood's chemistry changes.**
 

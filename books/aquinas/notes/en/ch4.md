@@ -145,17 +145,3 @@ A. They have different minds that agree perfectly
 B. \* Their relation alone: the Father is the one who begets, the Son the one begotten, while both share the one divine essence
 C. They are different modes in which the one God appears to us
 *Why B: difference in being or mind would make two gods (tritheism), and mere modes would be modalism; Aquinas locates the distinction purely in relation.*
-
-## Open Threads
-- **Creation as an act of will vs. the Son's procession as not willed:** Barron flags creation for the next lecture (Ch.5 Doctrine of Creation).
-- **Degrees of being** (why an angel is willed more good than a dog, and why Aquinas "likes the variety in creation"): promised for later.
-- **Angels:** introduced briefly as pure intellects; Aquinas as *Doctor Angelicus* and *Doctor Communis*.
-- **Filioque and the East:** the procession "from the Father and the Son" is asserted without the historical controversy.
-- **Sources of the attributed quotes** ("He enjoys Himself," *si comprehendis*): not given in the lecture; verify before quoting.
-
-## Left Out of This Note
-- Recap of Ch.3 (simplicity, immutability, eternity, knowledge) beyond one line.
-- Asides: Barron's drink-of-water pause, "if you have a year" on *De Trinitate*, extended golf and dinner-clothes riffs, the "you'd leave the room" illustration in full.
-- Repetitions of the image-making principle (he restates it three or four times).
-- Dante's line kept only as a closing image, not analyzed.
-

@@ -3,7 +3,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry" (en pantalla aparece como "Secrets of Big Pharma: How to Be a Smarter Patient"), Clase 1 (transcripción). Primera de ocho clases; cubre más o menos de 1800 a los años veinte del siglo XX. Transcripción completa: termina con un adelanto de la Clase 2 y "Muchas gracias".*
 
-**En palabras sencillas:** esta primera clase cuenta cómo nació la industria de las medicinas. Al principio no había reglas: cualquiera vendía remedios sin receta, sin pruebas y sin decir qué tenían. Las primeras grandes compañías crecieron vendiendo morfina, cocaína y hasta heroína como si fueran medicinas seguras. Las leyes llegaron tarde y suaves. Posner es periodista y abogado, no médico; varias de sus fechas no son exactas, y la revisión de fuentes las corrige. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta primera clase cuenta cómo nació la industria de las medicinas. Al principio no había reglas: cualquiera vendía remedios sin receta, sin pruebas y sin decir qué tenían. Las primeras grandes compañías crecieron vendiendo morfina, cocaína y hasta heroína como si fueran medicinas seguras. Las leyes llegaron tarde y suaves. Posner es periodista y abogado, no médico; varias de sus fechas no son exactas, y la revisión de fuentes las corrige. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ADN**: el código genético dentro de cada célula
@@ -152,20 +152,6 @@ A. Que la insulina la inventaron los propios científicos de Eli Lilly
 B. \* Que una medicina que salva vidas, cuya patente se vendió por $1, se volvió una fuente de dinero por mucho tiempo con control, ajustes y *evergreening*, y por eso todavía se discute el precio de la insulina
 C. Que las patentes de 17 años hacen imposible controlar una medicina por mucho tiempo
 *Por qué B: él compara la venta de la patente por $1 de los inventores con unos 40 años de control y con las discusiones de hoy sobre topes de precio; lo de patente contra distribución sale confuso en la transcripción.*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** termina con el adelanto de la Clase 2 y una despedida. Tres errores pequeños de transcripción, no que falte texto: "Kopp's Baby Fr[iend]", una frase perdida en "la causa de fondo de su [condición]" y un comentario sin terminar ("una industria que busca—").
-- **Fechas verificadas** en la revisión de octubre de 2026 (ver las revisiones de la evidencia arriba): fue Merck, no Bayer ni Schering, quien fabricó la primera morfina para vender; aspirina 1897/1899; heroína 1898 y de 2 a 3 veces la morfina; barbital 1903–04 antes del fenobarbital 1911–12. Siguen sin verificar: las 180,000 libras de Merck, lo de la inmigración de 1882, la muerte en el Escuadrón del Veneno y las fechas de Moody's.
-- **Patente de la insulina o distribución exclusiva:** resuelto: la Universidad de Toronto tenía la patente y Lilly tenía el derecho exclusivo de fabricarla para el continente americano.
-- **La pelea por los instructivos** (instructivos para los farmacéuticos, luego hojas desplegables): prometida para una clase posterior, probablemente el Cap. 4 Regulation Revolution.
-- **Valium y Xanax, Ritalin recetado de más:** adelantados, probablemente en el Cap. 5 Mother's Little Helper.
-- **La penicilina y el nacimiento "de verdad" de la industria moderna:** Cap. 2 Post-War Drug Boom.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios de paso y repeticiones: la idea del "ADN/molde" repetida muchas veces, la reflexión de "¿yo habría confiado en estas medicinas?", el chiste sobre los informes anuales de Bayer y Merck.
-- Detalles de las comidas del Escuadrón del Veneno y de las discusiones sobre conservadores, más allá de lo que explica la Ley de 1906.
-- Las cifras confusas del arranque de Pfizer ("$2,500 en ahorros de $1,000"), que solo se conservan señaladas.
-- La comparación con los cárteles y la lista de beneficios extra de las GLP-1, en no más de una línea cada una.
 
 **La idea para recordar: la industria nació vendiendo productos que creaban adicción, con más publicidad que ciencia, y las reglas siempre llegaron tarde.**
 

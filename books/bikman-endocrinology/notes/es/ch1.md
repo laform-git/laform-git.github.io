@@ -2,14 +2,14 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology" (Esenciales de Endocrinología), Clase 1 (transcripción). Es el mismo profesor de la serie "Why We Get Sick" (seis capítulos, carpeta de Ciencia Metabólica), pero es un curso aparte: trata de cómo funcionan las hormonas en general, no solo de la resistencia a la insulina. Serie nueva, notas nuevas.*
 
-**En palabras sencillas:** esta primera clase explica qué son las hormonas: mensajes químicos que un tejido le manda a otro. Hoy se sabe que casi todos los tejidos fabrican hormonas, no solo unas cuantas glándulas. Hay tres tipos de hormonas, y de qué están hechas decide cómo se guardan, cómo viajan en la sangre y cómo le dan el mensaje a la célula. También explica por qué solo la parte "suelta" de una hormona hace efecto. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta primera clase explica qué son las hormonas: mensajes químicos que un tejido le manda a otro. Hoy se sabe que casi todos los tejidos fabrican hormonas, no solo unas cuantas glándulas. Hay tres tipos de hormonas, y de qué están hechas decide cómo se guardan, cómo viajan en la sangre y cómo le dan el mensaje a la célula. También explica por qué solo la parte "suelta" de una hormona hace efecto. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **TRT**: terapia de reemplazo de testosterona
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
 - **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **StAR**: proteína que lleva el colesterol a la fábrica de hormonas de la célula
+- **StAR**: proteína que lleva el colesterol a la maquinaria hormonal de la célula
 - **IRS-1**: sustrato del receptor de insulina 1, el primer relevo de la señal de la insulina dentro de la célula
 - **PI3K**: enzima que pasa la señal de la insulina dentro de la célula
 - **AMP**: monofosfato de adenosina, señal de que a la célula le falta energía
@@ -48,7 +48,7 @@ Antes se pensaba que solo algunas glándulas fabricaban hormonas (la tiroides, l
 
 ## Cómo se fabrican las hormonas esteroideas
 - **El LDL es el camión de reparto**, no solo una señal de riesgo del corazón: lleva colesterol a los órganos sexuales y a la capa externa de las glándulas suprarrenales, justamente para que fabriquen hormonas esteroideas. 🟡 Revisión de la evidencia: el LDL es una forma de llevar el colesterol, pero no la única. Las células que fabrican esteroides también toman colesterol del HDL (por un receptor llamado SR-BI, una puerta para el colesterol), fabrican su propio colesterol y usan colesterol que tienen guardado; los ratones sin receptores de LDL siguen fabricando hormonas suprarrenales normalmente (Kraemer 2007; Miller 2011).
-- **La proteína StAR**, que está en las mitocondrias (las "fábricas de energía" de la célula), es el portero que mete el colesterol a la mitocondria para empezar a fabricar esteroides. ✅
+- **La proteína StAR**, que está en las mitocondrias (las productoras de energía de la célula), es el transportador que mete el colesterol a la mitocondria para empezar a fabricar esteroides. ✅
 - **La pregnenolona** es el primer producto: todas las hormonas esteroideas salen de esta misma molécula (la vitamina D es la excepción: se fabrica en la piel a partir del 7-dehidrocolesterol, no de la pregnenolona; Bikle 2014).
 - **Por qué no se pueden guardar:** como se disuelven en grasa, atraviesan cualquier pared de la célula; una bolsita para guardarlas no podría retenerlas aunque la célula quisiera. Es una limitación química, no una decisión del diseño. ✅
 
@@ -92,13 +92,6 @@ A. Las hormonas esteroideas cambian más despacio que la insulina porque tardan 
 B. \* Como las hormonas esteroideas no tienen una reserva ya fabricada en bolsitas (a diferencia de la insulina), su nivel en la sangre depende totalmente de cuánto se está fabricando en ese momento. Así, un cambio repentino en la señal (por ejemplo, la hormona ACTH que manda fabricar cortisol) se convierte enseguida en un cambio en la producción, sin una reserva guardada que lo suavice, como sí pasa con la insulina
 C. No hay una diferencia importante en la velocidad de respuesta entre los dos tipos de hormonas
 *Por qué B: sale directamente de la diferencia en cómo se guardan, que se explicó en esta clase; sin reserva, la producción sigue a la señal de forma más directa e inmediata.*
-
-## Temas abiertos
-- **Cómo funciona la retroalimentación positiva en la ovulación y el embarazo**: se nombra pero no se explica en esta clase; queda para más adelante en la serie.
-- **Clase sobre la glándula tiroides**: es el siguiente tema principal y usará directamente la idea de hormona pegada y suelta de esta clase.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: la forma de Bikman de presentar la banda de jazz músico por músico, y su mención de su curso anterior "Basics in Biology".
 
 **La idea para recordar: cada tejido del cuerpo manda mensajes con hormonas, y de qué está hecha cada hormona decide cómo viaja y cómo da su mensaje.**
 

@@ -4,15 +4,6 @@
 
 ---
 
-## Production Notes
-
-- One background per 2–3 lines (calmer, documentary feel), not a change on every phrase.
-- Spoken close: "Get to know the Church." Final card: "The Church. Get to know her."
-- Video file goes to the series VIDEOS subfolder in the vault; embedded in CHURCH-00 Introduction.
-- 261101 · v1 rendered: 1:40, vertical, synthetic narrator (Piper “ryan”), 7 backgrounds. File: CHURCH-00 Trailer - Get to Know the Church.mp4
-- Spanish version after the English review is locked.
-- 261102 · Spanish v2 rendered: 2:05, female narrator (Piper es_MX "claude"), close "Conoce la historia de tu Iglesia". Script: [[IGLESIA-00 Tráiler - Conoce la historia de tu Iglesia]]
-
 ---
 
 ## Script

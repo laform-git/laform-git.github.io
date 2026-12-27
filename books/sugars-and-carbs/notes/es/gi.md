@@ -1,21 +1,8 @@
----
-notion_id: 42596425-0866-814e-a090-ea6a5c75d392
-Open in Notion: https://app.notion.com/p/425964250866814ea090ea6a5c75d392
-topic: NUTRITION
-date: 2026-11-27
-source: "Tablas internacionales de IG de Atkinson 2008 (vía Linus Pauling Institute); Harvard Health; Livesey 2003; OMS"
-destination: 04-HEALTH/NUTRITION/02 SUGARS & CARBS
-reviewed: false
-tags: [nutrition, glycemic-index, glycemic-load, blood-sugar, carbohydrates, insulin, es]
-aliases:
-  - "Índice glucémico"
-  - "IG y CG — alimentos buenos y malos"
----
 # Índice glucémico — lo bueno y lo malo
 
 *Qué significan el índice y la carga glucémica, qué alimentos comunes son altos, medios y bajos, cómo frenar un pico y dónde engañan los números.*
 
-**En palabras sencillas:** el índice glucémico (IG) dice qué tan rápido un alimento sube el azúcar en la sangre comparado con la glucosa pura. La carga glucémica (CG) también cuenta cuánto carbohidrato trae una porción normal, así que es el número más útil. Bajo suele ser mejor, pero no siempre: hay alimentos de IG bajo que son chatarra, y alimentos de IG alto que están bien en porciones normales.
+**En resumen:** el índice glucémico (IG) dice qué tan rápido un alimento sube el azúcar en la sangre comparado con la glucosa pura. La carga glucémica (CG) también cuenta cuánto carbohidrato trae una porción normal, así que es el número más útil. Bajo suele ser mejor, pero no siempre: hay alimentos de IG bajo que son chatarra, y alimentos de IG alto que están bien en porciones normales.
 
 ## 1 · Los dos números
 

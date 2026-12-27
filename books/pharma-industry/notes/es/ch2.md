@@ -3,7 +3,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry", Clase 2 (transcripción). Segunda de ocho clases; sigue del Cap. 1 Snake Oil Origins y prepara el Cap. 3 Selling Sickness. Transcripción completa: termina con un adelanto de la siguiente clase (los "líderes de opinión"), como es su estilo de charla continua.*
 
-**En palabras sencillas:** en esta clase llega la ciencia de verdad. Durante la Segunda Guerra Mundial, el gobierno, las universidades y las compañías trabajaron juntos, sin patentes, para fabricar penicilina en grande. Después, las compañías aprendieron a ganar con las patentes: sacar copias de sus propias medicinas, anunciarse con los médicos y aprovechar huecos de la ley. Posner ve aquí el origen de casi todo lo que define a la industria de hoy. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** en esta clase llega la ciencia de verdad. Durante la Segunda Guerra Mundial, el gobierno, las universidades y las compañías trabajaron juntos, sin patentes, para fabricar penicilina en grande. Después, las compañías aprendieron a ganar con las patentes: sacar copias de sus propias medicinas, anunciarse con los médicos y aprovechar huecos de la ley. Posner ve aquí el origen de casi todo lo que define a la industria de hoy. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **USDA**: Departamento de Agricultura de EE. UU.
@@ -125,7 +125,7 @@ Ideas para estudiar, no indicaciones médicas. Las preguntas del "paciente más 
 A. Pfizer bajó los precios por su cuenta para caer bien
 B. \* El gobierno prohibió que alguien la patentara, así que una docena de fabricantes competían con el mismo producto
 C. La penicilina resultó funcionar menos que las sulfas
-*Por qué B: Posner lo presenta como un libre mercado de libro: sin patente, muchos fabricantes y mucha demanda, el precio baja, y a las compañías no les gustaban las ganancias tan chicas.*
+*Por qué B: Posner lo presenta como un libre mercado de libro: sin patente, muchos fabricantes y mucha demanda, el precio baja, y a las compañías no les gustaban las ganancias tan pequeñas.*
 
 **2. Con las leyes de los años cincuenta que describe Posner, ¿qué hizo posibles y rentables los antibióticos de copia?**
 A. \* Los jueces decidieron que una molécula química cambiada se puede patentar, y la Ley de 1938 no pedía pruebas de que funcionara, así que las versiones con cambios pequeños se podían patentar y vender como mejores
@@ -144,19 +144,6 @@ A. La investigación era lo que más se llevaba, así que los precios altos se j
 B. \* La publicidad era cerca de la mitad del gasto y la investigación cerca de un tercio, así que la defensa de "necesitamos ganancias para investigar" exagera cuánto pesa la investigación
 C. Cumplir con las reglas se llevaba la mayor parte del presupuesto
 *Por qué B: sus cifras aproximadas ponen la publicidad cerca de 50% y la investigación cerca de 30%, y dice que la publicidad más la recompra de acciones todavía le ganan a la investigación hoy.*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** termina con el adelanto del Cap. 3 sobre los "líderes de opinión", como es su estilo continuo.
-- **La cifra de 600%:** ¿ingresos de la industria o de Pfizer? Y "80% de los ingresos" o "80% de las ganancias" por la tetraciclina. Verificar en *Pharma* (el libro).
-- **La relación del ácido cítrico de Pfizer** con fermentar en tanques profundos: resuelto; Pfizer fermentaba moho para el ácido cítrico desde 1919.
-- **Bayer y el paracetamol** y lo de **Moody's 1909/1929**: siguen sin verificar. **Thorazine/Miltown:** resuelto (medicina para la psicosis de 1950–54 contra tranquilizante de 1955).
-- **Adelantado para clases posteriores:** el Congreso y la pelea por los antibióticos combinados, Arthur Sackler y la historia del OxyContin, la comparación de "sin patente" con el COVID (Cap. 8), cómo creció el DSM (el manual de diagnósticos de salud mental) y el Xanax para los ataques de pánico, los anuncios dirigidos al público (EE. UU. es "uno de dos países"), los "líderes de opinión".
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- La historia de Posner sobre un debate en Oxford (su lado ganó 10 a 1 entre los estudiantes contra un exjefe de la FDA y el director médico de Pfizer), que aquí solo se menciona.
-- Repeticiones: la clase vuelve a contar varias veces la historia de la penicilina, la cifra de 600% y la lista resumen ("enormes centros de investigación, distribución en todo el mundo, gran poder para presionar a los políticos...").
-- La comparación con la presión de Google y Facebook sobre los políticos y el comentario sobre la "puerta giratoria" de los contratistas de armas.
-- El contenido detallado del adelanto del Cap. 3 (límites de presión alta, DSM, "líderes de opinión"), guardado para la nota de ese capítulo, más allá de las menciones cortas de arriba.
 
 **La idea para recordar: la penicilina mostró lo que se logra trabajando juntos y sin patentes; después, las patentes cambiaron las reglas del juego.**
 

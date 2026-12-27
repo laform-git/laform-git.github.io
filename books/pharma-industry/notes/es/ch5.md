@@ -3,7 +3,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry" (él lo llama "The Secrets of Big Pharma: How To Be a Better Patient"), Clase 5 (transcripción). Quinta de ocho clases; regresa desde 1962, el año de Kefauver con el que terminó el Cap. 4, a la "calma química" de los años cincuenta y avanza hasta la época de los opioides, para luego pasar al Cap. 6 sobre cómo se compró a los políticos. Transcripción completa: termina con el adelanto de Posner de la siguiente clase.*
 
-**En palabras sencillas:** esta clase une todo el curso. Posner muestra un mismo método en varias olas de pastillas: tranquilizantes, anfetaminas, hormonas para la menopausia y, después, los opioides. El método es tomar algo normal de la vida (estrés, cansancio, peso, envejecer, dolor), presentarlo como enfermedad, vender una pastilla como solución segura y callar lo de la dependencia. Por años, la publicidad se dirigió sobre todo a las mujeres. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase une todo el curso. Posner muestra un mismo método en varias olas de pastillas: tranquilizantes, anfetaminas, hormonas para la menopausia y, después, los opioides. El método es tomar algo normal de la vida (estrés, cansancio, peso, envejecer, dolor), presentarlo como enfermedad, vender una pastilla como solución segura y callar lo de la dependencia. Por años, la publicidad se dirigió sobre todo a las mujeres. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ADN**: el código genético dentro de cada célula
@@ -155,20 +155,6 @@ A. Los libros de especialistas famosos se pueden creer sin preguntar
 B. \* Revisar quién pagó: Wyeth pagó el libro, el consultorio y las giras, y la familia escondió un diagnóstico de cáncer de mama que podía afectar las ventas
 C. Los síntomas de la menopausia siempre se tratan mejor con TRH de por vida
 *Por qué B: el que pagaba a escondidas y el daño que se tapó son el punto de Posner; hoy la TRH se usa por un tiempo limitado en vez de "para siempre".*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** termina con el adelanto de Posner de la siguiente clase (cómo se compró a los políticos, cómo se fueron debilitando las protecciones). El archivo de Dropbox de la Clase 6 tiene el mismo texto que la Clase 5, así que el Cap. 6 todavía necesita su propia transcripción.
-- **La carta sobre la adicción a los opioides:** verificado: Porter y Jick, NEJM 1980, 4 adicciones entre 11,882 pacientes tratados con opioides (39,946 expedientes revisados) (ver la revisión de la evidencia arriba).
-- **De dónde salió el Thorazine:** verificado: investigación de medicinas para la alergia en Rhône-Poulenc (1950); Laborit fue el cirujano; las fenotiazinas se usaron antes contra la malaria.
-- **Las cifras de dependencia a las benzodiacepinas** (70%, 65%, más de la mitad) no tienen estudios identificados.
-- **Cómo se compró a los políticos** (el funcionario de la FDA que se fue a Purdue, la "puerta giratoria") se promete para el Cap. 6.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- El comentario de Posner al principio sobre el audiolibro de 23 horas y lo selectivo del curso.
-- El comentario sobre los derechos de las fotos de Getty de la obra de Dalí y la suposición de que era "arte de millones de dólares".
-- La reacción de Trisha a los anuncios de Valium y el chiste de Posner sobre Marcus Welby.
-- Las veces que se repite la idea de "convertir el malestar en enfermedad"; se conservó una vez en El método.
-- Historias personales de padres que perdieron a sus hijos por el OxyContin, más allá de la línea sobre el número de muertes.
 
 **La idea para recordar: cuando te ofrezcan una pastilla para algo normal de la vida, pregunta por la dependencia y por opciones sin medicina.**
 

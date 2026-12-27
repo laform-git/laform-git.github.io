@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 7 (transcript, subtitle "Achieving Antifragility"). Builds on the MIND diet, hormesis, food-matrix and cholesterol material from earlier lectures in this course.*
 
-**In plain words:** metabolic health means the body handles fuel well, and most US adults fall short even when their weight is normal. Doctors check five things: blood fats, "good" cholesterol, waist size, blood pressure and fasting blood sugar, and exercise, especially strength training, improves all five. The second half gives a short shopping list of "genius foods" (berries, nuts, cabbage-family vegetables, leafy greens, grass-fed meat, eggs, dark chocolate, olive oil, oily fish, avocados) to buy again and again, rather than eating "everything in moderation."
+**In brief:** metabolic health means the body handles fuel well, and most US adults fall short even when their weight is normal. Doctors check five things: blood fats, "good" cholesterol, waist size, blood pressure and fasting blood sugar, and exercise, especially strength training, improves all five. The second half gives a short shopping list of "genius foods" (berries, nuts, cabbage-family vegetables, leafy greens, grass-fed meat, eggs, dark chocolate, olive oil, oily fish, avocados) to buy again and again, rather than eating "everything in moderation."
 
 **Words in this note:**
 - **HDL**: high-density lipoprotein, the "good" cholesterol carrier
@@ -34,7 +34,7 @@ Lugavere says **93% of US adults have some kind of metabolic problem** (his figu
 | **Elevated blood pressure** | Drivers: chronic stress, excess sugar, and (in roughly 15% of people, "I believe") sodium sensitivity (🟡 estimates are higher: about 51% of people with hypertension and 26% without; Armando 2015). Potassium and other minerals matter too. | Meta-analyses: as effective as medication for lowering hypertension (network meta-analysis of 391 trials; Naci 2019) |
 | **High fasting blood sugar** | Aim below 99 mg/dL, ideally lower. Above that lies prediabetes, then type 2 diabetes. | Resistance training gives insulin-independent glucose uptake: muscles act "like a sponge" for blood sugar after a session |
 
-(A few terms from the table: triglycerides are the main fat in the blood; HDL is high-density lipoprotein, the so-called "good" cholesterol carrier; visceral fat is fat packed around the organs inside the belly; cortisol is a stress hormone; aerobic exercise is steady exercise like brisk walking, cycling or swimming; resistance training is strength work such as weights; hypertension is high blood pressure; prediabetes is blood sugar above normal but below the diabetes level; "insulin-independent glucose uptake" means muscles pull sugar out of the blood without needing insulin.)
+(A few terms from the table: triglycerides are the main fat in the blood; HDL is high-density lipoprotein, the so-called "good" cholesterol carrier; visceral fat is fat packed around the organs inside the abdomen; cortisol is a stress hormone; aerobic exercise is steady exercise like brisk walking, cycling or swimming; resistance training is strength work such as weights; hypertension is high blood pressure; prediabetes is blood sugar above normal but below the diabetes level; "insulin-independent glucose uptake" means muscles pull sugar out of the blood without needing insulin.)
 
 ✅ The main claim: **muscle and exercise fix all five.** "If there was a drug on the market that could do what exercise would do, it would be worth billions."
 
@@ -112,17 +112,6 @@ A. Moderation produced the healthiest diets, so he kept it
 B. Dietary variety always meant more vegetables
 C. \* In a Standard American Diet population, more variety meant more sweets and sugary drinks while the healthiest people bought a narrow set of foods on loop; he coined the genius foods list as a repeatable cart
 *Why C: that is how he explains the reason for the list.*
-
-## Open Threads
-- **Prebiotic fiber** (fiber that feeds good gut bacteria, in nuts): promised for "later"; probably the next lecture, on the microbiome.
-- **The "important stipulations" about nitrates**: he says he will come back to them (probably the mouth's bacteria and mouthwash), but the transcript does not say; 🟡 unresolved.
-- **The sources of the figures** (93%, 2.5 years, 11 years, 50% hip fracture): now checked. 93% is supported (O'Hearn 2022), 2.5 years (Devore 2012) and 11 years (Morris 2018) are confirmed, and 50% hip-fracture deaths is too high (about 22–29%, Haleem 2008).
-- **How useful a CGM is** (continuous glucose monitor, a sensor worn on the skin that tracks blood sugar) for people with normal blood sugar: he says "the jury is still out."
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal asides: the smell of broccoli microwaved at the office, the story about jet fumes on the airport tarmac, his favourite sardines and salmon.
-- Repeats of material already covered in the course (MIND diet details, hormesis, the food matrix, the cholesterol myth), mentioned only briefly.
-- The aside about taurine in cats and dogs, and the comparison of nitric oxide with Viagra, beyond one line.
 
 **The point to remember: lift weights, keep moving, and fill your cart with the same short list of whole "genius foods" week after week.**
 

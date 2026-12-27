@@ -131,16 +131,3 @@ A. Porque la Iglesia heredó la práctica de ritos paganos
 B. \* Porque somos cuerpo y alma, así que Dios nos alcanza a través de cosas físicas además de palabras; los ángeles, al no tener cuerpo, no necesitarían sacramentos
 C. Porque las palabras solas no son válidas en el derecho canónico
 *Por qué B: Barron presenta la respuesta de Tomás como "así de simple": tenemos cuerpo y alma, así que la gracia llega a través del agua, el aceite, el pan, el vino y las manos, especificados por palabras.*
-
-## Hilos abiertos
-- **Escatología** (cielo, infierno, el estado del alma separada): explícitamente aplazada "para otro día".
-- **Citas por verificar:** la cita de "conteniéndolo, no contenida" y la de "el intelecto nunca entiende tantas cosas" no tienen referencia en la lección; "amar el cuerpo" solo se cita como "segunda parte de la Suma, cuestión 25".
-- **Agustín:** la lectura de Barron de un Agustín "problemáticamente platónico" sobre el cuerpo y la sexualidad es su interpretación; vale la pena contrastarla con los propios textos de Agustín.
-- **Del intelecto inquieto a la felicidad:** la visión beatífica como punto final de la mente prepara el Cap. 8, Tomás de Aquino sobre la ética y la felicidad.
-
-## Lo que se dejó fuera de esta nota
-- Detalles de la trama de *Encuentros cercanos* y el comentario "What's it all about, Alfie?", reducidos a una línea cada uno.
-- La duda paso a paso de Descartes (sueño, engaño, anteojos) más allá del núcleo del *cogito* y la escisión entre *res cogitans* y *res extensa*.
-- Repeticiones de las imágenes de la prisión y del fantasma, y de la fórmula del "platónico aristotélico".
-- El chiste del químico sobre no beber el agua y las preguntas de aula del tipo "¿tiene sentido?".
-

@@ -101,4 +101,4 @@ Un símbolo no puede darte vida. Solo lo real puede.
 
 *Siguiente: [[La Misa, regreso a casa — 0 — Empieza aquí]]*
 
-*Fecha: 2026-11-11 | Fuente: Claude.ai — a partir de la "Nota para Claude sobre la Misa" de Oscar; Éxodo 3,5; 1 Reyes 8,10-11.27; Malaquías 1,11; Lucas 15,20; Juan 1,14; 6,53.60.66; Lucas 22,19; Juan 20,21-23; Mateo 28,19-20; 2 Timoteo 1,6; Tito 1,5; Hebreos 10,14; Catecismo 1367, 1374–1377, 1536, 1548, 1557, 1576, 1581-1584; Código de Derecho Canónico 976; Concilio de Trento, sesiones XIII y XXII. Citas bíblicas: Biblia de Jerusalén.*
+*Fuentes: Éxodo 3,5; 1 Reyes 8,10-11.27; Malaquías 1,11; Lucas 15,20; Juan 1,14; 6,53.60.66; Lucas 22,19; Juan 20,21-23; Mateo 28,19-20; 2 Timoteo 1,6; Tito 1,5; Hebreos 10,14; Catecismo 1367, 1374–1377, 1536, 1548, 1557, 1576, 1581-1584; Código de Derecho Canónico 976; Concilio de Trento, sesiones XIII y XXII. Citas bíblicas: Biblia de Jerusalén.*

@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" ("Por qué nos enfermamos"), Clase 6 + preguntas y respuestas (clase final, transcripción). Con esto se cierra la historia de seis capítulos: qué es la resistencia a la insulina (Cap.1–2), por qué importa (Cap.3–4) y ahora cómo ponerlo todo en práctica (Cap.5–6).*
 
-**En palabras sencillas:** esta última clase da el plan práctico de Bikman en cuatro pilares de la comida: controlar los carbohidratos, darle prioridad a la proteína, no tenerle miedo a la grasa natural y fijarse en el horario de las comidas. Insiste en el orden: primero bajar la insulina y después, si hace falta, comer menos. También habla del calor (sauna) y del frío, y da metas en números para los análisis. Algunas de esas metas son más estrictas que los rangos normales, y la revisión de fuentes lo señala. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta última clase da el plan práctico de Bikman en cuatro pilares de la comida: controlar los carbohidratos, darle prioridad a la proteína, no tenerle miedo a la grasa natural y fijarse en el horario de las comidas. Insiste en el orden: primero bajar la insulina y después, si hace falta, comer menos. También habla del calor (sauna) y del frío, y da metas en números para los análisis. Algunas de esas metas son más estrictas que los rangos normales, y la revisión de fuentes lo señala. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **OMS**: Organización Mundial de la Salud
@@ -88,7 +88,7 @@ Este es el verdadero capítulo del "cómo". Da los cuatro pilares de la alimenta
 **Hallazgo del propio laboratorio de Bikman: lo que hacen la insulina y las cetonas en la grasa parda y en la blanca:**
 
 - **La insulina hace que la grasa parda se porte más como grasa blanca** — frena lo mucho que quema normalmente, de acuerdo con la orden general de la insulina de "deja de gastar energía"
-- **Las cetonas hacen que la grasa blanca se porte más como grasa parda** — en las muestras de grasa de personas del propio Bikman, estar en cetosis, por sí solo, hizo que la grasa blanca (de la barriga) quemara cerca de 3 veces más, algo parecido a meterse completo en agua fría. **Un hallazgo de verdad práctico: para quien no quiera meterse en agua fría, llegar a la cetosis activa la grasa blanca más o menos igual.** 🔴 Datos del propio laboratorio del profesor; no los verificó nadie más.
+- **Las cetonas hacen que la grasa blanca se porte más como grasa parda** — en las muestras de grasa de personas del propio Bikman, estar en cetosis, por sí solo, hizo que la grasa blanca (del abdomen) quemara cerca de 3 veces más, algo parecido a meterse completo en agua fría. **Un hallazgo de verdad práctico: para quien no quiera meterse en agua fría, llegar a la cetosis activa la grasa blanca más o menos igual.** 🔴 Datos del propio laboratorio del profesor; no los verificó nadie más.
 
 ## La tarea: metas concretas en números (como lo dice el propio Bikman)
 
@@ -152,16 +152,6 @@ B. *Cambia la forma de ver la grasa natural: ayuda activamente a un camino hormo
 C. Quiere decir que los aceites de semillas en realidad son mejores porque suben menos la hormona
 
 *Por qué B: es un detalle nuevo de este capítulo — pasa "no tenerle miedo a la grasa" de una idea de defensa (la grasa no es la mala) a una idea activa (la grasa está haciendo algo bueno).*
-
-## Temas abiertos (de todo el curso, ya casi todos cerrados)
-
-- **Cómo subir el límite personal de grasa** (pendiente desde el Cap.2): se respondió en parte con las medicinas TZD (Cap.5) y ahora con lo del GLP-1 y hacer células nuevas — pero en ninguno de los seis capítulos se dio una forma solo con alimentación o con la forma de vivir para subir directamente el límite (en vez de achicar las células de grasa que ya hay). Parece que esto queda fuera de lo que cubrió el curso.
-- Comparar las formas de ayuno (18:6, OMAD, un día sí y otro no, 5:2).
-
-## Lo que se dejó fuera a propósito (revisión propia)
-
-- Comentarios personales: la historia de Bikman sobre la cena en familia, su comentario de que "nunca ha probado una gota de alcohol" al hablar de fermentar, el tono emotivo de su cierre del curso, las cortesías largas con los participantes en las preguntas y respuestas
-- Lo que ya se vio en los Cap.1–5: cómo funcionan en general los aceites de semillas y las grasas poliinsaturadas, cómo funcionan en general la grasa parda y la UCP1 (solo se conservó como nuevo lo de la insulina contra las cetonas), y los mecanismos generales del óxido nítrico y la inflamación, que se mencionan sin volver a explicarlos
 
 **La idea para recordar: primero baja la insulina con lo que comes y cuándo lo comes; comer menos viene después y cuesta mucho menos.**
 

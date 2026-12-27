@@ -1,7 +1,7 @@
 # Insulin Resistance and Brain Decline — From Diet to Alzheimer's Risk
 > **What this is:** A self-contained explanation of how insulin resistance develops and how it drives cognitive decline and Alzheimer's risk. Written to be understood without reading any other note first.
 
-**In plain words:** insulin resistance means the body's cells stop answering insulin well, so the body makes more and more insulin to keep blood sugar normal. It usually builds up from diet, too little movement, poor sleep and stress, and it can stay hidden for years. It is linked to a long list of conditions, from diabetes and fatty liver to high blood pressure. The brain gets its own form of it, and that is one likely contributor to memory loss and Alzheimer's disease. It is not the only cause, and not proven to be the biggest one. The good news is that the same habits that improve insulin resistance also match what experts advise for lowering dementia risk.
+**In brief:** insulin resistance means the body's cells stop answering insulin well, so the body makes more and more insulin to keep blood sugar normal. It usually builds up from diet, too little movement, poor sleep and stress, and it can stay hidden for years. It is linked to a long list of conditions, from diabetes and fatty liver to high blood pressure. The brain gets its own form of it, and that is one likely contributor to memory loss and Alzheimer's disease. It is a probable contributor, not the only cause. The good news is that the same habits that improve insulin resistance also match what experts advise for lowering dementia risk.
 
 > **How to read the color markers used throughout this note:**
 > ✅ **Rock solid** — well-established, essentially undisputed in the medical literature.
@@ -22,7 +22,7 @@
 - **HOMA-IR**: a score calculated from fasting sugar and fasting insulin to estimate insulin resistance
 - **IGF-1**: insulin-like growth factor 1, the hormone growth hormone works through
 - **BPH**: benign prostatic hyperplasia, a non-cancerous enlarged prostate
-- **GLUT1**: a sugar door that works without insulin, used by the brain and red blood cells
+- **GLUT1**: a glucose transporter that works without insulin, used by the brain and red blood cells
 - **TyG**: the triglyceride-glucose index, another estimate of insulin resistance
 - **HbA1c**: a blood test showing average blood sugar over about three months
 - **GLP-1**: a gut hormone that lowers appetite and blood sugar; also a class of drugs (such as semaglutide)
@@ -48,8 +48,8 @@
 - Low HDL cholesterol 🟢
 - Small, dense LDL particles (Pattern B, the kind of "bad" cholesterol particle that gets into artery walls more easily) 🟢
 - High blood pressure / hypertension 🟢
-- Abdominal / visceral obesity (deep belly fat around the organs) 🟢
-- Metabolic syndrome (a cluster of belly fat, high blood pressure, high blood sugar and abnormal blood fats occurring together) ✅
+- Abdominal / visceral obesity (deep abdominal fat around the organs) 🟢
+- Metabolic syndrome (a cluster of abdominal fat, high blood pressure, high blood sugar and abnormal blood fats occurring together) ✅
 - Atherosclerosis (fatty plaque building up in the arteries) / heart disease 🟢
 - Stroke risk 🟢
 - PMOS (formerly PCOS, polycystic ovary syndrome, a hormone condition in women) ✅
@@ -83,7 +83,7 @@
 - Poor memory 🟢
 - Cognitive decline / Alzheimer's disease (see Part 3) 🟢
 
-Insulin resistance is a shared contributor to all of these, which is why they so often show up together. That does not mean it is their only cause: most of these conditions also have other causes (genetics, age, smoking, infections, hormones), and for several of them the link is an association, not proven causation. 🔴 The idea that they are all one disease with a single upstream cause is an interpretation, not an established fact.
+Insulin resistance is a shared contributor to all of these, which is why they so often show up together. That does not mean it is their only cause: most of these conditions also have other causes (genetics, age, smoking, infections, hormones), and for several of them the link is an association in which a causal role is probable but not settled. 🔴 The idea that they are all one disease with a single upstream cause is an interpretation, not an established fact.
 
 ---
 ## Part 3 — The Brain (Main Focus)
@@ -118,7 +118,7 @@ Whether insulin resistance is a primary *cause* of Alzheimer's, or one of severa
 ---
 ## Part 3.5 — Is This the Most Common Cause of Memory Decline?
 
-**Short answer: No. Age is the biggest risk factor, and genetics (such as APOE ε4, a common gene variant that raises Alzheimer's risk) matter in some people. Insulin resistance is one of several modifiable contributors — an important one, but not proven to be the biggest.**
+**Short answer: No. Age is the biggest risk factor, and genetics (such as APOE ε4, a common gene variant that raises Alzheimer's risk) matter in some people. Insulin resistance is one of several modifiable contributors — an important one, probably not the biggest.**
 
 - **Age is the strongest risk factor for cognitive decline in general.** Simply getting older raises risk more than any single other factor. This is not something anyone can act on, so it's just context here, not a focus area. ✅ Rock solid.
 - **Among the factors a person can change**, the 2024 Lancet Commission estimates that 14 modifiable risk factors together account for about 45% of dementia cases. The largest single shares are hearing loss and high LDL cholesterol (about 7% each). Diabetes accounts for about 2%. Insulin resistance itself is not one of the 14. The metabolic and vascular group (diabetes, high LDL, hypertension, obesity, smoking, physical inactivity, excess alcohol) accounts for about 17% combined (Livingston 2024). 🟢 Strong evidence for these estimates.
@@ -128,7 +128,7 @@ Whether insulin resistance is a primary *cause* of Alzheimer's, or one of severa
 ---
 ## Part 4 — The Takeaway for Brain
 
-Insulin resistance in the brain is not a separate disease that happens to occur near dementia. Based on current evidence, it is a likely contributor, with several proposed mechanisms: reduced brain fuel use, loss of a protective effect insulin normally provides, toxic protein buildup, and a weaker blood-brain barrier. 🟡 Most of these mechanisms come from lab and animal work and small human studies, and causation in people is not proven. Body-wide insulin resistance can be measured years in advance (HOMA-IR, TyG) and is modifiable through diet, exercise, sleep, and stress management — the same changes that improve insulin resistance everywhere else in the body. Brain insulin resistance itself cannot yet be measured in routine care.
+Insulin resistance in the brain is not a separate disease that happens to occur near dementia. Based on current evidence, it is a likely contributor, with several proposed mechanisms: reduced brain fuel use, loss of a protective effect insulin normally provides, toxic protein buildup, and a weaker blood-brain barrier. 🟡 Most of these mechanisms come from lab and animal work and small human studies, and a causal role in people is probable. Body-wide insulin resistance can be measured years in advance (HOMA-IR, TyG) and is modifiable through diet, exercise, sleep, and stress management — the same changes that improve insulin resistance everywhere else in the body. Brain insulin resistance itself cannot yet be measured in routine care.
 
 ---
 ## How to Check Your Own Insulin Resistance Level (HOMA-IR)
@@ -169,14 +169,9 @@ Fasting glucose (mg/dL) multiplied by fasting insulin (uIU/mL), divided by 405 (
 
 ---
 
-**The point to remember: insulin resistance is one likely contributor to memory decline, not the only cause and not proven to be the biggest. It can be measured years ahead, and the habits that improve it (better food, regular exercise, good sleep, weight and blood-pressure control) are the same ones experts advise for protecting the brain.**
+**The point to remember: insulin resistance is one likely contributor to memory decline, not the only cause. It can be measured years ahead, and the habits that improve it (better food, regular exercise, good sleep, weight and blood-pressure control) are the same ones experts advise for protecting the brain.**
 
 ---
-## Open Threads
-
-- Could add specific dietary/exercise protocol recommendations if this note is meant to prompt action, not just understanding
-- TyG index calculation and interpretation not yet detailed — could add as a follow-up section if useful
-
 ---
 **References:**
 

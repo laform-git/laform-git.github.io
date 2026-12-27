@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 3 (transcripción). Tercer capítulo de un curso básico de seis clases; sigue del Cap. 1 (La célula) y el Cap. 2 (Atravesar la pared celular). Es un curso distinto de las series "Why We Get Sick" y "Essentials of Endocrinology" del mismo profesor, pero da las palabras de química en las que se apoyan las dos.*
 
-**En palabras sencillas:** todo ser vivo está hecho de cuatro familias de moléculas: carbohidratos (azúcares y almidones), grasas, proteínas y ácidos nucleicos (el ADN y el ARN). Todas tienen carbono. Las enzimas son proteínas que hacen el trabajo de la célula, y su nombre casi siempre termina en "-asa". Con estas ideas se entiende por qué la insulina se tiene que inyectar, por qué el azúcar y el almidón se tienen que "cortar" antes de absorberse y por qué el colesterol es la base de muchas hormonas.
+**En resumen:** todo ser vivo está hecho de cuatro familias de moléculas: carbohidratos (azúcares y almidones), grasas, proteínas y ácidos nucleicos (el ADN y el ARN). Todas tienen carbono. Las enzimas son proteínas que hacen el trabajo de la célula, y su nombre casi siempre termina en "-asa". Con estas ideas se entiende por qué la insulina se tiene que inyectar, por qué el azúcar y el almidón se tienen que "cortar" antes de absorberse y por qué el colesterol es la base de muchas hormonas.
 
 **Palabras de esta nota:**
 - **ARNm**: ARN mensajero, la copia de un gen que la célula lee para fabricar una proteína
@@ -40,7 +40,7 @@ Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las c�
 
 ## Carbohidratos
 - **Qué quiere decir el nombre:** carbo (carbono) + hidrato (hidrógeno y oxígeno, los elementos del agua). Solo esos tres elementos. ✅
-- **Tres tamaños:** monosacárido (glucosa, fructosa, galactosa; la única forma lo bastante chica para absorberse; la glucosa y la galactosa entran junto con el sodio y salen del otro lado como en el Cap. 2, y la fructosa por su propio transportador, el GLUT5; Koepsell 2020), disacárido (lactosa, el azúcar de la leche = glucosa + galactosa; sacarosa, el azúcar de mesa = glucosa + fructosa), polisacárido (cadenas largas de glucosa: el almidón del pan, las galletas saladas, los cereales, las papas). ✅
+- **Tres tamaños:** monosacárido (glucosa, fructosa, galactosa; la única forma lo bastante pequeña para absorberse; la glucosa y la galactosa entran junto con el sodio y salen del otro lado como en el Cap. 2, y la fructosa por su propio transportador, el GLUT5; Koepsell 2020), disacárido (lactosa, el azúcar de la leche = glucosa + galactosa; sacarosa, el azúcar de mesa = glucosa + fructosa), polisacárido (cadenas largas de glucosa: el almidón del pan, las galletas saladas, los cereales, las papas). ✅
 - Las enzimas de la digestión tienen que **cortar** los carbohidratos más grandes antes de que se puedan absorber. ✅
 - **Más allá de la energía:** algunos carbohidratos salen de la superficie de la célula como banderas de identidad para que las células de defensa reconozcan lo "propio". Bikman relaciona las fallas en este reconocimiento con las enfermedades en que las defensas atacan al propio cuerpo (autoinmunes; tema que retoma de la clase de la cubierta). ✅
 
@@ -155,16 +155,6 @@ A. Fosfolípidos: una cabeza de fosfato con dos ácidos grasos
 B. Esteroides: cuatro anillos hechos a partir del colesterol
 C. \* Glicerolípidos (triglicéridos): un esqueleto de glicerol con tres ácidos grasos
 *Por qué C: Bikman dice que ninguno de los otros tipos de grasa se usa como energía. Los fosfolípidos forman cubiertas (y protegen la gota de grasa), y los esteroides se convierten en hormonas.*
-
-## Temas abiertos
-- **Del ADN al ARN a la proteína (el dogma central)** — se anuncia al principio de la clase, entre los objetivos, como la meta final, pero aquí no se ve. ✅ Se confirmó que la transcripción está completa (termina después de las enzimas); copiar el ADN, hacer el ARN y fabricar la proteína son el tema del Cap. 4.
-- **Cómo se suelta la grasa para sacar energía** (los fosfolípidos que se quitan de en medio) y **cómo llega el carbono a las biomoléculas desde la luz del sol** — los dos quedan para la clase de energía de la célula.
-- **La glucólisis completa** — aquí solo se ve su primer paso, el que marca el ritmo.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: la historia de su posdoctorado sobre la biología de las grasas y la explicación, con las manos, de cómo están hechos los nucleótidos y cómo se juntan las bases ("mi pulgar es el fosfato").
-- Lo repetido de los Cap. 1-2: transporte por la cubierta, entrada junto con el sodio, la doble capa de fosfolípidos con dos caras (solo se mencionan).
-- Los errores de transcripción en el texto original ("thiamine" por timina, "glycocytic" por enlace glucosídico) se tomaron como las palabras correctas en vez de copiarse tal cual.
 
 **La idea para recordar: carbohidratos, grasas, proteínas y ácidos nucleicos son las piezas de la vida, y las enzimas son las que hacen que las reacciones pasen a tiempo.**
 

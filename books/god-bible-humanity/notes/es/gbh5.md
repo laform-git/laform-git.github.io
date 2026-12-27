@@ -99,14 +99,6 @@ El contraste del nacimiento con César cambia por completo la idea del lector so
 
 **La lectura que Barron hace de Lucas, en una línea: el hombre mejor protegido del mundo era el César. El rey verdadero estaba acostado en un pesebre.**
 
-## 10 · Temas abiertos
-
-- La lección 6, «La Palabra de Dios que transforma», pasa al Sermón de la Montaña, a la Pasión y a la Resurrección.
-- Posible nota aparte: la imagen de C. S. Lewis, citada por Barron, de la Encarnación como Dios que se mete «detrás de las líneas enemigas», y su lugar en el argumento más amplio de Lewis en *Mero cristianismo*.
-- Diario de fe: en una semana, nombrar a una persona a la que preferirías ver juzgada antes que verla recibir misericordia, y quedarte con eso con honestidad.
-
-**Pregunta socrática:** Si la misericordia de Dios con mi peor enemigo me frustrara como el arrepentimiento de Nínive frustró a Jonás, ¿qué revela eso sobre si de verdad quiero al Dios en el que digo creer?
-
 ## 11 · Navegación de la serie
 
 Índice: [[GBH-0 Dios, la Biblia y la humanidad (índice de la serie)]] · Anterior: [[GBH-4 La gracia y la misión]] · Siguiente: [[GBH-6 La Palabra de Dios que transforma]]

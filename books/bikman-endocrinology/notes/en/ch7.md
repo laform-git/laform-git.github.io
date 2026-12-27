@@ -4,13 +4,13 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 7. Unlike Ch.3–6 (thyroid, adrenal, gonads), the pancreas does NOT report to the hypothalamic-pituitary axis — it's autonomous, sampling the body directly.*
 
-**In plain words:** the pancreas checks blood sugar by itself, with no orders from the brain. Inside it, tiny clusters of cells make insulin (which lowers blood sugar) and glucagon (which raises it), and they constantly signal each other. This lecture explains how that works, what goes wrong in type 1 and type 2 diabetes, and a less-known inherited form called MODY that is often mistaken for type 1 and can sometimes be treated with a pill instead of insulin shots.
+**In brief:** the pancreas checks blood sugar by itself, with no orders from the brain. Inside it, tiny clusters of cells make insulin (which lowers blood sugar) and glucagon (which raises it), and they constantly signal each other. This lecture explains how that works, what goes wrong in type 1 and type 2 diabetes, and a less-known inherited form called MODY that is often mistaken for type 1 and can sometimes be treated with a pill instead of insulin shots.
 
 **Words in this note:**
 - **MODY**: maturity-onset diabetes of the young, an inherited form of diabetes
-- **GLUT1**: a sugar door that works without insulin, used by the brain and red blood cells
-- **GLUT2**: a two-way sugar door in the liver, gut and pancreas
-- **GLUT4**: the sugar door in muscle and fat cells that insulin opens
+- **GLUT1**: a glucose transporter that works without insulin, used by the brain and red blood cells
+- **GLUT2**: a two-way glucose transporter in the liver, gut and pancreas
+- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **GLP-1**: a gut hormone that lowers appetite and blood sugar; also a class of drugs (such as semaglutide)
 - **HbA1c**: a blood test showing average blood sugar over about three months
 - **GPCR**: a receptor on the cell surface that passes signals inside
@@ -41,10 +41,10 @@ Unlike the thyroid (Ch.3), the adrenals (Ch.4) and the gonads (Ch.5), the pancre
 ✅ **The tug-of-war, exactly:** he says insulin and glucagon share a common trigger (glucose), but insulin actively shuts down glucagon release once both are stimulated. So insulin normally "wins" control of the moment-to-moment sugar response, not because glucagon isn't trying, but because insulin directly silences it at the neighbor-to-neighbor level. 🟡 Evidence check: glucose itself stimulates insulin but suppresses glucagon; the trigger both hormones actually share is a protein (amino-acid) meal.
 
 ## GLUT1 vs. GLUT2 — Why Alpha and Beta Cells Respond at DIFFERENT Sugar Levels
-- **Neither GLUT1 nor GLUT2 needs insulin** to work. Unlike GLUT4 (see below), most sugar doors in the body work without insulin. ✅
+- **Neither GLUT1 nor GLUT2 needs insulin** to work. Unlike GLUT4 (see below), most glucose transporters in the body work without insulin. ✅
 - **GLUT1 (alpha cell):** grips glucose strongly (a low Kₘ, high affinity), so it responds even when blood sugar is LOW.
 - **GLUT2 (beta cell):** grips glucose less strongly (a high Kₘ, lower affinity), so it needs HIGHER blood sugar to respond.
-- **The neat design:** at low blood sugar, only the alpha cell "sees" enough glucose to respond, so it releases glucagon (raising blood sugar, exactly what is needed). At high blood sugar, BOTH cells can respond, but insulin's power over its neighbors (above) shuts down the alpha cell's glucagon, settling what would otherwise be two conflicting signals. ✅ A neat two-layer solution: different sensitivity levels PLUS an active override where they overlap. 🔴 Evidence check: this model comes from rodents. Human beta cells rely mainly on GLUT1, not GLUT2, and their glucose "set point" is fixed by the enzyme glucokinase rather than by the sugar door (De Vos 1995). How alpha cells sense glucose is still debated.
+- **The neat design:** at low blood sugar, only the alpha cell "sees" enough glucose to respond, so it releases glucagon (raising blood sugar, exactly what is needed). At high blood sugar, BOTH cells can respond, but insulin's power over its neighbors (above) shuts down the alpha cell's glucagon, settling what would otherwise be two conflicting signals. ✅ A neat two-layer solution: different sensitivity levels PLUS an active override where they overlap. 🔴 Evidence check: this model comes from rodents. Human beta cells rely mainly on GLUT1, not GLUT2, and their glucose "set point" is fixed by the enzyme glucokinase rather than by the glucose transporter (De Vos 1995). How alpha cells sense glucose is still debated.
 
 ## Proglucagon's Split Identity — Glucagon vs. GLP-1
 - Both glucagon (from alpha cells) and **GLP-1** (a gut hormone, from cells in the intestine) come from the same starting molecule, **proglucagon**. Each tissue trims it differently after it is made, producing different final hormones from the identical starting molecule.
@@ -56,7 +56,7 @@ Unlike the thyroid (Ch.3), the adrenals (Ch.4) and the gonads (Ch.5), the pancre
 
 ## How Far Insulin Reaches — Stated More Strongly
 - Every cell in the body has insulin receptors, which is unusual for a protein hormone, and its effects cover well over 100 different processes, not just handling sugar. ✅
-- **GLUT4 is the one sugar door that DOES need insulin.** It is found specifically in muscle and fat, the two tissues that can use large amounts of glucose. Bikman's view: muscle is deliberately gated so it doesn't "hog" all the glucose before other tissues get some; it only gets to eat once insulin signals there is plenty. ✅
+- **GLUT4 is the one glucose transporter that DOES need insulin.** It is found specifically in muscle and fat, the two tissues that can use large amounts of glucose. Bikman's view: muscle is deliberately gated so it doesn't "hog" all the glucose before other tissues get some; it only gets to eat once insulin signals there is plenty. ✅
 - **Insulin's full set of effects, by nutrient:** switches on GLUT4 (glucose uptake), stops fat release AND switches on fat-making (fat), stops the breakdown of stored liver sugar AND switches on its storage (liver glucose), and stops ketone-making (ketones are a by-product of burning fat). It is always a building and storing hormone (anabolic) across every nutrient, never a breaking-down one (catabolic). ✅
 
 ## Exercise and the GLUT4 "Back Door"
@@ -121,15 +121,6 @@ A. Any diabetes diagnosis anywhere in the extended family
 B. \* "Type 1" diabetes appearing across several generations in a row (parent, grandparent and/or several brothers and sisters) in a pattern that doesn't skip generations, since true type 1's autoimmune origin doesn't produce this dominant inheritance signature
 C. Type 2 diabetes in a grandparent
 *Why B: this is the specific diagnostic clue given in the lecture. The PATTERN of inheritance, not just diabetes somewhere in the family, is the real signal.*
-
-## Open Threads
-- **The fat tissue lecture:** flagged as coming next; it will look again at fat growing at insulin injection sites in more depth.
-- Dr. Roger Unger's research on blocking glucagon as a treatment for type 1: mentioned as promising but not yet mainstream; worth a dedicated follow-up if of interest.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's extended HOA, neighborhood and speaker-volume comparisons (the core point about local concentration is kept; the extended storytelling is shortened).
-- Large overlap with material already in Why We Get Sick Ch.1–3 and Ch.5 was NOT explained again in full.
-- The general GPCR and cyclic AMP signaling mechanism (already covered at length in Ch.1 of this series), only mentioned where it applies to specific new receptors (alpha-2 on beta cells).
 
 **The point to remember: the pancreas runs its own sugar control through cells that signal their neighbors, and knowing which part fails (beta cells destroyed, signals ignored, or one faulty gene) changes how diabetes should be treated.**
 

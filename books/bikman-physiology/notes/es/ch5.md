@@ -3,7 +3,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 5 (transcripción). Sigue a Fisiología del corazón y los pulmones (Cap. 4); el páncreas y el glucagón se dejan claramente para la lección de Hormonas (Cap. 6).*
 
-**En palabras sencillas:** esta clase sigue la comida desde la boca hasta el final del intestino. En cada parte pregunta cuatro cosas: cómo se mueve la comida, qué se suelta, cómo se deshace y qué se absorbe. Casi todo el trabajo pasa en el intestino delgado, con ayuda del páncreas y la bilis del hígado. El azúcar y la proteína entran a la sangre y van primero al hígado; la grasa de cadena larga toma otro camino. También explica las hormonas del intestino que imitan las medicinas para bajar de peso. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase sigue la comida desde la boca hasta el final del intestino. En cada parte pregunta cuatro cosas: cómo se mueve la comida, qué se suelta, cómo se deshace y qué se absorbe. Casi todo el trabajo pasa en el intestino delgado, con ayuda del páncreas y la bilis del hígado. El azúcar y la proteína entran a la sangre y van primero al hígado; la grasa de cadena larga toma otro camino. También explica las hormonas del intestino que imitan las medicinas para bajar de peso. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **GLP-1**: hormona del intestino que baja el apetito y el azúcar; también un tipo de medicamento (como la semaglutida)
@@ -20,10 +20,10 @@
 Esta es la lección de "cómo la comida se vuelve de verdad combustible". Cada macronutriente (carbohidrato, proteína o grasa) toma un camino distinto para entrar al cuerpo. Los carbohidratos y la proteína van directo a la sangre, la grasa de cadena larga se desvía por la linfa (otro sistema de tubos del cuerpo), y las grasas de cadena corta y mediana van directo al hígado. Esos caminos distintos son la base de temas que vienen después. Son la insulina y glucagón (Cap. 6), la grasa del cuerpo (Cap. 7), las cetonas y las medicinas basadas en hormonas del intestino que hoy salen en las noticias. También explica por qué la digestión de la grasa, la bilis y la proteína están unidas. Eso contradice mucho de lo que se dice sobre comer con poca grasa.
 
 ## La forma de verlo — cuatro preguntas en cada parada
-Bikman recorre el tubo de arriba abajo y hace las mismas cuatro preguntas en cada parte: **movimiento** (motilidad), **qué suelta la pared** (secreción), **deshacer la comida** (romper moléculas grandes en chicas, digestión), **absorber** (pasar las moléculas chicas al cuerpo). ✅ Deshacer y absorber son cosas distintas: puedes cortar una molécula sin pasar nada a la sangre.
+Bikman recorre el tubo de arriba abajo y hace las mismas cuatro preguntas en cada parte: **movimiento** (motilidad), **qué suelta la pared** (secreción), **deshacer la comida** (romper moléculas grandes en pequeñas, digestión), **absorber** (pasar las moléculas chicas al cuerpo). ✅ Deshacer y absorber son cosas distintas: puedes cortar una molécula sin pasar nada a la sangre.
 
 ## Frases clave y datos para recordar (Lección 5)
-- **"Casi toda la digestión... pasa en el intestino delgado, no por el intestino delgado en sí, sino por lo que está conectado a él."** — la pared del intestino no suelta enzimas de digerir propias (solo enterocinasa, una enzima que prende a otras); el páncreas y el hígado hacen el trabajo. ✅ Corrección: el páncreas y la bilis hacen casi todo el trabajo, pero la superficie en forma de cepillo del intestino también tiene enzimas propias (lactasa, sacarasa-isomaltasa, maltasa y peptidasas) que terminan de deshacer los carbohidratos y la proteína (Guyton & Hall).
+- **"Casi toda la digestión... pasa en el intestino delgado, no por el intestino delgado en sí, sino por lo que está conectado a él."** — la pared del intestino no suelta enzimas de digerir propias (solo enterocinasa, una enzima que activa a otras); el páncreas y el hígado hacen el trabajo. ✅ Corrección: el páncreas y la bilis hacen casi todo el trabajo, pero la superficie en forma de cepillo del intestino también tiene enzimas propias (lactasa, sacarasa-isomaltasa, maltasa y peptidasas) que terminan de deshacer los carbohidratos y la proteína (Guyton & Hall).
 - **El pH del estómago humano es de más o menos 2** — Bikman lo pone cerca del de un lobo, sin llegar a lo ácido de los carroñeros, y lo toma como una pista de lo que los humanos estamos hechos para comer. 🟡 Es un comentario suyo, no un resultado medido. 🟢 Revisión de la evidencia: una revisión que compara animales pone el pH del estómago humano en ayunas en más o menos 1.5, más ácido que el de casi todos los carnívoros y más cerca del de los carroñeros; sus autores ven lo muy ácido como un filtro contra los microbios de la comida (Beasley 2015).
 - **"No vas a soltar sales de la bilis si no comes grasa."** — y la bilis también ayuda a las enzimas que deshacen la proteína, así que la proteína con grasa se digiere mejor que la proteína sola. 🟢 Revisión de la evidencia: la grasa es lo que más hace vaciarse a la vesícula (por medio de la CCK, una hormona del intestino), pero la proteína también suelta CCK y vacía la vesícula (Guyton & Hall); lo de las enzimas de la proteína se vio en experimentos de laboratorio (Gass 2007).
 - **Todo lo que se absorbe en el intestino va primero al hígado** (menos la grasa de cadena larga, que va por la linfa, como se explica abajo) — el sistema de la vena porta hace del hígado "el que limpia la sangre".
@@ -35,7 +35,7 @@ Bikman recorre el tubo de arriba abajo y hace las mismas cuatro preguntas en cad
 
 | Parte | Movimiento | Lo que suelta | Deshacer la comida | Absorber |
 | --- | --- | --- | --- | --- |
-| **Boca** | Masticar (romper a la fuerza) | Saliva, amilasa de la saliva | El almidón se corta en pedazos más chicos | Nada |
+| **Boca** | Masticar (romper a la fuerza) | Saliva, amilasa de la saliva | El almidón se corta en pedazos más pequeños | Nada |
 | **Esófago** | Ondas que empujan la comida (peristalsis); el tercio de arriba es músculo que uno controla, los dos tercios de abajo músculo que va solo | — | — | — |
 | **Estómago** | Guarda la comida ~3–5 horas; la bate hasta hacer quimo; se agranda ~4–5 veces (🟡 según los libros: le caben unos 0.8–1.5 L, muchas veces su tamaño vacío; Guyton & Hall) | Ácido clorhídrico y factor intrínseco (células parietales); pepsinógeno (células principales); moco | La pepsina empieza a deshacer la proteína; la amilasa de la saliva sigue trabajando | Nada |
 | **Intestino delgado** | Ondas que empujan | Enterocinasa más enzimas de la superficie en cepillo (lactasa, sacarasa, peptidasas) y moco; más bicarbonato, enzimas y bilis de los órganos que ayudan | El lugar principal donde se deshace la comida | El lugar principal donde se absorbe |
@@ -54,25 +54,25 @@ Bikman recorre el tubo de arriba abajo y hace las mismas cuatro preguntas en cad
 
 ## El intestino delgado — donde se hace el trabajo
 - **Tres partes:** duodeno (la primera y la más importante), yeyuno (la de en medio), íleon (la última). ✅
-- **Superficie:** la pared tiene vellosidades, y las vellosidades tienen microvellosidades ("dedos sobre dedos", la superficie en cepillo), y eso agranda muchísimo el área para absorber. Cada vellosidad tiene **capilares** (hacia la sangre) y un **quilífero** (el tubito más chico del sistema de la linfa, hecho para la grasa). ✅
+- **Superficie:** la pared tiene vellosidades, y las vellosidades tienen microvellosidades ("dedos sobre dedos", la superficie en cepillo), y eso agranda muchísimo el área para absorber. Cada vellosidad tiene **capilares** (hacia la sangre) y un **quilífero** (el tubito más pequeño del sistema de la linfa, hecho para la grasa). ✅
 - **El bypass gástrico en Y de Roux como ejemplo para aprender:** el estómago se engrapa y queda una bolsita, y se salta el duodeno. Resultado: se come mucho menos, y lo que se come se digiere y absorbe mal (diarrea y malestar del estómago). Además se pierde el factor intrínseco, así que hacen falta **inyecciones de B12 de por vida**. 🟢 Revisión de la evidencia: la B12 de por vida sí hace falta, pero las guías dejan usar formas tomadas en dosis altas, por la nariz o inyectadas (Mechanick 2019).
 
 ## Los órganos que ayudan
 ### Páncreas
 - **La parte del páncreas que suelta hacia el intestino (exocrina)** (enzimas de digerir, por un tubito hacia la parte de arriba del duodeno) contra **la que suelta hacia la sangre (endocrina)** (hormonas a la sangre — se deja para el Cap. 6). ✅
 - **Bicarbonato:** el intestino delgado solo tiene una capa delgada de moco (hace falta para absorber), así que el páncreas echa bicarbonato justo en el duodeno para quitarle lo ácido a lo que viene del estómago. ✅
-- **Las enzimas llegan apagadas** y se prenden en el intestino, y eso cuida al propio páncreas de deshacer su propio tejido. ✅ La razón de cuidarse es la de los libros; sirve para las enzimas que deshacen proteína (y para la fosfolipasa), mientras que la amilasa y la lipasa salen ya prendidas (Guyton & Hall).
+- **Las enzimas llegan apagadas** y se activan en el intestino, y eso cuida al propio páncreas de deshacer su propio tejido. ✅ La razón de cuidarse es la de los libros; sirve para las enzimas que deshacen proteína (y para la fosfolipasa), mientras que la amilasa y la lipasa salen ya activadas (Guyton & Hall).
 
 | Familia de enzimas | Qué deshace | Qué hace | Cómo queda al final |
 | --- | --- | --- | --- |
-| **Proteasas** (tripsinógeno a tripsina; procarboxipeptidasa a carboxipeptidasa; las prende la enterocinasa) | Proteína | La tripsina corta desde en medio; la carboxipeptidasa corta desde las puntas | Aminoácidos, pares y tríos de aminoácidos (nunca más largos) |
+| **Proteasas** (tripsinógeno a tripsina; procarboxipeptidasa a carboxipeptidasa; las activa la enterocinasa) | Proteína | La tripsina corta desde en medio; la carboxipeptidasa corta desde las puntas | Aminoácidos, pares y tríos de aminoácidos (nunca más largos) |
 | **Amilasa** | Carbohidrato | Termina lo que empezó la amilasa de la saliva | Maltosa, maltotriosa y pedazos cortos de almidón; luego las enzimas de la superficie en cepillo sueltan la glucosa (la fructosa sale del azúcar de mesa, por la sacarasa) |
 | **Lipasa** | Triglicérido (la grasa) | Le quita dos ácidos grasos al "esqueleto" de glicerol | Monoglicérido más ácidos grasos sueltos |
 
 ### Hígado y bilis
 - **Hace de todo:** quita los glóbulos rojos viejos, hace casi todas las proteínas de la sangre (la albúmina es la que más hay), suelta hormonas, saca basura y venenos, y hace la bilis. ✅
 - **El sistema de la vena porta:** los capilares del intestino se juntan en la vena porta, que se vuelve a abrir en capilares dentro del hígado antes de regresar al corazón. Es uno de solo dos sistemas así en el cuerpo (el otro se deja para la lección de hormonas). ✅
-- **La bilis** la hace el hígado todo el tiempo, se guarda en la vesícula y sale cuando llega grasa. Las sales de la bilis funcionan como jabón de trastes: hacen la grasa **gotitas (emulsión)**, parten una bola de grasa en gotitas tan chicas que la lipasa las alcanza. ✅
+- **La bilis** la hace el hígado todo el tiempo, se guarda en la vesícula y sale cuando llega grasa. Las sales de la bilis funcionan como jabón de trastes: hacen la grasa **gotitas (emulsión)**, parten una bola de grasa en gotitas tan pequeñas que la lipasa las alcanza. ✅
 - **La bilis también ayuda a las enzimas que deshacen la proteína**, así que la proteína que se come con grasa se digiere más completa. Bikman dice que esto podría explicar en parte los estudios que muestran más construcción de músculo cuando la proteína se come con grasa. 🟡 Lo plantea como "podría ser", no como algo probado.
 - **Piedras en la vesícula:** si la vesícula casi nunca se aprieta, la bilis se espesa de más y se hace cristales. Bikman dice que evitar la grasa es de las causas más comunes de piedras y de que quiten la vesícula. ✅ como lo que dice el maestro; 🟡 no se citan datos en la lección. 🟢 Revisión de la evidencia: al bajar de peso rápido, las dietas con muy poca grasa suben el riesgo de piedras y las que tienen más grasa lo bajan (Festi 1998; Stokes 2014); fuera de eso, los riesgos principales son ser mujer, la edad, la obesidad, el embarazo y los genes, así que lo de "de las causas más comunes" no está comprobado.
 
@@ -86,14 +86,14 @@ Bikman recorre el tubo de arriba abajo y hace las mismas cuatro preguntas en cad
 | **Grasa de cadena larga** | Ácidos grasos más monoglicérido | Pasan solos por la pared, se **vuelven a armar** como triglicérido dentro de la célula, y se empacan con colesterol y proteína en un **quilomicrón** | **Quilífero (linfa)**, luego a la sangre donde la linfa entra a ella |
 | **Grasa de cadena mediana y corta** | Ácidos grasos | Se absorben directo | **Sangre, luego vena porta, luego hígado**, que las tiene que quemar (no se pueden guardar) |
 
-- **Los inhibidores de SGLT2** (un tipo de medicinas para la diabetes) bloquean este camino de sodio y glucosa; la glucosa se queda en el intestino y jala agua con ella, y da malestar del estómago. Lo que dice Bikman con ironía: mejor comer menos glucosa. 🟡 El comentario es su opinión. ✅ Corrección: los inhibidores de SGLT2 actúan en el **riñón** y hacen que la glucosa salga por la orina; el transportador del intestino es el SGLT1, y sus efectos malos típicos son infecciones de hongos en los genitales y pérdida de líquido, no malestar del intestino (Vallon 2015).
+- **Los inhibidores de SGLT2** (un tipo de medicinas para la diabetes) bloquean este camino de sodio y glucosa; la glucosa se queda en el intestino y atrae agua con ella, y da malestar del estómago. Lo que dice Bikman con ironía: mejor comer menos glucosa. 🟡 El comentario es su opinión. ✅ Corrección: los inhibidores de SGLT2 actúan en el **riñón** y hacen que la glucosa salga por la orina; el transportador del intestino es el SGLT1, y sus efectos malos típicos son infecciones de hongos en los genitales y pérdida de líquido, no malestar del intestino (Vallon 2015).
 - **Las grasas de cadena mediana** vienen del aceite de coco y de los lácteos de cabra (los ácidos caprílico, cáprico y caproico vienen de una palabra que quiere decir "cabra"). **Las grasas de cadena corta** incluyen el ácido acético (vinagre) y el ácido butírico (mantequilla) y son "casi solo cosa de la fermentación". ✅
 - **La lógica de la fermentación:** las bacterias comen azúcares y almidones y dejan ácidos grasos de cadena corta, que según Bikman ayudan muchísimo al azúcar y la energía (no da detalles). 🟡
 - **La conexión con las cetonas:** como las grasas de cadena mediana y corta van directo al hígado y no se pueden guardar, el hígado las quema tan rápido que hace cetonas. ✅ para las grasas de cadena mediana (St-Onge & Jones 2002; Vandenberghe 2017). 🟡 Lo de "no se pueden guardar" es exagerado: casi todas se queman rápido, pero no todas.
 
 ## Incretinas y GLP-1 — por qué el bypass gástrico curó la diabetes tan rápido
 - **Cómo se descubrió:** en pacientes con Y de Roux, la diabetes tipo 2 mejoró casi de inmediato, aunque seguían con obesidad, y los análisis de sangre mostraron grandes cambios en hormonas del intestino delgado llamadas **incretinas**. ✅ en cuanto a lo que se vio en los pacientes (Pories 1995; le Roux 2006). 🔴 Las incretinas en sí se descubrieron antes y no en pacientes con bypass (vea la revisión en Frases clave).
-- **Lo que hace el GLP-1 (péptido parecido al glucagón tipo 1):** sube la quema de grasa y el deshacer grasa; prende los centros del cerebro de "ya estoy lleno"; **hace más lento el movimiento del intestino**; y **frena el glucagón** (la hormona que sube el azúcar), y eso baja el azúcar en la sangre. ✅ 🟢 Revisión de la evidencia: lo que define a una incretina, y que aquí no se dice, es subir la salida de insulina cuando el azúcar está alto; lo que hace directo en quemar y deshacer grasa en personas no está claro (Drucker 2018).
+- **Lo que hace el GLP-1 (péptido parecido al glucagón tipo 1):** sube la quema de grasa y el deshacer grasa; activa los centros del cerebro de "ya estoy lleno"; **hace más lento el movimiento del intestino**; y **frena el glucagón** (la hormona que sube el azúcar), y eso baja el azúcar en la sangre. ✅ 🟢 Revisión de la evidencia: lo que define a una incretina, y que aquí no se dice, es subir la salida de insulina cuando el azúcar está alto; lo que hace directo en quemar y deshacer grasa en personas no está claro (Drucker 2018).
 - **Las medicinas para bajar de peso (que actúan como el GLP-1):** primero se usaron en dosis más bajas por lo del glucagón y la diabetes; se notó que bajaban de peso, así que las dosis se subieron más o menos cinco veces. 🟡 Revisión de la evidencia: las primeras dosis para obesidad eran de 1.2 a 2.4 veces las de diabetes (liraglutida 1.8 → 3.0 mg al día, Pi-Sunyer 2015; semaglutida 1–2 → 2.4 mg a la semana, Wilding 2021). Solo la dosis de 7.2 mg a la semana de semaglutida que aprobó la FDA (la agencia de medicinas de EE. UU.) en marzo de 2026 es varias veces más alta (AP 2026).
 - **Lo que cuesta, según Bikman:** el intestino se puede quedar casi parado; la comida puede quedarse en el estómago hasta ~24 horas (contra las 4–5 normales), y da eructos con mal olor; en casos raros el intestino se "congela" del todo, lo que él dice que puede matar en unos días. 🟡 Cosas fuertes sin cifras ni fuentes en la lección; revisarlas antes de confiar en ellas. 🟢 Revisión de la evidencia: un gran estudio con bases de datos encontró más riesgo de estómago lento (gastroparesia), intestino tapado y pancreatitis con las medicinas GLP-1 usadas para bajar de peso, aunque los riesgos reales fueron bajos (Sodhi 2023); lo de 24 horas y lo de "puede matar en unos días" no están comprobados.
 
@@ -110,15 +110,15 @@ Come la proteína con su grasa natural, ve la bilis como parte de cómo se digie
 ## Preguntas para aprender (socráticas) — con opciones de respuesta
 **1. Una persona come una comida de pura proteína sin grasa contra la misma proteína con su grasa natural. Según esta lección, ¿qué podría cambiar y por qué?**
 A. Nada cambia; la bilis no tiene que ver con digerir la proteína
-B. La grasa hace falta para prender la pepsina en el estómago
+B. La grasa hace falta para activar la pepsina en el estómago
 C. \* La grasa hace que salga la bilis, y las sales de la bilis ayudan a las enzimas que deshacen la proteína, así que la proteína se podría digerir más completa con grasa
-*Por qué C: la lección dice que la bilis "prende y ayuda" a las enzimas de la proteína y que la bilis solo sale cuando se come grasa. A la pepsina la prende el ácido del estómago, no la grasa, así que B está mal. Lo de la construcción de músculo se dice con cuidado ("podría ser").*
+*Por qué C: la lección dice que la bilis "activa y ayuda" a las enzimas de la proteína y que la bilis solo sale cuando se come grasa. A la pepsina la activa el ácido del estómago, no la grasa, así que B está mal. Lo de la construcción de músculo se dice con cuidado ("podría ser").*
 
 **2. ¿Por qué el páncreas suelta bicarbonato en la parte de arriba del duodeno?**
 A. \* El intestino delgado solo tiene una capa delgada de moco y se tiene que cuidar de lo ácido que llega del estómago
 B. El bicarbonato lleva CO2 en la sangre, como en la respiración
-C. El bicarbonato prende el pepsinógeno y lo vuelve pepsina
-*Por qué A: Bikman separa claramente esto del papel del bicarbonato para llevar CO2 en la sangre. El pepsinógeno se prende con ácido, lo contrario de lo que hace el bicarbonato.*
+C. El bicarbonato activa el pepsinógeno y lo vuelve pepsina
+*Por qué A: Bikman separa claramente esto del papel del bicarbonato para llevar CO2 en la sangre. El pepsinógeno se activa con ácido, lo contrario de lo que hace el bicarbonato.*
 
 **3. Te tomas un suplemento de grasa de cadena mediana (aceite de coco). ¿Qué camino lo describe mejor y qué pasa?**
 A. Se empaca en quilomicrones, lo toman los quilíferos y se guarda en la grasa del cuerpo
@@ -131,18 +131,6 @@ A. Los pacientes con bypass absorben más glucosa, y eso sube el GLP-1 y cura la
 B. Las medicinas de GLP-1 aceleran el movimiento del intestino, por eso dan diarrea
 C. \* El bypass quita la parte del estómago que hace el factor intrínseco (por eso hacen falta inyecciones de B12) y cambia el acomodo del intestino, y eso mostró cambios en las incretinas como el GLP-1, que hace más lento el intestino, llena más y baja el glucagón
 *Por qué C: la lección une (1) que se pierden las células parietales y el factor intrínseco, y (2) que se descubrieron las incretinas en estos pacientes. El GLP-1 hace más lento el intestino en vez de acelerarlo, y nada en la lección dice que los pacientes con bypass absorban más glucosa.*
-
-## Temas abiertos
-- **La parte del páncreas que suelta hormonas, el glucagón y la insulina** — prometidos para la Lección 6; el segundo sistema de vena porta también se deja para ahí.
-- **Lo bueno de los ácidos grasos de cadena corta de la comida fermentada** — se dice ("rinden mucho más de lo que su tamaño haría esperar") pero no se explica.
-- **Qué tan seguras son las medicinas de GLP-1 en números** — la lección no da cifras de cuántas veces pasa lo del estómago lento.
-- **Las bacterias del intestino grueso** — el colon se describe solo como el que absorbe agua; la "excepción corta" que se menciona no se explica.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Comentarios personales: lo de "cómelo como Dios lo diseñó", las bromas sobre efectos de las medicinas que dan pena en público, el comentario sobre famosos en la alfombra roja.
-- Detalles de la anemia por falta de B12 (el propio Bikman no quiso entrar en eso).
-- Ideas repetidas de la célula (bombear con energía, entrar junto con otra cosa) más allá de un recordatorio de una línea.
-- Nombrar medicinas para bajar de peso en particular (Bikman a propósito no lo hizo).
 
 **La idea para recordar: cada tipo de comida entra al cuerpo por su propio camino, y casi todo se digiere en el intestino delgado con ayuda del páncreas y la bilis.**
 

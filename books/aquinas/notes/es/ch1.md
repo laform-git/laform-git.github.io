@@ -151,15 +151,3 @@ A. Tomás de Aquino juzgó falsa su teología y se retractó
 B. \* Marca el límite de las palabras ante lo que le fue revelado; Barron lo lee como probablemente místico, posiblemente con una causa física, y admite que no lo sabemos
 C. Muestra un simple agotamiento por exceso de trabajo, nada más
 *Por qué B: "paja" es relativo a lo revelado, no una retractación; Barron menciona un posible derrame cerebral (el "stupefactus" de Teodora) y una experiencia mística.*
-
-## Hilos abiertos
-- **Qué argumento sobre Dios** cautivó a Barron a los 14 años no se nombra; el Cap. 2 cubre los argumentos.
-- **Pedro de Irlanda y las prohibiciones papales de Aristóteles:** se nombran, no se detallan.
-- **El argumento contra los maniqueos** en la mesa de San Luis no se da; el Cap. 6 sobre el mal quizá toque el dualismo maniqueo.
-- **El monasterio cisterciense** donde murió no se nombra en la lección.
-
-## Lo que se dejó fuera de esta nota
-- Color de viaje: la subida a pie a Roccasecca, la reputación "atrevida" de Nápoles, el origen del nombre de Colonia.
-- Digresiones sobre memorizar el Corán y los 33 cantos y tercetos de Dante.
-- El compañero de clase que intentó ayudar a Tomás con la lógica y terminó corregido.
-- La broma de Barron sobre su conexión irlandesa a propósito de Pedro de Irlanda y su humor en torno a la "respuesta correcta" de Salomón.

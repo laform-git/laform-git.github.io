@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 2 + Q&A (transcript). Continuation of Ch.1 — see that note for the foundational cascade, ceramides, and hypertrophy/hyperplasia setup this chapter builds on.*
 
-**In plain words:** every body has a limit on how much fat it can store safely, its "personal fat threshold." Below that limit the body handles insulin well; above it, fat cells swell, run short of oxygen and start causing insulin resistance. The limit depends on genes and diet, which is why two people with the same amount of fat can be in very different health. This chapter also covers brown fat, belly fat around the organs, the hormones fat makes, and the times when insulin resistance is normal (puberty, pregnancy).
+**In brief:** every body has a limit on how much fat it can store safely, its "personal fat threshold." Below that limit the body handles insulin well; above it, fat cells swell, run short of oxygen and start causing insulin resistance. The limit depends on genes and diet, which is why two people with the same amount of fat can be in very different health. This chapter also covers brown fat, abdominal fat around the organs, the hormones fat makes, and the times when insulin resistance is normal (puberty, pregnancy).
 
 **Words in this note:**
 - **BMI**: body mass index, weight compared with height
@@ -31,7 +31,7 @@ Every body has a ceiling on how much fat it can store safely: the **personal fat
 ## Punchlines & Quotable Facts (Lecture 2)
 
 - **"You probably do [have hyperinsulinemia]."** Bikman's direct challenge to anyone who thinks they are exempt from too much insulin. The modern way of eating (breakfast + snacks + lunch + snacks + dinner) keeps most people's insulin raised nearly all day.
-- **"You cannot fake the metabolism of the body."** Said about liposuction: when surgery removes fat under the skin, fat gets stored instead around the organs inside the belly (visceral fat).
+- **"You cannot fake the metabolism of the body."** Said about liposuction: when surgery removes fat under the skin, fat gets stored instead around the organs inside the abdomen (visceral fat).
 - **"There's no such thing as an essential carbohydrate."** Stated plainly, and flagged by Bikman himself as something to unpack later, not as the last word in the debate.
 - **"Insulin has a lot of enemies, but it can handle them."** About glucagon, cortisol, epinephrine and growth hormone, which all work against insulin's sugar-lowering effect. Insulin still usually wins because it is so powerful.
 - **Fasting insulin 2.5 times higher after just one week of eating too much carbohydrate,** while fasting blood sugar stayed exactly the same the whole time. The most concrete experimental proof of Ch.1's "silent phase." 🟡 Figure not verified; see the evidence check in the overfeeding section below (Boden 2015).
@@ -42,7 +42,7 @@ Every body has a ceiling on how much fat it can store safely: the **personal fat
 **The real-world proof: a study of South Asian and white men**
 
 - Young men with a similar BMI, compared by ethnic background (the South Asian men actually carried more body fat: 22% vs 15%) (Chandalia 2007).
-- The South Asian men's fat cells were **about 2 times larger** (average cross-section about 3,500 vs about 1,650 µm²) than the white men's, and the difference remained when the amount of belly fat under the skin was matched (Chandalia 2007). In other words, the white men's fat tissue managed more hyperplasia (more, smaller cells), while the South Asian men's fat tissue was forced into hypertrophy (fewer, much bigger cells).
+- The South Asian men's fat cells were **about 2 times larger** (average cross-section about 3,500 vs about 1,650 µm²) than the white men's, and the difference remained when the amount of abdominal fat under the skin was matched (Chandalia 2007). In other words, the white men's fat tissue managed more hyperplasia (more, smaller cells), while the South Asian men's fat tissue was forced into hypertrophy (fewer, much bigger cells).
 - Result: despite a similar BMI, the South Asian men were clearly more insulin resistant on clamp testing (the most precise test of insulin sensitivity), and larger fat cells went with worse insulin sensitivity and less adiponectin (Chandalia 2007).
 - This directly explains the world map of metabolic disease from Ch.1 (where South Asia was named as the worst-hit region). It is not just diet; it is an inborn difference in how fat is stored.
 
@@ -79,7 +79,7 @@ Bikman says there is a real way to push oversized-cell fat toward the healthier,
 
 | Type | Where the color comes from | Energy burned | Job |
 | --- | --- | --- | --- |
-| **White fat** | One huge fat droplet, almost no mitochondria (the cell's power plants) | The lowest of any cell type measured in Bikman's lab | Store energy |
+| **White fat** | One huge fat droplet, almost no mitochondria (the cell's energy producers) | The lowest of any cell type measured in Bikman's lab | Store energy |
 | **Brown fat** | Packed with mitochondria (which are reddish-brown) | About 10 times higher than white fat, similar to muscle | Burn energy → heat, through UCP1 |
 | **Beige fat** | White fat that has been "upgraded" to burn more | About 3 times higher than ordinary white fat (not as high as true brown) | In between; brought on, not inborn |
 
@@ -91,7 +91,7 @@ Bikman says there is a real way to push oversized-cell fat toward the healthier,
 ## Visceral vs. Subcutaneous Fat — Why Waist Circumference Is a Real Marker
 
 - **Subcutaneous fat** (the fat under the skin you can pinch): can keep expanding outward with fewer physical consequences, so it is a relatively "safer" place to store fat. It can grow both by enlarging cells and by adding new ones.
-- **Visceral fat** (woven between the organs inside the belly): sits in a space of fixed size. As it grows, it physically squeezes the intestines, kidneys, lungs and heart, so the body actively limits how much it grows there.
+- **Visceral fat** (woven between the organs inside the abdomen): sits in a space of fixed size. As it grows, it physically squeezes the intestines, kidneys, lungs and heart, so the body actively limits how much it grows there.
 - **Because of this lack of space, visceral fat is pushed toward enlarging its cells specifically** (it cannot keep making new cells without running out of room). This means visceral fat runs into Ch.1's problems (leaking fat, lack of oxygen, inflammation signals) much faster.
 - Visceral fat is full of **macrophages** (immune cells that swallow germs and debris). They do useful work cleaning bacteria-laden blood coming from the intestines, but in excess they become a major source of cytokines and inflammation.
 - **This is the real reason to track waist size.** It stands in for visceral fat specifically, which is far more dangerous than the same amount of fat stored under the skin. 🟢 Strong evidence (Ross 2020).
@@ -175,7 +175,7 @@ Bikman is clear that not all insulin resistance is disease. There is a separate 
 - The **number** of fat cells is essentially fixed from adulthood (Spalding 2008) until about age 70. Weight gain and loss in these years is almost entirely cells shrinking or growing, not changing in number.
 - Extreme fat loss (for example, down to about 2% body fat): existing fat cells simply shrink a lot; they are not destroyed and do not need to be "regrown."
 - **After about 70:** the *number* of fat cells actually starts to fall. Surprisingly, this can *worsen* metabolic problems in old age, because the same amount of fat is now spread over fewer cells, forcing the remaining cells to swell. 🟡 Not verified.
-- **What liposuction teaches:** it removes fat cells *under the skin* specifically (not visceral fat, which cannot be reached safely this way). If eating habits do not change, the body redirects the ongoing pressure to store insulin-driven energy into visceral fat instead, since surgery has reduced the space under the skin. In women, more belly fat has been documented after liposuction of the hips and buttocks. A real, surprising finding: a fat-removal procedure can move fat toward the more dangerous place. 🟢 In a randomized trial (people assigned by chance to one group or the other) in women who were not obese, fat removed from the hips and thighs had come back by 1 year, moved to the belly (Hernandez 2011); 🟡 that it went specifically to visceral fat was not clearly shown.
+- **What liposuction teaches:** it removes fat cells *under the skin* specifically (not visceral fat, which cannot be reached safely this way). If eating habits do not change, the body redirects the ongoing pressure to store insulin-driven energy into visceral fat instead, since surgery has reduced the space under the skin. In women, more abdominal fat has been documented after liposuction of the hips and buttocks. A real, surprising finding: a fat-removal procedure can move fat toward the more dangerous place. 🟢 In a randomized trial (people assigned by chance to one group or the other) in women who were not obese, fat removed from the hips and thighs had come back by 1 year, moved to the abdomen (Hernandez 2011); 🟡 that it went specifically to visceral fat was not clearly shown.
 
 ## Key Corrections to Carry Forward
 
@@ -219,19 +219,6 @@ B. *Reducing fat by physically removing fat cells (rather than by lowering the i
 C. Liposuction has no effect on how fat is stored later
 
 *Why B: this supports the Ch.1 finding that insulin, not just the presence of fat cells, drives storage. Removing cells does not remove the signal telling the body to store energy somewhere.*
-
-## Open Threads
-
-- **How to raise the personal fat threshold:** Bikman saves this for a later "solutions" lecture. Top priority for the next chapter.
-- Cold water and switching on brown fat as a practical step: said to be covered in more depth in a later lecture ("the next day," per the transcript).
-- Person-to-person differences in the glucagon response to protein: described as an active area of Bikman's own current research, not yet settled.
-- Liposuction and fat moving to the belly.
-
-## Left Out of This Note
-
-- Personal stories: Bikman's story about owning a Subaru with a manual gearbox, his observations of his kids shivering in the bathtub, his "welterweight" jokes, and the speaker introductions and pleasantries in the live Q&A.
-- The full live Q&A word for word: cut down to the scientific content and questions only, without the back-and-forth conversation.
-- Analogies repeated after the mechanism was already explained plainly (for example, the fuel truck picture is kept because it is truly helpful and not covered before; the manual-gearbox picture for brown fat is summarized rather than given in full).
 
 **The point to remember: what matters is not how much fat you carry but whether you have gone past your own safe storage limit, a limit set by your genes and your diet.**
 

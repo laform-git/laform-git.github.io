@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 6 (transcript). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series — this is the compact, physiology-level version of the endocrine system, with disorders as the teaching device.*
 
-**In plain words:** hormones are chemical messages that one part of the body sends through the blood to another part. Most of them work like a thermostat: when there is enough, the body turns production down. This lecture explains the main types of hormone, the control center in the brain, and what goes wrong with growth hormone, the thyroid, the adrenal glands and the pancreas. It ends with how insulin resistance slowly turns into type 2 diabetes, often years before blood sugar looks abnormal.
+**In brief:** hormones are chemical messages that one part of the body sends through the blood to another part. Most of them work like a thermostat: when there is enough, the body turns production down. This lecture explains the main types of hormone, the control center in the brain, and what goes wrong with growth hormone, the thyroid, the adrenal glands and the pancreas. It ends with how insulin resistance slowly turns into type 2 diabetes, often years before blood sugar looks abnormal.
 
 **Words in this note:**
 - **TSH**: thyroid-stimulating hormone, the brain's signal to the thyroid
@@ -114,7 +114,7 @@ Picture an orange: the **cortex** (the thick peel) and the **medulla** (the fles
 Caused by a pituitary tumor that drives ACTH (the hormone that tells the adrenals to make cortisol) or by a tumor of the adrenal cortex itself. ✅ The most common cause overall is steroid medicine (glucocorticoids) (Nieman 2008). Five effects: ✅
 - **Adrenaline-type hormones (catecholamines):** cortisol does not raise adrenaline or noradrenaline, but it **makes the body more sensitive** to them (the same adrenaline gives a bigger jump in heart rate).
 - **Sex hormones:** it tells the ovaries and testes "too stressed to reproduce." Estrogens and androgens fall, ovulation can stop, and sperm production can suffer.
-- **Fat:** selective. **Fat is released from the arms and legs and stored in the trunk, neck and face** (belly fat and a "buffalo hump" on the upper back).
+- **Fat:** selective. **Fat is released from the arms and legs and stored in the trunk, neck and face** (abdominal fat and a "buffalo hump" on the upper back).
 - **Protein:** strips protein from muscle, bone and skin (collagen) to send amino acids to the liver to make glucose. The results are stretch marks, muscle loss and weak bones.
 - **Glucose:** raises it at any cost: amino acids turned into glucose, stored liver sugar broken down, and **muscle and liver made insulin resistant**, ending in insulin resistance and type 2 diabetes.
 
@@ -130,7 +130,7 @@ Caused by a pituitary tumor that drives ACTH (the hormone that tells the adrenal
 ## From Insulin Resistance to Type 2 Diabetes
 - How common it is (Bikman's figures): about half of adults worldwide are overweight, **more than half have insulin resistance**, and in the US "upwards of near 80%" have some degree of it. 🟡 Given as his estimates; he says it is worse in Mexico, the Middle East, Asia and the Pacific Islands. 🟡 Evidence check: the WHO puts overweight (including obesity) at 45% of adults in 2024 (WHO 2026). In the US national health survey (NHANES), about 40–45% of adults aged 18–44 without diabetes had insulin resistance by a score called HOMA-IR (Parcha 2022). The 80% figure is not confirmed and depends on the cutoff used.
 - **What it is:** some cells (not all) respond less to insulin, so **insulin in the blood rises (hyperinsulinemia)** to make up for it. Polite knocking becomes an angry mob. ✅
-- **Insulin's most famous effect is not its most important one.** It opens the sugar doors in **muscle and fat** (other tissues do not need insulin to take in glucose). ✅
+- **Insulin's most famous effect is not its most important one.** It opens the glucose transporters in **muscle and fat** (other tissues do not need insulin to take in glucose). ✅
 - **Missed because doctors focus on glucose:** insulin climbs for years while blood sugar stays normal. Type 2 diabetes is found 10 to 20 years later, when the body can no longer keep up. Measuring insulin would catch the problem while it can still be turned around. 🟢 Evidence check: in the Whitehall II study, insulin sensitivity fell steeply over the 5 years before diagnosis, and blood sugar rose sharply only in the last 3 (Tabák 2009). 🟡 "10 to 20 years" and the value of routine insulin testing are his views; fasting insulin is not a standard screening test in current guidelines.
 
 | Cause of insulin resistance | How |
@@ -140,7 +140,7 @@ Caused by a pituitary tumor that drives ACTH (the hormone that tells the adrenal
 | **Too much insulin** | Constant refined starches and sugars; too much of something makes the body resistant to it. 🟡 Evidence check: experiments show high insulin can cause insulin resistance, but whether it is usually the cause or the result is debated (Shanik 2008) |
 
 **The row of dominoes (Bikman's view: fat falls first):** the fat cell becomes resistant first, then three more dominoes decide how blood sugar is controlled. 🟡 The fat-first order is his idea; the standard model lists muscle, liver, fat, alpha cells and failing beta cells among eight contributors, with no fixed order (DeFronzo 2009).
-- **Muscle** takes up about **80%** of the glucose from a starchy or sugary meal (🟢 this figure comes from lab studies where insulin is dripped in; after an ordinary meal, the liver and other tissues take a larger share; DeFronzo 2009). Resistant muscle does not open its sugar doors, so glucose stays in the blood.
+- **Muscle** takes up about **80%** of the glucose from a starchy or sugary meal (🟢 this figure comes from lab studies where insulin is dripped in; after an ordinary meal, the liver and other tissues take a larger share; DeFronzo 2009). Resistant muscle does not open its glucose transporters, so glucose stays in the blood.
 - **Liver:** a resistant liver breaks down its stored sugar instead of storing more, "a disobedient child."
 - **Alpha cells:** resistant alpha cells ignore insulin's stop signal and pump out glucagon, which tells the liver to release even more glucose.
 - Once all three are involved, blood sugar climbs sharply: insulin resistance has grown into **type 2 diabetes**. There is no type 2 diabetes without insulin resistance first. 🟡 Evidence check: diabetes appears only when the beta cells can no longer keep up, so failing insulin production is the other essential half. In some lean patients it is the main problem (DeFronzo 2009).
@@ -179,17 +179,6 @@ A. Beta cells stop making insulin, so glucagon is no longer needed
 B. The alpha cell makes less glucagon because it hears insulin more strongly
 C. \* Insulin's stop signal no longer reaches the alpha cell, so it pumps out glucagon, which tells the liver to break down stored sugar and release more glucose
 *Why C: insulin normally wins by directly holding back the alpha cell. Losing that control is the third domino on the road to type 2 diabetes.*
-
-## Open Threads
-- **Fat-first insulin resistance:** why the fat cell falls first is explicitly saved for the "Why We Get Sick" series.
-- **Fat Tissue Physiology (Ch.7):** the next lecture; fat is now set up as the first domino and a major hormone-making tissue.
-- **How second messengers work inside the cell:** named but not explained here; covered in Essentials of Endocrinology.
-
-## What Was Deliberately Cut (Self-Audit)
-- Bikman's personal framing and jokes (the kids at the door, the "literally" aside, the apology for the cheeky memory trick).
-- The list of learning goals at the start and the closing recap, which repeat the content above.
-- Detail on each pituitary hormone beyond growth hormone, TSH and ACTH (only those are covered in the lecture).
-- Repeated explanations of negative feedback, kept to the iodine example and the opening principle.
 
 **The point to remember: hormones are messages controlled like a thermostat, and in insulin resistance the insulin message gets louder for years before blood sugar finally rises.**
 

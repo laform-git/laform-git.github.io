@@ -4,14 +4,14 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 2 (transcript, ~9,400 words). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series. Builds directly on Ch.1 (the cell and its membrane); the next chapter is the Central Dogma.*
 
-**In plain words:** molecules are always moving, and they spread from crowded places to less crowded ones on their own. Water follows dissolved substances like salt and sugar. With those two rules, plus a set of doors and pumps in the cell's skin, this lecture explains why some diabetes drugs make people urinate a lot, why drinking far too much water can kill, and how sugar and cholesterol carriers get into cells.
+**In brief:** molecules are always moving, and they spread from crowded places to less crowded ones on their own. Water follows dissolved substances like salt and sugar. With those two rules, plus a set of doors and pumps in the cell's skin, this lecture explains why some diabetes drugs make people urinate a lot, why drinking far too much water can kill, and how sugar and cholesterol carriers get into cells.
 
 **Words in this note:**
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
 - **SGLT1**: a pump that pulls sugar in from the gut
 - **SGLT2**: a pump in the kidney that takes sugar back into the blood; also a class of diabetes drugs that block it
-- **GLUT4**: the sugar door in muscle and fat cells that insulin opens
-- **GLUT5**: the gut's door for fructose
+- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
+- **GLUT5**: the gut's transporter for fructose
 - **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **TRT**: testosterone replacement therapy
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
@@ -31,7 +31,7 @@ This lecture is the plumbing manual. It explains why glucose (blood sugar) enter
 - **Diffusion** is the movement of a solute across a membrane, from high concentration to low. When it goes from crowded to empty like this, it is **passive transport: the cell spends no energy**. ✅
 - **Active transport** moves a solute the other way, *against* its gradient, and it costs the cell energy. ✅
 - **Potassium is the lecture's main example:** there is more than 10 times more potassium inside the cell than outside, so it "wants" to leak out. The cell keeps that difference only by spending energy to pump potassium back in. ✅
-- **Glucose after a meal is the passive example:** blood sugar rises far above the level inside cells. The liver has sugar doors that are always open, so glucose simply flows from high to low into the liver, with no insulin and no energy needed. ✅
+- **Glucose after a meal is the passive example:** blood sugar rises far above the level inside cells. The liver has glucose transporters that are always open, so glucose simply flows from high to low into the liver, with no insulin and no energy needed. ✅
 
 ## Osmosis — Water Moving
 - **Osmosis** is the movement of the *solvent* (water) across a membrane. Diffusion, by contrast, is the movement of the *solute*. ✅
@@ -83,7 +83,7 @@ The high point of the lecture is a single cell from the lining of the gut (an in
 - 🟡 The transcript is garbled where he sums this up: it calls the symport step "active" and says the uniporter moves "sodium out." The standard reading, which fits the rest of his explanation: the pump is the step that costs energy, and the symporter is powered by the sodium difference the pump creates.
 - **SGLT2** does the same sodium-plus-glucose job in the kidney, returning filtered glucose to the blood. **SGLT1** is the gut version. ✅ (Ghezzi 2018)
 - **The GLUT family:** all other glucose movement in the body uses glucose transporters (GLUTs). The **GLUT4** type, found in muscle and fat, is kept tucked inside the cell and only comes to the surface when insulin attaches to its receptor. About **12 other glucose transporters** are always ready (in brain nerve cells and the kidney, for example), so they pull glucose in as soon as levels rise, with no insulin needed. ✅ 🟢 Evidence check: humans have 14 GLUT proteins. Not all of them carry mainly glucose (GLUT5 carries fructose, fruit sugar, for example), and the roles of several are still unclear (Mueckler 2013).
-- **Muscle's back door:** working muscle can open its own sugar doors just by contracting, with no insulin needed. When it settles down, it goes back to waiting for insulin. ✅ (Richter 2013) For context, he compares how much energy different tissues burn (their metabolic rate): fat very little, muscle more and able to rise steeply with exercise, the kidney the most (Bikman says about 10 times). 🟢 Evidence check: per kilogram at rest, the kidneys and heart burn the most (about 440 kcal/kg/day), against about 13 for skeletal muscle and 4.5 for fat. So the kidney runs at roughly 30 times resting muscle (Wang 2010).
+- **Muscle's back door:** working muscle can open its own glucose transporters just by contracting, with no insulin needed. When it settles down, it goes back to waiting for insulin. ✅ (Richter 2013) For context, he compares how much energy different tissues burn (their metabolic rate): fat very little, muscle more and able to rise steeply with exercise, the kidney the most (Bikman says about 10 times). 🟢 Evidence check: per kilogram at rest, the kidneys and heart burn the most (about 440 kcal/kg/day), against about 13 for skeletal muscle and 4.5 for fat. So the kidney runs at roughly 30 times resting muscle (Wang 2010).
 
 ## Drugs That Block the Transporters (Gliflozins)
 - Drug names ending in **-gliflozin** are SGLT inhibitors, meaning they block the SGLT doors. ✅
@@ -110,7 +110,7 @@ A **vesicle** is a small pocket wrapped in its own double layer of fat molecules
 - **"Diabetes" means too much urine**, caused by glucose holding water in the kidney tube by osmosis.
 - **Blocking SGLT1 gives diarrhea; blocking SGLT2 gives heavy urination and UTIs.** Both come from osmosis plus glucose feeding bacteria, not from random side effects.
 - **One gut cell uses all three kinds of transport:** pump, symporter, uniporter.
-- **Muscle has a back door:** contracting opens its sugar doors without insulin.
+- **Muscle has a back door:** contracting opens its glucose transporters without insulin.
 - **LDL gets in by receptor-mediated endocytosis:** the cell "knocks, then wraps around."
 
 ## Key Corrections to Carry Forward
@@ -127,7 +127,7 @@ The same two physical rules explain most of the lecture: things flow from crowde
 **1. After a starchy meal, glucose flows into the liver with no insulin and no energy spent, while in muscle and fat it needs insulin. What explains the difference?**
 A. The liver spends ATP (the cell's energy currency) to pull glucose in, while muscle and fat do not
 B. Glucose spreads only into cells that are larger
-C. \* The liver's sugar doors are always open, so glucose simply flows from high to low; muscle and fat keep their GLUT4 doors inside the cell until insulin signals them to come to the surface
+C. \* The liver's glucose transporters are always open, so glucose simply flows from high to low; muscle and fat keep their GLUT4 doors inside the cell until insulin signals them to come to the surface
 *Why C: this is the lecture's passive-transport example plus the point about insulin-dependent doors. Entry down a gradient costs no energy, and insulin acts as the gatekeeper only in muscle and fat.*
 
 **2. A patient on an SGLT2 blocker urinates heavily and gets UTIs easily. Which explanation fits the lecture?**
@@ -147,18 +147,6 @@ A. Because SGLT1 is a channel that is always open to both molecules
 B. Because the inside of the gut has an energy source that pushes sodium into the cell
 C. \* Because the sodium-potassium pump on the blood side keeps sodium inside the cell very low, creating a slope that sodium runs down, with glucose linked to it through the symporter
 *Why C: the lecture shows the pump (which costs energy) setting up the sodium difference that the symporter then uses. The symporter needs both molecules attached, so it is not an open channel.*
-
-## Open Threads
-- **Cell energy (what pays for active transport):** saved for later lectures; the Metabolic Mechanisms chapter should cover it.
-- **Nerve signals and how channels open, in depth:** Bikman points to his Fundamentals of Physiology course.
-- **The next lecture is the Central Dogma** (DNA makes RNA, RNA makes protein).
-- **To check later:** the pinocytosis examples (B vitamins, vitamin C) and the kidney energy figure. Audit result: the vitamins use specific carriers rather than pinocytosis (Said 2011), and the kidney runs at about 30 times resting muscle per kilogram (Wang 2010).
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal comments and humor: the Itsy Bitsy Spider and marathon food-station pictures beyond one line, the aside about a kid with a water balloon, his remarks on his own aging skin and how he stands when lecturing.
-- The recap of Ch.1 at the start and end of the lecture (cell theory, the two families of cells, organelles); already covered in the Ch.1 note.
-- Repeated versions of the same U-tube and two-container examples, cut down to one each.
-- The detailed step-by-step story of the gut cell's three transporters, cut down to a numbered list.
 
 **The point to remember: things flow from crowded to empty for free, water follows dissolved substances, and a few kinds of doors and pumps decide what gets into a cell, which explains diabetes symptoms and drug side effects alike.**
 

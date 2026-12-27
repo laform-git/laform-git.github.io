@@ -32,9 +32,4 @@ Context matters: judging 11th–13th century military campaigns by 21st century 
 
 Knowing this history is essential for Catholic apologetics. The "Crusades were unprovoked Christian aggression" narrative ignores four centuries of Islamic military conquest of Christian lands. The more accurate question is: what took so long?
 
-## Open Threads
-- What were the lasting effects of the Crusades on Eastern Christianity (Orthodox churches)?
-- How does this history inform current questions about Islam and the West?
-
 ---
-*Date: 2026-06-25 | Source: Claude.ai — Apple Notes Import*

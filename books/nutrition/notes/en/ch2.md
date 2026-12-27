@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 2 (transcript). Second chapter of an eight-lecture series; Ch.1 covers nutritional fundamentals (macronutrient definitions are assumed here).*
 
-**In plain words:** people already eat until they feel full, so "just eat less" rarely works. The better plan is to fill the plate with foods that satisfy you for fewer calories: protein, fiber and water-rich foods. Calories count, but where they come from changes how full you feel and what the food does in the body. Official nutrient targets are set to prevent disease, not to make you as healthy as possible. The evidence for each claim is marked below.
+**In brief:** people already eat until they feel full, so "just eat less" rarely works. The better plan is to fill the plate with foods that satisfy you for fewer calories: protein, fiber and water-rich foods. Calories count, but where they come from changes how full you feel and what the food does in the body. Official nutrient targets are set to prevent disease, not to make you as healthy as possible. The evidence for each claim is marked below.
 
 **Words in this note:**
 - **ATP**: adenosine triphosphate, the cell's energy currency
@@ -130,17 +130,6 @@ A. \* It slows gastric emptying and expands with water, stretching the stomach a
 B. It is absorbed quickly and raises blood sugar
 C. It supplies the most calories per gram of any macronutrient
 *Why A: this is the mechanism he gives; separately, fiber softens the blood-sugar effect by slowing the arrival of sugar in the small intestine.*
-
-## Open Threads
-- **Protein, fat and added fats**: openly left for later sections ("we're going to go deeper").
-- **Phytochemicals**: named as helpful but not essential; "later."
-- 🟡 **Figures given without sources** (90% micronutrient deficiency; ~50% magnesium; 100–150 kcal water effect; weight × 15) have now been checked: 90% overstates it, ~50% for magnesium holds, the water effect was about 75 kcal in the main trial, and weight × 15 is only a rule of thumb. The lecture's fiber section ends where the recording ends; the talk runs on with short breaks, so this is its natural end.
-
-## What Was Deliberately Cut (Self-Audit)
-- Classroom asides: thanks for the slides, the cat that gets water from food, the "nobody overeats turkey" question to the audience.
-- The detailed hemoglobin/chlorophyll side-track beyond the one-line comparison.
-- General repeats of the Ch.1 macronutrient definitions.
-- A deeper look at magnesium in bone broth, which the lecturer himself was unsure about.
 
 **The point to remember: you cannot out-willpower hunger, so fill up on protein, fiber and water-rich whole foods and let fullness do the work.**
 

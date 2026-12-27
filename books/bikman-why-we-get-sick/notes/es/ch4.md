@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick", Clase 4 + preguntas y respuestas (transcripción). Completa la lista de enfermedades que se anunció en el Cap. 1: Alzheimer/demencia, migrañas, SOP, disfunción eréctil/testosterona baja y cáncer.*
 
-**En palabras sencillas:** esta clase aplica la idea de la resistencia a la insulina al cerebro, a la fertilidad y al cáncer. Bikman ve el Alzheimer como "resistencia a la insulina del cerebro": el cerebro deja de usar bien el azúcar, pero todavía puede usar cetonas, un combustible que sale de quemar grasa. Explica cómo la insulina alta se relaciona con el SOP, con la testosterona baja y con la disfunción eréctil, y por qué, según él, le "echa gasolina" al cáncer. Varias de estas ideas son posturas de minoría, y así se marcan. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase aplica la idea de la resistencia a la insulina al cerebro, a la fertilidad y al cáncer. Bikman ve el Alzheimer como "resistencia a la insulina del cerebro": el cerebro deja de usar bien el azúcar, pero todavía puede usar cetonas, un combustible que sale de quemar grasa. Explica cómo la insulina alta se relaciona con el SOP, con la testosterona baja y con la disfunción eréctil, y por qué, según él, le "echa gasolina" al cáncer. Varias de estas ideas son posturas de minoría, y así se marcan. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **SOP**: síndrome de ovario poliquístico, un trastorno hormonal en mujeres
@@ -196,17 +196,6 @@ B. *Los marcadores de todo el cuerpo pueden no ver la resistencia a la insulina 
 C. Los análisis de insulina de todo el cuerpo no sirven para nada y nunca se deberían hacer
 
 *Por qué B: es la lección directa del estudio del SOP: la grasa, como "primera ficha de dominó", puede estar bastante afectada antes de que los marcadores de todo el cuerpo lo noten, algo que ya se vio en tres grupos distintos (cómo avanza en general la resistencia a la insulina, el SOP y, por extensión, quizá otros).*
-
-## Temas abiertos
-
-- **Clase de "soluciones" (mencionada una y otra vez en los Cap. 1–4)** — lo más importante para el siguiente capítulo: rangos concretos de insulina y azúcar, cómo subir el límite personal de grasa (del Cap. 2) y qué hacer en la práctica.
-- Qué va primero en el cáncer, las mitocondrias o el núcleo ("el huevo o la gallina"): el propio Bikman dijo claramente en las preguntas y respuestas que no se sabe; sin resolver.
-- La idea del libro *Brain Energy* de Chris Palmer (los problemas de salud mental como enfermedad del metabolismo): se mencionó pero no se explicó; algo para seguir si interesa.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-
-- Comentarios personales: lo que dice Bikman sobre Coleridge y la Balada del viejo marinero (se conservó la idea central de "azúcar por todas partes y el cerebro con hambre" porque de verdad ayuda a entender; se quitó la discusión larga del poema), su chiste sobre los hombres veganos y la reproducción, y las cortesías largas de las preguntas y respuestas
-- Lo que ya se vio en los Cap. 1–3: qué es en general la resistencia a la insulina, cómo funcionan en general el óxido nítrico y la presión alta (solo se menciona, no se vuelve a explicar, porque la disfunción eréctil usa exactamente el mismo mecanismo ya visto en el Cap. 3)
 
 **La idea para recordar: la insulina alta no se queda en el azúcar; puede afectar al cerebro, a la fertilidad y al crecimiento del cáncer.**
 

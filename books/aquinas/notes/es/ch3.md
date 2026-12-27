@@ -134,16 +134,3 @@ A. Dios aprende sobre el mundo gradualmente, como nosotros
 B. \* El conocimiento de Dios es antecedente y creador: las cosas existen porque Dios las conoce
 C. Dios solo se conoce a sí mismo y no a las criaturas particulares
 *Por qué B: nuestro conocimiento se deriva de las cosas; Dios, al conocer su propio poder, conoce todo lo que ese poder produce, así que "te conoce hasta hacerte existir" y no depende de nada.*
-
-## Hilos abiertos
-- **"Dios es implícitamente co-querido en todo acto de la voluntad":** prometido para más adelante, probablemente en la lección sobre ética y felicidad (Cap. 8).
-- **Exitus–reditus** y el tema del "fundamento del ser": prometidos para la lección sobre la creación (Cap. 5).
-- **Intelecto inmaterial** (*quodammodo omnia*): Barron dice que volverá a él, probablemente en el Cap. 7 (antropología).
-- **Atributos restantes:** se prometen algunos más para la próxima lección, antes de la Trinidad (Cap. 4).
-- **Detalles de citas no dados en la lección:** el versículo exacto de Isaías (comúnmente 26,12 🟡, no indicado por Barron), los filósofos árabes a quienes atribuye la distinción y el número de artículo para la cuestión del género.
-
-## Lo que se dejó fuera de esta nota
-- Anécdotas: Gasparín, la ventisca de Minnesota, los ejemplos del béisbol y del chef, el ejemplo de la "grabación de Peterson".
-- Repeticiones de "ser Dios es ser ser" y de la analogía geométrica.
-- Marco histórico más profundo (Montecasino, la pregunta del joven Tomás), ya cubierto en los Cap. 1 y Cap. 2.
-- No se añadieron fuentes tomistas externas; los números de cuestión y artículo son solo los que da Barron.

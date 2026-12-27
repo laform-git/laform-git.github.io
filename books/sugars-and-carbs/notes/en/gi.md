@@ -1,21 +1,8 @@
----
-notion_id: 42596425-0866-81a1-80ac-cf2b0b819146
-Open in Notion: https://app.notion.com/p/42596425086681a180accf2b0b819146
-topic: NUTRITION
-date: 2026-11-27
-source: "Atkinson 2008 international GI tables (via Linus Pauling Institute); Harvard Health; Livesey 2003; WHO"
-destination: 04-HEALTH/NUTRITION/02 SUGARS & CARBS
-reviewed: false
-tags: [nutrition, glycemic-index, glycemic-load, blood-sugar, carbohydrates, insulin]
-aliases:
-  - "Glycemic Index"
-  - "GI and GL — Good and Bad Foods"
----
 # Glycemic Index — Good and Bad
 
 *What the glycemic index and glycemic load mean, which everyday foods are high, medium and low, how to blunt a spike, and where the numbers mislead.*
 
-**In plain words:** the glycemic index (GI) tells you how fast a food raises blood sugar compared with pure glucose. The glycemic load (GL) also counts how much carbohydrate is in a normal serving, so it is the more useful number. Low is usually better, but not always: some low-GI foods are junk, and some high-GI foods are fine in normal portions.
+**In brief:** the glycemic index (GI) tells you how fast a food raises blood sugar compared with pure glucose. The glycemic load (GL) also counts how much carbohydrate is in a normal serving, so it is the more useful number. Low is usually better, but not always: some low-GI foods are junk, and some high-GI foods are fine in normal portions.
 
 ## 1 · The two numbers
 

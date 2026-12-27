@@ -133,16 +133,3 @@ A. He explains the privation theory of evil to Job in detail
 B. \* He breaks Job's narrow focus by showing him the vastness of creation, implying Job is part of a story infinitely larger than his chapter
 C. He confirms the friends' view that Job's suffering is punishment for hidden sin
 *Why B: God gives no theory; like the father of the three-year-old after surgery, he has an answer Job could not take in, so he opens Job's view to the whole of providence.*
-
-## Open Threads
-- **The snake in the garden:** Barron raises "why is there a principle of corruption in Eden?" and explicitly leaves it for later.
-- **Molina vs. Thomist predestination:** Barron's sympathetic sketch of middle knowledge skips the Dominican side of the controversy; worth checking how it fits Aquinas's own texts.
-- **Physical evil without visible good:** Barron admits he cannot always see it; the answer rests on surrender, which the Cross and redemptive-suffering notes develop further.
-- **Freedom for excellence and happiness:** likely picked up in Ch.8 (Ethics & Happiness).
-
-## Left Out of This Note
-- Asides and humor: "How about those Bears," the Denny's lunch detail, Dylan's Rochester concert date, the Phoenix architect banter.
-- Repetitions: Barron restates the freedom definition and the Thomas reply several times; each is kept once.
-- Most of the Q&A on Tillich, reduced to one paragraph since it is biography rather than providence.
-- Extended Job paraphrase (the specific animals in God's tour) beyond Behemoth and Leviathan.
-

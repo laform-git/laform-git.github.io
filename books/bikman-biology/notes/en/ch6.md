@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 6 (transcript) — the final lecture of the course, followed by a Q&A on statins and cancer metabolism. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series; this lecture is the energy-chemistry foundation underneath both.*
 
-**In plain words:** your cells burn fuel (sugar, fat, ketones) much like a campfire burns wood, but instead of mostly heat they capture the energy in a small molecule called ATP, the cell's spending money. This happens in three stages: breaking fuel down, a recycling loop called the citrate cycle, and a final energy chain that uses oxygen. Whether a cell burns fuel or stores it as fat is largely decided by one hormone: insulin.
+**In brief:** your cells burn fuel (sugar, fat, ketones) much like a campfire burns wood, but instead of mostly heat they capture the energy in a small molecule called ATP, the cell's spending money. This happens in three stages: breaking fuel down, a recycling loop called the citrate cycle, and a final energy chain that uses oxygen. Whether a cell burns fuel or stores it as fat is largely decided by one hormone: insulin.
 
 **Words in this note:**
 - **ATP**: adenosine triphosphate, the cell's energy currency
@@ -180,18 +180,6 @@ A. Lactic acid builds up and has to be cleared
 B. \* The high-demand state both makes lactate and splits huge amounts of ATP, releasing hydrogen that makes the area acidic and irritates nerves; lactate is there at the same time but does not cause it
 C. Lactate is a poison that damages nerve endings
 *Why B: Bikman presents lactate as a fuel the liver recycles through the Cori cycle. The pain comes from the hydrogen released when ATP is split.*
-
-## Open Threads
-- **How new glucose is made, in detail:** the three detour enzymes are mentioned but not named in this lecture.
-- **Total ATP per glucose:** not stated here; only the figures per NADH and per FADH₂ were given.
-- **How ketones are burned:** ketones are said to be burned by every cell with mitochondria, but how they enter the cycle is not explained.
-- **The statin and LDL claims, and Seyfried's glucose ketone index:** outside this lecture's scope; check them against the original research before relying on them.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal comments: Bikman's PhD in bioenergetics, remarks about his children and his high-school coach, and the diabulimia "look wonderful in their coffin" aside.
-- The repeated reminder that NADH and FADH₂ are "future ATP," stated once instead of every time.
-- The camel-hump and "CO₂ blossoming the Earth" asides beyond a single line each.
-- Enzyme-level detail of making fat from scratch (the lecture only says "a handful of enzymes" without naming them).
 
 **The point to remember: cells turn fuel into ATP in three stages, and insulin is the switch that decides whether they burn fuel or store it as fat.**
 

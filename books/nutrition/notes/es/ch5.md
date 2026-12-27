@@ -3,7 +3,7 @@
 
 *Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Clase 5 (transcripción). Quinto de ocho capítulos; se apoya en lo de proteína, saciedad y comida ultraprocesada de las clases anteriores y pasa de "qué comer" a "cómo ajustarlo a tu meta".*
 
-**En palabras sencillas:** esta clase convierte los consejos en un plan propio. Ninguna comida ni ninguna dieta con nombre es la clave; lo es la forma de comer que puedes mantener la mayor parte de tu vida. Repasa las dietas famosas (carnívora, paleo, vegana, mediterránea, keto y otras) y lo que se sabe de cada una. Luego da una cuenta sencilla para bajar grasa sin perder músculo: calorías para mantenerse, cuánto quitar y cuánta proteína comer. Y desmiente ideas falsas, como que se puede "dañar" el metabolismo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase convierte los consejos en un plan propio. Ninguna comida ni ninguna dieta con nombre es la clave; lo es la forma de comer que puedes mantener la mayor parte de tu vida. Repasa las dietas famosas (carnívora, paleo, vegana, mediterránea, keto y otras) y lo que se sabe de cada una. Luego da una cuenta sencilla para bajar grasa sin perder músculo: calorías para mantenerse, cuánto quitar y cuánta proteína comer. Y desmiente ideas falsas, como que se puede "dañar" el metabolismo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **DASH**: dieta diseñada para bajar la presión arterial
@@ -18,7 +18,7 @@ Esta es la clase en la que las recomendaciones de antes se vuelven un plan propi
 ## Lo que deja claro al principio — la forma de comer por encima de las comidas
 - **La comida no es buena ni mala moralmente.** Nada de culpa por comer fuera de una forma sana de comer. ✅ (lo que opina el maestro)
 - **Ninguna comida por sí sola te lleva a la salud o a la enfermedad.** El poder está en la forma de comer "día tras día durante la mayor parte de tu vida". ✅
-- **La dieta típica de EE. UU. (SAD, por sus siglas en inglés):** mucho azúcar agregado, grasas poco sanas, harinas refinadas y comida ultraprocesada; va junto con obesidad, diabetes tipo 2, enfermedad del corazón, algunos cánceres y demencia. La describe con muchos carbohidratos y mucha grasa, con menos proteína pero "no tan poca como para tener falta de proteína". ✅
+- **La dieta típica de EE. UU. (SAD, por sus siglas en inglés):** mucho azúcar agregado, grasas poco sanas, harinas refinadas y comida ultraprocesada; se asocia con obesidad, diabetes tipo 2, enfermedad del corazón, algunos cánceres y demencia. La describe con muchos carbohidratos y mucha grasa, con menos proteína pero "no tan poca como para tener falta de proteína". ✅
 
 ## Las formas de comer — lo que opina Lugavere de cada una
 
@@ -28,7 +28,7 @@ Esta es la clase en la que las recomendaciones de antes se vuelven un plan propi
 | **Dieta del león** | La versión de Mikhaila Peterson: solo carne roja (res, borrego, bisonte), sal y agua; sin pollo ni pescado | "Casi nada de investigación", muchas anécdotas; "siempre vale la pena probarla" para personas con problemas de salud fuertes. 🟡 |
 | **Paleo** | Sin cereales ni comida procesada; (curiosamente) sin lácteos | Lo que escogería si tuviera que nombrar en 10 segundos la dieta popular más sana: una paleo *cambiada* (con lácteos). La alaba por fijarse en la calidad de la comida, aunque ya hay productos "paleo" ultraprocesados |
 | **Vegana / vegetariana** | La vegana quita todo lo de animales; la vegetariana suele dejar huevos y lácteos | La vegana es "bastante lejos de lo mejor"; la vegetariana trae "riesgos importantes" que dice que verá después. 🟡 no se explica aquí |
-| **Mediterránea** | Comida entera, verduras, el aceite de oliva como aceite principal | Alabada en los estudios desde los años cincuenta (Ancel Keys, Creta). En realidad no tiene poca carne en toda la región (borrego, carnes curadas). Seguirla va junto con menos riesgo del corazón, del cerebro, de obesidad y de diabetes tipo 2. ✅ las pruebas más firmes que se mencionan; el estudio al azar PREDIMED encontró menos problemas del corazón con dieta mediterránea más aceite de oliva extra virgen o nueces (Estruch 2018) |
+| **Mediterránea** | Comida entera, verduras, el aceite de oliva como aceite principal | Alabada en los estudios desde los años cincuenta (Ancel Keys, Creta). En realidad no tiene poca carne en toda la región (borrego, carnes curadas). Seguirla se asocia con menos riesgo del corazón, del cerebro, de obesidad y de diabetes tipo 2. ✅ las pruebas más firmes que se mencionan; el estudio al azar PREDIMED encontró menos problemas del corazón con dieta mediterránea más aceite de oliva extra virgen o nueces (Estruch 2018) |
 | **Keto** | Casi cero carbohidratos que se vuelven azúcar; mucha grasa, proteína mediana | Una dieta para tratar enfermedades (más de un siglo para algunas epilepsias). Él no la sigue y dice que no hace falta para tener buena salud ni para bajar de peso. La única forma de comer que, según él, cambia de verdad la química del cerebro (las cetonas como otro combustible). |
 | **DASH** | "Dietary Approaches to Stop Hypertension" (formas de comer para frenar la presión alta) | Hecha para bajar la presión (Appel 1997); la presión alta sube el riesgo de derrame cerebral y de demencia |
 | **MIND** | Mezcla de mediterránea y DASH hecha para el cerebro (Martha Clare Morris, Rush University) | Cerca de 35% menos riesgo de demencia si se sigue un poco, cerca de 50% si se sigue medianamente. 🟡 Revisión de la evidencia: el grupo encontró 35% menos riesgo de Alzheimer en el tercio de en medio de qué tanto la seguían y 53% en el tercio más alto (Morris 2015), así que los niveles son "mediano" y "alto", no "un poco" y "mediano". Después, un estudio al azar de 3 años no encontró una ayuda importante para la memoria y el pensamiento comparada con una dieta de control con la misma bajadita de calorías (Barnes 2023). |
@@ -142,19 +142,6 @@ A. Cambiar las pesas por sesiones largas de cardio para quemar más calorías
 B. Bajar los carbohidratos casi a cero para que el cuerpo queme grasa más rápido
 C. \* Seguir haciendo pesas tan fuerte como cuando se ganaba músculo, dejar carbohidratos y algo de grasa en la dieta y moverse más en el día, como caminar
 *Por qué C: las pesas le dicen al cuerpo que guarde el músculo, los carbohidratos dan energía para levantar y el movimiento de todos los días quema calorías sin quitarle energía al entrenamiento.*
-
-## Temas abiertos
-- **Los "riesgos importantes" de la dieta vegetariana** se prometen ("los veremos más adelante") pero no se explican aquí; seguramente en un capítulo posterior (revisar Cap. 6 Nutrition Controversies).
-- **Detalles de DASH:** dice "vamos a hablar un poco de cómo es la dieta DASH", pero la transcripción no da detalles. 🟡
-- **Las pruebas de la cifra "98 a 99% de las dietas fallan"** no se dan.
-- **Lo de las hormonas en las recargas** se describe con pocas pruebas; no se nombra ningún estudio.
-- **Posible relación con el Cap. 4 Nutrient Timing y el Cap. 6 Nutrition Controversies** en cuanto a carbohidratos, cómo repartir la proteína y aceites.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Desvíos: la comparación con la industria del porno y la "ciencia de gimnasio" del fitness, el comentario sobre la membresía del gimnasio, no ser "muy bueno para las cuentas de cabeza", las amabilidades de la ronda de preguntas y las preguntas al público
-- Puntos repetidos: "más lento es mejor" y "poder seguirla", repetidos varias veces, juntados en una sola parte
-- Historias personales más allá de su prueba de grasa del cuerpo en una sola persona: su edad cuando le interesó la keto (16), su amistad y juntas con Martha Clare Morris
-- El paso de la calculadora frente al público; la cuenta se queda en la tabla
 
 **La idea para recordar: la mejor dieta es la que puedes mantener; baja grasa despacio, con suficiente proteína y sin dejar las pesas.**
 

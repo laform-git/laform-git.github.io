@@ -2,7 +2,7 @@
 
 *Robert Lustig's argument against added sugar, what holds up, and where it goes too far.*
 
-**In plain words:** your body runs on glucose, but it can make all the glucose it needs. Added sugar is optional. Table sugar is half glucose and half fructose. Glucose is used by every cell. Fructose is handled first by the gut, and big, fast doses (soda, juice) spill over to the liver, which turns them into fat. That is the heart of Dr. Robert Lustig's case. Most of it holds up; a few of his strongest words ("poison", "just like alcohol", "like a drug") go further than the evidence. Each claim below carries its evidence label.
+**In brief:** your body runs on glucose, but it can make all the glucose it needs. Added sugar is optional. Table sugar is half glucose and half fructose. Glucose is used by every cell. Fructose is handled first by the gut, and big, fast doses (soda, juice) spill over to the liver, which turns them into fat. That is the heart of Dr. Robert Lustig's case. Most of it holds up; a few of his strongest words ("poison", "just like alcohol", "like a drug") go further than the evidence. Each claim below carries its evidence label.
 
 ## The argument
 
@@ -55,7 +55,7 @@ LIVER STOPS ANSWERING INSULIN
 WHOLE-BODY INSULIN RESISTANCE + HIGH INSULIN
         ↓
 METABOLIC SYNDROME
-(high triglycerides · low HDL · small dense LDL · high blood pressure · belly fat)
+(high triglycerides · low HDL · small dense LDL · high blood pressure · abdominal fat)
         ↓
 TYPE 2 DIABETES · HEART DISEASE · SOME CANCERS
 ```

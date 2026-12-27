@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" ("Por qué nos enfermamos"), Clase 5 (transcripción). Esta es la clase de "soluciones" que se fue dejando pendiente en los Cap. 1–4: primero los análisis y, luego, las cuatro herramientas para actuar: medicinas, ejercicio, cirugía y dieta.*
 
-**En palabras sencillas:** esta clase pasa a lo práctico: cómo saber si tienes resistencia a la insulina y qué se puede hacer. Repasa los análisis, desde la curva de azúcar hasta cálculos sencillos con un solo piquete, y señales que se ven en casa, como la piel oscura del cuello o la cintura comparada con la estatura. Luego da su opinión sobre las medicinas para la diabetes, el ejercicio, la cirugía y la dieta; Bikman prefiere comer menos carbohidratos, y la revisión de fuentes marca dónde los estudios no le dan la razón del todo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase pasa a lo práctico: cómo saber si tienes resistencia a la insulina y qué se puede hacer. Repasa los análisis, desde la curva de azúcar hasta cálculos sencillos con un solo piquete, y señales que se ven en casa, como la piel oscura del cuello o la cintura comparada con la estatura. Luego da su opinión sobre las medicinas para la diabetes, el ejercicio, la cirugía y la dieta; Bikman prefiere comer menos carbohidratos, y la revisión de fuentes marca dónde los estudios no le dan la razón del todo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **HOMA-IR**: puntaje calculado con el azúcar y la insulina en ayunas para estimar la resistencia a la insulina
@@ -17,7 +17,7 @@
 - **GLP-1**: hormona del intestino que baja el apetito y el azúcar; también un tipo de medicamento (como la semaglutida)
 - **SGLT2**: bomba del riñón que regresa el azúcar a la sangre; también un tipo de medicamento para la diabetes que la bloquea
 - **SGLT1**: bomba que jala el azúcar desde el intestino
-- **GLUT4**: la puerta del azúcar en músculo y grasa que abre la insulina
+- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **AMPK**: el sensor de combustible de la célula, se enciende cuando falta energía
 - **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
 
@@ -90,7 +90,7 @@ De estrés, inflamación e insulina alta (las tres causas principales del Cap. 1
 **Inhibidores de SGLT** (los que menos le gustan a Bikman)
 
 - No dejan que el azúcar se absorba en el intestino (SGLT-1) o que el riñón lo recupere (SGLT-2). Bajan el azúcar y la insulina obligando a que el azúcar se elimine en vez de absorberse
-- **Efectos secundarios, explicados:** el azúcar que no se absorbe en el intestino jala agua → diarrea; la orina con azúcar alimenta a las bacterias → mucho más riesgo de infecciones de las vías urinarias. 🟡 Las infecciones de hongos en los genitales son el efecto secundario más común de las medicinas del riñón (SGLT2), que son las más usadas (Zinman 2015); el riesgo de infecciones urinarias sube solo un poco, y la diarrea va sobre todo con bloquear el SGLT1 del intestino
+- **Efectos secundarios, explicados:** el azúcar que no se absorbe en el intestino atrae agua → diarrea; la orina con azúcar alimenta a las bacterias → mucho más riesgo de infecciones de las vías urinarias. 🟡 Las infecciones de hongos en los genitales son el efecto secundario más común de las medicinas del riñón (SGLT2), que son las más usadas (Zinman 2015); el riesgo de infecciones urinarias sube solo un poco, y la diarrea va sobre todo con bloquear el SGLT1 del intestino
 - Lo que dice Bikman directamente: si la alternativa a estos efectos secundarios es simplemente comer menos azúcar, ¿para qué elegir la medicina? ✅ Revisión de la evidencia: los inhibidores de SGLT2 tienen beneficios más allá del azúcar: la empagliflozina bajó 38% las muertes del corazón y 35% las hospitalizaciones por insuficiencia cardiaca en diabetes tipo 2 (Zinman 2015).
 
 **Tiazolidinedionas (TZD/glitazonas)** (mecanismo fascinante, pero en la vida real cuestan más de lo que dan)
@@ -120,8 +120,8 @@ De estrés, inflamación e insulina alta (las tres causas principales del Cap. 1
 
 **Liposucción — ahora con un estudio concreto, que amplía lo del Cap. 2:**
 
-- Quitar hasta **44%** de la grasa de debajo de la piel de la barriga **no mejoró nada del metabolismo** — confirma que lo que de verdad importa para el metabolismo es el *tamaño* de las células de grasa, no cuántas hay. 🟢 En 15 mujeres con obesidad, la liposucción de la barriga no cambió la respuesta a la insulina, la presión, las grasas de la sangre ni la inflamación 10 a 12 semanas después (Klein 2004); 🟡 la explicación por el tamaño de las células es una interpretación.
-- La misma lógica de antes: la grasa vuelve a crecer en otras partes (brazos, glúteos, caderas) si no cambia la forma de comer, porque no se ha atacado la presión de fondo de la insulina y la energía para guardar grasa en algún lado. 🟡 En el único estudio con sorteo al azar, la grasa volvió sobre todo a la barriga (Hernandez 2011).
+- Quitar hasta **44%** de la grasa de debajo de la piel del abdomen **no mejoró nada del metabolismo** — confirma que lo que de verdad importa para el metabolismo es el *tamaño* de las células de grasa, no cuántas hay. 🟢 En 15 mujeres con obesidad, la liposucción del abdomen no cambió la respuesta a la insulina, la presión, las grasas de la sangre ni la inflamación 10 a 12 semanas después (Klein 2004); 🟡 la explicación por el tamaño de las células es una interpretación.
+- La misma lógica de antes: la grasa vuelve a crecer en otras partes (brazos, glúteos, caderas) si no cambia la forma de comer, porque no se ha atacado la presión de fondo de la insulina y la energía para guardar grasa en algún lado. 🟡 En el único estudio con sorteo al azar, la grasa volvió sobre todo al abdomen (Hernandez 2011).
 
 ## Dieta — lo más importante
 
@@ -181,17 +181,6 @@ B. *Las dos cosas pueden estorbarse en parte, como se describe aquí — vale la
 C. Siempre hay que darle prioridad a la metformina sobre el ejercicio porque es más "precisa"
 
 *Por qué B: es un choque real y concreto que señala Bikman.*
-
-## Temas pendientes
-
-- **El ayuno intermitente** se mencionó como una mezcla de comer menos energía y bajar la insulina, pero solo se presentó brevemente al final de esta parte de la transcripción — seguramente se amplía en una parte posterior de la clase que todavía no se ha dado.
-- Si se puede hacer el análisis de ácidos grasos libres en ayunas (AGL/NEFA).
-
-## Lo que se dejó fuera a propósito (revisión propia)
-
-- Historias personales: el ejemplo de Bikman sobre el esquí de fondo y la vida en las montañas de Utah, su comentario sobre ser un "hombre religioso" que estudia el Antiguo Testamento
-- El relato completo de Daniel y el Antiguo Testamento se resumió a lo que afirma y se le puso su advertencia (un "estudio" sin sorteo al azar, en el que cada quien eligió su grupo) en vez de contarlo completo como relato bíblico
-- Lo que ya se vio en los Cap. 1–4: qué es en general agrandar células y hacer células nuevas, cómo funcionan en general el óxido nítrico y el sistema nervioso de alerta (solo se mencionan donde importan directamente para los tiempos de 3 y 6 horas)
 
 **La idea para recordar: la resistencia a la insulina se puede detectar a tiempo y se puede mejorar, sobre todo con cambios en la forma de comer y de vivir.**
 

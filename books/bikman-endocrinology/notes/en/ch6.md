@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 6 (final lecture). Completes the six-chapter series.*
 
-**In plain words:** this lecture follows the hormones of reproduction through a woman's life: the monthly cycle, pregnancy, childbirth, breastfeeding and menopause, plus the much simpler male system. Bikman's main argument is that body fat and insulin shape these hormones a great deal. Extra fat turns testosterone into estrogen, and high insulin is, in his view, behind the hormone pattern of PCOS (polycystic ovary syndrome). Several of his specific claims are debated, and the evidence checks below say where.
+**In brief:** this lecture follows the hormones of reproduction through a woman's life: the monthly cycle, pregnancy, childbirth, breastfeeding and menopause, plus the much simpler male system. Bikman's main argument is that body fat and insulin shape these hormones a great deal. Extra fat turns testosterone into estrogen, and high insulin is, in his view, behind the hormone pattern of PCOS (polycystic ovary syndrome). Several of his specific claims are debated, and the evidence checks below say where.
 
 **Words in this note:**
 - **TRT**: testosterone replacement therapy
@@ -128,14 +128,6 @@ A. All erectile dysfunction has one single cause and needs the same treatment
 B. \* There are at least two separate metabolic pathways that can each harm erections: insulin resistance (through nitric oxide) and low testosterone or high estradiol (through aromatase). So a full check-up would reasonably look at both insulin-sensitivity markers and sex hormone levels, rather than assuming one alone explains the problem
 C. Erectile dysfunction is always purely psychological and unrelated to metabolism
 *Why B: this chapter presents two separate metabolic mechanisms for the same symptom, useful for not blaming a symptom with several causes on a single pathway.*
-
-## Open Threads (Series-Wide, Now Complete)
-This is the sixth and final lecture of the "Essentials of Endocrinology" series. Threads now closed across the course: types of hormone (Ch.1), the hypothalamus-pituitary framework (Ch.2), the thyroid (Ch.3), the adrenal glands (Ch.4), the gonads and puberty (Ch.5), and reproduction, pregnancy and menopause (Ch.6). No further chapters in this series were mentioned as coming up in this transcript.
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: Bikman's extended "barbershop quartet vs. symphony" comparison, and his aside about the wording of "human chorionic somatomammotropin."
-- The full anatomy walkthrough of the ovary and womb, cut down to what matters for the hormone cycle rather than reproduced as a full anatomy lesson.
-- The repeated GPCR and calcium-contraction mechanism (already covered in Ch.1 and Ch.4), only mentioned here as it applies to oxytocin and the womb muscle.
 
 **The point to remember: reproductive hormones are closely tied to body fat and insulin, from early puberty and PCOS to low testosterone in men and the metabolic changes of menopause.**
 

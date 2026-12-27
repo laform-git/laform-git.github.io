@@ -95,14 +95,6 @@ No stage can be skipped. A mission without honest self-knowledge is presumption,
 
 **Barron's line for the whole lecture: "your life is not about you."**
 
-## 10 · Open Threads
-
-- Lecture 5 turns to Jonah, to the Council of Chalcedon's Christology, and to the Nativity in Luke 2, read as a sustained contrast with the power of Caesar Augustus.
-- Possible side note: the Church's teaching on Christ's threefold office (CCC 783-786) as the fuller doctrinal frame behind Barron's priest-prophet-king reading of David.
-- Faith Journal: revisit in a week which of the three steps (grace, honesty about sin, mission) you find easiest to skip.
-
-**Socratic question:** If every encounter with God in Scripture ends in a mission, what mission have I been given that I have not yet said yes to?
-
 ## 11 · Series Navigation
 
 Hub: [[GBH-0 God, the Bible and Humanity (Series Hub)]] · Previous: [[GBH-3 Law and True Freedom]] · Next: [[GBH-5 Contrasting Powers]]

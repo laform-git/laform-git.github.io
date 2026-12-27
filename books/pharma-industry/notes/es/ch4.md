@@ -3,7 +3,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry", Clase 4 (transcripción). Cuarta de ocho clases; sigue del Cap. 3 Selling Sickness y prepara el Cap. 5 Mother's Little Helper. La clase termina con tres preguntas del público (recetar para usos no aprobados, gobierno contra competencia, las grandes empresas de comida y las farmacéuticas). La transcripción está completa.*
 
-**En palabras sencillas:** esta clase cuenta cómo nacieron las reglas modernas para las medicinas. Antes de 1962, una compañía de EE. UU. solo tenía que mostrar que una medicina era más o menos segura, no que funcionaba. La tragedia de la talidomida, una pastilla que causó defectos graves en bebés, empujó una ley que exigió pruebas de que las medicinas funcionan. Posner ve un ciclo que se repite: tragedia, luego reforma, luego resistencia de la industria. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase cuenta cómo nacieron las reglas modernas para las medicinas. Antes de 1962, una compañía de EE. UU. solo tenía que mostrar que una medicina era más o menos segura, no que funcionaba. La tragedia de la talidomida, una pastilla que causó defectos graves en bebés, empujó una ley que exigió pruebas de que las medicinas funcionan. Posner ve un ciclo que se repite: tragedia, luego reforma, luego resistencia de la industria. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
@@ -173,21 +173,6 @@ A. Demostró en sus propios estudios que la talidomida causaba defectos de nacim
 B. \* Usó lo único que permitía la regla de aprobación automática a los 60 días: decir una y otra vez que la solicitud estaba incompleta y pedir más datos de seguridad
 C. Usó el poder de la FDA para pedir pruebas de que funcionaba
 *Por qué B: todavía no existía la obligación de probar que funcionaba, y una solicitud sin respuesta se aprobaba a los 60 días, así que pedir más datos era su única herramienta.*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** la clase termina con las preguntas del público después del adelanto del Cap. 5; sin huecos.
-- **Recetar para usos no aprobados** (preguntas del público): Posner lo llama "uno de los mayores huecos legales". Ejemplos: minoxidil (medicina para la presión alta, para que crezca el pelo), Botox (que según él se aprobó primero como medicina para una enfermedad rara de cierre de la garganta 🟡; Revisión de la evidencia: con el nombre Oculinum se aprobó el 29 de diciembre de 1989 para el estrabismo (ojos desviados) y el blefaroespasmo (párpados que se cierran solos), los dos problemas de los músculos del ojo: Scott 2023; y luego se usó para la belleza; Allergan ganó más con los usos no aprobados), Viagra y Lupron usado sin aprobación para frenar la pubertad. Dice que los médicos recibieron el poder de recetar para usos no aprobados en 1938 🟡 (recetar para usos no aprobados existe porque la FDA no vigila lo que hacen los médicos, no por una ley de 1938: Wittich 2012; ver Cap. 2). Prometido para una clase posterior.
-- **Cuotas para revisar más rápido** y qué parte del presupuesto de la FDA son: resuelto: 46% del presupuesto de la FDA y 66% de la revisión de medicinas para personas en el año fiscal 2022 (ASPE 2023).
-- **Medicinas biológicas** (hechas con seres vivos): dice que la FDA tuvo poder sobre ellas solo en los años setenta 🟡; sigue habiendo innovación, pero quisiera menos medicinas de copia.
-- **Fabricar en otros países:** India y China pueden fabricar medicinas a cerca de 20% del costo de EE. UU.
-- **Las grandes empresas de comida y las farmacéuticas** como aliadas a veces: estreptomicina en los cultivos de cítricos de Florida a pesar de la preocupación por la resistencia a los antibióticos.
-- **Adelanto del Cap. 5:** Librium y Valium (el Valium, la primera medicina de $100 millones al año y luego de las primeras de mil millones de dólares), los centros de dieta con anfetaminas y otra vez Arthur Sackler, esta vez para Hoffmann-La Roche.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Detalles de la vida de Kefauver (cómo se paraba, sus lentes, el comentario de Posner sobre la revista de derecho) más allá de lo que explica por qué era una "estrella".
-- La corrección repetida del sueldo de Welch y la cita repetida de la "tercera ola".
-- Cómo hizo sus preguntas el público, que solo se conservan como temas resumidos.
-- Los comentarios de Posner sobre lo aburridas que son las audiencias del Congreso y sobre los nombres que terminan en "-mycin".
 
 **La idea para recordar: las reglas que protegen a los pacientes casi siempre llegaron después de una tragedia, y vale la pena preguntar cuánto tiempo lleva una medicina a la venta.**
 

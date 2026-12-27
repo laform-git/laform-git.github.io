@@ -4,7 +4,7 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 4 (transcripción). El mismo maestro y la misma línea del curso que los Cap. 1 a 3; esta clase se apoya en lo de las partículas con carga, el calcio y el músculo del esqueleto de los capítulos anteriores y abre paso a la clase de hormonas que sigue.*
 
-**En palabras sencillas:** esta clase explica el corazón y los pulmones como un solo equipo. El corazón es una bomba de cuatro cuartos que manda la sangre a los pulmones y luego a todo el cuerpo; el "lub-dub" son sus válvulas al cerrarse. El corazón marca su propio ritmo y se aprieta más fuerte entre más se llena. Los pulmones meten y sacan aire con cambios de presión, y lo que nos hace respirar es sobre todo el CO₂ de la sangre. Al final explica la preeclampsia, un problema del embarazo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica el corazón y los pulmones como un solo equipo. El corazón es una bomba de cuatro cuartos que manda la sangre a los pulmones y luego a todo el cuerpo; el "lub-dub" son sus válvulas al cerrarse. El corazón marca su propio ritmo y se aprieta más fuerte entre más se llena. Los pulmones meten y sacan aire con cambios de presión, y lo que nos hace respirar es sobre todo el CO₂ de la sangre. Al final explica la preeclampsia, un problema del embarazo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **SERCA**: bomba que regresa el calcio para que el músculo se relaje
@@ -36,7 +36,7 @@ Los ventrículos son más gruesos y carnosos que las aurículas porque tienen qu
 - Las válvulas del lado derecho (tricúspide, lado de los pulmones) son muy calladas para oírse con un estetoscopio: poca presión, la sangre pasa fácil. El lado izquierdo hace mucha más fuerza, así que sus válvulas son las que se oyen. 🟡 Revisión de la evidencia: lo del lado izquierdo se oye más fuerte, pero los cierres del lado derecho también se oyen; los médicos escuchan en un punto especial para la tricúspide y oyen la parte pulmonar como el "desdoble" normal del ruido 2 al meter aire (Guyton & Hall).
 - **Soplo** = el lub-dub se alarga o se hace borroso. Se nombran dos causas: **estenosis** (la válvula no se abre bien, y da un "luuub-dub" alargado) o **regurgitación** (una válvula mal formada deja que la sangre se regrese a chorro). Normalmente es una de las dos válvulas del lado izquierdo. ✅
 
-## Los vasos chiquitos — donde se hace el trabajo
+## Los vasos diminutos — donde se hace el trabajo
 Corazón → **arterias** (gruesas, con músculo) → **arteriolas** → **capilares** → **vénulas** → **venas** → corazón. El capilar es "donde se hace el trabajo": el único lugar donde la sangre les entrega cosas a las células y recoge otras. ✅ Los capilares del cuerpo (músculo, hígado, riñón) sueltan oxígeno y recogen CO₂; los capilares de los pulmones hacen justo lo contrario.
 
 ## El ciclo del corazón y cuánta sangre saca
@@ -70,7 +70,7 @@ La sangre por minuto depende de **qué tan fuerte se aprieta el ventrículo** y 
 - El aire de afuera está a unos 760 mmHg (milímetros de mercurio, la unidad de la presión). El espacio entre el pulmón y la pared del pecho (intrapleural) está a unos 756 mmHg. Esa **presión de ese espacio** es un poco negativa (unos −4 mmHg comparada con afuera), y da una **presión a través del pulmón** positiva (la del alvéolo menos la de ese espacio, unos +4 mmHg) que mantiene los pulmones abiertos contra la pared del pecho. La imagen de Bikman: un puño empujando un globo. ✅
 - **Meter aire:** el diafragma baja, los músculos entre las costillas abren la caja del pecho → sube el espacio → la presión baja más que la de afuera → entra el aire. **Sacar aire:** baja el espacio → la presión sube más que la de afuera → sale el aire. La gravedad y la posición del cuerpo no importan para esto básico de la presión. ✅ (La posición del cuerpo sí cambia cuánto aire cabe en los pulmones y a dónde va; Guyton & Hall.)
 
-**El lado del estorbo (qué tan anchas están las vías del aire):** el lado simpático **abre las vías del aire** (más aire al huir); el parasimpático las cierra un poco (cuando se necesita menos). 🟡 En la transcripción Bikman dice que abrirlas es "hacerlas más chicas"; es un error al hablar. Abrirlas las hace más anchas, y la misma frase lo confirma al final (pasa mejor el aire).
+**El lado del estorbo (qué tan anchas están las vías del aire):** el lado simpático **abre las vías del aire** (más aire al huir); el parasimpático las cierra un poco (cuando se necesita menos). 🟡 En la transcripción Bikman dice que abrirlas es "hacerlas más pequeñas"; es un error al hablar. Abrirlas las hace más anchas, y la misma frase lo confirma al final (pasa mejor el aire).
 
 ## Qué tan fácil se estira, qué tan bien regresa, y el surfactante
 - **Qué tan fácil se estira (distensibilidad)** = qué tan fácil se estira el pulmón. **Qué tan bien regresa (elasticidad)** = qué tan bien vuelve a su forma. El pulmón necesita las dos: la elastina (un tejido que se estira) más el **surfactante**. ✅
@@ -107,7 +107,7 @@ La espirometría da un **espirograma**, una línea que sube al meter aire y baja
 ✅ Nota sobre las reglas de hoy: lo tapado se define por una **proporción VEF1/CVF** baja (CVF: todo el aire que se saca a la fuerza), no solo por un VEF1 bajo (el VEF1 también baja en lo restrictivo), y una capacidad vital baja solo hace pensar en lo restrictivo hasta que se mide cuánto aire cabe en total en los pulmones (Stanojevic 2022).
 
 ## Agregado de preguntas y respuestas — la preeclampsia como ejemplo
-- La preeclampsia es de los problemas más comunes del embarazo; aparece como presión alta y un riñón que falla cada vez más; los médicos revisan la **proteína en la orina** en cada consulta como señal del daño del riñón. ✅ 🟢 Revisión de la evidencia: le pasa a un porcentaje chico de los embarazos; la proteína en la orina es la señal clásica, pero las reglas de hoy dejan diagnosticarla sin ella cuando hay daño en otros órganos, y que falle el riñón es algo grave, no lo normal (ACOG 2020).
+- La preeclampsia es de los problemas más comunes del embarazo; aparece como presión alta y un riñón que falla cada vez más; los médicos revisan la **proteína en la orina** en cada consulta como señal del daño del riñón. ✅ 🟢 Revisión de la evidencia: le pasa a un porcentaje pequeño de los embarazos; la proteína en la orina es la señal clásica, pero las reglas de hoy dejan diagnosticarla sin ella cuando hay daño en otros órganos, y que falle el riñón es algo grave, no lo normal (ACOG 2020).
 - La placenta (el pulmón del bebé, por eso tiene tantos vasos) usa el **VEGF** (una señal que hace crecer vasos sanguíneos) para formar vasos con señales a sí misma (**autocrinas**). El filtro del riñón (glomérulo) también necesita VEGF para mantenerse completo. ✅
 - En algunas mujeres, por una razón que no se sabe, la placenta suelta **receptores de VEGF sueltos** que se "chupan" el VEGF. El VEGF baja, el filtro del riñón deja pasar proteína y los riñones fallan. 🟢 Este receptor suelto se llama sFlt-1 (Maynard 2003; Levine 2004). Esto, y no la placenta en sí, es lo que pone en peligro a la mamá. 🟡 Se dice que no se sabe por qué suelta esos receptores.
 - Una vez que empiezan las convulsiones es **eclampsia**, que normalmente mata. La única cura es sacar la placenta (y por eso al bebé); los riñones y la presión se recuperan en unas horas. 🔴 Revisión de la evidencia: la eclampsia es una emergencia peligrosa, pero con atención a tiempo casi todas las mujeres sobreviven. el sulfato de magnesio (una medicina que se pone en la vena) baja más o menos a la mitad el riesgo de convulsiones (Magpie 2002), y el riesgo de morir es mucho más alto donde falta atención médica (Fishel Bartal & Sibai 2022). Después del parto, la presión suele tardar días o semanas en volver a lo normal, y la preeclampsia hasta puede empezar después del nacimiento (ACOG 2020). El jaloneo en la práctica es ganar tiempo para el bebé, muchas veces dándole a la mamá **esteroides parecidos al cortisol (que bajan la inflamación, no los que hacen crecer músculo)** para que los pulmones del bebé maduren más rápido. ✅ (betametasona o dexametasona; McGoldrick 2020)
@@ -130,7 +130,7 @@ La espirometría da un **espirograma**, una línea que sube al meter aire y baja
 - 🔴 "El músculo del corazón funciona como el del esqueleto": el mismo ciclo de agarrar y jalar, pero arranca solo, pasa de célula a célula, sin túbulos T, y el calcio entra primero de afuera. ✅ Corrección: las células de los ventrículos sí tienen túbulos T (Bers 2002).
 - 🔴 "El CO₂ va sobre todo en la hemoglobina": lo que más lo lleva es el bicarbonato.
 - 🔴 "El cerebro nos hace respirar cuando falta oxígeno": lo que empuja en el centro es el ion de hidrógeno (pH) que sale del CO₂; esta clase no dice que el oxígeno sea la señal principal del centro. ✅ Los receptores químicos de afuera sí empujan la respiración cuando el oxígeno está bajo (Guyton & Hall).
-- 🔴 "Sacar el aire pasa porque los pulmones se aprietan solos": es un cambio de presión porque se hace más chico el espacio del pulmón (ley de Boyle).
+- 🔴 "Sacar el aire pasa porque los pulmones se aprietan solos": es un cambio de presión porque se hace más pequeño el espacio del pulmón (ley de Boyle).
 
 ## Conclusión práctica
 El corazón se ajusta solo a lo que se necesita (Frank-Starling, el sistema automático), y la respiración se ajusta sola a lo que el cuerpo está gastando (receptores químicos de CO₂ y H⁺). Si algo sale mal, casi siempre es mecánico: una válvula que no se abre o no se cierra (soplo), un pulmón que no se estira (restrictivo, capacidad vital baja) o una vía del aire que no se vacía (obstructivo, VEF1 bajo).
@@ -143,7 +143,7 @@ C. \* Un problema de válvula, ya sea estenosis (no se abre bien) o regurgitaci�
 *Por qué C: los ruidos son válvulas que se cierran, así que un ruido raro apunta a una válvula que se abre o se cierra mal; las válvulas del lado derecho son muy calladas para ser las que se oyen.*
 
 **2. Cuando empiezas a correr, la respiración se acelera casi al momento. Según esta clase, ¿qué la empuja?**
-A. \* El músculo trabajando sube el CO₂ y los iones de hidrógeno de la sangre, que prenden los receptores químicos del centro (que notan el H⁺ después de que el CO₂ cruza la barrera del cerebro) y los de afuera, en el cuello y la aorta
+A. \* El músculo trabajando sube el CO₂ y los iones de hidrógeno de la sangre, que activan los receptores químicos del centro (que notan el H⁺ después de que el CO₂ cruza la barrera del cerebro) y los de afuera, en el cuello y la aorta
 B. Las fibras del músculo mandan una señal de nervio directo a los pulmones avisando que están trabajando
 C. Los receptores de estiramiento de los pulmones notan que los músculos necesitan más oxígeno
 *Por qué A: Bikman dice claro que no es el músculo prendiendo un nervio; el cuerpo nota la química (CO₂ y H⁺) que hace el trabajo del cuerpo.* 🔴 Esta es la respuesta de la clase; según las investigaciones, la subida casi al momento es sobre todo de los nervios (la orden del cerebro y lo que avisan los nervios de los brazos y piernas), no de los receptores químicos (Forster 2012).
@@ -159,19 +159,6 @@ A. La sangre por latido baja porque el ventrículo se llena de más, así que la
 B. Solo cambian los latidos por minuto; la sangre por latido la deciden las válvulas
 C. \* El estiramiento mayor da un apretón más fuerte, así que la sangre por latido sube, y con más latidos por minuto la sangre por minuto (sangre por latido × latidos) sube
 *Por qué C: Frank-Starling es "entre más se llena, más fuerte se aprieta", y así lo que sale se ajusta solo a lo que entra.*
-
-## Temas abiertos
-- **Clase de problemas de hormonas** — Bikman dice que sigue ("mañana") y que va a volver a las señales que una célula se manda a sí misma; debería ampliar los tipos de señales que se usaron en el ejemplo de la preeclampsia.
-- **Por qué la placenta suelta receptores de VEGF sueltos** — se dice que no se sabe; no se da explicación.
-- **Otras medidas del espirograma** — hay como una docena; solo se vieron la capacidad vital y el VEF1. El aire que siempre queda se nombra pero no se explica.
-- **La forma de la curva del oxígeno y la hemoglobina** — se describe solo con palabras; no se dan números (por ejemplo, porcentajes de oxígeno).
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Palabras de relleno repetidas: las metas de la clase dichas otra vez, los comentarios de "estoy hablando mucho de los pulmones" y varias repeticiones del recorrido del camino de la sangre.
-- Detalle del ciclo de agarrar y jalar: solo se menciona, porque se vio en el Cap. 3 (músculo del esqueleto).
-- Detalle de las comparaciones: lo del puño en el globo y el plato sobre la barra mojada se dejó en una línea cada una.
-- Detalle del sistema automático más allá de lo que hace en las vías del aire y en el latido, que se vio en el Cap. 2.
-- 🟡 Error de la transcripción: Bikman dice "estimulación autonómica" para lo que hace el VEGF en la placenta y luego lo describe bien como autocrino (que la célula se manda a sí misma); aquí se toma como autocrino.
 
 **La idea para recordar: el corazón y los pulmones se ajustan solos a lo que el cuerpo necesita, y cuando fallan casi siempre es algo mecánico.**
 

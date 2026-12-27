@@ -132,16 +132,3 @@ A. Because the Church inherited the practice from pagan rites
 B. \* Because we are body and soul, so God reaches us through physical things as well as words; angels, having no bodies, would not need sacraments
 C. Because words alone are not valid in canon law
 *Why B: Barron gives Aquinas's answer as "that simple": we have bodies and souls, so grace comes through water, oil, bread, wine and hands, specified by words.*
-
-## Open Threads
-- **Eschatology** (heaven, hell, the state of the separated soul): explicitly deferred "for another day."
-- **Citations to verify:** the "containing, not contained" quote and the "intellect never understands so many things" quote have no reference in the lecture; "cherish the body" is cited only as "second part of the Summa, Question 25."
-- **Augustine:** Barron's "problematically Platonic" reading of Augustine on body and sexuality is his interpretation; worth testing against Augustine's own texts.
-- **From restless intellect to happiness:** the beatific vision as the mind's endpoint sets up Ch.8, Aquinas on Ethics & Happiness.
-
-## Left Out of This Note
-- Plot detail of *Close Encounters* and the "What's it all about, Alfie?" aside, kept to one line each.
-- Descartes's step-by-step doubt (dream, deception, glasses) beyond the core *cogito* and *res cogitans* / *res extensa* split.
-- Repeated restatements of the prison and ghost images, and of the "Aristotelian Platonist" formula.
-- The chemist's joke about not drinking the water and the classroom-style "does that make sense?" checks.
-

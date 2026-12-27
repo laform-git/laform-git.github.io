@@ -101,4 +101,4 @@ A symbol can't give you life. Only the real thing can.
 
 *Next: [[The Mass, Return Home — 0 — Start Here]]*
 
-*Date: 2026-11-11 | Source: Claude.ai — from Oscar's "Note for Claude on the Mass"; Exodus 3:5; 1 Kings 8:10–11, 27; Malachi 1:11; Luke 15:20; John 1:14; 6:53, 60, 66; Luke 22:19; John 20:21–23; Matthew 28:19–20; 2 Timothy 1:6; Titus 1:5; Hebrews 10:14; Catechism 1367, 1374–1377, 1536, 1548, 1557, 1576, 1581–1584; Code of Canon Law 976; Council of Trent Sessions XIII and XXII*
+*Sources: Exodus 3:5; 1 Kings 8:10–11, 27; Malachi 1:11; Luke 15:20; John 1:14; 6:53, 60, 66; Luke 22:19; John 20:21–23; Matthew 28:19–20; 2 Timothy 1:6; Titus 1:5; Hebrews 10:14; Catechism 1367, 1374–1377, 1536, 1548, 1557, 1576, 1581–1584; Code of Canon Law 976; Council of Trent Sessions XIII and XXII*

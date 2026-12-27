@@ -4,7 +4,7 @@
 
 *Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 1 (transcript). A practical, non-PhD framing of nutrition: the food-processing continuum, the three macronutrients, and the essential-vs-optimal distinction. New series, new note thread.*
 
-**In plain words:** this first lecture sets up the basic words of nutrition. Food runs from whole (an apple) to heavily factory-made (apple gummies), and most of what people eat today is at the factory end. Of the three main nutrients, protein and some fats are essential (the body cannot do without them), while carbohydrate is useful but not essential. Saturated fat is not one single thing, plant proteins are not "incomplete," and the evidence for each claim is marked below.
+**In brief:** this first lecture sets up the basic words of nutrition. Food runs from whole (an apple) to heavily factory-made (apple gummies), and most of what people eat today is at the factory end. Of the three main nutrients, protein and some fats are essential (the body cannot do without them), while carbohydrate is useful but not essential. Saturated fat is not one single thing, plant proteins are not "incomplete," and the evidence for each claim is marked below.
 
 **Words in this note:**
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
@@ -119,17 +119,6 @@ A. Saturated fat is always protective
 B. Dairy contains no saturated fat after processing
 C. \* The fats in dairy are packaged in a food matrix, and not all saturated fats act the same way, though the evidence is observational
 *Why C: his explanation is the food matrix plus the differences between fatty acids; since the data come from observing groups, treat it as an idea to test, not a proven mechanism.*
-
-## Open Threads
-- **The UPF and dementia study** (10% more UPF, about 25% higher risk) is not named in the lecture; source found: Li et al., *Neurology* 2022 (UK Biobank), in the references below.
-- **The food matrix** is flagged as coming later; how it works is not explained here.
-- **Where trans fats are still found in the food supply** is promised in a later lecture.
-- **Protein timing and amounts, the benefits of fiber, the gut microbiome, and body composition** are all named for later chapters.
-
-## What Was Deliberately Cut (Self-Audit)
-- His personal life story beyond what explains his motivation, and the descriptions of slide photos of family grocery hauls (UK and US).
-- His breakfast steak, details of his dad's knee surgery beyond the collagen point, and repeated "we'll get into that" signposting.
-- Transcript errors: "rumined into animals" read as ruminant animals; "prolene" read as proline; "hydroxyprolene" as hydroxyproline.
 
 **The point to remember: eat mostly whole or lightly processed food, get enough good protein, and judge each fat by its source rather than by a single label.**
 

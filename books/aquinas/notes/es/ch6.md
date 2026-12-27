@@ -133,15 +133,3 @@ A. Le explica a Job en detalle la teoría del mal como privación
 B. \* Rompe la mirada estrecha de Job mostrándole la inmensidad de la creación, dando a entender que Job es parte de una historia infinitamente más grande que su capítulo
 C. Confirma la opinión de los amigos de que el sufrimiento de Job es castigo por un pecado oculto
 *Por qué B: Dios no da ninguna teoría; como el padre del niño de tres años después de la cirugía, tiene una respuesta que Job no podría asimilar, así que le abre la mirada a la totalidad de la providencia.*
-
-## Hilos abiertos
-- **La serpiente en el jardín:** Barron plantea "¿por qué hay un principio de corrupción en el Edén?" y lo deja explícitamente para más adelante.
-- **Molina frente a la predestinación tomista:** el esbozo comprensivo que hace Barron de la ciencia media omite el lado dominico de la controversia; vale la pena comprobar cómo encaja con los textos del propio Tomás.
-- **El mal físico sin un bien visible:** Barron admite que no siempre puede verlo; la respuesta descansa en la entrega, que las notas sobre la Cruz y el sufrimiento redentor desarrollan más.
-- **Libertad para la excelencia y felicidad:** probablemente se retoma en el Cap. 8 (Ética y felicidad).
-
-## Lo que se dejó fuera de esta nota
-- Comentarios y humor: "How about those Bears", el detalle de la comida en Denny's, la fecha del concierto de Dylan en Rochester, las bromas con el arquitecto de Phoenix.
-- Repeticiones: Barron repite varias veces la definición de libertad y la respuesta de Tomás; cada una se conserva una vez.
-- La mayor parte de las preguntas sobre Tillich, reducidas a un párrafo porque son biografía más que providencia.
-- La paráfrasis extensa de Job (los animales concretos del recorrido de Dios) más allá de Behemot y Leviatán.

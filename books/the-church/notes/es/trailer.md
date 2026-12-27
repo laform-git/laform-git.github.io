@@ -6,13 +6,6 @@
 
 ---
 
-## Notas de producción
-
-- Mismo diseño y escenas que el tráiler en inglés ([[CHURCH-00 Trailer - Get to Know the Church]]).
-- Narradora sintética: Piper es_MX "claude" (voz femenina, español de México), 10 % más lenta; el cierre ("Por sus frutos…" y "Conoce la historia de tu Iglesia") 20 % más lento.
-- Encabezado: LA IGLESIA. Cierre hablado: "Conoce la historia de tu Iglesia." Tarjeta final: "Conoce · LA HISTORIA DE TU IGLESIA · El capítulo uno comienza ahora."
-- 261102 · v2 renderizado: 2:05. Archivo: VIDEOS/IGLESIA-00 Tráiler - Conoce la historia de tu Iglesia.mp4
-
 ---
 
 ## Guion

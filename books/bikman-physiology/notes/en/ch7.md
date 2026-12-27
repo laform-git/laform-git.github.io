@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 7 (transcript). The capstone of the course's organ-system tour, which Bikman deliberately gives its own chapter because physiology textbooks rarely do. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series; this lecture is where his fat-cell research specialty shows up most directly.*
 
-**In plain words:** body fat is not just stored energy; it is a living organ that sends out hormones. After the teenage years most people keep the same number of fat cells for life, so adults gain fat mainly by making each fat cell bigger. Bikman argues that fat cells only grow when two things are present, extra energy and a high insulin signal, and that the harm comes when individual fat cells get too big, not simply from how much fat a person carries. Several of these claims are debated, and the evidence checks below say where.
+**In brief:** body fat is not just stored energy; it is a living organ that sends out hormones. After the teenage years most people keep the same number of fat cells for life, so adults gain fat mainly by making each fat cell bigger. Bikman argues that fat cells only grow when two things are present, extra energy and a high insulin signal, and that the harm comes when individual fat cells get too big, not simply from how much fat a person carries. Several of these claims are debated, and the evidence checks below say where.
 
 **Words in this note:**
 - **ATP**: adenosine triphosphate, the cell's energy currency
@@ -20,14 +20,14 @@ This is the lecture that explains *why* fat grows, not just *that* it grows. Bik
 - **Hyperplasia** (more fat cells): happens through infancy, childhood and the teenage years. ✅
 - **At the end of the teenage years, adding fat cells generally stops.** For most people, the *number* of fat cells is then set for adult life. ✅
 - **Fat cells are not immortal, but they live a long time:** up to roughly 10 years. When one dies it is replaced by another, so the count stays flat. ✅ About 10% of fat cells are renewed each year, and their number stays the same in adults, even after major weight loss (Spalding 2008).
-- **Hypertrophy** (bigger fat cells): the way almost all adult fat gain happens. The number is fixed, but size keeps rising, so the *amount* of fat can still climb. ✅ 🟢 Nuance: in an 8-week overfeeding study of lean adults, lower-body fat grew by adding cells, while belly fat grew by making cells bigger (Tchoukalova 2010).
+- **Hypertrophy** (bigger fat cells): the way almost all adult fat gain happens. The number is fixed, but size keeps rising, so the *amount* of fat can still climb. ✅ 🟢 Nuance: in an 8-week overfeeding study of lean adults, lower-body fat grew by adding cells, while abdominal fat grew by making cells bigger (Tchoukalova 2010).
 - **The exception:** some people have a genetic ability to keep making new fat cells, but Bikman puts it at only about 10% of people with obesity. 🟡 The 10% figure is not confirmed.
 
 ## Three Fat Stores, Two Colors
 
 | Feature | Brown fat | Subcutaneous fat (white) | Visceral fat (white) |
 | --- | --- | --- | --- |
-| **Where** | Small pockets woven through the chest area (near the rib cage and collarbones) | Under the skin: the fat you can pinch and jiggle | Inside the belly, around the organs: a swollen, hard belly rather than a pinchable one |
+| **Where** | Small pockets woven through the chest area (near the rib cage and collarbones) | Under the skin: the fat you can pinch and jiggle | Inside the abdomen, around the organs: a swollen, hard abdomen rather than a pinchable one |
 | **Share of body fat** | Least | Most | Large but varies; more in men than women |
 | **Color** | Dark reddish-brown | Yellowish-white | Yellowish-white |
 | **What the cell looks like** | Small fat droplets plus lots of mitochondria ("an engine that's just revving") | Almost entirely one big fat droplet | Almost entirely one big fat droplet |
@@ -46,7 +46,7 @@ This is the lecture that explains *why* fat grows, not just *that* it grows. Bik
 ## Where Fat Goes vs. How Much — Two Different Signals
 - **Insulin decides *how much* fat is stored.** ✅
 - **Lipoprotein lipase (LPL) decides *where* it is stored.** LPL is an enzyme (the "-ase" ending means enzyme) that pulls fat out of the blood into tissue. Wherever more LPL is made, more fat is stored. ✅
-- **Sex hormones steer where LPL is made:** at puberty, estrogens drive LPL in the typical female places (breasts, buttocks, hips). The much higher androgens (male-type hormones) in boys drive LPL in the middle, so a male gains fat around the belly. 🟡 Evidence check: in men, testosterone *reduced* fat uptake into belly fat and steered it to under-the-skin fat (Mårin 1996), and low testosterone goes with more belly fat, so the claim that androgens drive belly fat is disputed.
+- **Sex hormones steer where LPL is made:** at puberty, estrogens drive LPL in the typical female places (breasts, buttocks, hips). The much higher androgens (male-type hormones) in boys drive LPL in the middle, so a male gains fat around the abdomen. 🟡 Evidence check: in men, testosterone *reduced* fat uptake into abdominal fat and steered it to under-the-skin fat (Mårin 1996), and low testosterone goes with more abdominal fat, so the claim that androgens drive abdominal fat is disputed.
 - Before puberty, boys and girls look basically the same in body shape. ✅
 - **With no sex hormone signal** (in some diseases), he says the body falls back to a general female pattern, with more on the buttocks and hips, though not necessarily breast tissue in a man. 🟡 Not confirmed as stated.
 
@@ -89,10 +89,10 @@ The physics objection (energy cannot just disappear), answered: without an insul
 - At low enough insulin, he says, a fat cell **must shrink and cannot grow**, whatever the calories.
 
 ## Liposuction — Why It Does Not Fix the Problem
-- It removes only **subcutaneous** (under-the-skin) fat, the healthiest store, and leaves the belly (visceral) fat untouched. ✅
+- It removes only **subcutaneous** (under-the-skin) fat, the healthiest store, and leaves the visceral fat untouched. ✅
 - It removes fat *amount* but does not change the **size** of the cells left behind. ✅
-- If diet and insulin signals stay the same, the body regains fat elsewhere (his example: from the buttocks and hips to the belly). ✅
-- **No health outcome improves.** Because fat cells are not replaced, the ones left carry a bigger load and grow bigger more easily, so, he says, risk can go *up.* ✅ for no improvement: removing about 10 kg of belly fat under the skin did not improve insulin sensitivity or heart-risk factors (Klein 2004), and fat came back within a year, moved to the belly (Hernandez 2011). 🟡 That risk goes *up* is not confirmed.
+- If diet and insulin signals stay the same, the body regains fat elsewhere (his example: from the buttocks and hips to the abdomen). ✅
+- **No health outcome improves.** Because fat cells are not replaced, the ones left carry a bigger load and grow bigger more easily, so, he says, risk can go *up.* ✅ for no improvement: removing about 10 kg of abdominal fat under the skin did not improve insulin sensitivity or heart-risk factors (Klein 2004), and fat came back within a year, moved to the abdomen (Hernandez 2011). 🟡 That risk goes *up* is not confirmed.
 - Women are described as fatter than men on average yet healthier, because they store fat almost only under the skin (buttocks and hips). Men store more around the organs. ✅
 
 ## Punchlines & Quotable Facts (Lecture 7)
@@ -115,7 +115,7 @@ The physics objection (energy cannot just disappear), answered: without an insul
 - 🔴 Thinking liposuction is a metabolic fix: it removes the healthiest store and leaves health outcomes the same or worse.
 
 ## Practical Takeaway
-In this lecture's framework, the lever on fat growth is the insulin signal, not calories alone. The goal is to keep fat cells small and under their personal threshold, rather than simply chasing a lower total amount of fat. Belly (visceral) fat and under-the-skin (subcutaneous) fat are different problems, and storing fat under the skin is the protective one. 🟡 The lecture gives the mechanisms and Bikman's lab findings; it does not give a plan, so how to act on this belongs with the "Why We Get Sick" solutions chapters and your doctor.
+In this lecture's framework, the lever on fat growth is the insulin signal, not calories alone. The goal is to keep fat cells small and under their personal threshold, rather than simply chasing a lower total amount of fat. Visceral fat and under-the-skin (subcutaneous) fat are different problems, and storing fat under the skin is the protective one. 🟡 The lecture gives the mechanisms and Bikman's lab findings; it does not give a plan, so how to act on this belongs with the "Why We Get Sick" solutions chapters and your doctor.
 
 ## Questions to Learn From (Socratic) — with Answer Options
 **1. The number of fat cells in adults is mostly fixed after the teenage years. How does a typical adult keep gaining fat?**
@@ -137,22 +137,10 @@ C. Insulin resistance in fat cells helps the body lose fat, so there is no downs
 *Why B: Bikman frames it as the cell's survival move (the balloon picture), followed by the leak and the low-grade inflammation from suffocating cells.*
 
 **4. Why does liposuction fail to improve health outcomes, and possibly even raise metabolic risk?**
-A. It removes belly fat, which makes fat grow back faster
+A. It removes abdominal fat, which makes fat grow back faster
 B. It lowers leptin, which makes the remaining fat cells larger
 C. \* It removes under-the-skin fat (the healthiest store) without changing the size of the remaining cells, and since fat cells are not replaced, the ones left carry a bigger load and can grow more easily
 *Why C: the lecture says liposuction only reaches under-the-skin fat, that the problem is cell size and not the total amount, and that the remaining cells grow bigger when they cannot share the load.*
-
-## Open Threads
-- **Insulin turning down energy use in brown fat:** Bikman says he will "revisit" this with other researchers' work; no further detail in this lecture. 🟡
-- **Why white and South Asian people differ in making new fat cells:** the lecture reports the finding but not the reason. 🟡
-- **Practical ways to lower insulin and shrink fat cells:** saved for the "Why We Get Sick" series, not covered here.
-- **Ketones turning white fat browner:** presented from his lab's published work; worth finding the actual papers before relying on the three-fold figure. 🟡
-
-## What Was Deliberately Cut (Self-Audit)
-- Personal touches: his "fat cell scientist" and "chubbiest topic" jokes, the baby-as-cherub riffs, and the "Professor Bikman, thermodynamics" aside beyond his answer to it.
-- Content covered elsewhere: the definitions of type 1 and type 2 diabetes and the full list of insulin resistance causes (referred to, not explained again).
-- Repeated recaps of the difference between more cells and bigger cells (brought together into one section).
-- The closing wrap-up paragraph of the course.
 
 **The point to remember: adults gain fat by making each fat cell bigger, and in Bikman's view the danger lies in oversized fat cells driven by high insulin, more than in the total amount of fat.**
 

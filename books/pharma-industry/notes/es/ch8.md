@@ -4,7 +4,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry", Clase 8 (transcripción). Última clase del curso de ocho partes; cierra la serie usando el COVID-19 como ejemplo de cada patrón de los Cap. 1 a 7, y luego unas cuantas preguntas del público sobre los médicos, la FDA y la base de datos de pagos de ProPublica. Transcripción completa: termina de forma natural al final de las preguntas.*
 
-**En palabras sencillas:** esta última clase sigue el dinero durante la pandemia de COVID-19. Posner no discute si las vacunas funcionaron; muestra cómo la emergencia cambió las reglas: dinero público para investigar, patentes privadas, contratos secretos, protección contra demandas y ganancias enormes. Termina con su lista para ser un "paciente más inteligente", sin dejar de decir que la medicina moderna salva vidas. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta última clase sigue el dinero durante la pandemia de COVID-19. Posner no discute si las vacunas funcionaron; muestra cómo la emergencia cambió las reglas: dinero público para investigar, patentes privadas, contratos secretos, protección contra demandas y ganancias enormes. Termina con su lista para ser un "paciente más inteligente", sin dejar de decir que la medicina moderna salva vidas. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
@@ -20,7 +20,7 @@ Esta es la clase final. Posner toma el método que fue armando en todo el curso 
 
 ## El punto de partida — Un libro sobre la pandemia equivocada
 - *Pharma* salió el **10 de marzo de 2020** (cinco años de investigación con su esposa Trisha, cientos de entrevistas, decenas de miles de páginas de documentos). La OMS declaró pandemia el COVID-19 **al día siguiente**, y su gira para presentar el libro se vino abajo. ✅
-- El penúltimo capítulo del libro, "The Coming Pandemic" (La pandemia que viene), anunciaba una pandemia, pero de una **superbacteria**: bacterias resistentes a los antibióticos, porque las compañías dejaron de hacer antibióticos (un tratamiento de 5 a 7 días es un mercado chico; prefieren las medicinas de por vida y las huérfanas). Se cita a Karen Bush: "No es cuestión de si… es cuestión de cuándo". El COVID no está en el libro. ✅
+- El penúltimo capítulo del libro, "The Coming Pandemic" (La pandemia que viene), anunciaba una pandemia, pero de una **superbacteria**: bacterias resistentes a los antibióticos, porque las compañías dejaron de hacer antibióticos (un tratamiento de 5 a 7 días es un mercado pequeño; prefieren las medicinas de por vida y las huérfanas). Se cita a Karen Bush: "No es cuestión de si… es cuestión de cuándo". El COVID no está en el libro. ✅
 - Días después le dijo a la revista *The Intercept*: "Las compañías farmacéuticas ven el COVID-19 como una **oportunidad de negocio única en la vida**". Luego escribió un artículo de opinión en el *New York Times*, "Big Pharma May Pose an Obstacle to Vaccine Development" (Las grandes farmacéuticas podrían estorbar el desarrollo de vacunas). ✅ (🟡 el orden: el artículo tiene fecha del 2 de marzo de 2020, así que salió antes que el libro y que la entrevista con The Intercept: reimpresión de TWN 2020)
 - Cómo reaccionó la gente a principios de 2020: en la etapa del miedo, le decían que no les importaba si la industria farmacéutica ganaba "un billón de dólares" con tal de salvar al planeta. 🟡 Lo que él recuerda del ánimo de la gente.
 - **El límite de la FDA de junio de 2020:** las vacunas solo tenían que funcionar **50% mejor que el placebo** (una sustancia sin efecto). Posner dice que las vacunas contra enfermedades infecciosas normalmente necesitan al menos 70%, y que 50% es como la vacuna contra la gripe. Su lectura: un límite bajo quería decir controlar el virus y no acabar con él, y seguramente refuerzos una y otra vez. ✅ (el límite de 50%) / 🟡 (lo del 70% y lo que él concluye). Revisión de la evidencia: la guía de la FDA de junio de 2020 pedía al menos 50% de eficacia comparada con el placebo (RAPS 2020). No hay una regla general de 70% para las vacunas; la meta de la OMS para las vacunas contra el COVID-19 puso cerca de 50% como mínimo y cerca de 70% como lo deseable (TPP de la OMS).
@@ -36,7 +36,7 @@ Esta es la clase final. Posner toma el método que fue armando en todo el curso 
 | COVID-19 | "La crisis y la oportunidad más grande" de la industria farmacéutica moderna |
 
 - **Limpiar su imagen:** no todas las compañías podían hacer una vacuna, pero a todas les fue bien. La industria pasó de ser la heroína en los años cincuenta (penicilina) a que nadie confiara en ella (opioides); un triunfo en la pandemia podía hacer "más por nosotros en poco tiempo que cien agencias de relaciones públicas en diez años". 🟡 Interpretación.
-- **El ARNm como mina de oro:** las vacunas fueron un "avance pagado con ayuda" de décadas de investigación sobre ARNm (el material que le da a la célula las instrucciones para fabricar una proteína), con una producción tan grande que dejó chiquita la de la penicilina. Insiste en que no está opinando sobre la calidad de las vacunas. 🟡
+- **El ARNm como mina de oro:** las vacunas fueron un "avance pagado con ayuda" de décadas de investigación sobre ARNm (el material que le da a la célula las instrucciones para fabricar una proteína), con una producción tan grande que dejó diminuta la de la penicilina. Insiste en que no está opinando sobre la calidad de las vacunas. 🟡
 
 ## El riesgo para todos, la ganancia para unos cuantos
 **Lo que cargó el lado público** (los NIH, la oficina de investigación para emergencias BARDA, la Operación Warp Speed): la investigación del principio, los estudios en personas, los apoyos de dinero, las compras aseguradas y la **protección contra demandas** (nadie podía demandar por efectos secundarios graves). ✅
@@ -69,7 +69,7 @@ Esta es la clase final. Posner toma el método que fue armando en todo el curso 
 | Ventas de Pfizer (mismo periodo, se entiende) | más de $11,000 millones | ✅ |
 | Ventas de la vacuna contra el COVID de J&J | $151 millones | ✅ |
 
-- Los que más pusieron: **EE. UU., Alemania, la Unión Europea**; el dinero público y de caridad "dejó chiquita a la inversión privada". ✅
+- Los que más pusieron: **EE. UU., Alemania, la Unión Europea**; el dinero público y de caridad "dejó diminuta a la inversión privada". ✅
 - **El truco del precio:** unos **$20 por dosis** parecían una ganga al lado de las medicinas huérfanas de $500,000 a $3 millones. Posner: no podían cobrar $1,000 ("el planeta les estaría quemando las oficinas"), así que pusieron el precio más alto posible pensando en miles de millones de dosis. No se sabe cuánto cuesta cada dosis; Pfizer no lo dice, y los cálculos llegan a "unos pocos dólares". 🟡 Interpretación; que no se sepa el costo es ✅.
 
 ## Ganancias enormes, acciones que suben y recompras
@@ -107,7 +107,7 @@ El equilibrio que insiste en mantener: **la medicina moderna salva vidas**. Infe
 ## Preguntas del público — Los médicos, la FDA y ProPublica
 - **FDA:** al principio les da a las aprobaciones el beneficio de la duda, y más adelante revisa en PubMed (una base de datos de estudios médicos) si los estudios se hicieron bien. 🟡 Lo que él hace.
 - **Médicos:** ProPublica (con *The New York Times*) armó una **base de datos donde se puede buscar** cuánto les paga la industria a los médicos. Posner buscó a su propio médico y encontró unos **$384** (un par de cenas); estaba listo para cambiar de médico si la cifra hubiera sido grande. La mayoría de los médicos reciben en promedio unos cientos de dólares; unos cuantos reciben millones, muchas veces anotados como investigación. ✅ (La fuente oficial es la base de datos del gobierno **Open Payments**, a la que los fabricantes de medicinas y aparatos médicos tienen que reportar y que cualquiera puede revisar en openpaymentsdata.cms.gov; la herramienta de ProPublica se hizo con datos de este tipo: CMS.)
-- Los titulares lo voltean: los "medios cercanos a la industria farmacéutica" resaltaron el promedio chico. Los médicos y la industria son aliados, pero no iguales: la industria necesita a los médicos; los médicos podrían trabajar sin el dinero de la industria. 🟡
+- Los titulares lo voltean: los "medios cercanos a la industria farmacéutica" resaltaron el promedio pequeño. Los médicos y la industria son aliados, pero no iguales: la industria necesita a los médicos; los médicos podrían trabajar sin el dinero de la industria. 🟡
 
 ## Frases clave y datos para recordar (Clase 8)
 - **"Las compañías farmacéuticas ven el COVID-19 como una oportunidad de negocio única en la vida."** Dicho días después de que la OMS declaró la pandemia.
@@ -139,7 +139,7 @@ C. Dejar que el ejército dirigiera toda la fabricación de vacunas
 
 **2. Si las vacunas costaban unos $20 por dosis, ¿qué lectura va con el argumento de Posner?**
 A. El precio bajo demuestra que la industria farmacéutica no ganó de más con el COVID
-B. Pfizer dijo que fabricarla costaba cerca de $20, así que la ganancia era chica
+B. Pfizer dijo que fabricarla costaba cerca de $20, así que la ganancia era pequeña
 C. \* El precio se calculó para parecer una ganga y aun así dejar márgenes de más de 50% con miles de millones de dosis, y no se ha dicho cuánto cuesta de verdad cada dosis
 *Por qué C: cita márgenes de 54% de BioNTech y 51% de Moderna, y señala que Pfizer nunca dice cuánto le cuesta cada dosis.*
 
@@ -154,22 +154,6 @@ A. Rechazar las medicinas de compañías que ganan mucho
 B. \* Seguir participando y preguntando (preguntar por qué, revisar la base de datos de ProPublica, separar lo nuevo del precio) sin rechazar la atención que de verdad necesitas
 C. Confiar por completo en lo que aprueba la FDA, porque las reglas hacen que ya no haga falta preguntar
 *Por qué B: insiste en que "ser un paciente más inteligente no quiere decir rechazar la atención" y llama a su postura "participar informado", no desconfiar de todo.*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** termina de forma natural después de las preguntas del público sobre ProPublica.
-- 🟡 **Cifras de dinero que no cuadran:** da $2,000M "solo EE. UU.", $10,000M al principio, $22,000M de Warp Speed, $25,300M, $31,000M y $31,900M; la frase de los $25,300M / $20.69 por dosis está confusa. Aclarado en parte: $31,900M en total, de los cuales $2,200M fueron para estudios en personas y $29,200M para compras (Lalani 2023).
-- 🟡 **Frase confusa sobre las ventas de Pfizer/BioNTech** ("They formed together a their COVID-19 sales"); lo que leyó de la gráfica de Pfizer, "$223 millones / $30 millones investigación", seguramente es en miles de millones.
-- **Si las vacunas funcionan y cómo están hechas:** las dejó claramente de lado ("podríamos tener una hora"); no se ven aquí.
-- **Acuerdo sobre pandemias:** dice que los gobiernos nunca hicieron caso a los llamados a poner la salud pública por encima de las ganancias; no da detalles.
-- **Tratamientos con ARNm en camino:** su predicción de que pasarán de $45,000M para 2034 se puede verificar más adelante.
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- Historias de la gira del libro (la cancelación con Bill Maher, las librerías cerradas, que las novelas venden más que las investigaciones de periodistas) más allá de una línea.
-- El comentario de paso sobre el fraude con los préstamos PPP (préstamos de emergencia a empresas) y la comparación de unirse ante una "invasión de extraterrestres".
-- El repaso de la caja de Petri de Fleming (visto en el Cap. 2), que aquí solo se usa para cuestionar qué quiere decir "eficaz".
-- Explicaciones de gráficas sin cifras que se puedan leer (la gráfica de volumen de compraventa en Webull, la gráfica completa de pagos contra investigación más allá de las cifras citadas).
-- Sus comentarios sobre los "vendedores al estilo Sackler" de Bristol-Myers más allá de lo del margen de 3%.
-- Las veces que repite "oportunidad única en la vida" y "sigue el dinero".
 
 **La idea para recordar: la medicina moderna salva vidas, y aun así conviene preguntar, seguir el dinero y no tomar lo nuevo como si fuera mejor.**
 

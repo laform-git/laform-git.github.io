@@ -125,14 +125,6 @@ Todo el arco de las seis lecciones, desde el «Yo soy el que soy» en la zarza a
 
 **La idea de Barron en una línea: este amor no tiene piso, y sin la Resurrección nada de esto valdría la pena predicarse.**
 
-## 10 · Temas abiertos
-
-- Esto cierra la serie (6 de 6). El único hilo a través de las seis lecciones: culto correcto → libertad → amor → cruz → resurrección.
-- Posible nota aparte: una mirada más cercana al debate de los expertos sobre el sentido del grito de abandono (Marcos 15,34), porque la lectura de Chesterton evoca mucho pero se discute entre los teólogos.
-- Diario de fe: en una semana, volver a ver cuál Bienaventuranza (pobres de espíritu, mansos, los que lloran, perseguidos) nombra tu propia adicción más activa entre la riqueza, el placer, el poder y los honores.
-
-**Pregunta socrática:** Si amar a los enemigos es la única prueba de que el amor mismo de Dios ha entrado en mí, ¿quién es la persona esta semana cuyo bien todavía no he querido?
-
 ## 11 · Navegación de la serie
 
 Índice: [[GBH-0 Dios, la Biblia y la humanidad (índice de la serie)]] · Anterior: [[GBH-5 Poderes que se enfrentan]] · Serie completa (6 de 6)

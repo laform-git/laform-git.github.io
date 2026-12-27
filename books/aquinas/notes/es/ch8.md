@@ -134,15 +134,3 @@ A. Porque la ley positiva no tiene ninguna autoridad
 B. \* Porque las leyes de Jim Crow contradecían la ley natural y, por tanto, la ley eterna, así que carecían del fundamento que hace justa a la ley positiva
 C. Porque Tomás enseñó que cualquier ley impopular puede ignorarse
 *Por qué B: en la cascada que describe Barron, la ley positiva es justa solo cuando refleja la ley natural, que descansa en la ley eterna; King apeló a Tomás precisamente en este punto.*
-
-## Hilos abiertos
-- **La gracia y el fin sobrenatural:** Barron dice que la beatitudo se alcanza "solo por la gracia de Dios", pero no desarrolla la gracia, las virtudes teologales (fe, esperanza, caridad) ni cómo se relacionan con las cardinales. Vale la pena leerlo junto al propio tratado de Tomás.
-- **Lista de la ley natural:** los bienes básicos de Barron (conocimiento, sociabilidad, religión, artes, amistad) son un esbozo rápido, no la enumeración completa de Tomás. 🟡 Contrastar con la *Suma* (I-II, q.94) antes de apoyarse en ella.
-- **Argumento a favor de Dios por la causa final:** se plantea brevemente; no se explica cómo se relaciona con las "vías" anteriores de la lección del Cap. 2.
-
-## Lo que se dejó fuera de esta nota
-- Detalles adicionales de golf y de recaudación de fondos, el comentario sobre el 25.º aniversario de *El Señor de los Anillos* y los comentarios de Barron sobre su propia generación e internet.
-- Pasadas repetidas por el ritmo de la adicción (riqueza, honor, placer, poder, cada uno reiterado); se conservó una vez con las citas clave.
-- Las cadenas del cereal del desayuno y de "por qué estás aquí" más allá de un ejemplo cada una.
-- La anécdota de la Biblioteca del Congreso reducida a una cláusula.
-

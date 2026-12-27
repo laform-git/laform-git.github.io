@@ -3,7 +3,7 @@
 
 *Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Clase 6 (transcripción). Sexto de ocho capítulos. Es una clase con opiniones fuertes: donde lo que dice Lugavere va más allá de las pruebas que cita en la plática, se marca con 🟡.*
 
-**En palabras sencillas:** esta clase enseña a juzgar las noticias sobre comida. Que dos cosas vayan juntas no quiere decir que una cause la otra, y un "25% más de riesgo" puede ser muy poco en la vida real. Solo los estudios al azar con grupo de control demuestran causas, y ningún estudio solo debería cambiar tu dieta. Después compara la comida de animales con la de plantas, habla de las sustancias de las plantas que nos dan un estrés bueno y pregunta si la obesidad es genética. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase enseña a juzgar las noticias sobre comida. Que dos cosas vayan juntas no quiere decir que una cause la otra, y un "25% más de riesgo" puede ser muy poco en la vida real. Solo los estudios al azar con grupo de control demuestran causas, y ningún estudio solo debería cambiar tu dieta. Después compara la comida de animales con la de plantas, habla de las sustancias de las plantas que nos dan un estrés bueno y pregunta si la obesidad es genética. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
@@ -67,9 +67,9 @@ Esta es la clase de "cómo pensar" de la serie. Antes de juzgar cualquier afirma
 
 ## Las sustancias con que se defienden las plantas y el estrés bueno (hormesis)
 - **Hormesis:** una dosis baja de estrés que no nos envenena y que hace que el cuerpo se adapte. Las plantas no pueden huir ni pelear, así que se vuelven "químicas brillantes": sustancias amargas para que no se las coman en las hojas verdes oscuras, hierbas, especias, los taninos del té y del café. El nombre que le da Mark Hyman: **"fitoadaptación simbiótica"**. ✅ (El nombre científico de esta idea es xenohormesis; Howitz y Sinclair 2008.)
-- **Luteína y zeaxantina** (kale, acelga): se sabe que protegen los ojos del daño de la mácula por la edad; se juntan en el cerebro; se disuelven en grasa, y eso es una razón para no comer una dieta con demasiada poca grasa. 🟡 Revisión de la evidencia: "se sabe que protegen" es exagerado. En el estudio AREDS2, agregar luteína y zeaxantina no bajó de forma importante el avance a daño grave de la mácula en el análisis principal (AREDS2 2013); sí reemplazaron al betacaroteno en la fórmula de vitaminas para los ojos porque el betacaroteno fue junto con más cáncer de pulmón en exfumadores.
+- **Luteína y zeaxantina** (kale, acelga): se sabe que protegen los ojos del daño de la mácula por la edad; se juntan en el cerebro; se disuelven en grasa, y eso es una razón para no comer una dieta con demasiada poca grasa. 🟡 Revisión de la evidencia: "se sabe que protegen" es exagerado. En el estudio AREDS2, agregar luteína y zeaxantina no bajó de forma importante el avance a daño grave de la mácula en el análisis principal (AREDS2 2013); sí reemplazaron al betacaroteno en la fórmula de vitaminas para los ojos porque el betacaroteno se asoció con más cáncer de pulmón en exfumadores.
 - **Antocianinas** (arándanos, cebolla morada, papas moradas; los rojos y morados de frutas y verduras): dice que se juntan en el hipocampo (una zona de la memoria). 🟡 Se demostró en ratas que comieron arándanos (Andres-Lacueva 2005); todavía no en personas.
-- **Glucosinolatos / sulforafano** (brócoli, germinados, coles de Bruselas, coliflor, kale, arúgula; se forma al masticar estas verduras): prende las defensas propias del cuerpo (las que limpian sustancias dañinas); en un estudio al azar en China, una bebida de germinado de brócoli con mucho sulforafano hizo que se sacara más benceno (61%) y acroleína (23%) por la orina (Egner 2014). ✅
+- **Glucosinolatos / sulforafano** (brócoli, germinados, coles de Bruselas, coliflor, kale, arúgula; se forma al masticar estas verduras): activa las defensas propias del cuerpo (las que limpian sustancias dañinas); en un estudio al azar en China, una bebida de germinado de brócoli con mucho sulforafano hizo que se sacara más benceno (61%) y acroleína (23%) por la orina (Egner 2014). ✅
 - **Flavanoles:** un estudio al azar que cita encontró que la comida con muchos flavanoles mejoró la memoria y el pensamiento y subió el **BDNF** (una proteína que ayuda a las neuronas) comparada con comida con pocos flavanoles; acepta que "no es un estudio perfecto" porque la comida tiene muchas sustancias. 🟢 (Neshatdoust 2016: dos estudios al azar, de 18 y 12 semanas.)
 - No todas las sustancias le caen bien a todas las personas (su comentario sobre la dieta carnívora). 🟡
 
@@ -126,18 +126,6 @@ A. Contar calorías para bajar de peso, que según él nunca funciona
 B. Comer solo comida con etiqueta de nutrientes
 C. \* Ver la comida solo como sus nutrientes conocidos sueltos, olvidando las sustancias sin nombre y la matriz de la comida entera con la que nos formamos
 *Por qué C: Soylent y "vegano más B12" son sus ejemplos; le reconoce a esa forma de ver haber curado el raquitismo y el escorbuto, pero dice que se llevó demasiado lejos.*
-
-## Temas abiertos
-- **Tipos de fibra** y las bacterias del intestino: prometidos para después (el Cap. 8 Microbiome Mastery es el lugar más probable).
-- **Artículo de Ty Beal:** la fecha la recuerda como "creo que de 2020"; encontrado: Beal y Ortenzi, *Frontiers in Nutrition* 2022. Las mejores fuentes de los micronutrientes más importantes fueron vísceras, pescados chicos, hojas verdes oscuras, almejas y mejillones, camarones y parecidos, cabra, res, huevo, leche y borrego, lo que apoya lo que dice. 🟢
-- **La capa de la grasa de la leche y los lácteos:** viene del Cap. 5 ("ayer"); la clase dice que ayuda sin datos. 🟡
-- **Estudio del eritritol:** no se dan detalles de cómo se hizo más allá de "solo de correlación".
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- La lectura de los temas al principio y los comentarios de forma de hablar ("no tengo más que decir", "¿lo demostré?").
-- Las repeticiones de lo de correlación contra causa y del ejemplo de los celulares más allá de una vez.
-- Errores de escritura de la transcripción y un salto de línea a mitad de frase en lo de Ty Beal (se entendió el contenido, no se afectó).
-- Detalles de la preocupación por la dieta carnívora: solo una línea en la clase.
 
 **La idea para recordar: ante un titular de "riesgo", pregunta cuánto sube el riesgo real y qué tipo de estudio es; la comida de animales y la de plantas aportan cosas distintas.**
 

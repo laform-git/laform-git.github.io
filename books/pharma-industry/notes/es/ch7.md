@@ -4,7 +4,7 @@
 
 *Fuente: Gerald Posner, curso de Peterson Academy "The Pharmaceutical Industry", Clase 7 (transcripción). Séptima de ocho clases; sigue del Cap. 6, sobre cómo se compró a los políticos, y prepara el Cap. 8, sobre las ganancias de la pandemia. Posner es periodista de investigación (autor de "Pharma"), no científico: sus datos de historia se marcan con ✅ cuando los dice con claridad, y sus interpretaciones con 🟡. La transcripción parece completa; termina con su lista del "paciente más inteligente".*
 
-**En palabras sencillas:** esta clase muestra lo contrario de vender a millones. Una ley de 1983 quiso ayudar a las personas con enfermedades raras dando premios a quien hiciera medicinas "huérfanas" para ellas. Con el tiempo, algunas de esas medicinas se volvieron las que más dinero dejan, con precios de cientos de miles o millones de dólares por paciente. Posner explica los huecos de esa ley y el papel de unos intermediarios poco conocidos, los PBM. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase muestra lo contrario de vender a millones. Una ley de 1983 quiso ayudar a las personas con enfermedades raras dando premios a quien hiciera medicinas "huérfanas" para ellas. Con el tiempo, algunas de esas medicinas se volvieron las que más dinero dejan, con precios de cientos de miles o millones de dólares por paciente. Posner explica los huecos de esa ley y el papel de unos intermediarios poco conocidos, los PBM. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **PBM**: administrador de beneficios de farmacia, intermediario que maneja precios de medicamentos para las aseguradoras
@@ -110,7 +110,7 @@ Las clases anteriores siguieron el modelo de vender a millones. Esta clase muest
 
 - Novartis (no se dice qué medicina) pensó en cobrar $5 millones por un tratamiento para niños, le puso un precio de $2.1 millones y fue la primera en ofrecer a los seguros un **plan de pagos en abonos** ("apartado"). ✅
 - **Las 10 medicinas más caras del mundo son todas huérfanas**, según Posner. 🟡 (🟢 en general coincide: una lista de noviembre de 2025 de las 10 medicinas más caras de EE. UU. está llena de tratamientos de genes de una sola dosis para enfermedades raras, con Lenmeldy a la cabeza con $4.25 millones, Hemgenix a $3.5 millones, Elevidys a $3.2 millones y Zolgensma a $2.125 millones: Drugs.com. El precio del Kebilidi es como él lo dijo.)
-- El futuro: cambiar genes y tratamientos con células, medicinas para tipos genéticos muy chicos, y el "Santo Grial": una medicina hecha a la medida del ADN de cada persona, con un precio alto y repetido "unos cuantos miles de millones de veces". Precios que cuestan más que una casa. 🟡
+- El futuro: cambiar genes y tratamientos con células, medicinas para tipos genéticos muy pequeños, y el "Santo Grial": una medicina hecha a la medida del ADN de cada persona, con un precio alto y repetido "unos cuantos miles de millones de veces". Precios que cuestan más que una casa. 🟡
 
 ## Los PBM — Los intermediarios que nadie ve
 - Los **administradores de beneficios de farmacia (PBM)** manejan la parte de medicinas de los seguros privados, Medicare Parte D, los planes de las empresas y Medicaid. ✅
@@ -132,7 +132,7 @@ Las clases anteriores siguieron el modelo de vender a millones. Esta clase muest
 - **A los PBM les convienen los precios de lista altos, y los pacientes pagan según el precio de lista.**
 
 ## Correcciones clave para recordar
-- 🔴 "Las medicinas huérfanas son un negocio chico": según Posner se volvieron el sector que más rápido creció y el que más deja.
+- 🔴 "Las medicinas huérfanas son un negocio pequeño": según Posner se volvieron el sector que más rápido creció y el que más deja.
 - 🔴 "La etiqueta de huérfana se acaba cuando una enfermedad se vuelve común": no con esta Ley; el AZT siguió protegido cuando el VIH pasó de millones.
 - 🔴 "Un precio nuevo quiere decir una medicina nueva": el Acthar y el Daraprim muestran el mismo producto con un precio nuevo con dueños nuevos.
 - 🔴 "Las advertencias de recuadro negro les llegan a los pacientes": en medicinas inyectadas como el Botox, el paciente nunca ve el frasco.
@@ -167,18 +167,6 @@ A. Porque un precio de lista más alto quiere decir mejor calidad
 B. \* Porque los precios de lista más altos permiten descuentos secretos más grandes para el PBM, mientras que la parte que paga el paciente se calcula con el precio de lista inflado
 C. Porque la ley nacional pide que las listas prefieran las medicinas caras
 *Por qué B: los PBM prefieren descuentos más grandes a precios finales más bajos, y la bolsa de descuentos crece con el precio de lista.*
-
-## Temas abiertos
-- ✅ **Transcripción completa:** termina con su lista del "paciente más inteligente", sin un cierre formal, como es su estilo de charla continua.
-- **Cifras poco claras que hay que verificar antes de usarlas:** las cifras de la ayuda del AZT ($300M y luego $400M), el porcentaje de sobreprecio del Truvada, cómo reparte los ingresos el Botox y una diapositiva sin explicar (80/85/90/92% de las compañías "manipulan" canales, aprovechan premios, pasan la responsabilidad a otros, aprovechan huecos).
-- **El camino del AZT en los tribunales:** verificado: lo decidió el Circuito Federal en 1994 (*Burroughs Wellcome v. Barr*), no la Suprema Corte.
-- **El tratamiento de Novartis sin nombre** de $2.1 millones con plan de pagos en abonos: casi seguro es el Zolgensma ($2.125 millones, para la atrofia muscular espinal: Drugs.com).
-
-## Lo que se dejó fuera a propósito (revisión propia)
-- El guion completo del anuncio del Claritin y la lista de los primeros anuncios raros al público (Abe Lincoln con castores, estómagos que hablan, personajes de hongos en las uñas de los pies), reducidos a una línea.
-- Comentarios de paso: la frase de Sex and the City, la comparación Valium/Xerox, la muerte de Sackler en 1987, la comparación con "Heinz 57".
-- Las veces que repite el rango de precios de $300,000 a $3 millones y que "nadie ha oído de las medicinas huérfanas".
-- El contexto social de los primeros años del sida, el detalle de la historia de la "medicina de entrada" de los años sesenta y la nota de que la publicidad especializada todavía apunta a las mujeres (el patrón del Cap. 5).
 
 **La idea para recordar: una ley pensada para las enfermedades raras abrió un negocio enorme; pregunta si tu medicina es huérfana y si hay genéricos.**
 

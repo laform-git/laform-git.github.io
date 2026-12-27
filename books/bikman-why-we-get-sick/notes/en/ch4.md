@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 4 + Q&A (transcript). Completes the disease list from Ch.1's scope-setting claim: Alzheimer's/dementia, migraines, PCOS, erectile dysfunction/low testosterone, and cancer.*
 
-**In plain words:** Bikman argues that insulin resistance plays a large part in Alzheimer's disease ("insulin resistance of the brain"), in PCOS and low testosterone, and in how fast cancer grows. He questions the standard amyloid-plaque explanation of Alzheimer's, pointing to a disputed drug approval and a withdrawn study, and says the brain can run well on ketones, a fuel the body makes from fat. Several of these are minority views; the evidence checks next to each claim show where mainstream medicine agrees and where it does not.
+**In brief:** Bikman argues that insulin resistance plays a large part in Alzheimer's disease ("insulin resistance of the brain"), in PCOS and low testosterone, and in how fast cancer grows. He questions the standard amyloid-plaque explanation of Alzheimer's, pointing to a disputed drug approval and a withdrawn study, and says the brain can run well on ketones, a fuel the body makes from fat. Several of these are minority views; the evidence checks next to each claim show where mainstream medicine agrees and where it does not.
 
 **Words in this note:**
 - **PCOS**: polycystic ovary syndrome, a hormone condition in women
@@ -123,7 +123,7 @@ This is a direct explanation of why MCT oil has a bigger effect on ketones and m
 **Two competing theories:**
 
 - **The genetic theory (mainstream):** cancer starts from mutations (changes) in the DNA of the cell's nucleus (its control center), causing growth out of control.
-- **The metabolic theory (older than most people think; it goes back to Otto Warburg about 100 years ago):** cancer starts from damaged mitochondria (the cell's power plants).
+- **The metabolic theory (older than most people think; it goes back to Otto Warburg about 100 years ago):** cancer starts from damaged mitochondria (the cell's energy producers).
 
 **The cell-swap experiments (moving nuclei and mitochondria between cells) reviewed by Seyfried's group, truly elegant (Seyfried 2014):**
 
@@ -198,17 +198,6 @@ B. *Normal whole-body markers can miss early insulin resistance, or resistance i
 C. Whole-body insulin testing is completely useless and should never be done
 
 *Why B: this is the PCOS study's direct lesson. Fat tissue, the "first domino," can be significantly affected before whole-body markers pick it up, a theme now seen in three separate groups (insulin resistance as it develops in general, PCOS, and possibly others).*
-
-## Open Threads
-
-- **The "solutions" lecture (mentioned again and again in Ch.1–4):** the clear priority for the next chapter: specific reference ranges for insulin and blood sugar, the way to raise the personal fat threshold (from Ch.2), and practical steps.
-- Which comes first in cancer, the mitochondria or the nucleus ("chicken or egg"): Bikman himself says in the Q&A that it is unknown; not settled.
-- Chris Palmer's *Brain Energy* idea (mental disorders as metabolic disease): mentioned but not explained in detail; a possible source to follow up if of interest.
-
-## Left Out of This Note
-
-- Personal comments: Bikman's literary aside on Coleridge's Rime of the Ancient Mariner (the core "sugar everywhere, brain starving" picture is kept because it truly helps; the longer discussion of the poem is cut), his joke about vegan men and reproduction, and the long pleasantries with Q&A speakers.
-- Material already covered in Ch.1–3: the general definition of insulin resistance and the general nitric oxide and blood pressure mechanism (only referred to, not explained again, since erectile dysfunction shares exactly the same mechanism already covered in Ch.3).
 
 **The point to remember: in Alzheimer's, low testosterone, PCOS and cancer alike, Bikman sees high insulin as a main driver or accelerant, a view that is strong in places and still a minority view in others.**
 
