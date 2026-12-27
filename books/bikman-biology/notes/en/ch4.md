@@ -22,7 +22,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 - **Where it came from:** proposed by **Francis Crick (UK) in 1958**, the same person who, with James Watson, worked out the structure of DNA (Crick 1958). ✅
 - **Why protein is the end point:** we are made of cells, but what a cell *does* is set by the proteins it makes. Height, body size and shape, skin, hair and eye colour all come from which proteins are made. Bikman says the environment has only a "very modest" influence on this. 🟡 Evidence check: genes explain much of the difference in height between people, but the environment is not minor. Over the 20th century, average adult height rose by about 20 cm in South Korean women and 16.5 cm in Iranian men, mainly through better food and health (NCD-RisC 2016).
 - **Genotype vs. phenotype:** genotype is the blueprint for a house; phenotype is the house itself. In biology: the genetic code is the blueprint, and the proteins are the building. ✅
-- **Gene:** a stretch of DNA that holds the recipe for one particular product. A chromosome (one long strand of DNA) is *not* genes from end to end. Genes sit in certain places, with long stretches of non-coding "wasted space" between them. ✅
+- **Gene:** a stretch of DNA that holds the information for one particular product. A chromosome (one long strand of DNA) is *not* genes from end to end. Genes sit in certain places, with long stretches of non-coding "wasted space" between them. ✅
 - **Where things happen:** DNA stays in the **nucleus**. RNA leaves into the **cytosol** (the fluid of the cell), where the protein is built. The finished protein either stays in the cell to work or is sent out to carry a signal elsewhere. ✅
 
 ## Setup Detail — DNA Has a Direction
@@ -37,7 +37,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 
 | Component | Job in copying | Bikman's picture |
 | --- | --- | --- |
-| **Helicase** | Runs along the helix and pries the tightly coiled DNA open | Tugging a car door open |
+| **Helicase** | Runs along the helix and pries the tightly coiled DNA open | Forcing open something stuck |
 | **Single-strand binding proteins** | Hold the two strands apart so they cannot snap back together | Books wedged in the gap |
 | **Primase** | Marks the starting point: "copying begins here." It lays down a short piece of RNA (a primer), because DNA polymerase cannot start a new strand from nothing | — |
 | **DNA polymerase** | Builds the new DNA strand; also checks its own work | — |
@@ -70,7 +70,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 
 **Getting the message ready: introns, exons and splicing**
 - The fresh mRNA is **unfinished** and **too big for the pores of the nucleus**. 🟡 Evidence check: size is not the real barrier. An mRNA leaves through the pores only after it has been processed and packed with export proteins, and export is tied to splicing, so unfinished copies are held back (Köhler 2007).
-- **Exons** are the parts that carry the recipe; **introns** are the non-coding stretches in between. ✅
+- **Exons** are the parts that carry the code; **introns** are the non-coding stretches in between. ✅
 - The **spliceosome** recognises each intron, snips both ends, and joins the remaining pieces back together. (It is a cluster of small RNAs and proteins in which the RNA itself does the cutting, Fica 2013. The ending "-ome" means a complex or a whole set, as in proteome, all the proteins, or lipidome, all the fats.) ✅
 - The result is a **finished (mature) mRNA**, roughly **a third to a quarter of the original length**, small enough to leave through the pore into the cytosol. 🟡 The fraction is given without a source and varies hugely from gene to gene. In many human genes the introns are far longer than the exons, so the finished mRNA is often much less than a quarter of the original copy (not confirmed as a general figure).
 
@@ -91,7 +91,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 - No more copying, transcription or translation happens at this stage. ✅
 - **The route out:** proteins meant to leave the cell pass through inner rooms such as the **Golgi apparatus**, are packed into a **vesicle**, and are released by **exocytosis** to work somewhere else in the body. ✅
 
-## Punchlines & Quotable Facts (Lecture 4)
+## Key points (Lecture 4)
 - **"The central dogma helps us understand how our genes determine our body."** The one-sentence summary.
 - **Genotype is the blueprint; phenotype is the house.**
 - **Crick proposed the central dogma in 1958**, having already worked out the structure of DNA.
@@ -108,7 +108,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 - 🟡 This is a position argued in a Q&A, not a segment backed by data: the lecture cites no studies. His views on lab-grown or fake meat (fat sourced from cheap seed oils) are likewise opinion.
 
 **Why do introns exist?**
-- Bikman: **we do not yet know what they are for.** His own *guess*: the long non-coding stretches may work as a statistical **buffer**. A reactive fat is then more likely to hit a non-coding stretch, which can be cut out with no effect on the recipe. 🟡 clearly a guess. 🟢 Evidence check: introns do have known jobs. They allow alternative splicing, where the same gene is trimmed in different ways to make several proteins. This happens in about 95% of human genes with more than one exon (Pan 2008). Introns also carry control sequences.
+- Bikman: **we do not yet know what they are for.** His own *guess*: the long non-coding stretches may work as a statistical **buffer**. A reactive fat is then more likely to hit a non-coding stretch, which can be cut out with no effect on the message. 🟡 clearly a guess. 🟢 Evidence check: introns do have known jobs. They allow alternative splicing, where the same gene is trimmed in different ways to make several proteins. This happens in about 95% of human genes with more than one exon (Pan 2008). Introns also carry control sequences.
 - He presents science as answering *how* and *what*, not *why*, and states his personal view that biology shows intelligent design. This is not a scientific claim of the lecture; noted for completeness.
 
 **Epigenetics**
@@ -116,17 +116,17 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 - **The Dutch famine study:** children exposed in the womb to the 1944-45 Dutch Hunger Winter at the end of WWII, born to healthy parents, were later more likely to be overweight and diabetic. Because this happened within one generation, it cannot be a change in the genes or evolution. Bikman reads it as an epigenetic signal saying "be thrifty, store everything," because food was scarce. 🟢 Evidence check: the exposed children did show more obesity when exposed early in pregnancy (Ravelli 1976) and worse blood sugar handling (Ravelli 1998). Six decades later they had different methylation of a gene called IGF2 (Heijmans 2008). That the epigenetic changes cause the metabolic effects is probable.
 - **Radiation exposure** is another example of an exposure that can change how genes are expressed (too much or too little of a given protein). ✅
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking the central dogma is "genes make you" in one step: there are **three changes** (copying the DNA, transcription from DNA to mRNA, translation from mRNA to protein) plus a fourth stage, **folding after translation**, before anything works.
 - 🔴 Thinking the RNA made from DNA goes straight to the ribosome: it is first **spliced** (introns removed) into a finished mRNA small enough to pass through the pores of the nucleus.
 - 🔴 Thinking RNA is a letter-for-letter copy of DNA: RNA uses **uracil where DNA has thymine**.
 - 🔴 Thinking there is one codon per amino acid: the code has **several codons for most amino acids** (leucine has six), even though each codon stands for only one amino acid.
 - 🔴 Thinking that an inherited disease risk or metabolic tendency must come from a change in the DNA letters: the Dutch famine example shows that **epigenetic** changes can shift outcomes within one generation without changing the genes.
 
-## Practical Takeaway
+## In practice
 The useful content of this lecture is the framework itself. Any protein you care about (insulin, receptors, enzymes, transport proteins) is the end product of transcription, splicing, translation and folding, and each stage is a point where things can go wrong or be controlled. The one diet-related claim, to prefer traditional fats over refined seed oils to protect membranes and DNA from going rancid, is Bikman's stated opinion with a plausible mechanism, not something this lecture proves.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. DNA polymerase can only build new DNA in the 5'→3' direction, while the helicase opens the double helix in one direction. What explains the lagging strand being copied in pieces?**
 A. The lagging strand is a different molecule that needs its own RNA polymerase, which works slowly and in bursts
 B. Ligase cuts the lagging strand into short pieces so it can check each one before the polymerase goes on
@@ -151,7 +151,7 @@ B. Polyunsaturated fats cannot be built into membranes, so they float around fre
 C. \* Membranes rich in polyunsaturated fats go rancid easily, and the resulting mobile damaged fats can cross the fatty membrane around the nucleus and pass the damage on to DNA, causing breaks; this is his stated mechanism and opinion, with no studies cited in the lecture
 *Why C: the argument depends on PUFAs being built into membranes and on the membrane around the nucleus being made of fat. The 🟡 flag is because it is presented as a reasoned position in a Q&A, not as evidence.*
 
-**The point to remember: DNA is the locked master recipe, RNA is the working copy that leaves the nucleus, and proteins, built and folded from that copy, are what actually shape the body.**
+**The point to remember: DNA is the protected original, RNA is the working copy that leaves the nucleus, and proteins, built and folded from that copy, are what actually shape the body.**
 
 ---
 **References:**

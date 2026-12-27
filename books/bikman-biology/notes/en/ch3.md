@@ -40,7 +40,7 @@ Every later topic in this course (how genes make proteins, how cells divide, how
 
 ## Carbohydrates
 - **The name explained:** carbo (carbon) + hydrate (hydrogen and oxygen, the elements of water). Carbohydrates contain only those three elements. ✅
-- **Three sizes:** a monosaccharide is a single sugar: glucose, fructose (fruit sugar) or galactose. Only this size is small enough to absorb. Glucose and galactose get in through the sodium-linked door and the back-side door from Ch.2; fructose uses its own door, GLUT5 (Koepsell 2020). A disaccharide is two sugars joined: lactose (milk sugar) = glucose + galactose; sucrose (table sugar) = glucose + fructose. A polysaccharide is a long chain of glucose: the starch in bread, crackers, cereal and potatoes. ✅
+- **Three sizes:** a monosaccharide is a single sugar: glucose, fructose (fruit sugar) or galactose. Only this size is small enough to absorb. Glucose and galactose get in through the sodium-linked transporter and the one on the far side from Ch.2; fructose uses its own transporter, GLUT5 (Koepsell 2020). A disaccharide is two sugars joined: lactose (milk sugar) = glucose + galactose; sucrose (table sugar) = glucose + fructose. A polysaccharide is a long chain of glucose: the starch in bread, crackers, cereal and potatoes. ✅
 - Larger carbohydrates must be **snipped apart** by digestive enzymes before the gut can absorb them. ✅
 - **More than energy:** some carbohydrates stick up from the cell surface as ID flags, so immune cells recognize the cell as "self." Bikman links a failure of this recognition to autoimmune disease, where the body attacks itself (carried over from the membrane lecture). ✅
 
@@ -106,14 +106,14 @@ Every later topic in this course (how genes make proteins, how cells divide, how
 Glycolysis is the cell's first pathway for burning glucose.
 1. Glucose enters the cell, and glucokinase (also called hexokinase in the lecture) grabs it.
 2. The enzyme attaches a phosphate with a strong (covalent) bond, making **glucose 6-phosphate** (the phosphate sits on carbon number 6).
-3. The phosphate **locks glucose inside** the cell (otherwise it could slip back out through its door) and commits it to the glucose-burning pathway.
+3. The phosphate **locks glucose inside** the cell (otherwise it could slip back out through its transporter) and commits it to the glucose-burning pathway.
 4. The enzyme lets go of the product and is ready again.
 5. **Slowed by its own product:** the enzyme has some grip on its own product, so a pile-up of glucose 6-phosphate can sit in the binding spot and slow the next reactions (product inhibition). 🔴 Evidence check: this is true of hexokinases I-III (in muscle, brain and most tissues), not of glucokinase, the form in the liver and the insulin-making beta cells, which is not slowed by its product (Matschinsky 2019).
 
 - He calls this the **rate-limiting step**: the slowest step, which sets the pace of the whole glycolysis pathway. ✅ for the definition. 🟡 Evidence check: the step usually named as the main rate-limiting, committing step of glycolysis is phosphofructokinase-1 (step 3), not the hexokinase step (Yuan 2025).
 - 🟡 In this lecture Bikman uses "hexokinase or glucokinase" as if they were one enzyme; treat that as his simplification.
 
-## Punchlines & Quotable Facts (Lecture 3)
+## Key points (Lecture 3)
 - **"Carbon is essential to the chemistry of life."** Chains and rings built on strong bonds with many elements.
 - **One hydrogen separates DNA from RNA** in the sugar ring (deoxy = just a hydrogen).
 - **A shopping-list rule:** any word ending in **-ase** is an enzyme.
@@ -122,17 +122,17 @@ Glycolysis is the cell's first pathway for burning glucose.
 - **Protein hormones cannot be swallowed**, because digestion cuts the peptide bonds. Insulin and most GLP-1 drugs are injected (oral semaglutide and orforglipron are exceptions).
 - **Enzymes are not changed and not used up.** The molecule they work on changes, not the enzyme.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking carbohydrates are "just energy": some act as ID flags on cells, and a failure to recognize "self" is the link to autoimmune disease.
 - 🔴 Thinking "fat" means one thing: there are four distinct classes of lipids, and only glycerolipids (triglycerides) are used for energy. Phospholipids, sphingolipids and steroids do other work.
 - 🔴 Thinking cholesterol is only a lab number: it is the starting molecule for every steroid, including sex hormones, cortisol and aldosterone.
 - 🔴 Thinking a protein works as soon as its amino acids are linked: the straight chain is not usable; the tertiary (folded) shape is the minimum for it to work.
 - 🔴 Thinking an enzyme gets used up: it is neither changed nor used up.
 
-## Practical Takeaway
+## In practice
 When you meet a new molecule, ask four questions. Which family is it in? Is it charged or uncharged (can it cross a membrane, or does it need a transporter)? Is it a chain that must be broken down before the gut can absorb it? Is there an -ase enzyme that acts on it? That framework covers most of what the remaining lectures and the hormone series will bring up.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A friend asks why someone with diabetes cannot just swallow an insulin pill. Using this lecture, what is the best explanation?**
 A. Insulin is a fat, and fats cannot be absorbed in the gut
 B. Insulin is too charged to cross any membrane, so it is blocked in the stomach
@@ -143,7 +143,7 @@ C. \* Insulin is a protein held together by peptide bonds; digestive enzymes wou
 A. \* It locks glucose inside the cell and commits it to glycolysis, and the enzyme is left unchanged and ready for the next glucose
 B. The enzyme is used up in the reaction, so the cell must make a new glucokinase each time
 C. It helps glucose cross the membrane more easily because the phosphate makes it less charged
-*Why A: the phosphate traps glucose (otherwise it could leave through its door) and the enzyme is neither changed nor used up. Adding the phosphate does not help glucose cross; it keeps it in.*
+*Why A: the phosphate traps glucose (otherwise it could leave through its transporter) and the enzyme is neither changed nor used up. Adding the phosphate does not help glucose cross; it keeps it in.*
 
 **3. Which pairing correctly describes a difference between DNA and RNA?**
 A. DNA contains uracil and RNA contains thymine
@@ -157,7 +157,7 @@ B. Steroids: four rings built on cholesterol
 C. \* Glycerolipids (triglycerides): a glycerol backbone with three fatty acids
 *Why C: Bikman says none of the other fat classes are used for energy. Phospholipids build membranes (and guard the fat droplet), and steroids become hormones.*
 
-**The point to remember: life is built from four kinds of carbon molecules, and enzymes, the proteins whose names end in -ase, are the workers that make every reaction happen in time.**
+**The point to remember: life is built from four kinds of carbon molecules, and enzymes, the proteins whose names end in -ase, make the reactions of life happen in time.**
 
 ---
 **References:**

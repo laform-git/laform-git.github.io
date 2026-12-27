@@ -1,5 +1,5 @@
 # Bikman — Fundamentos de Fisiología, Cap. 7: Fisiología del tejido adiposo
-*Ve la grasa del cuerpo como un órgano controlado que suelta hormonas: cómo crecen las células de grasa (más células contra células más grandes), por qué la insulina es la orden que les dice que crezcan, y por qué el tamaño de cada célula de grasa, no el total de grasa, es lo que sube el riesgo para la salud.*
+*Ve la grasa del cuerpo como un órgano controlado que libera hormonas: cómo crecen las células de grasa (más células contra células más grandes), por qué la insulina es la orden que les dice que crezcan, y por qué el tamaño de cada célula de grasa, no el total de grasa, es lo que sube el riesgo para la salud.*
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 7 (transcripción). El cierre del recorrido del curso por los órganos, al que Bikman a propósito le da su propio capítulo porque los libros de fisiología casi nunca lo hacen. El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology"; en esta lección es donde más se nota que la célula de grasa es lo que él investiga.*
 
@@ -10,7 +10,7 @@
 - **LPL**: lipoproteína lipasa, la enzima que descarga la grasa de la sangre en los tejidos
 - **IMC**: índice de masa corporal, el peso comparado con la estatura
 - **TRT**: terapia de reemplazo de testosterona
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta es la lección que explica *por qué* crece la grasa, no solo *que* crece. La idea central de Bikman es que para subir de grasa hacen falta dos cosas: energía y una orden de la insulina. También dice que el daño de tener grasa de más viene de qué tan grande se hace cada célula de grasa más que de cuánta grasa tiene el cuerpo en total. Junta todo lo de la serie "Why We Get Sick" (la insulina como orden de crecer, la inflamación como causa de la resistencia a la insulina). Y prepara el capítulo "Funciones de la grasa" del curso de Endocrinología.
@@ -26,31 +26,31 @@ Esta es la lección que explica *por qué* crece la grasa, no solo *que* crece. 
 
 | Característica | Grasa parda | Debajo de la piel (blanca) | Alrededor de los órganos (blanca) |
 | --- | --- | --- | --- |
-| **Dónde está** | Bolsitas pequeñas metidas en el pecho (cerca de las costillas y las clavículas) | Debajo de la piel: la grasa que puedes pellizcar y que se mueve | Dentro del abdomen, alrededor de los órganos: un abdomen prominente y duro en vez de una que se pueda pellizcar |
+| **Dónde está** | Depósitos pequeños situados en el pecho (cerca de las costillas y las clavículas) | Debajo de la piel: la grasa que puedes pellizcar y que se mueve | Dentro del abdomen, alrededor de los órganos: un abdomen prominente y duro en vez de una que se pueda pellizcar |
 | **Qué parte de la grasa del cuerpo es** | La más pequeña | La mayoría | Bastante pero cambia mucho; más en hombres que en mujeres |
 | **Color** | Café rojizo oscuro | Blanco amarillento | Blanco amarillento |
-| **Cómo es la célula** | Gotitas de grasa pequeñas más muchas mitocondrias (las productoras de energía de la célula; "un motor que solo está acelerando") | Casi toda es una sola gota grande de grasa | Casi toda es una sola gota grande de grasa |
+| **Cómo es la célula** | Gotas de grasa pequeñas más muchas mitocondrias (las productoras de energía de la célula; "un motor que solo está acelerando") | Casi toda es una sola gota grande de grasa | Casi toda es una sola gota grande de grasa |
 | **Para qué sirve** | Hacer calor | Guardar energía ("guardar como avaro") para cuando no se come o se come poco | Guardar energía |
 | **Qué tan sana es** | Tener más grasa parda, o grasa parda más activa, se asocia con resistir la obesidad y la diabetes | El lugar más sano para guardar grasa | El lugar más problemático para guardar grasa |
 
-🟡 Las células de grasa blanca son como **1,000 veces más grandes** que las de grasa parda, y ningún otro tipo de célula se puede agrandar tanto como una célula de grasa blanca. Las células de grasa blanca son mucho más grandes y se pueden agrandar muchísimo, pero la cifra de 1,000 veces no está comprobada.
+🟡 Las células de grasa blanca son como **1,000 veces más grandes** que las de grasa parda, y ningún otro tipo de célula se puede agrandar tanto como una célula de grasa blanca. Las células de grasa blanca son mucho más grandes y se pueden agrandar mucho, pero la cifra de 1,000 veces no está comprobada.
 
 ## Grasa parda — por qué la tienen los bebés
-- A los recién nacidos se les describe como **el único mamífero de tierra que nace obeso**, y son gorditos pero con poco músculo. 🟢 Revisión de la evidencia: los bebés humanos están entre los mamíferos con más grasa al nacer, a diferencia de casi todos los mamíferos, incluidos otros primates, aunque no son los únicos que nacen con bastante grasa (Kuzawa 1998).
+- A los recién nacidos se les describe como **el único mamífero de tierra que nace obeso**, y tienen bastante grasa pero con poco músculo. 🟢 Revisión de la evidencia: los bebés humanos están entre los mamíferos con más grasa al nacer, a diferencia de casi todos los mamíferos, incluidos otros primates, aunque no son los únicos que nacen con bastante grasa (Kuzawa 1998).
 - Los adultos se calientan temblando (los brincos del músculo hacen calor). Un recién nacido no tiene suficiente músculo ni suficientes nervios en el músculo para temblar, así que **la grasa parda es su manera principal de calentarse.** ✅
-- Conforme crece el músculo, la grasa parda se va haciendo menos hasta quedar el poquito en el pecho que tienen los adultos. ✅
+- Conforme crece el músculo, la grasa parda se va haciendo menos hasta quedar la pequeña cantidad en el pecho que tienen los adultos. ✅
 - No deja de importar: las personas con más grasa parda, o con grasa parda más activa, tienden a seguir más delgadas y más sanas en su metabolismo. 🟢 En un estudio con imágenes (estudios PET, que muestran qué tejidos usan más azúcar) de unos 52,000 pacientes, tener grasa parda que se pudiera ver se asoció con menos diabetes tipo 2 y menos enfermedad del corazón (Becher 2021); es algo que va junto, no prueba que lo cause.
-- 🟢 **Datos del propio laboratorio de Bikman (dicho por él, presentado como su trabajo publicado):** las cetonas hacen que la grasa blanca se porte un poco más como grasa parda, y en sus mediciones en humanos la energía que gastaba la grasa subió como **tres veces** con cetosis o con cetonas altas. En cambio, **la insulina baja la energía que se gasta, aun en las células de grasa parda.** Las cetonas le suben al botón, la insulina le baja. 🟡 Revisión de la evidencia: en el artículo de su laboratorio, la cetona BHB (beta-hidroxibutirato, la cetona principal de la sangre) subió el trabajo de las mitocondrias en pedacitos de grasa de debajo de la piel de humanos como un 128% (unas 2.3 veces), medido en tejido fuera del cuerpo, sin una subida igual en la energía que se fabrica (ATP) (Walton 2020); en un estudio pequeño dentro de un ensayo de comida, una dieta alta en carbohidratos bajó el trabajo de las mitocondrias de la grasa (Bikman 2022). La cifra de "tres veces" y lo de la insulina en la grasa parda no están comprobados.
+- 🟢 **Datos del propio laboratorio de Bikman (dicho por él, presentado como su trabajo publicado):** las cetonas hacen que la grasa blanca se porte un poco más como grasa parda, y en sus mediciones en humanos la energía que gastaba la grasa subió como **tres veces** con cetosis o con cetonas altas. En cambio, **la insulina baja la energía que se gasta, aun en las células de grasa parda.** Las cetonas la aumentan, la insulina la reduce. 🟡 Revisión de la evidencia: en el artículo de su laboratorio, la cetona BHB (beta-hidroxibutirato, la cetona principal de la sangre) subió el trabajo de las mitocondrias en fragmentos de grasa de debajo de la piel de humanos como un 128% (unas 2.3 veces), medido en tejido fuera del cuerpo, sin una subida igual en la energía que se fabrica (ATP) (Walton 2020); en un estudio pequeño dentro de un ensayo de comida, una dieta alta en carbohidratos bajó el trabajo de las mitocondrias de la grasa (Bikman 2022). La cifra de "tres veces" y lo de la insulina en la grasa parda no están comprobados.
 
 ## Dónde va la grasa contra cuánta — dos órdenes distintas
 - **La insulina decide *cuánta* grasa se guarda.** ✅
 - **La lipoproteína lipasa (LPL) decide *dónde* se guarda.** Donde hay más LPL, se guarda más grasa. ✅ (La terminación "-asa" quiere decir que es una enzima.)
-- **Las hormonas sexuales mandan dónde hay LPL:** en la pubertad, los estrógenos ponen LPL en los lugares típicos de las mujeres (pechos, nalgas, caderas); los andrógenos, mucho más altos en los hombres, ponen LPL en el centro, así que un hombre junta grasa abdominal. 🟡 Revisión de la evidencia: en hombres, la testosterona *bajó* la entrada de grasa a la grasa de alrededor de los órganos y la mandó a la de debajo de la piel (Mårin 1996), y la testosterona baja se asocia con más grasa abdominal, así que la idea de que los andrógenos causan la grasa abdominal está en discusión.
+- **Las hormonas sexuales mandan dónde hay LPL:** en la pubertad, los estrógenos ponen LPL en los lugares típicos de las mujeres (pechos, nalgas, caderas); los andrógenos, mucho más altos en los hombres, ponen LPL en el centro, así que un hombre junta grasa abdominal. 🟡 Revisión de la evidencia: en hombres, la testosterona *bajó* la entrada de grasa a la grasa de alrededor de los órganos y la llevó a la de debajo de la piel (Mårin 1996), y la testosterona baja se asocia con más grasa abdominal, así que la idea de que los andrógenos causan la grasa abdominal está en discusión.
 - Antes de la pubertad, niños y niñas tienen casi el mismo tipo de cuerpo. ✅
 - **Sin orden de las hormonas sexuales** (en algunas enfermedades), el cuerpo toma una forma femenina general, más en nalgas y caderas, aunque no necesariamente con pecho en un hombre. 🟡 No comprobado tal como se dice.
 
-## La grasa como órgano que suelta hormonas — la leptina
-- La grasa suelta **más de 50 hormonas que ya se conocen.** ✅
+## La grasa como órgano que libera hormonas — la leptina
+- La grasa libera **más de 50 hormonas que ya se conocen.** ✅
 - **La leptina** sube junto con la cantidad de grasa: más grasa en el cuerpo, más leptina. ✅
 - **Cómo se descubrió:** un cambio que apareció solo en el gen de la leptina en un grupo de ratones dio ratones gordísimos que no se llenaban nunca. Se llamó así por la palabra griega *leptos* (delgado) porque inyectarla los hacía adelgazar. ✅
 - **La medicina que no funcionó:** se apostaron miles de millones a que la leptina curaría la obesidad. Funcionó en personas con un cambio en el gen de la leptina (muy raro; un tratamiento que casi les salva la vida) y no hizo *nada* en los adultos con obesidad común, que ya tienen leptina de sobra. ✅ para la falta de leptina (Farooqi 1999). 🟢 Revisión de la evidencia: en el estudio principal con adultos con obesidad común, solo las dosis más altas hicieron bajar un poco de peso, y no a todos igual (Heymsfield 1999), así que decir "nada" exagera un poco.
@@ -58,13 +58,13 @@ Esta es la lección que explica *por qué* crece la grasa, no solo *que* crece. 
 - **La leptina hace más que decir "ya estoy lleno":** también activa el deshacer grasa, ayuda a que el músculo meta azúcar y **frena a las células beta** para que la insulina se quede baja. Sin leptina, la insulina "se va por las nubes". ✅
 
 ## Por qué las células de grasa demasiado grandes traen problemas
-1. **El problema del globo.** Una célula de grasa solo se puede estirar hasta cierto punto antes de que se rompa su pared, y reventar es una muerte desordenada, no una ordenada. Así que, cuando llega a su tamaño máximo, la célula **se hace resistente a la insulina a propósito** para dejar de crecer y cuidar su vida. 🔴 Lo de "a propósito" es su interpretación. 🟢 Lo que sí está bien respaldado: las células de grasa más grandes le hacen menos caso a la insulina, y tener células de grasa agrandadas predijo la diabetes tipo 2 aparte de la obesidad (Weyer 2000).
-2. **La fuga.** Ya resistente a la insulina, la célula empieza a deshacer grasa y a **soltar ácidos grasos libres** aunque la insulina esté alta. ✅
+1. **El límite de tamaño.** Una célula de grasa solo se puede estirar hasta cierto punto antes de que se rompa su pared, y reventar es una muerte desordenada, no una ordenada. Así que, cuando llega a su tamaño máximo, la célula **se hace resistente a la insulina a propósito** para dejar de crecer y cuidar su vida. 🔴 Lo de "a propósito" es su interpretación. 🟢 Lo que sí está bien respaldado: las células de grasa más grandes le hacen menos caso a la insulina, y tener células de grasa agrandadas predijo la diabetes tipo 2 aparte de la obesidad (Weyer 2000).
+2. **La fuga.** Ya resistente a la insulina, la célula empieza a deshacer grasa y a **liberar ácidos grasos libres** aunque la insulina esté alta. ✅
 3. **El problema de la falta de aire.** Las células tienen que estar a unos 100–200 micrómetros (milésimas de milímetro) de un vaso de sangre muy fino, la distancia que puede viajar el oxígeno (Trayhurn 2013). Las células de grasa gigantes se empujan unas a otras lejos de la sangre y se quedan **sin suficiente oxígeno (hipoxia).** ✅
-4. **El rescate que sale mal.** Las células de grasa sin oxígeno sueltan **sustancias que causan inflamación (citocinas)** para pedir que crezcan vasos de sangre nuevos. Eso salva a la célula pero causa **inflamación baja (subaguda)** en todo el cuerpo (señales de inflamación en la sangre más altas que en una persona delgada, sin una enfermedad que se note). ✅ (Trayhurn 2013)
-5. **El efecto dominó.** La inflamación es una causa principal de la resistencia a la insulina (lección anterior), así que el resto del cuerpo recibe una orden más de hacerle menos caso a la insulina. ✅
+4. **El rescate que sale mal.** Las células de grasa sin oxígeno liberan **sustancias que causan inflamación (citocinas)** para pedir que crezcan vasos de sangre nuevos. Eso salva a la célula pero causa **inflamación baja (subaguda)** en todo el cuerpo (señales de inflamación en la sangre más altas que en una persona delgada, sin una enfermedad que se note). ✅ (Trayhurn 2013)
+5. **El efecto en cadena.** La inflamación es una causa principal de la resistencia a la insulina (lección anterior), así que el resto del cuerpo recibe una orden más de hacerle menos caso a la insulina. ✅
 
-**La prueba del lugar de la inyección:** a las personas con diabetes tipo 1 se les dice que cambien de lugar donde se inyectan. Inyectar insulina una y otra vez en el mismo lugar hace bolas de grasa que parecen tumores. Al sacar muestras, las células de grasa de un lugar de inyección de años son de **100 a 1,000 veces** otro tamaño que las de unos centímetros más allá. 🟢 Las bolas de grasa por insulina (lipohipertrofia) en lugares de inyección repetida están bien documentadas, pero la cifra de 100 a 1,000 veces no está comprobada. *La insulina hace crecer las células de grasa, y mucho.*
+**La prueba del lugar de la inyección:** a las personas con diabetes tipo 1 se les dice que cambien de lugar donde se inyectan. Inyectar insulina una y otra vez en el mismo lugar hace acumulaciones de grasa que parecen tumores. Al sacar muestras, las células de grasa de un lugar de inyección de años son de **100 a 1,000 veces** otro tamaño que las de unos centímetros más allá. 🟢 Las acumulaciones de grasa por insulina (lipohipertrofia) en lugares de inyección repetida están bien documentadas, pero la cifra de 100 a 1,000 veces no está comprobada. *La insulina hace crecer las células de grasa, y mucho.*
 
 ## El límite personal de grasa
 - El verdadero trabajo de la grasa del cuerpo es guardar energía de forma segura para que no acabe en el músculo o el hígado (**grasa fuera de lugar, o ectópica**). ✅
@@ -94,7 +94,7 @@ Respuesta a la objeción de "la energía no se crea ni se destruye": sin la orde
 - **Ningún resultado de salud mejora.** Como las células de grasa no vuelven a crecer en número, las que quedan cargan más peso y se agrandan más fácil, así que el riesgo puede *subir.* ✅ en cuanto a que no mejora: quitar unos 10 kg de grasa abdominal no mejoró la respuesta a la insulina ni los riesgos del corazón (Klein 2004), y la grasa regresó en un año, movida hacia el abdomen (Hernandez 2011). 🟡 Que el riesgo *suba* no está comprobado.
 - A las mujeres se les describe con más grasa que los hombres en promedio pero más sanas, porque guardan casi toda su grasa debajo de la piel (nalgas y caderas). Los hombres guardan más alrededor de los órganos. ✅
 
-## Frases clave y datos para recordar (Lección 7)
+## Ideas clave (Clase 7)
 - **"No hay crecimiento de grasa a menos que la insulina esté elevada."** 🟡 En discusión (Ludwig 2021; Hall 2022).
 - **Los humanos son el único mamífero de tierra que nace obeso.** La grasa del bebé es un sistema de calefacción, no solo una reserva.
 - **Las células de grasa blanca crecen hasta 1,000 veces** el tamaño de una de grasa parda. Ninguna otra célula se le acerca.
@@ -105,18 +105,18 @@ Respuesta a la objeción de "la energía no se crea ni se destruye": sin la orde
 - **Las células de grasa se vuelven resistentes a la insulina para no reventar.** Aquí la resistencia a la insulina es una manera de sobrevivir.
 - **"El problema es el tamaño de los adipocitos. No es la masa total de grasa."**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que los adultos siguen haciendo células de grasa: después de la adolescencia, el número casi no cambia y la subida en adultos es porque las células crecen (aparte de la excepción por genes de ~10%).
 - 🔴 Pensar que las células de grasa nunca se mueren: duran como 10 años y se cambian una por una.
-- 🔴 Pensar que la leptina es solo un botón que apaga el hambre, o que más leptina quiere decir menos obesidad: en la obesidad común el cuerpo le hace menos caso a la leptina, y la leptina también actúa en deshacer grasa, en que el músculo meta azúcar y en las células beta.
+- 🔴 Pensar que la leptina es solo una señal que desactiva el hambre, o que más leptina quiere decir menos obesidad: en la obesidad común el cuerpo le hace menos caso a la leptina, y la leptina también actúa en deshacer grasa, en que el músculo meta azúcar y en las células beta.
 - 🔴 Pensar que subir de grasa es solo calorías que entran contra las que salen: lo que dice Bikman es que hacen falta energía de sobra y también insulina alta, y que la insulina baja sube el gasto de energía y tira energía en forma de cetonas.
 - 🔴 Pensar que el riesgo es la cantidad total de grasa: lo que él dice es que importa el tamaño de las células comparado con un límite personal, y que la misma cantidad de grasa puede ser sana o no.
 - 🔴 Pensar que la liposucción arregla el metabolismo: saca la grasa del lugar más sano y deja los resultados de salud igual o peor.
 
-## Conclusión práctica
-Según esta lección, lo que mueve el crecimiento de la grasa es la orden de la insulina, no solo las calorías, y la meta es mantener las células de grasa pequeñas y por debajo de su límite personal, en vez de solo buscar tener menos grasa en total. La grasa de alrededor de los órganos y la de debajo de la piel son problemas distintos, y guardar grasa debajo de la piel es lo que protege. 🟡 La lección explica cómo funciona y lo que encontró el laboratorio de Bikman; no da un plan, así que cómo actuar le toca a los capítulos de soluciones de "Why We Get Sick" y a tu médico.
+## En la práctica
+Según esta lección, lo que mueve el crecimiento de la grasa es la orden de la insulina, no solo las calorías, y la meta es mantener las células de grasa pequeñas y por debajo de su límite personal, en vez de solo buscar tener menos grasa en total. La grasa de alrededor de los órganos y la de debajo de la piel son problemas distintos, y guardar grasa debajo de la piel es lo que protege. 🟡 La lección explica cómo funciona y lo que encontró el laboratorio de Bikman; no da un plan, así que cómo actuar le toca a los capítulos de soluciones de "Why We Get Sick" y al médico.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Si el número de células de grasa en los adultos casi no cambia después de la adolescencia, ¿cómo sigue subiendo de grasa un adulto común?**
 A. Haciendo células de grasa nuevas todo el tiempo, porque las células de grasa se mueren cada pocas semanas
 B. Cambiando grasa parda en más células de grasa blanca
@@ -131,9 +131,9 @@ C. La glucosa es la verdadera orden de crecer y la grasa no tiene nada que ver
 
 **3. La insulina está alta y una célula de grasa llegó a su tamaño máximo. ¿Por qué la célula se vuelve resistente a la insulina, y qué tiene de malo?**
 A. La insulina daña a la célula, y lo malo es que ya no puede quemar grasa
-B. \* La célula deja de hacerle caso a la insulina para no reventar y así se cuida, pero luego suelta ácidos grasos libres, y las sustancias de inflamación que suelta por falta de oxígeno suman inflamación que empuja todavía más la resistencia a la insulina
+B. \* La célula deja de hacerle caso a la insulina para no reventar y así se cuida, pero luego libera ácidos grasos libres, y las sustancias de inflamación que libera por falta de oxígeno suman inflamación que empuja todavía más la resistencia a la insulina
 C. Que las células de grasa se vuelvan resistentes a la insulina ayuda al cuerpo a bajar de grasa, así que no tiene nada de malo
-*Por qué B: Bikman lo ve como la manera de sobrevivir de la célula (lo del globo), seguida de la fuga y de la inflamación baja que causan las sustancias de las células sin aire.*
+*Por qué B: Bikman lo ve como la manera de sobrevivir de la célula (el límite de tamaño), seguida de la fuga y de la inflamación baja que causan las sustancias de las células sin aire.*
 
 **4. ¿Por qué la liposucción no mejora los resultados de salud, y hasta puede subir el riesgo para el metabolismo?**
 A. Saca grasa de alrededor de los órganos, y eso hace que la grasa vuelva a crecer más rápido

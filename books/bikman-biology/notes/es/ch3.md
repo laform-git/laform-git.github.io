@@ -12,12 +12,12 @@
 - **ADN**: el código genético dentro de cada célula
 - **ARN**: una copia de trabajo del código genético
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
-- **GLUT5**: la puerta del intestino para la fructosa
+- **GLUT5**: el transportador intestinal de la fructosa
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
 - **ATPasa**: enzima que usa ATP como energía
 - **TRT**: terapia de reemplazo de testosterona
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las células, el metabolismo) y en las otras series de Bikman sale de estas cuatro familias de moléculas y de las enzimas. En cuanto sepas acomodar cualquier molécula como carbohidrato, grasa, proteína o ácido nucleico, y sepas que las enzimas (cuyo nombre siempre termina en -asa) son las que de verdad hacen el trabajo, muchas palabras raras se vuelven fáciles. Por ejemplo: triglicérido, hormona peptídica, glucólisis (la forma en que la célula quema azúcar) o ARNm. También explica cosas prácticas de todos los días: por qué la insulina y la mayoría de las medicinas GLP-1 se tienen que inyectar, por qué el azúcar y el almidón se tienen que "cortar" antes de absorberse, y por qué el colesterol es más que un número en los análisis de grasas en la sangre.
@@ -32,9 +32,9 @@ Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las c�
 | Característica | Carbohidratos | Grasas (lípidos) | Proteínas | Ácidos nucleicos |
 | --- | --- | --- | --- | --- |
 | **De qué están hechos** | Carbono, hidrógeno y oxígeno, más o menos parejos | Mucho carbono, todavía más hidrógeno, muy poco oxígeno | Cadenas de carbono más un grupo amino (con nitrógeno) en cada aminoácido | Fosfato + un azúcar de cinco carbonos + una base con nitrógeno |
-| **Cómo se llevan con el agua** | Les gusta el agua (polares), se disuelven bien; no pueden colarse por la cubierta de la célula, así que necesitan transportadores | No les gusta el agua (no polares); guardan mucha energía | Esta clase no los clasifica así | Esta clase no los clasifica así |
+| **Cómo se llevan con el agua** | Les gusta el agua (polares), se disuelven bien; no pueden colarse por la membrana celular, así que necesitan transportadores | No les gusta el agua (no polares); guardan mucha energía | Esta clase no los clasifica así | Esta clase no los clasifica así |
 | **La pieza básica** | Monosacárido (glucosa, fructosa, galactosa) | Cambia según el tipo (glicerol + ácidos grasos, el anillo del colesterol, etc.) | 20 aminoácidos unidos por enlaces peptídicos | Nucleótidos (ADN y ARN) |
-| **Para qué sirven** | Energía; "banderas" que dicen quién es la célula, en su superficie | Energía guardada, cubiertas de las células, señales, hormonas esteroides | Enzimas, receptores, canales, transportadores, estructura (el esqueleto de la célula) | Guardar la información de los genes (ADN) y usarla (ARN); el ATP es un nucleótido que lleva energía (una pieza de los ácidos nucleicos, no un ácido nucleico en sí) |
+| **Para qué sirven** | Energía; "banderas" que dicen quién es la célula, en su superficie | Energía guardada, membranas celulares, señales, hormonas esteroides | Enzimas, receptores, canales, transportadores, estructura (el esqueleto de la célula) | Guardar la información de los genes (ADN) y usarla (ARN); el ATP es un nucleótido que lleva energía (una pieza de los ácidos nucleicos, no un ácido nucleico en sí) |
 
 ✅ La idea de "polímero" une toda la tabla: un **polímero** es una cadena de piezas unidas. El almidón es un polímero de glucosa, una proteína es un polímero de aminoácidos, y el ADN y el ARN son polímeros de nucleótidos.
 
@@ -42,26 +42,26 @@ Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las c�
 - **Qué quiere decir el nombre:** carbo (carbono) + hidrato (hidrógeno y oxígeno, los elementos del agua). Solo esos tres elementos. ✅
 - **Tres tamaños:** monosacárido (glucosa, fructosa, galactosa; la única forma lo bastante pequeña para absorberse; la glucosa y la galactosa entran junto con el sodio y salen del otro lado como en el Cap. 2, y la fructosa por su propio transportador, el GLUT5; Koepsell 2020), disacárido (lactosa, el azúcar de la leche = glucosa + galactosa; sacarosa, el azúcar de mesa = glucosa + fructosa), polisacárido (cadenas largas de glucosa: el almidón del pan, las galletas saladas, los cereales, las papas). ✅
 - Las enzimas de la digestión tienen que **cortar** los carbohidratos más grandes antes de que se puedan absorber. ✅
-- **Más allá de la energía:** algunos carbohidratos salen de la superficie de la célula como banderas de identidad para que las células de defensa reconozcan lo "propio". Bikman relaciona las fallas en este reconocimiento con las enfermedades en que las defensas atacan al propio cuerpo (autoinmunes; tema que retoma de la clase de la cubierta). ✅
+- **Más allá de la energía:** algunos carbohidratos salen de la superficie de la célula como banderas de identidad para que las células de defensa reconozcan lo "propio". Bikman relaciona las fallas en este reconocimiento con las enfermedades en que las defensas atacan al propio cuerpo (autoinmunes; tema que retoma de la clase de la membrana). ✅
 
 ## Grasas (lípidos)
-- Hay muchos tipos y muchísima variedad; Bikman recuerda que un colega llamaba a la química de las grasas "el área más complicada de la química". 🟢
+- Hay muchos tipos y mucha variedad; Bikman recuerda que un colega llamaba a la química de las grasas "el área más complicada de la química". 🟢
 
 | Tipo | Cómo están hechas / idea clave | Para qué sirven |
 | --- | --- | --- |
-| **Glicerolípidos** (triglicérido) | Un esqueleto de glicerol + tres ácidos grasos; no le gusta el agua por ningún lado (a diferencia de los fosfolípidos, que tienen dos caras) | El único tipo que se usa como energía; la grasa que te puedes pellizcar |
-| **Fosfolípidos** | Una cabeza de fosfato + dos ácidos grasos | Forman las cubiertas de la célula y de sus partes |
-| **Esfingolípidos** | Se llaman así por la misteriosa esfinge (por mucho tiempo no se supo para qué servían) | Mandan señales; le dicen a la célula si vivir o morir; tienen que ver con cómo se responde a la insulina (las ceramidas, un tipo de esfingolípido; Chaurasia 2021) |
+| **Glicerolípidos** (triglicérido) | Un esqueleto de glicerol + tres ácidos grasos; no le gusta el agua por ningún lado (a diferencia de los fosfolípidos, que tienen dos caras) | El único tipo que se usa como energía; la grasa que se puede pellizcar |
+| **Fosfolípidos** | Una cabeza de fosfato + dos ácidos grasos | Forman las membranas celulares y de sus partes |
+| **Esfingolípidos** | Se llaman así por la misteriosa esfinge (por mucho tiempo no se supo para qué servían) | Envían señales; le dicen a la célula si vivir o morir; tienen que ver con cómo se responde a la insulina (las ceramidas, un tipo de esfingolípido; Chaurasia 2021) |
 | **Esteroides** | Hechos a partir del colesterol; todo lo que se vuelve esteroide empezó como colesterol | Hormonas sexuales (estrógenos, hormonas masculinas como la testosterona), cortisol (la hormona del estrés), aldosterona (hormona que controla la sal), y, según la clase, una molécula parecida al colesterol que necesita la cadena que mueve electrones en la mitocondria (la coenzima Q10; en realidad no es un esteroide ni se fabrica del colesterol, sino que comparte los primeros pasos del camino que fabrica el colesterol, Littarru 2007) |
 
 - **Por qué la grasa da más calorías:** tener muchas uniones entre carbonos quiere decir mucha energía química guardada; una caloría es solo una medida de energía. ✅ 🟢 Para ser exactos, la grasa tiene muchas uniones carbono-hidrógeno y poco oxígeno, por eso da unas 9 calorías por gramo contra unas 4 de los carbohidratos o las proteínas.
 - **La barrera de fosfolípidos:** la gota de grasa de una célula de grasa está rodeada de fosfolípidos que la "protegen"; antes de poder deshacer la grasa, una serie de pasos (que se verán en la clase de energía de la célula) tiene que quitar esos fosfolípidos de en medio. 🟡 El mecanismo queda para después; aquí solo se presenta la idea. 🟢 Revisión de la evidencia: la superficie de la gota es una sola capa de fosfolípidos cubierta de proteínas como la perilipina-1. Las señales de las hormonas cambian estas proteínas para que las enzimas que cortan la grasa (ATGL, HSL) lleguen a ella (Lass 2011).
 
 ## Proteínas
-- **Las principales máquinas de la célula.** Cuando en la célula se hace un trabajo, casi siempre lo hace una proteína: enzimas, receptores (en la superficie y dentro de la célula, incluso para las hormonas esteroides que atraviesan la cubierta), canales, transportadores y piezas de estructura como el esqueleto de la célula. ✅
-- **Una cadena de aminoácidos.** Solo **20 aminoácidos**, combinados y doblados de muchísimas maneras. Cada uno tiene un grupo amino (nitrógeno). La proteína que comes es demasiado grande para absorberse, así que se deshace en aminoácidos. ✅
+- **Las principales máquinas de la célula.** Cuando en la célula se hace un trabajo, casi siempre lo hace una proteína: enzimas, receptores (en la superficie y dentro de la célula, incluso para las hormonas esteroides que atraviesan la membrana), canales, transportadores y piezas de estructura como el esqueleto de la célula. ✅
+- **Una cadena de aminoácidos.** Solo **20 aminoácidos**, combinados y doblados de muchas maneras. Cada uno tiene un grupo amino (nitrógeno). La proteína que comes es demasiado grande para absorberse, así que se deshace en aminoácidos. ✅
 - **Algunos aminoácidos se convierten en otras moléculas:** la hormona de la tiroides se fabrica con la tirosina; la melatonina (la hormona del sueño), con el triptófano. ✅
-- **Los aminoácidos de cadena ramificada (BCAA)** son tres; según Bikman, solo se ha demostrado que la leucina tiene un efecto directo en el músculo. 🟡 (algo que dice de paso, como afirmación suya) Revisión de la evidencia: la leucina es el principal aminoácido que enciende la fabricación de músculo, pero una revisión no encontró ningún estudio en personas que muestre que los BCAA solos construyan músculo, porque para fabricarlo hacen falta todos los aminoácidos esenciales (Wolfe 2017).
+- **Los aminoácidos de cadena ramificada (BCAA)** son tres; según Bikman, solo se ha demostrado que la leucina tiene un efecto directo en el músculo. 🟡 (algo que dice de paso, como afirmación suya) Revisión de la evidencia: la leucina es el principal aminoácido que activa la fabricación de músculo, pero una revisión no encontró ningún estudio en personas que muestre que los BCAA solos construyan músculo, porque para fabricarlo hacen falta todos los aminoácidos esenciales (Wolfe 2017).
 - **Nombres según el tamaño (como él los presenta):** aminoácido (uno) → péptido (dos) → polipéptido (hasta unos 20) → proteína (más de 50). 🟡 En la clase estos límites no se dan con exactitud y queda un hueco entre 20 y 50, así que tómalos como aproximados.
 
 ### Los cuatro niveles de forma de una proteína
@@ -73,7 +73,7 @@ Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las c�
 | **Terciario** | Las hélices y láminas enrolladas entre sí; la insulina es el ejemplo que usa | Sí; es lo mínimo para que una proteína sirva |
 | **Cuaternario** | Varias proteínas terciarias unidas; la hemoglobina de los glóbulos rojos (la proteína que lleva el oxígeno) | No todas las proteínas necesitan llegar aquí |
 
-- **Por qué las hormonas hechas de proteína se tienen que inyectar:** si te tragas la insulina, aunque esté en su forma terciaria perfecta, las enzimas de la digestión la desenrollan y la cortan en aminoácidos que el cuerpo usa para lo que le convenga. Lo mismo pasa con las medicinas GLP-1, las que tanto se usan para bajar de peso, que son péptidos y por eso se inyectan. ✅ 🟢 Revisión de la evidencia: ya hay excepciones en pastilla. La semaglutida en pastilla (Rybelsus), que se absorbe gracias a una sustancia que la ayuda, la aprobó la FDA para la diabetes tipo 2 en 2019. En diciembre de 2025 se aprobó una pastilla de Wegovy para bajar de peso. Y en abril de 2026 se aprobó el orforglipron (Foundayo), una medicina GLP-1 de molécula pequeña que no es un péptido (FDA 2019; ABC News 2025; Healio 2026). La insulina se sigue inyectando.
+- **Por qué las hormonas hechas de proteína se tienen que inyectar:** si la insulina se toma por la boca, aunque esté en su forma terciaria perfecta, las enzimas de la digestión la desenrollan y la cortan en aminoácidos que el cuerpo usa para lo que le convenga. Lo mismo pasa con las medicinas GLP-1, las que tanto se usan para bajar de peso, que son péptidos y por eso se inyectan. ✅ 🟢 Revisión de la evidencia: ya hay excepciones en pastilla. La semaglutida en pastilla (Rybelsus), que se absorbe gracias a una sustancia que la ayuda, la aprobó la FDA para la diabetes tipo 2 en 2019. En diciembre de 2025 se aprobó una pastilla de Wegovy para bajar de peso. Y en abril de 2026 se aprobó el orforglipron (Foundayo), una medicina GLP-1 de molécula pequeña que no es un péptido (FDA 2019; ABC News 2025; Healio 2026). La insulina se sigue inyectando.
 
 ## Ácidos nucleicos
 - Una familia grande que incluye el ATP (la molécula principal de energía de la célula, que se verá más adelante) y los **nucleótidos** que guardan la información de los genes: **ADN y ARN**. ✅
@@ -103,16 +103,16 @@ Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las c�
 - **Atracción y competencia:** la unión tiene que ser lo bastante fuerte para atraer a la sustancia, y otra molécula que también se le pegue puede competir por el mismo lugar.
 
 ### Ejemplo práctico — La glucocinasa, el primer paso para quemar azúcar (glucólisis)
-1. El azúcar entra en la célula y la glucocinasa (que en la clase también llama hexocinasa) se le pega.
+1. El azúcar entra en la célula y la glucocinasa (que en la clase también llama hexocinasa) se le une.
 2. Le agrega un fosfato con una unión covalente, y se forma **glucosa 6-fosfato** (el fosfato en el carbono 6).
-3. El fosfato **deja atrapada el azúcar adentro** (si no, se podría volver a salir por el transportador) y la manda al camino donde se quema.
-4. La enzima suelta el producto y queda lista otra vez.
-5. **El propio producto la frena:** la glucocinasa se pega un poco a su propio producto, así que, si hay mucha glucosa 6-fosfato, esta puede ocupar su lugar y frenar las siguientes. 🔴 Revisión de la evidencia: esto pasa con las hexocinasas I-III (músculo, cerebro y la mayoría de los tejidos), no con la glucocinasa, la versión del hígado y de las células beta del páncreas, que no se frena con su producto (Matschinsky 2019).
+3. El fosfato **deja atrapada el azúcar adentro** (si no, se podría volver a salir por el transportador) y la envía al camino donde se quema.
+4. La enzima libera el producto y queda lista otra vez.
+5. **El propio producto la frena:** la glucocinasa se une un poco a su propio producto, así que, si hay mucha glucosa 6-fosfato, esta puede ocupar su lugar y frenar las siguientes. 🔴 Revisión de la evidencia: esto pasa con las hexocinasas I-III (músculo, cerebro y la mayoría de los tejidos), no con la glucocinasa, la versión del hígado y de las células beta del páncreas, que no se frena con su producto (Matschinsky 2019).
 
 - Este es el **paso que marca el ritmo**: el paso más lento pone la velocidad de todo el camino de la glucólisis. ✅ en cuanto a la definición. 🟡 Revisión de la evidencia: el paso que normalmente se señala como el principal que marca el ritmo y que compromete al azúcar a quemarse es el de la fosfofructocinasa-1 (el paso 3), no el de la hexocinasa (Yuan 2025).
 - 🟡 En esta clase, Bikman usa "hexocinasa o glucocinasa" como si fueran una sola enzima; tómalo como una simplificación suya.
 
-## Frases clave y datos para recordar (Clase 3)
+## Ideas clave (Clase 3)
 - **"El carbono es esencial para la química de la vida"** — cadenas y anillos que se basan en uniones fuertes con muchos elementos.
 - **Un solo hidrógeno separa al ADN del ARN** en el anillo de azúcar (desoxi = solo un hidrógeno).
 - **Una regla fácil de recordar:** cualquier palabra que termine en **-asa** siempre es una enzima.
@@ -121,28 +121,28 @@ Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las c�
 - **Las hormonas hechas de proteína no se pueden tragar** porque la digestión corta sus uniones; la insulina y la mayoría de las medicinas GLP-1 se inyectan (la semaglutida en pastilla y el orforglipron son excepciones).
 - **Las enzimas no cambian ni se gastan** — cambia la molécula sobre la que trabajan, no la enzima.
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que los carbohidratos son "solo energía": algunos son banderas de identidad de la célula, y la falla en reconocer lo propio es lo que los relaciona con las enfermedades autoinmunes.
 - 🔴 Pensar que "grasa" es una sola cosa: las grasas son cuatro tipos distintos, y solo los glicerolípidos (triglicéridos) se usan como energía; los fosfolípidos, los esfingolípidos y los esteroides hacen otras cosas.
 - 🔴 Pensar que el colesterol es solo un número de laboratorio: es la molécula de la que sale todo esteroide, incluidas las hormonas sexuales, el cortisol y la aldosterona.
 - 🔴 Pensar que una proteína ya funciona en cuanto sus aminoácidos están unidos: la cadena primaria todavía no sirve; necesita por lo menos la forma terciaria para funcionar.
 - 🔴 Pensar que una enzima se gasta: no cambia ni se gasta.
 
-## Conclusión práctica
-Cuando te encuentres con una molécula nueva, hazte cuatro preguntas: ¿de qué familia es?, ¿le gusta o no el agua (puede atravesar una cubierta o necesita un transportador)?, ¿es una cadena que se tiene que deshacer antes de absorberse?, y ¿hay alguna "-asa" que trabaje sobre ella? Con eso puedes entender casi todo lo que te pongan enfrente las clases que faltan y la serie de las hormonas.
+## En la práctica
+Cuando te encuentres con una molécula nueva, hazte cuatro preguntas: ¿de qué familia es?, ¿le gusta o no el agua (puede atravesar una membrana o necesita un transportador)?, ¿es una cadena que se tiene que deshacer antes de absorberse?, y ¿hay alguna "-asa" que trabaje sobre ella? Con eso puedes entender casi todo lo que te pongan enfrente las clases que faltan y la serie de las hormonas.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Un amigo te pregunta por qué una persona con diabetes no puede simplemente tomarse una pastilla de insulina. Con lo de esta clase, ¿cuál es la mejor explicación?**
 A. La insulina es una grasa, y las grasas no se pueden absorber en el intestino
-B. A la insulina le gusta tanto el agua que no puede atravesar ninguna cubierta, así que se queda atorada en el estómago
+B. A la insulina le gusta tanto el agua que no puede atravesar ninguna membrana, así que se queda atorada en el estómago
 C. \* La insulina es una proteína cuyos aminoácidos están unidos por uniones peptídicas; las enzimas de la digestión la cortarían en aminoácidos, aunque se tomara ya en su forma terciaria que funciona
 *Por qué C: la clase usa justo este ejemplo. La digestión desenrolla y corta la cadena, y el cuerpo usaría esos aminoácidos para fabricar otras proteínas, no insulina. La misma lógica vale para las medicinas GLP-1.*
 
 **2. La glucocinasa le pone un fosfato al azúcar y forma glucosa 6-fosfato. ¿Qué frase sobre este paso es correcta?**
-A. \* Deja atrapada el azúcar dentro de la célula y la manda a quemarse, y la enzima queda igual y lista para el siguiente azúcar
+A. \* Deja atrapada el azúcar dentro de la célula y la envía a quemarse, y la enzima queda igual y lista para el siguiente azúcar
 B. La enzima se gasta en la reacción, así que la célula tiene que fabricar una glucocinasa nueva cada vez
-C. Ayuda a que el azúcar atraviese la cubierta más fácil porque el fosfato hace que le guste menos el agua
-*Por qué A: el fosfato deja atrapada el azúcar (si no, se podría salir por el transportador) y la enzima no cambia ni se gasta. Ponerle el fosfato no ayuda al azúcar a atravesar la cubierta; la mantiene adentro.*
+C. Ayuda a que el azúcar atraviese la membrana más fácil porque el fosfato hace que le guste menos el agua
+*Por qué A: el fosfato deja atrapada el azúcar (si no, se podría salir por el transportador) y la enzima no cambia ni se gasta. Ponerle el fosfato no ayuda al azúcar a atravesar la membrana; la mantiene adentro.*
 
 **3. ¿Cuál de estas opciones describe bien una diferencia entre el ADN y el ARN?**
 A. El ADN tiene uracilo y el ARN tiene timina
@@ -154,7 +154,7 @@ C. El ADN tiene una sola cadena y el ARN es una doble hélice
 A. Fosfolípidos: una cabeza de fosfato con dos ácidos grasos
 B. Esteroides: cuatro anillos hechos a partir del colesterol
 C. \* Glicerolípidos (triglicéridos): un esqueleto de glicerol con tres ácidos grasos
-*Por qué C: Bikman dice que ninguno de los otros tipos de grasa se usa como energía. Los fosfolípidos forman cubiertas (y protegen la gota de grasa), y los esteroides se convierten en hormonas.*
+*Por qué C: Bikman dice que ninguno de los otros tipos de grasa se usa como energía. Los fosfolípidos forman membranas (y protegen la gota de grasa), y los esteroides se convierten en hormonas.*
 
 **La idea para recordar: carbohidratos, grasas, proteínas y ácidos nucleicos son las piezas de la vida, y las enzimas son las que hacen que las reacciones pasen a tiempo.**
 

@@ -17,14 +17,14 @@
 This lecture moves from the single cell to the first organ system. It gives the wiring diagram that every later lecture in the course (muscle, heart and lungs, gut, hormones, fat) plugs into. Two ideas matter most going forward. First, the automatic (autonomic) nervous system runs everything except the muscles that move the skeleton, through two opposite but cooperating branches. Second, the same signal can be turned up or turned down at the junction between nerves (the synapse). That is why pain can be made worse by prostaglandins and eased by endorphins. Bikman also ends on fat tissue, the part closest to his metabolic focus: the "fight or flight" (sympathetic) signal is what tells fat cells to break down stored fat.
 
 ## The Big Idea — The Peripheral Nervous System Is a Two-Way Loop
-The lecture sets the brain and spinal cord (the central nervous system) aside and looks at the **peripheral** nervous system: the nerves that connect with the rest of the body. The loop is simple. Something is sensed by a sensory receptor. The message travels **up** to the brain on **afferent** nerves. The brain decides what to do. The response travels **out** on **efferent** nerves to an **effector organ**, the part that acts (his example: you shift your muscles because one foot is uncomfortable). ✅ Memory trick: Afferent = Arrives at the brain; Efferent = Exits it.
+The lecture sets the brain and spinal cord (the central nervous system) aside and looks at the **peripheral** nervous system: the nerves that connect with the rest of the body. The loop is simple. Something is sensed by a sensory receptor. The message travels **up** to the brain on **afferent** nerves. The brain decides what to do. The response travels **out** on **efferent** nerves to an **effector organ**, the part that acts (his example: you shift your muscles because one foot is uncomfortable). ✅ Memory aid: Afferent = Arrives at the brain; Efferent = Exits it.
 
-## Punchlines & Quotable Facts (Lecture 2)
+## Key points (Lecture 2)
 - **Afferent nerves carry the message to the brain; efferent nerves carry it away.** Sensation up, response out.
 - **Everything except skeletal muscle falls under the autonomic (automatic) nervous system.** The heart, lungs, kidneys and digestion all run on it. Skeletal muscle alone is the voluntary (somatic) side.
 - **Substance P, "P for pain":** the nerve chemical (neurotransmitter) that carries the pain signal across the gap between nerves. Bikman jokes it is "not too clever after all, but very obvious." 🟢 Evidence check: pain-sensing nerves (nociceptors) release substance P together with glutamate, which carries most of the fast pain signal (Basbaum 2009).
 - **Prostaglandins turn pain "from a 5 up to an 11."** They make pain nerves more sensitive to the same amount of substance P. 🟢 Evidence check: prostaglandins (mainly one called PGE2) make the pain-nerve endings themselves more sensitive, lowering the level at which they fire in response to heat, pressure and inflammation chemicals, rather than acting on substance P specifically (Basbaum 2009).
-- **Both automatic branches reach the same organs and have opposite effects:** "two different instruments within the same band," not a tug-of-war.
+- **Both automatic branches reach the same organs and have opposite effects:** "two different instruments within the same band," not a contest.
 - **The relay station (ganglion) of the fight-or-flight branch sits next to the spine; the relay station of the rest-and-digest branch sits next to the organ.**
 - **Both branches use cholinergic receptors (ones that respond to acetylcholine) at the relay station; only the rest-and-digest branch is cholinergic all the way to the organ.** The fight-or-flight branch switches to adrenergic receptors (ones that respond to adrenaline-type chemicals) at the target.
 - **Fat cells respond to noradrenaline (norepinephrine) through the beta-3 adrenergic receptor, which triggers fat release (lipolysis).** 🟡 Evidence check: beta-3 dominates in rodent fat. In human white fat, fat release runs mainly through beta-1 and beta-2 receptors (Lafontan & Berlan 1993), and heat production in human brown fat is driven mainly by beta-2 (Blondin 2020), although the beta-3 drug mirabegron does switch on human brown fat (Cypess 2015).
@@ -100,19 +100,19 @@ Both branches **reach the same organs and have opposite effects**. The sympathet
 ✅ Bikman points out the contrast between vessels and airways: under fight or flight, vessels narrow while airways widen, and rest and digest reverses both. He explains the narrowing of vessels in fight or flight as a way to move energy and oxygen in and waste out faster: "it doesn't occlude it, it narrows it." 🟡 The lecture presents this as the general pattern and does not discuss exceptions. 🟡 Evidence check: most blood vessels have no rest-and-digest nerve supply (exceptions include the genitals and salivary glands), so widening at rest mostly reflects *less* fight-or-flight tone. And fight-or-flight narrowing mainly steers blood away from the skin and gut, while working muscle widens its own vessels through local chemicals (Joyner & Casey 2015; Guyton & Hall).
 
 ## Fat Tissue — The Metabolic Payoff
-Fat tissue (adipose tissue) is "uniquely responsive" to the fight-or-flight system. Noradrenaline released from the after-relay nerve attaches to the **beta-3 adrenergic receptor** on fat cells and switches on **lipolysis**, the breakdown of stored fat. Triglycerides (stored fat) are broken down and released as **free fatty acids** (plus glycerol). ✅ 🟡 In humans the main fat-releasing receptors are beta-1 and beta-2 rather than beta-3 (see the Punchlines check; Lafontan & Berlan 1993). Anything that switches on the fight-or-flight system drives more of this process; Bikman names **exercise and cold therapy**. 🟢 This is his stated link between how the nervous system works and "things as precise as fat-burning."
+Fat tissue (adipose tissue) is "uniquely responsive" to the fight-or-flight system. Noradrenaline released from the after-relay nerve attaches to the **beta-3 adrenergic receptor** on fat cells and switches on **lipolysis**, the breakdown of stored fat. Triglycerides (stored fat) are broken down and released as **free fatty acids** (plus glycerol). ✅ 🟡 In humans the main fat-releasing receptors are beta-1 and beta-2 rather than beta-3 (see the check under Key points; Lafontan & Berlan 1993). Anything that switches on the fight-or-flight system drives more of this process; Bikman names **exercise and cold therapy**. 🟢 This is his stated link between how the nervous system works and "things as precise as fat-burning."
 
-## Key Corrections to Carry Forward
-- 🔴 Thinking the fight-or-flight and rest-and-digest branches are opposing teams in a tug-of-war: they work together, are always both active, and jointly keep the body steady.
+## Common mistakes
+- 🔴 Thinking the fight-or-flight and rest-and-digest branches are opposing teams in a contest: they work together, are always both active, and jointly keep the body steady.
 - 🔴 Thinking both branches use the same chemistry throughout: both use cholinergic receptors at the relay station, but at the organ the fight-or-flight branch switches to adrenergic (noradrenaline) while rest-and-digest stays cholinergic (acetylcholine).
 - 🔴 Thinking the two branches' relay stations are in the same place: fight-or-flight relay stations sit beside the spine (short nerve before, long nerve after); rest-and-digest relay stations sit near the organ (long nerve before, short nerve after).
 - 🔴 Thinking pain is a fixed, one-way signal: substance P carries it, prostaglandins amplify it, and endorphins (for pain) and GABA (for other signals) block it at the calcium channel.
 - 🔴 Thinking narrowed blood vessels are always a bad sign: in fight or flight it is a way to move blood faster and clear waste from working muscle. 🟡 More exactly, it steers blood toward working muscle, whose own vessels widen (Joyner & Casey 2015).
 
-## Practical Takeaway
+## In practice
 The wiring diagram to keep: sensory receptor → afferent nerve → brain → efferent nerve → effector. On the output side, the somatic branch is voluntary skeletal muscle, and the automatic branch is everything else, with fight-or-flight and rest-and-digest pulling each organ in opposite directions through noradrenaline and acetylcholine. For fat, the fight-or-flight signal through beta-3 receptors is the one that releases stored fat as free fatty acids, and Bikman names exercise and cold therapy as things that switch it on.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A runner is sprinting away from danger. Which pattern does Bikman's framework predict?**
 A. Slower heart rate, wider vessels, narrower airways and faster gut movement
 B. \* Faster and harder heartbeat, narrower vessels, wider airways and slower gut movement
@@ -137,7 +137,7 @@ B. They block GABA, removing the brake on fat cells
 C. \* They switch on the fight-or-flight system, releasing noradrenaline that attaches to beta-3 adrenergic receptors on fat cells and triggers fat release
 *Why C: Bikman says anything that switches on the fight-or-flight system, such as exercise or cold therapy, triggers fat release, freeing stored triglyceride as free fatty acids.*
 
-**The point to remember: nerves carry messages up to the brain and back out, and an automatic two-branch system, one that revs up and one that calms down, quietly runs your heart, lungs, gut and even the release of fat.**
+**The point to remember: nerves carry messages up to the brain and back out, and an automatic two-branch system, one that activates and one that calms, runs the heart, lungs, gut and even the release of fat.**
 
 ---
 **References:**

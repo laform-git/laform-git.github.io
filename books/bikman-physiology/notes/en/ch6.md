@@ -24,7 +24,7 @@ This is the one "system" lecture in the course that is not a single organ. It is
 ## What a Hormone Is
 A hormone lets one type of cell in one tissue send a message to a different type of cell in a different tissue: "the telegram or the email." ✅ Example: there is no direct nerve from muscle to fat, so exercising muscle releases hormones that tell fat "we need energy," and fat breaks down its stores.
 
-## Punchlines & Quotable Facts
+## Key points
 - **"If you can remember negative feedback, then you can almost always anticipate the direction these hormones are going."**
 - **Free vs. bound: roughly 1,000 times more fat-soluble hormone is attached to carriers (bound) than floating loose (free).** The bound pool is a protected reserve; only the free pool acts. 🟡 Evidence check: the ratio varies widely by hormone. About 0.03% of T4 (the main thyroid hormone) is free (several thousand to one), but roughly 2% of testosterone and 5–10% of cortisol (Guyton & Hall; Mendel 1989).
 - **Growth hormone is a fuel hormone, not just a growth hormone.** He says it releases fat and stored liver sugar to fuel growth. 🟢 Evidence check: its most prominent fuel effect is fat release (lipolysis). It raises blood sugar mainly by making the liver and muscle resistant to insulin, and it tends to *spare* stored sugar (glycogen) rather than release it (Møller & Jørgensen 2009).
@@ -45,7 +45,7 @@ A hormone lets one type of cell in one tissue send a message to a different type
 | **Travel in the blood** | Loose, unregulated (exceptions: IGF-1 and part of growth hormone travel attached) | Catecholamines: loose. Thyroid: needs a carrier | **Needs a carrier** (an escort protein) |
 | **How it sends its message** | Knocks on a receptor on the cell surface; second messengers inside the cell do the work | Catecholamines: surface receptor. Thyroid: enters the cell | **Slips through the membrane**: attaches to a receptor inside or goes to the nucleus and switches genes on |
 
-✅ The "knock on the door" vs. "thief in the night" picture: water-soluble hormones cannot cross the fatty membrane, so a chain of second messengers (the dog barks, the kids run, someone fetches me) delivers the message. Fat-soluble hormones cross the membrane and ARE the messenger; no second messenger is needed.
+✅ In short: water-soluble hormones cannot cross the fatty membrane, so a chain of second messengers delivers the message. Fat-soluble hormones cross the membrane and ARE the messenger; no second messenger is needed.
 
 ## Free vs. Bound Pools (Fat-Soluble Hormones)
 - **Free pool:** tiny, but the only part that can act. ✅
@@ -59,7 +59,7 @@ A hormone lets one type of cell in one tissue send a message to a different type
 
 ## The Brain's Hormone Control Center (Hypothalamus-Pituitary Axis)
 - The hypothalamus, a control area at the base of the brain, sends "releasing hormones" through a **portal system** (blood passes through capillaries, then a vessel, then capillaries again, the same design as the liver's portal system) a very short distance to the front part of the pituitary gland (the anterior pituitary). ✅
-- **CEO / manager / line worker:** the hypothalamus is the CEO (tertiary gland), the pituitary the manager (secondary), and the end gland the line worker (primary). ✅
+- **Three levels:** the hypothalamus is the tertiary gland, the pituitary the secondary, and the end gland the primary. ✅
 - **Growth hormone** is the exception: it comes straight from the pituitary and acts on its own. The **thyroid and adrenal** pathways add a third gland. ✅
 - The pancreas sits **outside** this chain of command; it acts on its own. ✅
 
@@ -104,7 +104,7 @@ A hormone lets one type of cell in one tissue send a message to a different type
 ## The Adrenal Glands
 Picture an orange: the **cortex** (the thick peel) and the **medulla** (the flesh) are basically two separate glands wrapped together. The adrenal glands sit on top of the kidneys. The cortex has three zones, each making steroid hormones: ✅
 
-| Layer (outer to inner) | Family | Memory trick |
+| Layer (outer to inner) | Family | Memory aid |
 | --- | --- | --- |
 | Outer | Mineralocorticoids (salt-balancing hormones) | **Salt** |
 | Middle | Glucocorticoids (cortisol, which raises blood sugar) | **Sugar** |
@@ -124,12 +124,12 @@ Caused by a pituitary tumor that drives ACTH (the hormone that tells the adrenal
 
 ## The Pancreas — Outside the Chain of Command
 - The hormone-making part of the pancreas is the islets: **alpha cells make glucagon, beta cells make insulin.** ✅
-- **A neighborly tug-of-war (paracrine):** glucagon prompts beta cells to release insulin; insulin tells alpha cells to stop releasing glucagon. **Insulin always wins.** ✅
+- **Mutual influence (paracrine):** glucagon prompts beta cells to release insulin; insulin tells alpha cells to stop releasing glucagon. **Insulin always wins.** ✅
 - Insulin is released when blood sugar is high and lowers it; glucagon is released when blood sugar is low and raises it. ✅
 
 ## From Insulin Resistance to Type 2 Diabetes
 - How common it is (Bikman's figures): about half of adults worldwide are overweight, **more than half have insulin resistance**, and in the US "upwards of near 80%" have some degree of it. 🟡 Given as his estimates; he says it is worse in Mexico, the Middle East, Asia and the Pacific Islands. 🟡 Evidence check: the WHO puts overweight (including obesity) at 45% of adults in 2024 (WHO 2026). In the US national health survey (NHANES), about 40–45% of adults aged 18–44 without diabetes had insulin resistance by a score called HOMA-IR (Parcha 2022). The 80% figure is not confirmed and depends on the cutoff used.
-- **What it is:** some cells (not all) respond less to insulin, so **insulin in the blood rises (hyperinsulinemia)** to make up for it. Polite knocking becomes an angry mob. ✅
+- **What it is:** some cells (not all) respond less to insulin, so **insulin in the blood rises (hyperinsulinemia)** to make up for it. ✅
 - **Insulin's most famous effect is not its most important one.** It opens the glucose transporters in **muscle and fat** (other tissues do not need insulin to take in glucose). ✅
 - **Missed because doctors focus on glucose:** insulin climbs for years while blood sugar stays normal. Type 2 diabetes is found 10 to 20 years later, when the body can no longer keep up. Measuring insulin would catch the problem while it can still be turned around. 🟢 Evidence check: in the Whitehall II study, insulin sensitivity fell steeply over the 5 years before diagnosis, and blood sugar rose sharply only in the last 3 (Tabák 2009). 🟡 "10 to 20 years" and the value of routine insulin testing are his views; fasting insulin is not a standard screening test in current guidelines.
 
@@ -139,23 +139,23 @@ Caused by a pituitary tumor that drives ACTH (the hormone that tells the adrenal
 | **Inflammation** | Illness, autoimmune disease, and breathed-in irritants such as cigarette smoke or diesel exhaust |
 | **Too much insulin** | Constant refined starches and sugars; too much of something makes the body resistant to it. 🟡 Evidence check: experiments show high insulin can cause insulin resistance, but whether it is usually the cause or the result is debated (Shanik 2008) |
 
-**The row of dominoes (Bikman's view: fat falls first):** the fat cell becomes resistant first, then three more dominoes decide how blood sugar is controlled. 🟡 The fat-first order is his idea; the standard model lists muscle, liver, fat, alpha cells and failing beta cells among eight contributors, with no fixed order (DeFronzo 2009).
+**The order of the tissues (Bikman's view: fat falls first):** the fat cell becomes resistant first, then three more tissues decide how blood sugar is controlled. 🟡 The fat-first order is his idea; the standard model lists muscle, liver, fat, alpha cells and failing beta cells among eight contributors, with no fixed order (DeFronzo 2009).
 - **Muscle** takes up about **80%** of the glucose from a starchy or sugary meal (🟢 this figure comes from lab studies where insulin is dripped in; after an ordinary meal, the liver and other tissues take a larger share; DeFronzo 2009). Resistant muscle does not open its glucose transporters, so glucose stays in the blood.
 - **Liver:** a resistant liver breaks down its stored sugar instead of storing more, "a disobedient child."
 - **Alpha cells:** resistant alpha cells ignore insulin's stop signal and pump out glucagon, which tells the liver to release even more glucose.
 - Once all three are involved, blood sugar climbs sharply: insulin resistance has grown into **type 2 diabetes**. There is no type 2 diabetes without insulin resistance first. 🟡 Evidence check: diabetes appears only when the beta cells can no longer keep up, so failing insulin production is the other essential half. In some lean patients it is the main problem (DeFronzo 2009).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking a goiter means an overactive thyroid: it can be underactive (lack of iodine) or overactive (Graves'). Growth of the gland and hormone output are two different TSH signals.
 - 🔴 Thinking T4 is the working thyroid hormone: T4 is the inactive form, T3 is the active form, and the change happens in the tissues (brown fat especially, when switched on by cold). 🔴 In humans, mainly skeletal muscle and the liver (Maia 2005).
 - 🔴 Thinking growth hormone only builds tissue: it also releases fat and stored liver sugar, and too much of it drives insulin resistance.
 - 🔴 Thinking insulin resistance shows up in blood sugar: blood sugar stays normal for years while insulin rises.
 - 🔴 Thinking the adrenal gland is one gland: the cortex (salt, sugar, sex) and the medulla (adrenaline) are basically separate.
 
-## Practical Takeaway
+## In practice
 When any hormone result looks odd, ask the negative-feedback question first: what signal would normally switch this off, and is it there? Lack of iodine, Graves' disease and Cushing syndrome all become predictable that way. For metabolic health, the lecture's practical message is to look at insulin, not only blood sugar.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A patient has an enlarged thyroid, very high TSH and signs of an underactive thyroid. What is the most likely cause, and why does the gland grow?**
 A. Graves' disease, because antibodies that imitate TSH push the gland to over-produce hormone
 B. \* Lack of iodine: without iodine no thyroid hormone can be made, so there is no negative feedback, TSH stays very high, and the gland still obeys TSH's growth signal even though it cannot make hormone
@@ -178,7 +178,7 @@ C. Insulin levels fall early in insulin resistance, so they are hard to measure
 A. Beta cells stop making insulin, so glucagon is no longer needed
 B. The alpha cell makes less glucagon because it hears insulin more strongly
 C. \* Insulin's stop signal no longer reaches the alpha cell, so it pumps out glucagon, which tells the liver to break down stored sugar and release more glucose
-*Why C: insulin normally wins by directly holding back the alpha cell. Losing that control is the third domino on the road to type 2 diabetes.*
+*Why C: insulin normally wins by directly holding back the alpha cell. Losing that control is the third step on the road to type 2 diabetes.*
 
 **The point to remember: hormones are messages controlled like a thermostat, and in insulin resistance the insulin message gets louder for years before blood sugar finally rises.**
 

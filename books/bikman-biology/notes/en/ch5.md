@@ -132,7 +132,7 @@ Bikman's view is that so many things can go wrong that it is a miracle division 
 
 🟡 **"Every speck of estrogen in every male and female was once testosterone,"** turned into estrogen by aromatase (which is busier in females than in males). Evidence check: every estrogen is made from an androgen, but not always from testosterone. Aromatase turns androstenedione into estrone and testosterone into estradiol (Simpson 2002).
 
-## Punchlines & Quotable Facts (Lecture 5)
+## Key points (Lecture 5)
 - **"It really is a miracle that they go right as often as they do."** The theme of the whole lecture.
 - **Human body cells: 46 chromosomes (23 pairs); eggs and sperm: 23.**
 - **IPMAT:** Interphase, Prophase, Metaphase, Anaphase, Telophase (plus cytokinesis as a separate last step).
@@ -144,7 +144,7 @@ Bikman's view is that so many things can go wrong that it is a miracle division 
 - **The default path of development is female**; male structures have to be switched on.
 - **Every estrogen molecule was once an androgen** (testosterone or androstenedione).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking 46 chromosomes means 46 separate things at all times: after S phase a chromosome is doubled (92 chromatids) but is still counted as one chromosome until anaphase pulls the sisters apart.
 - 🔴 Thinking mitosis and meiosis are separate machines: both start from the same interphase, and meiosis II is basically mitosis. The unique parts are crossing over and the first, halving division.
 - 🔴 Thinking meiosis and mitosis happen in all tissues: meiosis happens only in a few cells of the testes and ovaries; every other cell can only do mitosis.
@@ -152,10 +152,10 @@ Bikman's view is that so many things can go wrong that it is a miracle division 
 - 🔴 Thinking the chromosome count alone defines sex: Klinefelter, Turner and SRY-translocation cases show the chromosome picture can mislead. Bikman's cleaner test is the type of reproductive cell.
 - 🔴 Thinking the number of fat cells keeps rising: after puberty, fat gain is, per this lecture, mainly existing cells getting bigger.
 
-## Practical Takeaway
+## In practice
 The cell has two built-in checkpoints (G1 and G2) before it commits to dividing, and a strict, ordered process (IPMAT) for splitting identical copies. Meiosis adds shuffling and halving. Nearly every condition in the second half of this lecture traces back to a single error at one of these steps: a slip during crossing over, a failure to separate (nondisjunction), or a missing or misplaced gene (SRY). Learning the normal sequence is what makes each error predictable.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A human skin cell finishes S phase. How should you count its chromosomes, and why does the cell still need G2 before it divides?**
 A. It now has 92 chromosomes, and G2 is just a waiting period
 B. It has 46 chromosomes, and G2 is only for growing the cell membrane

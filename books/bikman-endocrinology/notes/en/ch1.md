@@ -27,7 +27,7 @@ This lecture builds the words and ideas that will be used directly when the seri
 ## The Big Idea — Every Tissue Makes Hormones
 The old view limited endocrinology (the study of hormones) to certain glands: the thyroid, the adrenals and the pituitary. Today's understanding: **every tissue in the body releases hormones.** Muscle, fat and the gut are now recognized as active hormone-making (endocrine) organs alongside the classic glands. ✅ Bikman's jazz band picture: hormones are not one conductor directing everything from the top. They are more like band members responding to and influencing each other directly (though the brain does act more like a conductor in some cases).
 
-## Punchlines & Quotable Facts (Lecture 1)
+## Key points (Lecture 1)
 - **"Every single tissue in the body is an endocrine tissue."** The new view this whole lecture builds toward.
 - **During hard cycling, glucose uptake by muscle rises 20–30 times while blood sugar stays rock steady.** Bikman uses this clean example to show why hormones have to talk to each other (glucagon telling the liver to release sugar). 🟢 Evidence check: exercise can raise muscle glucose uptake up to ~50-fold (Sylow 2017). Blood sugar is held steady mainly by extra sugar output from the liver (driven by glucagon and adrenaline-type hormones, the catecholamines), and it can even rise during very hard exercise.
 - **"We never should have ever called it a vitamin."** On vitamin D, which he says is built on the same steroid core as cortisol, testosterone and estrogen and works much more like a hormone. ✅ Evidence check: vitamin D is a *secosteroid* (one ring of the steroid core is broken open). It is made in the skin from a cholesterol relative (7-dehydrocholesterol) by UVB sunlight, and switched on in the liver and kidney. It is not built from pregnenolone (Bikle 2014).
@@ -44,12 +44,12 @@ The old view limited endocrinology (the study of hormones) to certain glands: th
 | **Storage** | Storage bubbles (vesicles), ready-made and waiting to be released | Vesicles (adrenaline-type hormones); thyroid hormone uses a special structure called a **follicle** | **None: made on demand only** |
 | **Dissolves in** | Water | Adrenaline-type: water. Thyroid hormone: fat | Fat |
 | **Travel in the blood** | Flows freely, no carrier needed | Adrenaline-type: flows freely. Thyroid: attached to a carrier | **Attached to a carrier** (a transport protein is needed) |
-| **How it delivers its message** | Attaches to a receptor on the surface ("knocks on the door"); never enters the cell | Adrenaline-type: surface receptor. Thyroid: enters the cell through membrane transporters (for example MCT8), then acts at the nucleus | **Passes straight through the cell membrane**, often acting directly at the nucleus |
+| **How it delivers its message** | Attaches to a receptor on the surface; never enters the cell | Adrenaline-type: surface receptor. Thyroid: enters the cell through membrane transporters (for example MCT8), then acts at the nucleus | **Passes straight through the cell membrane**, often acting directly at the nucleus |
 
 ✅ This table is the most useful reference from the lecture. Every hormone later in this series (thyroid, cortisol, testosterone, estrogen, insulin, growth hormone) fits one of these three columns.
 
 ## How Steroid Hormones Are Made (Steroidogenesis)
-- **LDL is the delivery truck**, not just a marker of heart risk. It carries cholesterol to the testes or ovaries (gonads) and the outer layer of the adrenal glands (adrenal cortex) so those tissues can build steroid hormones. 🟡 Evidence check: LDL is one supply route, not the only one. Steroid-making cells also take up HDL cholesterol (through a receptor called SR-BI), make their own cholesterol, and draw on stored cholesterol. Mice without LDL receptors still make adrenal steroids normally (Kraemer 2007; Miller 2011).
+- **LDL carries cholesterol to tissues**, and is not just a marker of heart risk. It carries cholesterol to the testes or ovaries (gonads) and the outer layer of the adrenal glands (adrenal cortex) so those tissues can build steroid hormones. 🟡 Evidence check: LDL is one supply route, not the only one. Steroid-making cells also take up HDL cholesterol (through a receptor called SR-BI), make their own cholesterol, and draw on stored cholesterol. Mice without LDL receptors still make adrenal steroids normally (Kraemer 2007; Miller 2011).
 - **StAR protein** (steroidogenic acute regulatory protein), sitting on the mitochondria, is the gatekeeper that pulls cholesterol into the mitochondria to start making steroids. ✅
 - **Pregnenolone** is the shared first product. Every steroid hormone branches off from this one starting molecule (vitamin D is the exception: it is made from 7-dehydrocholesterol in the skin, not from pregnenolone; Bikle 2014).
 - **Why steroid hormones are not stored:** because they dissolve in fat, they can slip through any membrane. A storage bubble could not hold them even if the cell tried. This is a limit set by chemistry, not a design choice. ✅
@@ -80,15 +80,15 @@ The old view limited endocrinology (the study of hormones) to certain glands: th
 - **Negative feedback (the usual way):** something triggers a hormone response, and that response works to switch off the original trigger. Insulin and glucose are the clean, familiar example: glucose rises → insulin rises → glucose falls → insulin falls. ✅
 - **Positive feedback (rare and tightly controlled):** more of a signal produces even more of the same signal, rather than shutting it down. Bikman names two examples, both in women: the ovulation cycle and pregnancy itself (more exactly, the surge of LH, a pituitary hormone, driven by estradiol before ovulation, and the oxytocin loop during childbirth). 🟡 Flagged as a topic for later; the mechanism is not explained in this lecture, only named as an exception to the negative-feedback rule.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking endocrinology is only about a handful of classic glands: today essentially every tissue (muscle, fat, gut, immune cells) is seen as an active hormone sender, not just the thyroid, adrenals, pituitary and sex glands.
 - 🔴 Thinking vitamin D is "just" a vitamin: it is built on the same steroid core as cortisol and testosterone (strictly, a secosteroid made from 7-dehydrocholesterol) and works as a hormone, not a nutrient in the usual sense.
 - 🔴 Thinking a "normal" total hormone level on a blood test is enough: without knowing the free part, a total can mislead if carrier protein levels have changed for any reason.
 
-## Practical Takeaway
+## In practice
 When reading a hormone blood test, ask whether it measured total or free hormone, and whether anything (medicines, liver function, pregnancy) might have changed the carrier proteins.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Steroid hormones cannot be stored and are made strictly on demand. What does this suggest about why steroid hormone levels can change faster in response to sudden triggers than protein hormones like insulin?**
 A. Steroid hormones change more slowly than protein hormones because they take longer to make
 B. \* Since steroid hormones have no ready-made reserve sitting in storage bubbles (unlike insulin), their blood levels depend entirely on how fast they are being made at that moment; so a sudden change in signal (for example ACTH driving cortisol) becomes a sudden change in hormone output, with no stored buffer smoothing it out the way insulin's storage does

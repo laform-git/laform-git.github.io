@@ -31,8 +31,8 @@ Cortisol and adrenaline both raise blood sugar and work against insulin, so unde
 ## The Big Idea — One Gland, Two Completely Different Tissues
 The adrenal gland is split in both structure and job: the **cortex** (the outer layer, making steroid hormones from cholesterol) and the **medulla** (the inner core, making adrenaline-type hormones, the catecholamines, from amino acids). They develop from different tissues in the embryo, make different types of hormone, and signal in different ways. ✅ Bikman's orange picture: the cortex is the peel, the medulla is the flesh.
 
-## Punchlines & Quotable Facts (Lecture 4)
-- **"Salt, sugar, sex":** the memory trick for the three zones of the adrenal cortex (glomerulosa, fasciculata, reticularis), with the extra line: "the deeper you go, the sweeter it gets."
+## Key points (Lecture 4)
+- **"Salt, sugar, sex":** the memory aid for the three zones of the adrenal cortex (glomerulosa, fasciculata, reticularis), with the extra line: "the deeper you go, the sweeter it gets."
 - **Aldosterone responds MORE to potassium than to sodium,** because even a small excess of potassium can quickly become deadly.
 - **Angiotensin II calls in ADH as backup:** one hormone reaching into a completely different system from Ch.2 to reach the same blood-pressure goal.
 - **Cortisol strips the body of its own substance (muscle, bone) just to make more glucose.**
@@ -122,16 +122,16 @@ All three zones use the same StAR protein → mitochondria → pregnenolone path
 - **A difference between the sexes:** a temporary rise in cortisol (days 3–5 of cutting carbohydrates) was shown in **women but not men** in the data he cites, and it settles back to normal afterward. (🟡 not confirmed: the specific study was not identified.)
 - **Bikman's suggestion:** these might be better called "metabolic response hormones" than "stress hormones," because "stress" gets used as a scare word in ways that do not match the real, short-lived, self-settling physiology. 🟡 A hormone doing its normal job is not automatically a sign of harm.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking "adrenal fatigue" is real: no evidence supports it; the symptoms are better explained by real long-term stress and lifestyle factors.
 - 🔴 Thinking that making new glucose on a low-carb diet "causes" raised cortisol: the direction is the opposite. Cortisol rises first (in women, temporarily) and drives the making of new glucose.
 - 🔴 Thinking any measurable stress-hormone response is harmful: short-lived, self-settling responses are normal adjustment, not damage.
 - 🔴 Thinking Cushing syndrome and Cushing disease are the same: the syndrome is the broad umbrella; the disease is the specific pituitary-tumor type, told apart by the ACTH level.
 
-## Practical Takeaway
+## In practice
 This chapter turns "stress causes insulin resistance" from a bare statement into a full explanation: cortisol and adrenaline both directly raise blood sugar through named pathways, which puts them in constant chemical opposition to insulin.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Cushing syndrome (broad) vs. Cushing disease (pituitary only): what single blood test tells them apart?**
 A. Total cholesterol
 B. \* ACTH: high points to Cushing disease (or, less often, a tumor elsewhere in the body that makes ACTH); low points to an adrenal or medicine source of cortisol, still under the Cushing syndrome umbrella

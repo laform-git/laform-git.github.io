@@ -17,9 +17,9 @@
 ## Why This Matters
 This chapter gives the specific molecular reason why adiponectin matters, introduces a usable lab stand-in (the ratio of leptin to adiponectin), and includes Bikman's detailed, non-mainstream criticism of how GLP-1 weight-loss drugs are currently prescribed.
 
-## Punchlines & Quotable Facts (Lecture 8)
+## Key points (Lecture 8)
 - **Fat tissue wasn't even in endocrinology textbooks a few years ago** (🟡 fat's role as a hormone-making organ became mainstream after leptin was discovered in 1994 — Zhang 1994 — so "a few years" means roughly three decades). Discovering this as a graduate student is what set Bikman's whole career path.
-- **A fat cell can grow 10–20 times in volume.** Bikman's water-balloon picture for the limits of a fat cell getting bigger.
+- **A fat cell can grow 10–20 times in volume.** Bikman's illustration of the limits of a fat cell getting bigger.
 - **In the lab: fat cells sitting in a sea of calories stay small until insulin is added, then visibly turn into fat-filled cells within 6 hours.** A clean, direct demonstration that insulin, not calories alone, is the storage signal. (🟡 not confirmed: the specific experiment was not identified.)
 - **Removing 44% of abdominal fat by liposuction did not improve a single health marker.** Restated with the specific percentage from the cited study. ✅ (Klein 2004: liposuction removed 44% of the under-the-skin abdominal fat in women with normal blood sugar handling, with no improvement in insulin sensitivity, inflammation markers or other heart-risk factors.)
 - **A 2025 paper: ~200% higher risk of major depression, >100% higher risk of anxiety, and 100% higher risk of suicidal behavior after ~2 years on GLP-1 weight-loss drugs at current doses.** A real, cited safety finding worth taking seriously whatever your view of the drugs. 🟡 Evidence check: this appears to be a 2024 observational study (Kornelius 2024, *Scientific Reports*) that reported hazard ratios (relative risks over time) of 2.95 for depression, 2.08 for anxiety and 2.06 for suicidal thoughts or attempts in GLP-1 users compared with matched non-users. That is a link, not proof of cause. A review of 27 placebo-controlled trials (about 59,000 people) found no increase in suicide or self-harm events (Ebrahimi 2025).
@@ -52,7 +52,7 @@ This chapter gives the specific molecular reason why adiponectin matters, introd
 - **Why leptin "failed" as a weight-loss drug:** most people with overweight or obesity already have plenty of leptin (often too much). The problem is not too little leptin; it is **leptin resistance**, the same tolerance principle as insulin resistance (long-term excess → weaker response). ✅ (leptin works dramatically only in true deficiency; Farooqi 2002)
 - **The real driver of obesity from leptin deficiency, according to Bikman:** it is not really about the hunger signal directly. Leptin normally holds back insulin production; without leptin, insulin "goes through the roof," and it is THAT high insulin driving both fat storage and the resulting hunger (because constantly storing glucose as fat leaves less for the rest of the body, prompting more eating). ✅ A more precise mechanism than "no leptin = no fullness signal = overeating." 🔴 Evidence check: in people born without leptin, intense hunger is the main feature, and leptin treatment cuts food intake quickly (Farooqi 2002); the high-insulin route comes mainly from mouse studies.
 
-**Adiponectin, the underrated "hero," according to Bikman:**
+**Adiponectin, underrated, according to Bikman:**
 - FALLS as fat increases and fat cells grow, the opposite direction from leptin. ✅
 - **Why it falls:** as fat cells grow and become inflamed, they make **TNF-α**, a powerful inflammation signal (shown in experiments to cause measurable insulin resistance in fat cells within just 30 minutes). TNF-α directly holds back the same cell's adiponectin production, a self-sabotaging loop. ✅ (the "30 minutes" figure was not confirmed)
 - **What adiponectin does in fat, muscle and liver:** it is consistently a burning (catabolic) hormone. It increases glucose uptake, the making of new mitochondria and fat burning in all three tissues, and it calms inflammation in the fat cell. ✅
@@ -109,16 +109,16 @@ Lipodystrophy means having too little working fat tissue.
 
 **Cortisol and abdominal fat (Q&A):** cortisol does promote more fat storage in the middle of the body (including visceral fat) in humans, well documented in conditions like Cushing syndrome and Cushing disease. 🟡 Bikman clearly flags that much of the detailed mechanism linking cortisol to visceral fat comes from rodent studies, and rodents handle steroid hormones quite differently from humans, so he is careful not to stretch animal findings to humans without a caveat. **It plays only a small role in fat stored inside organs (ectopic fat)**, unlike its clearer effect on visceral fat. 🟡
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking visceral fat is more dangerous than under-the-skin fat by nature: in his view, the danger comes from being forced to grow only by making cells bigger because of limited space, not from visceral fat being a different kind of fat. (🔴 Bikman's interpretation; see Neeland 2019.)
 - 🔴 Thinking leptin treatment works for obesity in general: it only works when someone actually lacks leptin (rare, usually genetic). Most people with overweight already have plenty of leptin and are leptin-resistant, not leptin-deficient.
 - 🔴 Thinking GLP-1 drugs are a metabolic "free win" at any dose: real, documented risks exist (loss of fat-free mass, rare paralysis of the intestine, and a 2024 observational finding on depression, anxiety and suicidal behavior that randomized trial data do not confirm) and deserve to be weighed seriously against the benefits, whatever your view of these drugs overall.
 - 🔴 Thinking liposuction never helps: it is specifically useful for lipedema (a collagen problem), even though it does not improve metabolic markers in ordinary obesity driven by oversized fat cells.
 
-## Practical Takeaway
+## In practice
 Judge fat by how healthy its cells are, not just by how much there is: small, numerous, insulin-sensitive fat cells protect the body, while oversized, inflamed ones harm it, and the leptin-to-adiponectin ratio is one way to get a rough idea of which is happening.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. The 1996 study showed that obese people had no GLP-1 response to carbohydrates specifically (unlike lean people). What does this suggest about explaining carbohydrate overeating as a matter of "willpower"?**
 A. It proves overeating is purely a failure of willpower or discipline
 B. \* It suggests some people may lack a normal fullness signal specifically for carbohydrates, so the urge to keep eating carb-heavy food after a normal portion may reflect a missing hormonal stop signal, not simply weaker willpower. That makes the challenge partly physical rather than purely about behavior

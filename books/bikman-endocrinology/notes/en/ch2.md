@@ -3,7 +3,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 2 (transcript). Builds directly on Ch.1's hormone classification.*
 
-**In brief:** a small area at the base of the brain (the hypothalamus) works like a company boss, giving orders to the pituitary gland just below it, which in turn gives orders to the thyroid, the adrenal glands and the sex glands. By checking whether the "order" hormone from the pituitary is high or low, doctors can tell where in this chain a problem starts. The back part of the pituitary works differently and releases two hormones of its own, one of which controls how much water the kidneys keep.
+**In brief:** a small area at the base of the brain (the hypothalamus) directs the system, giving orders to the pituitary gland just below it, which in turn gives orders to the thyroid, the adrenal glands and the sex glands. By checking whether the "order" hormone from the pituitary is high or low, doctors can tell where in this chain a problem starts. The back part of the pituitary works differently and releases two hormones of its own, one of which controls how much water the kidneys keep.
 
 **Words in this note:**
 - **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
@@ -26,10 +26,10 @@
 This chapter gives the reasoning doctors actually use to work out *where* in the chain a hormone problem starts: the gland itself, the pituitary, or the brain. Just as important, it explains why low LH and FSH (the pituitary's signals to the testes) in someone taking testosterone from outside the body (exogenous testosterone) are an expected response, not a sign of a separate pituitary problem.
 
 ## The Big Idea — The Central Conductor Mentioned in Ch.1
-Ch.1 noted that most hormone signaling does not need a central conductor (the "jazz band" picture). This chapter introduces the system that IS a real conductor: the **hypothalamus (the CEO) → front of the pituitary, the anterior pituitary (the right-hand executive) → target gland** chain. ✅ This one three-level structure repeats for the thyroid, the adrenal glands and the sex glands. Learn it once, use it three times.
+Ch.1 noted that most hormone signaling does not need a central conductor (the "jazz band" picture). This chapter introduces the system that IS a real conductor: the **hypothalamus → anterior pituitary (the front part of the gland) → target gland** chain. ✅ This one three-level structure repeats for the thyroid, the adrenal glands and the sex glands. Learn it once, use it three times.
 
-## Punchlines & Quotable Facts (Lecture 2)
-- **"The hypothalamus is like the CEO... the anterior pituitary is like the right-hand guy."** Bikman's organizing picture for the whole chapter.
+## Key points (Lecture 2)
+- **"The hypothalamus is like the CEO... the anterior pituitary is like the right-hand guy."** His organizing comparison for the whole chapter.
 - **Diabetes insipidus can produce up to 20 liters of urine a day.** A staggering figure, driven only by water loss (no sugar involved), and completely different from diabetes mellitus (ordinary diabetes). ✅ Evidence check: in 2022 an international working group proposed renaming it arginine vasopressin (AVP) deficiency (when the brain does not make enough) or AVP resistance (when the kidney does not respond), to end the confusion with diabetes mellitus (Arima 2022).
 - **"Diabetes mellitus... honeyed urine... diabetes insipidus... it is tasteless."** Bikman's word-origin joke, separating two conditions that share only the word "diabetes."
 - **Prolactin is the only front-pituitary hormone that must be told to STOP rather than to start.** Every other pathway needs an "on" signal; prolactin is released by default unless dopamine actively holds it back.
@@ -93,15 +93,15 @@ Ch.1 noted that most hormone signaling does not need a central conductor (the "j
 - **How to tell it apart from a problem in the gland itself:** symptoms from the tumor's size that have nothing to do with the hormone, such as headaches and gradual narrowing of vision, because the tumor presses on the nearby optic chiasm (where the two optic nerves cross). This classically causes loss of the outer half of vision on both sides. ✅
 - **Treatment:** surgery through the nose (transsphenoidal surgery), less invasive than expected given where the pituitary sits at the base of the skull. ✅
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking all front-pituitary hormones work the same way (need an "on" signal): prolactin is the only exception; it is released by default and has to be actively held back (by dopamine, PIF).
 - 🔴 Thinking diabetes insipidus is related to diabetes mellitus: they share only the Greek root for "too much urine"; the hormones, mechanisms and causes are completely different.
 - 🔴 Thinking leptin is only a fuel and fullness hormone: it is also a required "permission" signal for GnRH release, directly linking the body's fuel and reproductive hormone systems.
 
-## Practical Takeaway
+## In practice
 When an end hormone (such as testosterone or thyroid hormone) is low, look at the pituitary signal above it: high points to the gland itself, low or normal points to the pituitary or the brain.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. With the stimulation-test approach (give the hypothalamus hormone and see if the pituitary responds), why can't doctors simply measure GnRH, TRH or CRH directly instead?**
 A. Direct measurement is possible but too expensive to be practical
 B. \* These hypothalamus hormones only exist in a microscopic local blood vessel between the hypothalamus and the pituitary; they never reach the general circulation in measurable amounts, so a normal blood test from the arm cannot detect them, however advanced or costly the test

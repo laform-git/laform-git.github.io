@@ -24,7 +24,7 @@
 ## Por qué importa
 Este capítulo explica cómo se fabrica de verdad la testosterona (unas células del testículo, las de Leydig, responden a la hormona LH). También explica qué le pasa a la testosterona después (se convierte en DHT o en estradiol) y un estudio concreto sobre cómo la grasa de la comida afecta directamente los niveles de testosterona.
 
-## Frases clave y datos para recordar (Clase 5)
+## Ideas clave (Clase 5)
 - **"Lo que sale si no se hace nada es lo femenino… en la forma y hasta en lo que contiene la glándula sexual, pero no en cómo funciona."** Es la idea que ordena toda la clase.
 - **Un estudio de 2005: los hombres que comieron menos grasa tuvieron una baja de 12% en la testosterona en pocas semanas; un estudio de 2016 encontró que los espermatozoides también se movían y funcionaban peor con dietas bajas en grasa.** Son datos en personas citados directamente. 🟢 Revisión de la evidencia: el estudio de 2005 (39 hombres, 8 semanas con una dieta baja en grasa y alta en fibra) encontró hormonas masculinas cerca de 12% más bajas (Wang 2005), y un análisis de 6 estudios confirmó testosterona total y libre más bajas con dietas bajas en grasa (Whittaker 2021); el estudio de 2016 sobre los espermatozoides no se pudo encontrar.
 - **"La pubertad la decide un pulso."** No es cuánta GnRH hay, sino que salga en pulsos, lo que de verdad inicia la pubertad.
@@ -63,7 +63,7 @@ Este capítulo explica cómo se fabrica de verdad la testosterona (unas células
 ## La cadena de mando femenina — un sistema de dos células, de verdad más complejo
 - **LH** → **células de la teca** → fabrican **hormonas masculinas** (sobre todo testosterona, y también androstenediona).
 - Las células de la teca pasan esas hormonas a las **células de la granulosa** (directamente de una célula a la vecina, sin pasar por la sangre).
-- **FSH** → **células de la granulosa** → convierten esas hormonas masculinas en **estradiol** (con la aromatasa) Y ayudan directamente a que maduren los folículos (las bolsitas donde crecen los óvulos).
+- **FSH** → **células de la granulosa** → convierten esas hormonas masculinas en **estradiol** (con la aromatasa) Y ayudan directamente a que maduren los folículos (las estructuras donde crecen los óvulos).
 - El estradiol es lo que frena la cadena; las células de la granulosa también fabrican **inhibina**, que frena la FSH (la SHBG la fabrica el hígado).
 
 ✅ **Por qué existe este sistema de dos células (cómo lo explica Bikman):** en el hombre, un solo tipo de célula (la de Leydig) hace todo el trabajo; en la mujer, fabricar las hormonas sexuales necesita que dos tipos de células distintas colaboren. Es un sistema de control de verdad más complejo que el masculino.
@@ -72,25 +72,25 @@ Este capítulo explica cómo se fabrica de verdad la testosterona (unas células
 - **Lo clave:** es el **ritmo en pulsos** de la GnRH, no cuánta hay, lo que arranca y mantiene la pubertad. Antes de la pubertad, la GnRH casi no tiene ritmo; al empezar la pubertad, cambia a un ritmo de pulsos bien marcado. ✅
 - La **kisspeptina** (una proteína del hipotálamo, llamada así por Hershey, Pensilvania, donde se descubrió) es la que pone a la GnRH en su ritmo de pulsos.
 - **La leptina hace falta para activar la kisspeptina.** Esto amplía la relación leptina-GnRH del Cap. 2 con el paso que faltaba: leptina → kisspeptina → GnRH en pulsos → pubertad. "Sin leptina, la pubertad es imposible." ✅
-- **La leptina hace más cosas además de activar la kisspeptina:** estimula directamente a la hipófisis (para que suelte LH y FSH), estimula directamente las glándulas sexuales, estimula directamente a la suprarrenal para fabricar testosterona, Y hace que el hígado fabrique menos SHBG (así hay más hormona libre, la que funciona). ✅ Una sola hormona con cinco puntos de contacto en la misma cadena de la reproducción. 🟡 Revisión de la evidencia: el camino por el hipotálamo (la kisspeptina) y los datos de personas sin leptina son sólidos (Farooqi 2002); los otros efectos directos vienen sobre todo de estudios en animales y en células.
+- **La leptina hace más cosas además de activar la kisspeptina:** estimula directamente a la hipófisis (para que libere LH y FSH), estimula directamente las glándulas sexuales, estimula directamente a la suprarrenal para fabricar testosterona, Y hace que el hígado fabrique menos SHBG (así hay más hormona libre, la que funciona). ✅ Una sola hormona con cinco puntos de contacto en la misma cadena de la reproducción. 🟡 Revisión de la evidencia: el camino por el hipotálamo (la kisspeptina) y los datos de personas sin leptina son sólidos (Farooqi 2002); los otros efectos directos vienen sobre todo de estudios en animales y en células.
 
 ## Bloqueadores de la pubertad — cómo funcionan y las preocupaciones que se mencionan
 🟡 **Es un tema de verdad polémico, con debate científico y médico activo. Lo que sigue resume lo que dice Bikman, no un acuerdo comprobado.**
 
-**Cómo funcionan, dicho de forma sencilla:** se da GnRH de forma continua (no en pulsos), y eso aplana la señal de pulsos que normalmente impulsa la pubertad. Aunque el nivel sea alto y constante, la hipófisis deja de fabricar LH y FSH, porque responde al ritmo de los pulsos, no a la cantidad. Así se pone en pausa la fabricación de hormonas sexuales y el avance de la pubertad. ✅ (Este mecanismo —dar GnRH continua para apagar la señal en pulsos— es farmacología bien comprobada; se usa para frenar la pubertad y para otras cosas, como el tratamiento del cáncer de próstata. Se demostró por primera vez cuando la GnRH continua apagó la LH y la FSH en monos y los pulsos la devolvieron; Belchetz 1978.)
+**Cómo funcionan, dicho de forma sencilla:** se da GnRH de forma continua (no en pulsos), y eso aplana la señal de pulsos que normalmente impulsa la pubertad. Aunque el nivel sea alto y constante, la hipófisis deja de fabricar LH y FSH, porque responde al ritmo de los pulsos, no a la cantidad. Así se pone en pausa la fabricación de hormonas sexuales y el avance de la pubertad. ✅ (Este mecanismo —dar GnRH continua para desactivar la señal en pulsos— es farmacología bien comprobada; se usa para frenar la pubertad y para otras cosas, como el tratamiento del cáncer de próstata. Se demostró por primera vez cuando la GnRH continua apagó la LH y la FSH en monos y los pulsos la devolvieron; Belchetz 1978.)
 
 **Preocupaciones que menciona (lo que dice Bikman, un tema todavía en investigación):** dice que hay evidencia de efectos en el desarrollo de la "sustancia blanca" del cerebro (las conexiones) y en la densidad de los huesos en adolescentes que reciben bloqueadores de la pubertad, y que algunos efectos serían difíciles de revertir. 🟡 **Qué tanto pasa, si se revierte y qué tan importante es se discute de verdad entre científicos y médicos.** El efecto sobre la densidad de los huesos durante el tratamiento es algo reconocido que los médicos vigilan; lo de efectos permanentes en la sustancia blanca se discute más y sigue en estudio. 🟡 Revisión de la evidencia: en un grupo de pacientes de Países Bajos, la densidad de los huesos (comparada con la de su edad) bajó durante el tratamiento y seguía por debajo del inicio a los 22 años (Klink 2015); la revisión independiente Cass de Inglaterra (2024, encargada por el sistema público de salud inglés) consideró débil la evidencia y desconocidos los efectos sobre el desarrollo mental y sexual. Este resumen refleja lo que se dijo en la clase, no un acuerdo científico comprobado de forma independiente; conviene tomarlo como una opinión dentro de un debate abierto, no como algo resuelto.
 
 ## Hormona del crecimiento e IGF-1 — trabajos distintos
 - **La hormona del crecimiento por sí sola NO es la que más hace crecer**: es la corrección clave de Bikman. La hormona del crecimiento hace que el hígado fabrique **IGF-1**, y es la IGF-1 la que tiene el efecto principal y directo sobre el crecimiento de los huesos (a lo largo, por unas células del cartílago llamadas condrocitos; y a lo ancho, por unas células que forman hueso llamadas osteoblastos). ✅
 - **Estudio en personas de 2003:** inyectar hormona del crecimiento a levantadores de pesas no cambió en nada medible el tamaño ni la fuerza de sus músculos. 🟢 (Una revisión encontró más masa magra pero ninguna ganancia de fuerza; Liu 2008.) Esto contradice directamente la idea de que tomar hormona del crecimiento hace músculo.
-- **Entonces, qué hace de verdad la hormona del crecimiento:** saca combustible para apoyar el crecimiento que impulsa la IGF-1: pone a quemar grasa, pone al hígado a soltar su azúcar guardado y frena que se deshaga la proteína del músculo (para guardar los aminoácidos para crecer en vez de gastarlos). ✅
+- **Entonces, qué hace de verdad la hormona del crecimiento:** saca combustible para apoyar el crecimiento que impulsa la IGF-1: pone a quemar grasa, pone al hígado a liberar su azúcar guardado y frena que se deshaga la proteína del músculo (para guardar los aminoácidos para crecer en vez de gastarlos). ✅
 - **Qué hace que salga la hormona del crecimiento:** la subida de las hormonas sexuales en la pubertad, el sueño (de 5 a 10 veces más alta de noche en personas jóvenes y sanas, y mucho menos en personas mayores) y el ejercicio (también mucho menos en personas mayores que en jóvenes al mismo esfuerzo). ✅
 - **Ejercicio, IGF-1 y hueso:** el músculo que hace ejercicio fabrica su propia IGF-1, que fortalece el hueso. Es una explicación por hormonas (no solo por el peso que carga el hueso) de por qué el ejercicio ayuda a los huesos, incluso después de que se cierran las zonas de crecimiento. ✅
 
-**El "empujón y jalón" entre las hormonas sexuales y la hormona del crecimiento:**
+**El "empujón y tirón" entre las hormonas sexuales y la hormona del crecimiento:**
 - Las hormonas masculinas **empujan**: hacen que se fabrique más hormona del crecimiento.
-- Los estrógenos **jalan**: hacen que el cerebro le haga menos caso a la señal que frena la hormona del crecimiento y la IGF-1, así que se fabrica más antes de que el sistema se apague.
+- Los estrógenos **atraen**: hacen que el cerebro le haga menos caso a la señal que frena la hormona del crecimiento y la IGF-1, así que se fabrica más antes de que el sistema se apague.
 - ✅ Los dos trabajan juntos en la pubertad para el "estirón", por caminos de verdad distintos (estimular directamente frente a hacer menos caso al freno).
 
 ## Señales de la pubertad y etapas de Tanner
@@ -102,7 +102,7 @@ Este capítulo explica cómo se fabrica de verdad la testosterona (unas células
 
 **Dónde se guarda la grasa — lo decide una enzima, la lipoproteína lipasa (LPL):**
 - Los estrógenos aumentan la LPL en pechos, caderas y glúteos (el patrón típico femenino de guardar grasa).
-- Las hormonas masculinas bajan la LPL en la grasa y la suben en el músculo, mandando el combustible al músculo en vez de guardarlo como grasa. ✅ Es una explicación concreta, con el nombre de una enzima, y no solo un vago "las hormonas cambian dónde se guarda la grasa".
+- Las hormonas masculinas bajan la LPL en la grasa y la suben en el músculo, enviando el combustible al músculo en vez de guardarlo como grasa. ✅ Es una explicación concreta, con el nombre de una enzima, y no solo un vago "las hormonas cambian dónde se guarda la grasa".
 
 ## Diferencias del desarrollo sexual (DSD) — condiciones de verdad raras
 *Bikman presenta esta parte con cuidado y respeto, y aclara que son temas médicos delicados. También dice claramente que estas condiciones son raras, no están aumentando y no sirven para explicar tendencias sociales más amplias, lo cual es otra discusión distinta de la biología. La biología de abajo se presenta tal cual; el comentario social es opinión de Bikman, y así se señala.*
@@ -140,16 +140,16 @@ Este capítulo explica cómo se fabrica de verdad la testosterona (unas células
 - La condición más rara de todas: una sola glándula con tejido de testículo (células de Leydig y Sertoli) y tejido de ovario (células de la teca y la granulosa) mezclados.
 - Bikman aclara: no hay ningún caso registrado de una persona que fabrique al mismo tiempo espermatozoides que funcionan y óvulos que funcionan. Solo uno de los dos caminos llega a funcionar, aunque estén los dos tipos de células, y casi siempre es el femenino (lo más común en estos casos es tener cromosomas XX). ✅
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que la hormona del crecimiento hace músculo o estatura directamente: la que más actúa es la IGF-1 (que el hígado fabrica cuando la hormona del crecimiento se lo pide). Un estudio controlado de 2003 encontró que las inyecciones de hormona del crecimiento solas no aumentaron el tamaño ni la fuerza del músculo en levantadores de pesas.
 - 🔴 Pensar que la pubertad empieza porque la GnRH "sube" a un nivel más alto: lo que importa es que cambia a un ritmo de pulsos, no la cantidad.
 - 🔴 Pensar que la testosterona hace lo mismo dondequiera que esté: lo que hace depende mucho de si en ese tejido se convierte en DHT (por la 5-alfa reductasa) o en estradiol (por la aromatasa). La misma hormona da efectos distintos según el camino que domine en cada tejido.
 - 🔴 Pensar que las dietas bajas en grasa son "seguras" para la testosterona: los estudios en personas que se citan muestran una baja medible y bastante rápida de la testosterona con dietas más bajas en grasa.
 
-## Conclusión práctica
-Para entender cualquier hormona sexual, sigue la cadena (cerebro → hipófisis → glándula) y pregunta en qué se convierte en cada tejido. Y si cuidas tu testosterona, ten en cuenta que en los estudios citados las dietas muy bajas en grasa la bajaron.
+## En la práctica
+Para entender cualquier hormona sexual, sigue la cadena (cerebro → hipófisis → glándula) y pregunta en qué se convierte en cada tejido. Y quien cuide su testosterona debe tener en cuenta que en los estudios citados las dietas muy bajas en grasa la bajaron.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Si el trabajo de la hormona del crecimiento es sobre todo sacar combustible (para apoyar el crecimiento que hace la IGF-1) y no construir músculo directamente, ¿qué nos dice el estudio de 2003 con levantadores de pesas sobre tomar hormona del crecimiento para ganar músculo de adulto?**
 A. Tomar hormona del crecimiento es, sin duda, lo más eficaz que hay para hacer músculo
 B. \* El estudio controlado no encontró ningún beneficio medible en el tamaño o la fuerza del músculo solo con inyecciones de hormona del crecimiento. Eso sugiere que su papel en el músculo adulto es más de apoyo (sacar combustible) que directo, y que la idea de usarla como el método principal para hacer músculo no está bien respaldada por este estudio

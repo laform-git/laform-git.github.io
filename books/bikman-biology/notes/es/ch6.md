@@ -4,15 +4,15 @@
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 6 (transcripción) — la última clase del curso, seguida de una sesión de preguntas sobre las estatinas y sobre cómo usa el cáncer el azúcar. Es el mismo profesor de las series "Why We Get Sick" y "Essentials of Endocrinology"; esta clase es la base de química de la energía en la que se apoyan las dos.*
 
-**En resumen:** esta clase explica cómo saca energía la célula. Toda comida (azúcar o grasa) se deshace paso a paso en la célula, y casi todo termina en las mitocondrias, donde el oxígeno ayuda a fabricar ATP, la "moneda" de energía del cuerpo. Al mismo tiempo, la célula también construye y guarda. Lo que más decide si la célula guarda (por ejemplo, fabrica grasa) o quema (suelta grasa y fabrica cetonas) es una hormona: la insulina. Al final, Bikman da opiniones suyas sobre las estatinas y el cáncer, marcadas 🟡 y comparadas con los estudios.
+**En resumen:** esta clase explica cómo saca energía la célula. Toda comida (azúcar o grasa) se deshace paso a paso en la célula, y casi todo termina en las mitocondrias, donde el oxígeno ayuda a fabricar ATP, la "moneda" de energía del cuerpo. Al mismo tiempo, la célula también construye y guarda. Lo que más decide si la célula guarda (por ejemplo, fabrica grasa) o quema (libera grasa y fabrica cetonas) es una hormona: la insulina. Al final, Bikman da opiniones suyas sobre las estatinas y el cáncer, marcadas 🟡 y comparadas con los estudios.
 
 **Palabras de esta nota:**
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **CoQ10**: coenzima Q10, ayudante en la cadena de energía de las mitocondrias
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 - **NADH**: molécula que lleva la energía de la comida a las mitocondrias
 - **ADP**: difosfato de adenosina, el ATP ya "gastado"
-- **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
+- **LDL**: lipoproteína de baja densidad, el transportador del colesterol LDL ("malo")
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **TRT**: terapia de reemplazo de testosterona
 
@@ -21,21 +21,21 @@ Cada hormona, receptor y transportador que se estudia en las otras series de Bik
 
 ## Qué abarca el metabolismo — Metabolismo = deshacer + construir, con el ATP en medio
 El **metabolismo** es la suma de todas las reacciones de todas las células — cientos de miles de reacciones en billones de células. Es el *equilibrio* entre dos cosas, no solo "quemar cosas", como da a entender el uso común de la palabra. ✅
-- **Catabolismo:** deshacer cosas — suelta energía.
+- **Catabolismo:** deshacer cosas — libera energía.
 - **Anabolismo:** construir cosas (ácidos nucleicos, carbohidratos, proteínas, grasas) — gasta la energía que da el catabolismo.
 - **El ATP es el que está en medio de los dos** — trifosfato de adenosina, la "moneda" de la célula. Está hecho de un azúcar (ribosa) y una base de dos anillos (como los ácidos nucleicos), con **tres fosfatos** en la cola; al romper esas uniones llenas de energía, una enzima puede hacer un trabajo que si no, no podría. La célula "compra" todo con él: fabricar cosas, mover cosas al revés de como irían solas, las señales de los nervios, que el músculo se contraiga. ✅
-- **La comparación con el fuego:** una fogata usa combustible hecho de carbono más oxígeno y suelta CO₂ y calor. Una célula usa combustible hecho de carbono (carbohidrato o grasa) más oxígeno y suelta CO₂, un poco de calor y — la gran diferencia — **mucho ATP**. ✅
-- **De dónde viene la energía:** toda la energía viene, al final, del sol; las plantas toman el CO₂ del aire y lo convierten en uniones de carbono, y los animales se comen esas uniones. El ejercicio mental de Bikman: el combustible de tu cuerpo alguna vez fue CO₂ en el aire. ✅
+- **La comparación con el fuego:** una fogata usa combustible hecho de carbono más oxígeno y libera CO₂ y calor. Una célula usa combustible hecho de carbono (carbohidrato o grasa) más oxígeno y libera CO₂, un poco de calor y — la gran diferencia — **mucho ATP**. ✅
+- **De dónde viene la energía:** toda la energía viene, al final, del sol; las plantas toman el CO₂ del aire y lo convierten en uniones de carbono, y los animales se comen esas uniones. El ejercicio mental de Bikman: el combustible del cuerpo alguna vez fue CO₂ en el aire. ✅
 
 La clase recorre tres pasos en orden: **(1) deshacer los nutrientes → (2) el ciclo del citrato → (3) la cadena que mueve electrones + la ATP sintasa.**
 
-## Frases clave y datos para recordar (Clase 6)
+## Ideas clave (Clase 6)
 - **"Los animales no producen ácido láctico. No existe."** — producimos **lactato**; el término ácido láctico solo se usa para las bacterias. El viejo entrenador de atletismo que le echaba la culpa del ardor al "ácido láctico" se equivocaba de molécula *y* de causa. 🟡 Revisión de la evidencia: en el cuerpo, el ácido láctico está casi todo en forma de lactato, tanto en personas como en bacterias; lo útil es la química, no una división entre personas y bacterias.
 - **La insulina "manda por encima de todo"** — lo principal que hace es que la célula guarde energía, "siempre, siempre". Para entender cómo usa la célula la energía, hay que entender la insulina.
 - **El acetil-CoA es el punto donde se junta todo el uso de los nutrientes** que pasa por las mitocondrias — el azúcar, la grasa, las cetonas y el lactato terminan en él, y puede convertirse en cualquier otra cosa. 🟢 Con una excepción importante: las personas no podemos convertir el acetil-CoA en azúcar nuevo.
 - **Una vuelta del ciclo del citrato da unos 10 ATP** (a través del NADH y el FADH₂, más adelante) — así que una grasa de 18 carbonos, partida en 9 acetil-CoA, da unos **90 ATP solo del ciclo del citrato**. 🟢 Si se suman el NADH y el FADH₂ que da la misma beta-oxidación, la grasa completa de 18 carbonos da unos 120 ATP.
-- **La insulina como la "inyección de grasa"** — así le dicen a la insulina las personas con diabetes tipo 1: sin tratamiento, comen muchísimo y se van consumiendo; ya con insulina, comen menos y suben de grasa.
-- **"No estás quemando grasa en la célula de grasa"** — la lipólisis solo *saca* la grasa de la célula de grasa; quemarla (beta-oxidación) pasa en las mitocondrias de otras células.
+- **La insulina como la "inyección de grasa"** — así le dicen a la insulina las personas con diabetes tipo 1: sin tratamiento, comen mucho y se van consumiendo; ya con insulina, comen menos y suben de grasa.
+- **"No se está quemando grasa en la célula de grasa"** — la lipólisis solo *saca* la grasa de la célula de grasa; quemarla (beta-oxidación) pasa en las mitocondrias de otras células.
 - **Los carbohidratos de la comida no son un nutriente esencial** — el cuerpo puede fabricar toda el azúcar que necesita. 🟢 Revisión de la evidencia: en general es cierto, porque el hígado y los riñones pueden fabricar azúcar; lo recomendado en EE. UU., 130 g al día, se fijó según el azúcar que usa el cerebro al día (National Academies 2007).
 - **El oxígeno es el último que recibe los electrones y termina como agua** — agua que fabrica el cuerpo; así es como los camellos sacan buena parte de su agua de la grasa de sus jorobas. 🟡 No verificado y seguramente exagerado: quemar la grasa de la joroba sí da agua, pero respirar el oxígeno de más que se necesita para quemarla también hace perder agua, así que la joroba es sobre todo una reserva de energía.
 
@@ -43,10 +43,10 @@ La clase recorre tres pasos en orden: **(1) deshacer los nutrientes → (2) el c
 
 | Paso | Dónde | Qué entra | Qué sale | Principal punto de control |
 |---|---|---|---|---|
-| **1a. Glucólisis (quemar azúcar, primera parte)** | El líquido de la célula (citosol) | Glucosa (6 carbonos) | 2 piruvatos (3 carbonos), NADH (un cargador de electrones), un poco de ATP | Reacciones 1, 3, 9 (enzimas de un solo sentido) — la insulina las activa, el glucagón (la hormona contraria a la insulina) las apaga |
-| **1b. Sacar la grasa (lipólisis) → quemarla (beta-oxidación)** | Célula de grasa (sacarla); mitocondrias de cualquier célula (quemarla) | Triglicérido → ácidos grasos sueltos | Pedazos de acetil-CoA de 2 carbonos | La insulina cuida la gota de grasa; CAT1/CAT2 (las puertas de la grasa hacia la mitocondria) controlan la entrada a las mitocondrias |
+| **1a. Glucólisis (quemar azúcar, primera parte)** | El líquido de la célula (citosol) | Glucosa (6 carbonos) | 2 piruvatos (3 carbonos), NADH (un cargador de electrones), un poco de ATP | Reacciones 1, 3, 9 (enzimas de un solo sentido) — la insulina las activa, el glucagón (la hormona contraria a la insulina) las desactiva |
+| **1b. Sacar la grasa (lipólisis) → quemarla (beta-oxidación)** | Célula de grasa (sacarla); mitocondrias de cualquier célula (quemarla) | Triglicérido → ácidos grasos libres | Fragmentos de acetil-CoA de 2 carbonos | La insulina cuida la gota de grasa; CAT1/CAT2 (los transportadores de la grasa hacia la mitocondria) controlan la entrada a las mitocondrias |
 | **2. Ciclo del citrato** | El centro de la mitocondria | Acetil-CoA (2 carbonos) | 1 ATP, 3 NADH, 1 FADH₂ (otro cargador de electrones), 2 CO₂ por vuelta | Su propio producto (el citrato) frena a la citrato sintasa |
-| **3. Cadena que mueve electrones + ATP sintasa** | La cubierta de adentro de la mitocondria | NADH, FADH₂, oxígeno | ~2.5 ATP por NADH, ~1.5 por FADH₂; agua | Cuántos cargadores de electrones lleguen; el oxígeno como el último que los recibe |
+| **3. Cadena que mueve electrones + ATP sintasa** | La membrana de adentro de la mitocondria | NADH, FADH₂, oxígeno | ~2.5 ATP por NADH, ~1.5 por FADH₂; agua | Cuántos cargadores de electrones lleguen; el oxígeno como el último que los recibe |
 
 Bikman subraya que **el NADH y el FADH₂ no son ATP** — son cargadores de electrones llenos. Cada vez que una reacción fabrique uno, piénsalo como "ATP para después, y mucho". ✅
 
@@ -54,7 +54,7 @@ Bikman subraya que **el NADH y el FADH₂ no son ATP** — son cargadores de ele
 
 | Reacción | Qué pasa | Energía | Sentido |
 |---|---|---|---|
-| **1** | La glucocinasa/hexocinasa le pone un fosfato a la glucosa — la deja atrapada dentro de la célula y la manda a quemarse | Cuesta ATP (lo que se invierte al principio) | De un solo sentido |
+| **1** | La glucocinasa/hexocinasa le pone un fosfato a la glucosa — la deja atrapada dentro de la célula y la envía a quemarse | Cuesta ATP (lo que se invierte al principio) | De un solo sentido |
 | **2** | Un cambio pequeño de forma | Nada | De ida y vuelta |
 | **3** | Se le pone un segundo fosfato (segunda inversión) | Cuesta ATP | De un solo sentido |
 | **4** | La molécula de 6 carbonos se **parte en dos de 3 carbonos** — todo lo que sigue pasa doble. Termina la parte de preparación | Nada | De ida y vuelta |
@@ -73,34 +73,34 @@ Bikman subraya que **el NADH y el FADH₂ no son ATP** — son cargadores de ele
 - **Músculo en ejercicio muy fuerte** — necesita más de lo que el oxígeno alcanza a dar.
 - **Células de cáncer** — dependen casi solo de quemar azúcar sin oxígeno. 🟡 Bikman dice que el cáncer "odia" las mitocondrias; es algo que él subraya, y lo presenta como un tema que se sigue investigando. Revisión de la evidencia: la mayoría de las células de cáncer conservan mitocondrias que funcionan; el "efecto Warburg" es quemar mucha azúcar sin oxígeno aunque sí haya oxígeno, y se cree que les da materiales para crecer (Vander Heiden 2009).
 
-**Piruvato → mitocondrias:** necesita la **piruvato deshidrogenasa**, una enzima de varias partes que fabrica otro NADH y convierte el piruvato en **acetil-CoA**. Se apaga cuando las mitocondrias están "llenas" — demasiado acetil-CoA, ATP o NADH — y deja el lactato como única salida. ✅
+**Piruvato → mitocondrias:** necesita la **piruvato deshidrogenasa**, una enzima de varias partes que fabrica otro NADH y convierte el piruvato en **acetil-CoA**. Se desactiva cuando las mitocondrias están "llenas" — demasiado acetil-CoA, ATP o NADH — y deja el lactato como única salida. ✅
 
-## El lactato no es el malo — El ciclo de Cori
-- 🟡 El ardor en un músculo que trabaja muy fuerte se asocia con ese estado, pero no lo causa el lactato: lo mismo que fabrica lactato también rompe muchísimo ATP, y **cada ATP que se rompe suelta un hidrógeno suelto**, que vuelve ácida la zona e irrita las puntas de los nervios. Revisión de la evidencia: lo de los hidrógenos del ATP es una de las posturas en un debate publicado (Robergs 2004); en personas, las sensaciones de cansancio y dolor del músculo salieron de la acción conjunta de los hidrógenos, el lactato y el ATP, no de uno solo (Pollak 2014).
-- ✅ **El ciclo de Cori** (descubierto por el matrimonio Cori): el músculo o los glóbulos rojos sueltan lactato a la sangre → el hígado lo recoge → la **gluconeogénesis** (fabricar azúcar nueva) lo vuelve a convertir en glucosa.
+## El lactato no es el culpable — El ciclo de Cori
+- 🟡 El ardor en un músculo que trabaja muy fuerte se asocia con ese estado, pero no lo causa el lactato: lo mismo que fabrica lactato también rompe mucho ATP, y **cada ATP que se rompe libera un hidrógeno libre**, que vuelve ácida la zona e irrita las puntas de los nervios. Revisión de la evidencia: lo de los hidrógenos del ATP es una de las posturas en un debate publicado (Robergs 2004); en personas, las sensaciones de cansancio y dolor del músculo salieron de la acción conjunta de los hidrógenos, el lactato y el ATP, no de uno solo (Pollak 2014).
+- ✅ **El ciclo de Cori** (descubierto por el matrimonio Cori): el músculo o los glóbulos rojos liberan lactato a la sangre → el hígado lo recoge → la **gluconeogénesis** (fabricar azúcar nueva) lo vuelve a convertir en glucosa.
 - 🟢 Después de unas **24 horas sin comer**, el hígado tiene que fabricar de cero toda el azúcar de la sangre, y **el lactato es lo principal que usa como carbono** — "un hermoso reciclaje del metabolismo". Revisión de la evidencia: fabricar azúcar nueva dio el 64% del azúcar en las primeras 22 horas sin comer y el 96% hacia las 40 horas (Rothman 1991); los riñones también ayudan, y el glicerol y los aminoácidos también se usan, junto con el lactato.
 - 🟡 Lo que dice Bikman, que el lactato "no causa ningún problema para nada", lo dice con fuerza y sin matices en esta clase; tómalo como su postura, no como una regla general comprobada. Hoy el lactato se ve sobre todo como un combustible y una señal que va de un tejido a otro (Brooks 2018), aunque el lactato alto en la sangre sigue siendo una señal de enfermedad grave, como el choque (una caída peligrosa de la presión de la sangre).
 
 ## Fabricar azúcar nueva y la regla del "ciclo inútil"
 - Las tres enzimas de un solo sentido de la glucólisis (reacciones 1, 3, 9) son los **puntos de control**; para fabricar azúcar nueva se usan **enzimas de desvío** que les sacan la vuelta (tres pasos necesitan desvío). ✅
-- **Control al revés:** la insulina **activa** las tres enzimas de quemar azúcar y **apaga** las de desvío; el glucagón hace justo lo contrario. La insulina y el glucagón nunca están altos al mismo tiempo, así que la célula nunca recorre el camino en los dos sentidos a la vez. 🟡 Revisión de la evidencia: sí pueden estar altos juntos; en la diabetes mal controlada, el glucagón está alto cuando no debería aunque la insulina esté alta (Unger 2012).
+- **Control al revés:** la insulina **activa** las tres enzimas de quemar azúcar y **desactiva** las de desvío; el glucagón hace justo lo contrario. La insulina y el glucagón nunca están altos al mismo tiempo, así que la célula nunca recorre el camino en los dos sentidos a la vez. 🟡 Revisión de la evidencia: sí pueden estar altos juntos; en la diabetes mal controlada, el glucagón está alto cuando no debería aunque la insulina esté alta (Unger 2012).
 - Un ciclo que construye y deshace lo mismo al mismo tiempo es un **ciclo inútil** (fútil) — "la célula odia el desperdicio". ✅
 - Cómo está la energía de la célula también controla: mucho ATP frena las enzimas de quemar azúcar. ✅
-- 🟢 La lógica práctica: después de una comida con mucho almidón, la insulina sube y se quema azúcar; sin comer o comiendo pocos carbohidratos, el glucagón sube, el cuerpo pasa a quemar grasa, y el hígado fabrica la poquita azúcar que todavía necesitan las células sin mitocondrias (como los glóbulos rojos).
+- 🟢 La lógica práctica: después de una comida con mucho almidón, la insulina sube y se quema azúcar; sin comer o comiendo pocos carbohidratos, el glucagón sube, el cuerpo pasa a quemar grasa, y el hígado fabrica la poca azúcar que todavía necesitan las células sin mitocondrias (como los glóbulos rojos).
 
 ## Sacar la grasa → quemarla → acetil-CoA
-- **La célula de grasa:** una gota gigante de **triglicérido** (un esqueleto de glicerol más ácidos grasos) empuja el núcleo y las demás partes hacia la orilla. Una **sola capa de fosfolípidos** (colas hacia adentro, cabezas hacia afuera) cubre la gota y la protege. ✅
-- **Lipólisis** = unas enzimas (lipasas) sueltan ácidos grasos del triglicérido. Solo pasa cuando las hormonas les dicen a los fosfolípidos que la cuidan que "se hagan a un lado". **La insulina alta mantiene a los guardias en su lugar; con la insulina baja, se puede sacar la grasa.** ✅ 🟢 Para ser exactos, los "guardias" son proteínas como la perilipina-1, sobre la capa de fosfolípidos; las señales de tipo adrenalina las cambian para que trabajen las lipasas, y la insulina va en contra de esa señal (Lass 2011).
-- La célula de grasa **no tiene un nervio directo al músculo** — un músculo que trabaja cambia las hormonas del cuerpo, y esas hormonas le llevan la señal a la célula de grasa. ✅ 🟢 Revisión de la evidencia: la grasa sí tiene sus propios nervios del sistema de "alerta", que son una de las cosas que más hacen soltar la grasa (Bartness 2014).
-- **Tres destinos de un ácido graso suelto** cuando llega a una célula: (1) convertirse en **fosfolípidos** para las cubiertas; (2) **volver a armarse** como triglicérido — esto es lo que causa el **hígado graso** cuando las células de grasa con resistencia a la insulina dejan escapar grasa, y la mezcla de insulina alta y ácidos grasos sueltos altos le dice al hígado que la guarde; (3) **beta-oxidación** — quemarla de verdad. ✅ En personas con hígado graso, cerca del 59% de la grasa del hígado venía de ácidos grasos soltados por la grasa del cuerpo, 26% de grasa nueva fabricada en el hígado y 15% de la comida (Donnelly 2005).
-- **CAT1 y CAT2 (carnitina aciltransferasa; hoy se llaman CPT1 y CPT2, carnitina palmitoiltransferasa)**, en la cubierta de afuera y la de adentro de la mitocondria, meten los ácidos grasos; el que vuelve a salir es el que los carga, la carnitina. Es un punto de control. ✅
-- La **beta-oxidación** corta la cadena de carbono después del carbono beta, de dos en dos carbonos, y cada pedazo se vuelve **acetil-CoA** — la misma molécula en que se convierte el azúcar después de la piruvato deshidrogenasa. ✅
+- **La célula de grasa:** una gota gigante de **triglicérido** (un esqueleto de glicerol más ácidos grasos) empuja el núcleo y las demás partes hacia el borde. Una **sola capa de fosfolípidos** (colas hacia adentro, cabezas hacia afuera) cubre la gota y la protege. ✅
+- **Lipólisis** = unas enzimas (lipasas) liberan ácidos grasos del triglicérido. Solo pasa cuando las hormonas les dicen a los fosfolípidos que la cuidan que "se hagan a un lado". **La insulina alta mantiene a los guardias en su lugar; con la insulina baja, se puede sacar la grasa.** ✅ 🟢 Para ser exactos, los "guardias" son proteínas como la perilipina-1, sobre la capa de fosfolípidos; las señales de tipo adrenalina las cambian para que trabajen las lipasas, y la insulina va en contra de esa señal (Lass 2011).
+- La célula de grasa **no tiene un nervio directo al músculo** — un músculo que trabaja cambia las hormonas del cuerpo, y esas hormonas le llevan la señal a la célula de grasa. ✅ 🟢 Revisión de la evidencia: la grasa sí tiene sus propios nervios del sistema de "alerta", que son una de las cosas que más hacen liberar la grasa (Bartness 2014).
+- **Tres destinos de un ácido graso libre** cuando llega a una célula: (1) convertirse en **fosfolípidos** para las membranas; (2) **volver a armarse** como triglicérido — esto es lo que causa el **hígado graso** cuando las células de grasa con resistencia a la insulina dejan escapar grasa, y la mezcla de insulina alta y ácidos grasos libres altos le dice al hígado que la guarde; (3) **beta-oxidación** — quemarla de verdad. ✅ En personas con hígado graso, cerca del 59% de la grasa del hígado venía de ácidos grasos soltados por la grasa del cuerpo, 26% de grasa nueva fabricada en el hígado y 15% de la comida (Donnelly 2005).
+- **CAT1 y CAT2 (carnitina aciltransferasa; hoy se llaman CPT1 y CPT2, carnitina palmitoiltransferasa)**, en la membrana de afuera y la de adentro de la mitocondria, meten los ácidos grasos; el que vuelve a salir es el que los carga, la carnitina. Es un punto de control. ✅
+- La **beta-oxidación** corta la cadena de carbono después del carbono beta, de dos en dos carbonos, y cada fragmento se vuelve **acetil-CoA** — la misma molécula en que se convierte el azúcar después de la piruvato deshidrogenasa. ✅
 
 ## El ciclo del citrato (ciclo de Krebs)
 - Se llama así por **Sir Hans Krebs** (Premio Nobel); "ciclo del citrato" es más exacto porque **el citrato es la primera molécula que se forma**. Es "ciclo" porque sus piezas se usan una y otra vez, aunque no estén acomodadas en un círculo de verdad. ✅
 - **Todo** combustible que se quema con oxígeno (en la mitocondria) pasa por él — azúcar, grasa, **cetonas**, hasta **lactato** — casi siempre después de convertirse en acetil-CoA. ✅
 - **Por cada acetil-CoA, una vuelta completa da:** **1 ATP, 3 NADH, 1 FADH₂ y 2 CO₂.** ✅ Los dos CO₂ son los dos carbonos que entraron con el acetil-CoA (para ser exactos, los carbonos que salen en una vuelta vienen del oxalacetato, y los que entran salen en vueltas después); de aquí sale casi todo el CO₂ que sacamos al respirar.
-- **El círculo del CO₂:** sacamos CO₂ → las plantas lo toman → las plantas sueltan oxígeno → lo respiramos para la cadena que mueve electrones. ✅
+- **El círculo del CO₂:** sacamos CO₂ → las plantas lo toman → las plantas liberan oxígeno → lo respiramos para la cadena que mueve electrones. ✅
 
 ## El cruce de caminos — Fabricar grasa o fabricar cetonas (la insulina decide)
 La primera reacción (acetil-CoA → citrato, con la citrato sintasa) se frena cuando se junta mucho citrato. Entonces el acetil-CoA necesita otro destino:
@@ -114,13 +114,13 @@ La primera reacción (acetil-CoA → citrato, con la citrato sintasa) se frena c
 ✅ Una célula no "sabe" sola qué hacer — depende de señales de las hormonas que le cuentan cómo está todo el cuerpo, y aquí la señal que manda es la insulina.
 
 **El experimento sin insulina — diabetes tipo 1:**
-- ✅ Sin insulina no hay freno para sacar la grasa ni forma de fabricar grasa nueva: una persona puede comer muchísimo y aun así no subir de grasa. Las personas con diabetes tipo 1 sin tratamiento comen muchísimo, se van consumiendo, queman mucha energía y sacan cetonas por el aliento y la orina. También pierden mucha azúcar, y sus calorías, en la orina.
+- ✅ Sin insulina no hay freno para sacar la grasa ni forma de fabricar grasa nueva: una persona puede comer mucho y aun así no subir de grasa. Las personas con diabetes tipo 1 sin tratamiento comen mucho, se van consumiendo, queman mucha energía y sacan cetonas por el aliento y la orina. También pierden mucha azúcar, y sus calorías, en la orina.
 - ✅ Al empezar con la insulina, comen menos y empiezan a subir de grasa; de ahí lo de "inyecciones de grasa". También existe el trastorno de la alimentación **diabulimia** (dejar de ponerse insulina para mantenerse delgado). Causa azúcar sin control y **cetoacidosis** (un exceso peligroso de cetonas que vuelve ácida la sangre), **que claramente no es lo mismo que la cetosis por la dieta** (la de no comer o de una dieta cetogénica). Dejar de ponerse insulina se relacionó con cerca de tres veces más muertes en mujeres con diabetes tipo 1 (Goebel-Fabbri 2008).
 
 ## La cadena que mueve electrones y la fabricación de ATP con oxígeno
-- ✅ **El oxígeno jala electrones con muchísima fuerza** — más que casi cualquier otra cosa en la célula. Ese jalón es lo que mueve todo el sistema.
+- ✅ **El oxígeno atrae electrones con mucha fuerza** — más que casi cualquier otra cosa en la célula. Ese tirón es lo que mueve todo el sistema.
 - Bikman prefiere decir **"sistema" en vez de "cadena"** porque **el Complejo I y el Complejo II no están conectados**: el Complejo I toma electrones del **NADH**, el Complejo II toma electrones del **FADH₂** (su propio "depósito directo"). Los dos le pasan electrones a la **ubiquinona (CoQ10)**, que los lleva al **Complejo III** y luego (a través del citocromo c) al **Complejo IV**. ✅
-- **Bombeo de hidrógenos** (protones) al espacio entre las dos cubiertas de la mitocondria: Complejo I = 4, Complejo II = 0, Complejo III = 4, Complejo IV = 2 (la clase cambia el III por el IV; los totales no cambian). ✅
+- **Bombeo de hidrógenos** (protones) al espacio entre las dos membranas de la mitocondria: Complejo I = 4, Complejo II = 0, Complejo III = 4, Complejo IV = 2 (la clase cambia el III por el IV; los totales no cambian). ✅
 
 | De dónde vienen los electrones | Por dónde entran | Hidrógenos bombeados | Cuánto ATP da |
 |---|---|---|---|
@@ -128,34 +128,34 @@ La primera reacción (acetil-CoA → citrato, con la citrato sintasa) se frena c
 | **FADH₂** | Complejo II (se salta el I) | 0 + 4 + 2 = **6** | **~1.5 ATP** |
 
 - ✅ En el Complejo IV, el **oxígeno** por fin recibe los electrones — y agarra hidrógenos para quedar neutro en vez de volverse un **superóxido / una sustancia reactiva de oxígeno** dañina — y así se forma **agua**.
-- ✅ La **ATP sintasa** (Bikman no quiere llamarla "Complejo V") es el único camino por el que los hidrógenos regresan al centro de la mitocondria; **cada 4 hidrógenos que pasan por ella fabrican 1 ATP**, pegándole un fosfato suelto al ADP (el ATP ya gastado, con solo dos fosfatos). Por eso 10 hidrógenos ≈ 2.5 ATP y 6 ≈ 1.5. 🟢 Revisión de la evidencia: lo que se ha medido, unos 2.5 y 1.5, se sostiene (Hinkle 2005), pero la cuenta es distinta: en los mamíferos pasan unos 2.7 hidrógenos por la sintasa por cada ATP, más cerca de 1 más para meter el fosfato y sacar el ATP (Watt 2010). Además, algunos hidrógenos regresan sin fabricar ATP, y eso suelta calor.
+- ✅ La **ATP sintasa** (Bikman no quiere llamarla "Complejo V") es el único camino por el que los hidrógenos regresan al centro de la mitocondria; **cada 4 hidrógenos que pasan por ella fabrican 1 ATP**, añadiéndole un fosfato libre al ADP (el ATP ya gastado, con solo dos fosfatos). Por eso 10 hidrógenos ≈ 2.5 ATP y 6 ≈ 1.5. 🟢 Revisión de la evidencia: lo que se ha medido, unos 2.5 y 1.5, se sostiene (Hinkle 2005), pero la cuenta es distinta: en los mamíferos pasan unos 2.7 hidrógenos por la sintasa por cada ATP, más cerca de 1 más para meter el fosfato y sacar el ATP (Watt 2010). Además, algunos hidrógenos regresan sin fabricar ATP, y eso libera calor.
 - ✅ La cuenta de ATP por vuelta del ciclo del citrato: 3 × 2.5 + 1 × 1.5 + 1 = **10 ATP**.
 - **La CoQ10 sale del colesterol.** 🔴 (lo que dice Bikman) El colesterol se convierte en ubiquinona, el cargador de electrones. Si se fabrica menos colesterol, hay menos ubiquinona, y la cadena que mueve electrones sufre. Revisión de la evidencia: la CoQ10 no se fabrica a partir del colesterol. Los dos comparten la primera parte del mismo camino (el del mevalonato), y por eso las estatinas, que bloquean ese camino, también bajan la CoQ10 (Littarru 2007).
 
 ## Las plantas al revés — Cloroplasto y mitocondria
 - Las mitocondrias son largas como hilos ("mitos" = hilo; las formas de frijol de los libros son cortes de un hilo). Los cloroplastos parecen **lentes de contacto apilados**. Las células de las plantas también tienen algunas mitocondrias, pero además cloroplastos. ✅
-- El cloroplasto hace lo contrario, como en un espejo: toma **CO₂ más la energía del sol** y une carbonos en cadenas, soltando oxígeno. Los dos sistemas se equilibran entre sí. ✅
+- El cloroplasto hace lo contrario, como en un espejo: toma **CO₂ más la energía del sol** y une carbonos en cadenas, liberando oxígeno. Los dos sistemas se equilibran entre sí. ✅
 - 🟡 Bikman agrega que el aumento del CO₂ está haciendo que las plantas "florezcan" porque el CO₂ es combustible para las plantas; es un comentario de paso que no explica más. 🟢 Revisión de la evidencia: los datos de satélite muestran que el planeta se ha vuelto bastante más verde desde los años ochenta, y cerca del 70% se atribuye a que el CO₂ "abona" a las plantas (Zhu 2016).
 
 ## Lo que se agregó en las preguntas — Las estatinas y cuánto azúcar usa el cáncer
-**Estatinas:** frenan la **HMG-CoA reductasa**, la enzima que fabrica el colesterol; todas las células pueden fabricar colesterol, así que el colesterol de la comida no decide el colesterol de la sangre. 🟡 Revisión de la evidencia: el efecto es pequeño pero real; la mayoría de los estudios relacionan comer más colesterol del promedio de hoy con un LDL más alto (Carson 2020). Según Bikman, las consecuencias incluyen dolor o daño en los músculos (seguramente por daño a las mitocondrias por falta de ubiquinona), posibles efectos en el corazón y menos hormonas sexuales; por eso dice que quien toma estatinas también debería tomar CoQ10. 🟡 Son posturas de Bikman; la clase no mide ninguna. Revisión de la evidencia: en estudios en que la gente no sabía qué tomaba, con unas 155,000 personas, las estatinas causaron un poco más de dolor muscular, casi siempre leve, durante el primer año (unos 11 casos de más por cada 1,000 personas al año), y más del 90% de los síntomas musculares reportados con estatinas no los causaba la medicina (CTT 2022). Los análisis sobre la CoQ10 para los síntomas musculares por estatinas no coinciden (sin beneficio en Banach 2015; algo de beneficio en Qu 2018). Las estatinas bajaron la testosterona unos 0.66 nmol/L (una unidad para medirla en la sangre) en hombres (Schooling 2013).
+**Estatinas:** frenan la **HMG-CoA reductasa**, la enzima que fabrica el colesterol; todas las células pueden fabricar colesterol, así que el colesterol de la comida no decide el colesterol de la sangre. 🟡 Revisión de la evidencia: el efecto es pequeño pero real; la mayoría de los estudios relacionan comer más colesterol del promedio de hoy con un LDL más alto (Carson 2020). Según Bikman, las consecuencias incluyen dolor o daño en los músculos (seguramente por daño a las mitocondrias por falta de ubiquinona), posibles efectos en el corazón y menos hormonas sexuales; por eso dice que quien toma estatinas también debería tomar CoQ10. 🟡 Son posturas de Bikman; la clase no mide ninguna. Revisión de la evidencia: en estudios en que los participantes no sabían qué tomaban, con unas 155,000 personas, las estatinas causaron un poco más de dolor muscular, casi siempre leve, durante el primer año (unos 11 casos de más por cada 1,000 personas al año), y más del 90% de los síntomas musculares reportados con estatinas no los causaba la medicina (CTT 2022). Los análisis sobre la CoQ10 para los síntomas musculares por estatinas no coinciden (sin beneficio en Banach 2015; algo de beneficio en Qu 2018). Las estatinas bajaron la testosterona unos 0.66 nmol/L (una unidad para medirla en la sangre) en hombres (Schooling 2013).
 - 🟡 **Su propio artículo:** el LDL por sí solo no predecía si las estatinas servían — en personas con LDL alto, las estatinas parecían ayudar solo si **los triglicéridos también estaban altos**. Dice que las personas con dietas bajas en carbohidratos, cetogénicas o solo de carne pueden tener el LDL alto con los triglicéridos bajos y no sacar ningún beneficio. El artículo es una revisión de estudios de Diamond, Bikman y Mason (Diamond 2022). Revisión de la evidencia: los grandes análisis de estudios muestran que cada vez que el LDL baja 1 mmol/L, los problemas graves de las arterias bajan algo más de una quinta parte (CTT 2010); ningún estudio ha probado las estatinas justo en personas con dietas bajas en carbohidratos.
 - 🟡 También dice que el LDL alto es algo que se mantiene en las personas que viven mucho. Vale la pena tomarlo como algo por revisar, no como una conclusión. Revisión de la evidencia: una revisión encontró que el LDL alto iba con menos muertes en mayores de 60 años (Ravnskov 2016), pero en esos grupos puede pasar que la enfermedad sea la que baja el colesterol (no al revés); en un gran grupo de Copenhague, un LDL más alto subió el riesgo de infarto en personas de 70 a 100 años (Mortensen 2020).
 
 **El cáncer y el azúcar:** no importa de dónde venga el azúcar (que la fabrique el hígado o que venga de la comida). ✅ Las células de cáncer usan azúcar **unas 200 veces más rápido de lo normal** (en eso se basan los estudios PET, un tipo de escáner que usa azúcar marcada para encontrar tumores) 🟡. Lo de 200 veces no está verificado; cuánta azúcar toman los tumores en el PET cambia mucho según el tipo de tumor. Bikman describe el **"índice azúcar-cetonas" de Thomas Seyfried** — buscar que el azúcar y las cetonas estén más o menos 1 a 1 — con reportes de tumores que se achican en algunos cánceres del cerebro como el glioblastoma y de quimioterapia que funciona mejor. 🟡 El profesor lo presenta como algo nuevo que se está viendo, no como recomendación médica. Revisión de la evidencia: el índice azúcar-cetonas viene del grupo de Seyfried; una revisión de 2026 sobre dietas cetogénicas en gliomas (tumores del cerebro) encontró que los dos estudios con sorteo al azar no mostraron diferencias en cuánto vivían las personas y concluyó que el beneficio no está demostrado (Persiani 2026).
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Metabolismo" quiere decir solo quemar calorías: es el equilibrio entre deshacer **y** construir, unidos por el ATP.
-- 🔴 "El ácido láctico se junta en el músculo y causa el ardor": los animales fabricamos **lactato**, y el ardor va con el ATP que se rompe y la acidez por el hidrógeno que se suelta, no con el lactato.
-- 🔴 "Sacar la grasa es quemar grasa": la lipólisis solo suelta ácidos grasos; lo que quema la grasa es la **beta-oxidación en las mitocondrias**.
+- 🔴 "El ácido láctico se junta en el músculo y causa el ardor": los animales fabricamos **lactato**, y el ardor va con el ATP que se rompe y la acidez por el hidrógeno que se libera, no con el lactato.
+- 🔴 "Sacar la grasa es quemar grasa": la lipólisis solo libera ácidos grasos; lo que quema la grasa es la **beta-oxidación en las mitocondrias**.
 - 🔴 "Las calorías de más hacen grasa sin importar las hormonas": sin insulina, guardar grasa es imposible por mucho que se coma; **la insulina decide si se fabrica grasa o cetonas**.
 - 🔴 "La cetoacidosis y la cetosis son lo mismo": la cetoacidosis (diabetes tipo 1 sin control) no es la cetosis por la dieta.
 - 🔴 "La cadena que mueve electrones es una cadena en línea recta": los Complejos I y II reciben electrones cada uno por su lado, del NADH y del FADH₂.
 
-## Conclusión práctica
-Que tus células estén construyendo o quemando depende de una señal en la que puedes influir: la insulina. Insulina alta: guardar, fabricar grasa, no dejar que la grasa entre a las mitocondrias. Insulina baja: soltar la grasa, quemarla, fabricar cetonas.
+## En la práctica
+Que las células estén construyendo o quemando depende de una señal en la que puedes influir: la insulina. Insulina alta: guardar, fabricar grasa, no dejar que la grasa entre a las mitocondrias. Insulina baja: liberar la grasa, quemarla, fabricar cetonas.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Si el acetil-CoA puede convertirse en grasa nueva o en cetonas, ¿qué decide el camino que toma?**
 A. La célula sola se da cuenta de cuánta grasa tiene guardada y decide
 B. \* El nivel de insulina del cuerpo: la insulina alta empuja a fabricar grasa (el citrato sale de las mitocondrias y se vuelve a armar como grasa, y la CAT1/CAT2 quedan bloqueadas), mientras que la insulina baja empuja a fabricar cetonas
@@ -176,9 +176,9 @@ C. Los dos dan exactamente 1 ATP
 
 **4. Si el lactato no es ácido láctico, ¿qué frase explica mejor el "ardor" en un músculo que trabaja muy fuerte?**
 A. El ácido láctico se junta y hay que sacarlo
-B. \* Cuando el músculo pide tanto, se fabrica lactato y al mismo tiempo se rompe muchísimo ATP, que suelta hidrógeno que vuelve ácida la zona e irrita los nervios — el lactato se asocia con el ardor, pero no lo causa
+B. \* Cuando el músculo pide tanto, se fabrica lactato y al mismo tiempo se rompe mucho ATP, que libera hidrógeno que vuelve ácida la zona e irrita los nervios — el lactato se asocia con el ardor, pero no lo causa
 C. El lactato es una sustancia tóxica que daña las puntas de los nervios
-*Por qué B: Bikman presenta el lactato como un combustible que el hígado recicla con el ciclo de Cori; el dolor viene del hidrógeno que se suelta al romperse el ATP.*
+*Por qué B: Bikman presenta el lactato como un combustible que el hígado recicla con el ciclo de Cori; el dolor viene del hidrógeno que se libera al romperse el ATP.*
 
 **La idea para recordar: la célula convierte la comida en ATP con ayuda del oxígeno, y la insulina decide si guarda energía o la quema.**
 

@@ -23,7 +23,7 @@ This is the "how does food actually become fuel" lecture. Each of the three main
 ## The Framework — Four Questions at Every Stop
 Bikman walks down the tube from top to bottom and asks the same four questions at each part: **motility** (how it moves food), **secretion** (what the wall releases), **digestion** (breaking big molecules into small ones), and **absorption** (moving small molecules into the body). ✅ Digestion and absorption are different events: you can cut a molecule up without moving anything into the blood.
 
-## Punchlines & Quotable Facts (Lecture 5)
+## Key points (Lecture 5)
 - **"Most digestion... is happening in the small intestine, not because of the small intestine itself, but because of what's connected to it."** He says the intestinal wall releases no digestive enzymes of its own (only enterokinase); the pancreas and liver do the work. ✅ Correction: the pancreas and bile do most of the work, but the intestine's brush border (its finger-like surface) also carries its own enzymes (lactase, sucrase-isomaltase, maltase and peptidases) that finish digesting carbohydrate and protein (Guyton & Hall).
 - **The human stomach's acidity is about pH 2.** Bikman places it near a wolf's, just short of scavengers, and reads that as a clue about what humans are built to eat. 🟡 His interpretation, not a measured result. 🟢 Evidence check: a review comparing animals puts the human fasting stomach at about pH 1.5, more acidic than most meat-eaters and closest to animals that eat carrion. Its authors read the high acidity as a filter against germs in food (Beasley 2015).
 - **"You will not release bile salts unless you eat fat."** Bile also boosts the protein-cutting enzymes (proteases), so protein eaten with fat is digested better than protein alone. 🟢 Evidence check: fat is the strongest trigger for the gallbladder to empty (through a gut hormone called CCK), but protein also releases CCK and empties the gallbladder (Guyton & Hall). The effect on proteases was shown in lab experiments (Gass 2007).
@@ -81,7 +81,7 @@ Bikman walks down the tube from top to bottom and asks the same four questions a
 
 | Nutrient | Form absorbed | How | Where it goes |
 | --- | --- | --- | --- |
-| **Glucose** | Glucose | SGLT1, a door that moves sodium and glucose together (glucose rides along with sodium) | Blood capillary, then portal vein, then liver |
+| **Glucose** | Glucose | SGLT1, a transporter that moves sodium and glucose together (glucose rides along with sodium) | Blood capillary, then portal vein, then liver |
 | **Fructose** (fruit sugar) | Fructose | GLUT5 (only for fructose; glucose does not use it despite the name) | Blood capillary |
 | **Protein** | Amino acids, pieces of two or three | Moves together with sodium or hydrogen; larger pieces carried through in bubbles (transcytosis) | Blood capillary |
 | **Long-chain fat** | Fatty acids plus monoglyceride | Pass freely through the membrane, are **rebuilt into triglyceride** inside the cell, then packed with cholesterol and protein into a **chylomicron** (a fat-carrying bubble) | **Lacteal (lymph)**, then the blood where the lymph joins it |
@@ -93,22 +93,22 @@ Bikman walks down the tube from top to bottom and asks the same four questions a
 - **The ketone link:** because medium- and short-chain fats go straight to the liver and cannot be stored, the liver burns them fast enough to make ketones. ✅ for medium-chain fats (St-Onge & Jones 2002; Vandenberghe 2017). 🟡 "Cannot be stored" overstates it: they are mostly burned quickly, but not only burned.
 
 ## Incretins and GLP-1 — Why Gastric Bypass Improved Diabetes So Fast
-- **The discovery:** in Roux-en-Y patients, type 2 diabetes improved almost immediately, even while the patients were still obese, and blood tests showed big changes in small-intestine hormones called **incretins**. ✅ for what doctors observed (Pories 1995; le Roux 2006). 🔴 The incretins themselves were discovered earlier, outside bypass patients (see the Punchlines check).
+- **The discovery:** in Roux-en-Y patients, type 2 diabetes improved almost immediately, even while the patients were still obese, and blood tests showed big changes in small-intestine hormones called **incretins**. ✅ for what doctors observed (Pories 1995; le Roux 2006). 🔴 The incretins themselves were discovered earlier, outside bypass patients (see the check under Key points).
 - **What GLP-1 (glucagon-like peptide-1) does:** increases fat burning and fat release; switches on the brain's fullness centers; **slows the gut's squeezing waves**; and **blocks glucagon**, which lowers blood sugar. ✅ 🟢 Evidence check: GLP-1's defining job, not named here, is boosting insulin release when blood sugar is high. Direct effects on fat burning and fat release in humans are uncertain (Drucker 2018).
 - **Weight-loss drugs (GLP-1 agonists, drugs that copy GLP-1):** first used at lower doses for the glucagon effect and diabetes. Weight loss was noticed, so, he says, doses were raised roughly five-fold. 🟡 Evidence check: the first obesity doses were about 1.2–2.4 times the diabetes doses (liraglutide 1.8 → 3.0 mg daily, Pi-Sunyer 2015; semaglutide 1–2 → 2.4 mg weekly, Wilding 2021). Only the 7.2 mg weekly semaglutide dose approved by the FDA in March 2026 is several times higher (AP 2026).
 - **The downside Bikman highlights:** the gut's movement can be nearly paralyzed. Food may sit in the stomach up to ~24 hours (against a normal 4–5), causing foul burping. In rare cases the gut "freezes" completely, which he calls potentially deadly within days. 🟡 Strong claims with no rates or sources given in the lecture; check before relying on them. 🟢 Evidence check: a large database study found higher risks of a paralyzed stomach (gastroparesis), bowel blockage and inflamed pancreas (pancreatitis) with GLP-1 drugs used for weight loss, though the actual risks were low (Sodhi 2023). The 24-hour figure and "deadly within days" are not confirmed.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking digestive enzymes come from the intestinal wall: the small intestine releases only enterokinase (✅ correction: it also has brush-border enzymes that finish digestion). The pancreas, the liver (bile) and the saliva and stomach supply the digestive machinery.
 - 🔴 Thinking digestion and absorption are the same thing: the mouth and stomach digest but absorb nothing; absorption is basically a small-intestine event (plus water in the colon).
 - 🔴 Thinking all fat in food enters the blood like sugar and protein: long-chain fat goes by chylomicron into the lymph; only medium- and short-chain fat takes the direct blood-to-liver route.
 - 🔴 Thinking fat is the enemy of digestion: fat triggers bile release, bile helps digest protein too, and (according to Bikman) regular emptying of the gallbladder guards against gallstones.
-- 🔴 Thinking GLUT5 absorbs glucose: despite the name it only carries fructose; glucose enters through the sodium-glucose door.
+- 🔴 Thinking GLUT5 absorbs glucose: despite the name it only carries fructose; glucose enters through the sodium-glucose transporter.
 
-## Practical Takeaway
+## In practice
 Eat protein with its natural fat, see bile as part of how fat is digested rather than a nuisance, and understand that the intestine sends nutrients by different roads: sugar and protein reach the liver through the portal vein, while long-chain fat arrives later through the lymph. For any gut-hormone drug or weight-loss surgery, the key question is what happens to the gut's movement and to the duodenum, since that is where digestion and absorption are concentrated.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A person eats a meal of pure lean protein, or the same protein with its natural fat. According to this lecture, what might differ and why?**
 A. Nothing differs; bile plays no part in digesting protein
 B. Fat is needed to switch on pepsin in the stomach
@@ -133,7 +133,7 @@ B. GLP-1 drugs speed up the gut's squeezing waves, which is why they cause diarr
 C. \* Bypass removes the part of the stomach that makes intrinsic factor (so B12 injections are needed) and reroutes the gut, revealing gut-hormone changes such as GLP-1, which slows gut movement, boosts fullness and lowers glucagon
 *Why C: the lecture links (1) the loss of parietal cells and intrinsic factor, and (2) the discovery of incretins in these patients. GLP-1 slows the gut rather than speeding it up, and nothing in the lecture says bypass patients absorb more glucose.*
 
-**The point to remember: most digestion happens in the small intestine thanks to the pancreas and liver, and sugar, protein and fat each take their own road into the body.**
+**The point to remember: most digestion happens in the small intestine thanks to the pancreas and liver, and sugar, protein and fat each their own route into the body.**
 
 ---
 **References:**

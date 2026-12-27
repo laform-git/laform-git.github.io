@@ -26,7 +26,7 @@
 ## Why This Matters
 This chapter gives the actual cell-level mechanism behind testosterone production (Leydig cells in the testes responding to LH, a pituitary hormone), what happens to testosterone after it is made (it can be turned into DHT or estradiol), and a specific, cited study on how dietary fat directly affects testosterone levels.
 
-## Punchlines & Quotable Facts (Lecture 5)
+## Key points (Lecture 5)
 - **"The default setting is female... in structure and even content of the gonad, but not in function."** The central idea of the whole lecture.
 - **A 2005 study: men eating less fat saw testosterone drop 12% within weeks; a 2016 study found sperm movement and function also dropped on low-fat diets.** Directly cited human data. 🟢 Evidence check: the 2005 study (39 men, 8 weeks on a low-fat, high-fiber diet) found about 12% lower male hormones (androgens) (Wang 2005), and a review of 6 intervention studies confirmed lower total and free testosterone on low-fat diets (Whittaker 2021). The 2016 sperm study could not be identified.
 - **"Puberty is determined by a pulse."** It is not the level of GnRH (the brain's signal to the pituitary) but its pulsing rhythm that actually starts puberty.
@@ -38,7 +38,7 @@ This chapter gives the actual cell-level mechanism behind testosterone productio
 ## How Sex Develops — Chromosomes, Then Gonads, Then Body
 **Three levels of "sex" (Bikman's own terms; he uses sex as the biological term, not gender):**
 1. **Chromosomal sex:** XY or XX.
-2. **Gonadal sex:** decided by the SRY gene on the Y chromosome, which carries the recipe for testis-determining factor (TDF). If it is present, the gonads become testes (with Leydig and Sertoli cells). If it is absent, the gonad, which can go either way, defaults to an ovary (with theca and granulosa cells). ✅ 🟡 Evidence check: "default" is a simplification. Building and keeping an ovary are active, gene-driven processes (for example the gene FOXL2; removing it turns adult mouse ovaries into testis-like tissue; Uhlenhaut 2009).
+2. **Gonadal sex:** decided by the SRY gene on the Y chromosome, which carries the code for testis-determining factor (TDF). If it is present, the gonads become testes (with Leydig and Sertoli cells). If it is absent, the gonad, which can go either way, defaults to an ovary (with theca and granulosa cells). ✅ 🟡 Evidence check: "default" is a simplification. Building and keeping an ovary are active, gene-driven processes (for example the gene FOXL2; removing it turns adult mouse ovaries into testis-like tissue; Uhlenhaut 2009).
 3. **Phenotypic sex:** the actual body structures, decided by which hormones the gonads then make.
 
 **Internal structures: two sets of ducts are present in every unborn baby:**
@@ -142,16 +142,16 @@ This chapter gives the actual cell-level mechanism behind testosterone productio
 - The rarest condition discussed: a single gonad containing a marbled mix of testis tissue (Leydig and Sertoli cells) and ovary tissue (theca and granulosa cells).
 - Bikman notes clearly: there is no recorded case of a person producing both working sperm and working eggs. Only one egg- or sperm-making pathway ever actually works, even when both cell types are present, and it is most often the female one (the XX chromosome pattern is the most common in these cases). ✅
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking growth hormone directly builds muscle or height: IGF-1 (which GH tells the liver to make) is the main direct driver; a 2003 controlled study found GH injections alone did not increase muscle size or strength in weightlifters.
 - 🔴 Thinking puberty starts because GnRH "turns up" to a higher level: it is specifically the switch to a pulsing pattern that matters, not the amount.
 - 🔴 Thinking testosterone acts the same everywhere: its effects depend heavily on whether it is turned into DHT (by 5-alpha reductase) or estradiol (by aromatase) in each tissue. The same hormone has different effects depending on which change happens.
 - 🔴 Thinking low-fat diets are harmless for testosterone: cited human studies show a measurable, fairly fast drop in testosterone on lower-fat diets.
 
-## Practical Takeaway
+## In practice
 Male development needs active hormone signals on top of a female default; puberty depends on the rhythm of a brain signal and on leptin; and very low-fat eating has been linked to lower testosterone.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Growth hormone's role is mainly to release fuel (supporting IGF-1-driven growth) rather than to build muscle directly. What does the 2003 weightlifter study suggest about extra GH for adults who want more muscle?**
 A. Extra GH is definitely the most effective muscle-building treatment available
 B. \* The cited controlled study found no measurable gain in muscle size or strength from GH injections alone, suggesting that GH's role in adult muscle growth is more supportive (releasing fuel) than direct, and that claims of GH as a main muscle builder are not well supported by this study

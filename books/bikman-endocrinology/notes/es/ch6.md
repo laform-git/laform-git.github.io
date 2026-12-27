@@ -21,7 +21,7 @@
 ## Por qué importa
 Este capítulo da la explicación completa de cómo funciona el SOP (síndrome de ovario poliquístico), según Bikman (la insulina bloqueando la aromatasa), con un estudio de una dieta baja en carbohidratos. También explica el ciclo menstrual, el embarazo, la menopausia y la testosterona baja en el hombre.
 
-## Frases clave y datos para recordar (Clase 6)
+## Ideas clave (Clase 6)
 - **"Un cuarteto de barbería" (la reproducción del hombre) frente a "una orquesta de 200 músicos" (la de la mujer).** Así compara Bikman lo complicado de cada una.
 - **"Quizá algunas personas necesiten más testosterona, pero en el hombre promedio, la falta de testosterona no es el problema. Es la grasa de más."** Un desafío directo a la publicidad de la "testosterona baja".
 - **Poner tejido de ovario humano con insulina aumenta unas 13 veces la testosterona que produce**, según Bikman. Dice que no es porque fabrique más hormona, sino porque la insulina bloquea la conversión (por la aromatasa) que la habría vuelto estradiol. 🔴 Revisión de la evidencia: las revisiones más serias describen lo contrario: la insulina actúa como una "ayudante" de la LH que hace que el ovario fabrique más hormonas masculinas (en las células de la teca) y baja la SHBG, y así sube la testosterona libre (Diamanti-Kandarakis 2012; Rosenfield 2016). El experimento exacto de "unas 13 veces por bloqueo de la aromatasa" no se pudo comprobar.
@@ -37,7 +37,7 @@ Este capítulo da la explicación completa de cómo funciona el SOP (síndrome d
 
 ## El ciclo menstrual — dos ciclos que van juntos
 **Lo que pasa en el ovario:**
-- **Primera mitad (días 1 a 14, aprox.):** crece un folículo (la bolsita donde madura el óvulo), y sus células de la granulosa fabrican cada vez más estradiol. ✅
+- **Primera mitad (días 1 a 14, aprox.):** crece un folículo (la estructura donde madura el óvulo), y sus células de la granulosa fabrican cada vez más estradiol. ✅
 - **El cambio de freno a acelerador:** cuando el estradiol se mantiene alto unas 36 a 48 horas, deja de frenar la GnRH y la LH y empieza a *impulsarlas*. Eso produce la **subida brusca de LH**, el momento decisivo del ciclo. ✅ (Es un ejemplo real de la "retroalimentación positiva", la categoría rara del Cap. 1.)
 - **Subida de LH → unas sustancias llamadas prostaglandinas → adelgazan la pared del folículo → sale el óvulo (ovulación).**
 - **Segunda mitad (días 14 a 28, aprox.):** el folículo roto se convierte en el **cuerpo lúteo**, que fabrica estradiol alto Y (por primera vez en el ciclo) progesterona alta. La progesterona frena fuertemente la LH y la FSH, y así no se forman nuevos folículos a mitad del ciclo. ✅
@@ -52,18 +52,18 @@ Este capítulo da la explicación completa de cómo funciona el SOP (síndrome d
 
 ## Embarazo — las hormonas de la placenta toman el mando
 - **El óvulo se fecunda en la trompa**, no en el útero; luego viaja al útero empujado por las contracciones de la trompa. Si eso falla, se produce un embarazo fuera del útero (ectópico), una verdadera emergencia médica. ✅
-- **La progesterona hace que el embrión se pegue al útero**: manda señales para que el embrión se abra paso y se adhiera, y hace crecer vasos nuevos en ese lugar (con un factor llamado VEGF, que hace crecer vasos). ✅
+- **La progesterona hace que el embrión se implante en el útero**: envía señales para que el embrión se abra paso y se adhiera, y hace crecer vasos nuevos en ese lugar (con un factor llamado VEGF, que hace crecer vasos). ✅
 - **El corion** (las capas que se forman alrededor del embrión, llamadas citotrofoblasto y sincitiotrofoblasto) fabrica sus propias señales, como un pequeño hipotálamo:
     - **hCG (gonadotropina coriónica humana):** sube de golpe al principio y luego baja a un nivel más bajo y estable. Su trabajo es **salvar al cuerpo lúteo**, alargando su vida de ~2 semanas a ~7 a 10 semanas, hasta que la placenta madura lo suficiente para fabricar estradiol y progesterona por sí misma. ✅ (Es la hormona que detectan las pruebas de embarazo.)
-    - **Lactógeno placentario humano (hCS, una hormona de la placenta):** sube y se queda alto todo el embarazo. Hace crecer las glándulas del pecho (parecido a la prolactina) Y causa una resistencia a la insulina leve en la madre, probablemente para mandar más azúcar a la placenta y al bebé en vez de a los tejidos de la madre. ✅
+    - **Lactógeno placentario humano (hCS, una hormona de la placenta):** sube y se queda alto todo el embarazo. Hace crecer las glándulas del pecho (parecido a la prolactina) Y causa una resistencia a la insulina leve en la madre, probablemente para enviar más azúcar a la placenta y al bebé en vez de a los tejidos de la madre. ✅
     - **Hormona del crecimiento de la placenta:** durante el embarazo, la placenta se vuelve la fuente *principal* de hormona del crecimiento en la sangre de la madre, más que su propia hipófisis. ✅
 - **Dieta de hCG:** parece no ser mejor que un placebo; si tiene algún efecto, sería solo por las náuseas (la hCG no debería estar fuera del embarazo), que hacen comer menos. 🟡 (Sin beneficio frente al placebo: Lijesen 1995; lo de las náuseas es especulación.)
 
 ## Parto
-- Según Bikman, empieza sobre todo por la presión del bebé que crece contra el cuello del útero → eso hace salir oxitocina. ✅ 🟡 Revisión de la evidencia: que el estiramiento del cuello del útero suelte oxitocina como reflejo es cierto (el reflejo de Ferguson), pero todavía no se entiende del todo qué inicia el parto en las personas: participan la CRH de la placenta (la misma señal del estrés, hecha aquí por la placenta), una baja en el efecto de la progesterona, las prostaglandinas y la inflamación.
+- Según Bikman, empieza sobre todo por la presión del bebé que crece contra el cuello del útero → eso hace salir oxitocina. ✅ 🟡 Revisión de la evidencia: que el estiramiento del cuello del útero libere oxitocina como reflejo es cierto (el reflejo de Ferguson), pero todavía no se entiende del todo qué inicia el parto en las personas: participan la CRH de la placenta (la misma señal del estrés, hecha aquí por la placenta), una baja en el efecto de la progesterona, las prostaglandinas y la inflamación.
 - **El estradiol prepara el músculo del útero (miometrio)** llenándolo de receptores de oxitocina durante el embarazo, así que el útero le hace cada vez más caso a la oxitocina al acercarse el parto. ✅
 - **Oxitocina → receptor GPCR → entra calcio → se contrae el músculo del útero.** Es el mismo principio del calcio y la contracción del Cap. 4.
-- La **relaxina** (fabricada por la placenta, según Bikman) hace lo contrario, pero en el cuello del útero: lo relaja con óxido nítrico, para que se abra mientras el cuerpo del útero se contrae. ✅ 🟡 Revisión de la evidencia: en el embarazo humano, la relaxina de la sangre viene sobre todo del cuerpo lúteo, y no está claro qué papel tiene en ablandar el cuello del útero; lo central para ablandarlo son las prostaglandinas. Es una pareja de efectos de verdad elegante: apretar aquí, aflojar allá, al mismo tiempo.
+- La **relaxina** (fabricada por la placenta, según Bikman) hace lo contrario, pero en el cuello del útero: lo relaja con óxido nítrico, para que se abra mientras el cuerpo del útero se contrae. ✅ 🟡 Revisión de la evidencia: en el embarazo humano, la relaxina de la sangre viene sobre todo del cuerpo lúteo, y no está claro qué papel tiene en ablandar el cuello del útero; lo central para ablandarlo son las prostaglandinas. Es una pareja de efectos de verdad elegante: contraer aquí, relajar allá, al mismo tiempo.
 
 ## Lactancia
 - **Prolactina:** fabrica la leche. Pone a quemar grasa de la madre (para pasarla a la leche) y activa las células que deshacen hueso, los osteoclastos (para pasar calcio de la madre a la leche; 🟡 la salida de calcio del hueso al dar pecho la empujan sobre todo una sustancia que fabrica el propio pecho, la PTHrP (parecida a la hormona de las paratiroides, que saca calcio del hueso), y los estrógenos bajos — Kovacs 2016). Además **frena la GnRH**; por eso dar pecho suele detener la ovulación y la regla (un anticonceptivo natural por hormonas, aunque no se considera del todo confiable). ✅
@@ -82,7 +82,7 @@ Este capítulo da la explicación completa de cómo funciona el SOP (síndrome d
 - **Un factor secundario (que se menciona menos):** sustancias artificiales del ambiente que imitan a los estrógenos (algunos plásticos y algunos detergentes). 🟡
 
 ## Testosterona baja en el hombre
-**Lo que dice la publicidad de la "testosterona baja":** la testosterona baja te hace engordar → compra testosterona para arreglarlo.
+**Lo que dice la publicidad de la "testosterona baja":** la testosterona baja favorece el aumento de grasa → compra testosterona para arreglarlo.
 
 **La respuesta de Bikman, dicha directamente:** en el hombre *promedio* de hoy, los testículos muchas veces fabrican una cantidad de testosterona perfectamente normal; el problema es que la grasa de más tiene aromatasa y convierte esa testosterona en estradiol antes de que pueda actuar. 🟡 Revisión de la evidencia: la obesidad es lo que más se asocia con la testosterona baja en los hombres, y bajar de peso la sube en proporción a lo que se baja (Corona 2013). Pero las causas principales son que baja la SHBG (y con ella la testosterona total) y, en la obesidad más fuerte, que la inflamación y una señal de leptina alterada frenan la cadena cerebro–testículo; que el estradiol fabricado en la grasa sea la causa todavía no está demostrado (Grossmann 2018).
 
@@ -105,21 +105,21 @@ Este capítulo da la explicación completa de cómo funciona el SOP (síndrome d
 
 **El estudio de reversión — de verdad importante, según Bikman:** un estudio publicado encontró que poner a mujeres con SOP en una dieta baja en carbohidratos bajó la insulina a menos de la mitad, bajó la testosterona total y la libre Y recuperó la fabricación de estradiol, solo con la dieta, sin medicinas. 🟡 Revisión de la evidencia: al parecer se trata de una prueba piloto de 24 semanas sin grupo de comparación, en la que solo 5 de 11 mujeres terminaron; la insulina bajó 54% y bajó el porcentaje de testosterona libre, pero la testosterona total no cambió de forma importante y el estradiol no se midió (Mavropoulos 2005). La guía internacional de 2023 recomienda cambios en el estilo de vida y controlar el peso para el SOP, sin preferir una dieta en particular (Teede 2023).
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que la testosterona baja del hombre promedio se debe a que fallan los testículos: según Bikman, lo más común es la aromatasa de la grasa de más, que convierte la testosterona en estradiol. Aun así, la falla verdadera de los testículos (hipogonadismo) es una enfermedad real y distinta que sí existe.
 - 🔴 Pensar que "la testosterona baja hace engordar" es toda la historia: la relación va con fuerza en los dos sentidos, y Bikman sostiene que en el hombre de hoy lo que más pesa es la grasa de más convirtiendo testosterona en estradiol.
 - 🔴 Pensar que la insulina alta del SOP solo afecta el azúcar o el peso: según Bikman, frena directamente la aromatasa, y ese es justamente el mecanismo que impide ovular, no solo una relación general con el metabolismo. (Es el modelo de Bikman; las revisiones más serias dicen en cambio que la insulina aumenta la fabricación de hormonas masculinas en el ovario — Diamanti-Kandarakis 2012.)
 - 🔴 Pensar que la menopausia es simplemente "quedarse sin estrógeno": lo que pasa sobre todo es que el ovario ya NO PUEDE convertir la testosterona que tiene en estradiol (porque se pierden las células de la granulosa), no que deje de fabricar todas las hormonas; la aromatasa de la grasa pasa a ser la fuente principal de estradiol.
 
-## Conclusión práctica
+## En la práctica
 Según esta clase, en problemas como la testosterona baja del hombre promedio o el SOP conviene mirar primero la grasa del cuerpo y la insulina. Las causas exactas todavía se discuten, así que las decisiones de tratamiento le tocan al médico.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Si al estradiol se le atribuye buena parte de la protección del metabolismo de las mujeres antes de la menopausia, ¿qué es lo que de verdad se "pierde" en la menopausia?**
 A. Se detiene por completo toda la fabricación de hormonas
 B. \* Lo que baja es la conversión de testosterona en estradiol que hacían las células de la granulosa (porque se acaban los folículos). Las células de la teca siguen fabricando testosterona; lo que se pierde sobre todo es la capacidad de convertir, no toda la fabricación de hormonas, y la aromatasa de la grasa pasa a ser la fuente principal de estradiol
 C. Solo se afecta la progesterona; el estradiol sigue igual
-*Por qué B: es el mecanismo exacto que se explica; ayuda a ver la menopausia como un problema de capacidad de conversión, y no como "se apagan las hormonas".*
+*Por qué B: es el mecanismo exacto que se explica; ayuda a ver la menopausia como un problema de capacidad de conversión, y no como "se desactivan las hormonas".*
 
 **2. Si la insulina afecta la erección por el óxido nítrico, sin depender de la testosterona ni de la aromatasa, ¿qué nos dice eso sobre cómo buscar la causa de la disfunción eréctil en una persona?**
 A. Toda disfunción eréctil tiene una sola causa y se trata igual

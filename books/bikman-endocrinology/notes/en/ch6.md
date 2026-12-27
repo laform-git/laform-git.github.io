@@ -23,7 +23,7 @@
 ## Why This Matters
 This chapter gives Bikman's full explanation of how PCOS works (insulin blocking aromatase, the enzyme that turns testosterone into estradiol), with a cited low-carb study, and his argument about why "low testosterone" in the average man is often a body-fat problem.
 
-## Punchlines & Quotable Facts (Lecture 6)
+## Key points (Lecture 6)
 - **"Barbershop quartet" (male reproduction) vs. "200-piece symphony" (female reproduction).** Bikman's picture for how much more complex the female system is.
 - **"Maybe some people need more testosterone, but in the average guy, the lack of testosterone is not the problem. It's too much body fat."** A direct challenge to "low T" marketing.
 - **Bathing human ovary tissue in insulin raises its testosterone output ~13 times,** he says, not by making more hormone but by blocking the change (aromatase) that would have turned it into estradiol. 🔴 Evidence check: mainstream reviews describe the opposite mechanism. Insulin acts as a "co-gonadotropin": it boosts the ovary's own production of male-type hormones (in the theca cells, together with LH) and lowers SHBG, the carrier protein, which raises free testosterone (Diamanti-Kandarakis 2012; Rosenfield 2016). The specific ~13-times "aromatase-block" experiment could not be confirmed.
@@ -107,16 +107,16 @@ This chapter gives Bikman's full explanation of how PCOS works (insulin blocking
 
 **The reversal study:** he describes a recent published study in which women with PCOS on a low-carbohydrate diet saw insulin fall to less than half of where it started, with matching drops in total and free testosterone AND restored estradiol production, done entirely through diet, without drugs. 🟡 Evidence check: this appears to be a 24-week pilot without a comparison group, in which only 5 of 11 women finished. Insulin fell 54% and the share of free testosterone fell; total testosterone did not change significantly, and estradiol was not reported (Mavropoulos 2005). The 2023 international guideline recommends lifestyle change and weight management for PCOS without favoring any one diet (Teede 2023).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking low testosterone in the average man means the testes are failing: extra fat tissue turning testosterone into estradiol is presented as the more common real-world cause, though true low testosterone (hypogonadism) is a real, separate condition that does exist.
 - 🔴 Thinking "low T causes fat gain" is the whole story: the relationship runs strongly both ways, and for the average modern man, he argues, extra fat turning testosterone into estradiol is the main direction.
 - 🔴 Thinking that extra insulin in PCOS only affects blood sugar and weight: in his model it directly and specifically blocks aromatase, the exact mechanism that prevents ovulation, not just a general metabolic link. (Bikman's model; mainstream reviews instead emphasize insulin boosting the ovary's production of male-type hormones — Diamanti-Kandarakis 2012.)
 - 🔴 Thinking menopause is simply "running out of estrogen": the ovary largely loses the ABILITY to turn the testosterone it still makes into estradiol (because the granulosa cells are lost), rather than stopping all hormone production; the aromatase in fat tissue becomes the main source of estradiol.
 
-## Practical Takeaway
+## In practice
 Body fat and insulin are tightly linked to reproductive hormones in both sexes, so when hormones look off (low testosterone, irregular cycles, PCOS), Bikman's view is to look at body fat and insulin as well as the hormones themselves.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Estradiol is credited with much of women's metabolic resilience before menopause. What does this suggest is actually being "lost" at menopause?**
 A. All hormone production stops completely
 B. \* Specifically, the granulosa cells' ability to turn testosterone into estradiol declines (as the follicles run out). Testosterone production from the theca cells continues; it is the ability to convert, not total hormone output, that is mainly lost, with the aromatase in fat tissue becoming the main source of estradiol

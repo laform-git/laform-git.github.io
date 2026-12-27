@@ -35,8 +35,8 @@ By weight, muscle is the largest single tissue in most people (about 38% of body
 ## Getting the Signal Deep Inside (Excitation-Contraction Coupling)
 - **T-tubules:** the signal does not just travel across the surface. Tunnels shaped like a letter T carry it deep into the fiber. ✅
 - **Sarcoplasmic reticulum (SR):** a mesh-like network running right beside the T-tubules (without touching them), filled with stored calcium. ✅
-- **The cork picture:** the signal moving down the T-tubule switches on the **DHP (dihydropyridine) receptor**. This works like pulling a cork: it opens the **ryanodine receptors** on the SR, and calcium "gushes" out of the SR into the cell's fluid. ✅
-- **Calsequestrin:** a large molecule inside the SR that holds on to calcium until the next release. Bikman calls it "the babysitter of the calcium." ✅
+- **Opening the store:** the signal moving down the T-tubule switches on the **DHP (dihydropyridine) receptor**. This works like pulling a cork: it opens the **ryanodine receptors** on the SR, and calcium "gushes" out of the SR into the cell's fluid. ✅
+- **Calsequestrin:** a large molecule inside the SR that holds on to calcium until the next release. Bikman calls it the keeper of the calcium. ✅
 
 Releasing calcium is only the first step. It sets up the contraction; it is not the contraction itself.
 
@@ -108,7 +108,7 @@ Releasing calcium is only the first step. It sets up the contraction; it is not 
 - **Exercising early in a fast** gets you into ketosis sooner (his group published a paper on this), because it lowers glucose and insulin and speeds up fat burning. 🟢 Evidence check: in his group's trial of 20 adults, who each did both conditions, treadmill exercise at the start of a 36-hour fast raised ketone (BHB) levels over the fast, but exercise did not lower insulin any further (Deru 2021).
 - **Brain disorders:** he names reduced glucose use by the brain as a common thread (migraine, Alzheimer's, Parkinson's, bipolar disorder) and says raising ketones helps in each: clearer thinking in Alzheimer's, migraines stopping "almost instantly." He is clear that this does not reverse the disease. 🟡 These are his claims in a Q&A answer, not backed with data in the lecture. 🟡 Evidence check: the ketogenic diet is an established treatment for epilepsy that does not respond to drugs (Martin-McGill 2020). For Alzheimer's, only small, short trials exist (for example Phillips 2021, 26 patients, 12 weeks), and evidence for migraine and bipolar disorder is at an early stage. "Almost instantly" is not supported.
 
-## Punchlines & Quotable Facts (Lecture 3)
+## Key points (Lecture 3)
 - **"By mass, most people are more muscle than they are anything else."** 🟡 Muscle is the largest single tissue in lean adults (about 31–38% of body weight; Janssen 2000), but fat can outweigh it in people with obesity.
 - **ATP is needed for only two parts of the process:** resetting the myosin head and pumping calcium back. Not every step of contraction burns ATP directly.
 - **"ATP is actually more important to the muscle relaxing than it is to contracting."**
@@ -118,17 +118,17 @@ Releasing calcium is only the first step. It sets up the contraction; it is not 
 - **Hypertrophy: the same number of cells, each one bigger.**
 - **At equal levels, the brain takes about 70% of its energy from ketones.** 🟢 Studies of long fasting give about two-thirds (Owen 1967; Cahill 2006).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Lactic acid causes the muscle burn": there is no lactic acid in the human body, lactate does not change acidity, and it is a fuel. The burn follows hydrogen ions from splitting ATP. 🟡 The fuel part is solid; the acidity part is debated (Robergs 2004; Böning & Maassen 2008).
 - 🔴 "Muscle grows by adding cells": in this framework, growth is hypertrophy, with the same number of cells and more pulling protein in each.
 - 🔴 "ATP powers contraction and calcium just triggers it": ATP is also needed to let go and to pump calcium out. Without fresh ATP, myosin stays stuck and the muscle cannot relax.
 - 🔴 "The whole muscle always contracts together": fibers with their own nerve connections allow partial, graded effort.
 - 🔴 "Muscle contraction is one process": it is three linked ones (electrical signal, calcium release, filament pulling), and each has its own point where it can fail or be blocked (for example, Botox at the first).
 
-## Practical Takeaway
+## In practice
 The lecture explains mechanisms and gives no training plan, so its practical value is in the ideas. The burn is an acidity signal rather than a lactate problem. Endurance and power rely on different fiber types with different fuel preferences. And muscle size reflects cell size. The Q&A adds one idea that sounds actionable (exercising early in a fast speeds up ketosis), which is Bikman's reported finding and best treated as a pointer rather than a plan.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. ATP is needed both to release myosin and to pump calcium back into the SR. What would you expect to happen to a muscle that runs out of ATP in the middle of a contraction?**
 A. It relaxes immediately because there is no energy to keep contracting
 B. It stays weak but can relax normally once the calcium clears

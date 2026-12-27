@@ -22,7 +22,7 @@ This lecture gives the basic words for the whole physiology course. The nervous 
 ## The Big Idea — The Body Is Many Levels, One Whole
 Physiology is the study of how the whole body works: molecules → cells → tissues and organs → organ systems → the body. Bikman's course order: the cell → the nerves outside the brain and spinal cord (peripheral nervous system) → muscles that move the skeleton → heart and lungs → gut → hormones (his stated favorite). ✅ His view: the miracle is not only that the body works, but that it goes right *as often as it does*, given how many things could go wrong.
 
-## Punchlines & Quotable Facts (Lecture 1)
+## Key points (Lecture 1)
 - **"Balance is death."** A cell *needs* different concentrations inside and outside. If everything evened out (equilibrium), the cell would stop working.
 - **All the blood in the body holds only about a teaspoon of glucose (sugar).** A single candy bar can carry roughly 10 times that, which is why a fast-acting correction signal (insulin) is essential. 🟢 Evidence check: a 70 kg adult's blood holds about 4 g of glucose, roughly a teaspoon (Wasserman 2009). A full-size candy bar typically carries about 20–30 g of sugar, so 5–7 times is closer than 10 times.
 - **Sodium is about 10 times higher outside the cell; potassium is about 30 times higher inside.** The cell spends energy keeping this imbalance, not removing it.
@@ -43,7 +43,7 @@ Physiology is the study of how the whole body works: molecules → cells → tis
 | --- | --- | --- | --- | --- |
 | **Sensor** | Measures the thing | Thermometer | Beta cell in the pancreas | Cervix (stretch) |
 | **Control center** | Compares the reading to the set point | Thermostat | Beta cell in the pancreas | Hypothalamus (a control area at the base of the brain) |
-| **Effector** | Makes the correction | Furnace / air conditioning | Insulin release, opening doors so glucose can enter cells | Oxytocin → the womb (uterus) contracts |
+| **Effector** | Makes the correction | Furnace / air conditioning | Insulin release, opening the way so glucose can enter cells | Oxytocin → the womb (uterus) contracts |
 
 - In real bodies the three parts are often rolled into one. The beta cell is the sensor, the control center and the source of the effector all at once. ✅
 - **Positive feedback:** a signal that keeps boosting itself (like a microphone too close to a speaker). It is uncommon, always temporary, and needs a precise purpose and a way to switch off. ✅
@@ -114,17 +114,17 @@ The cell membrane is a **double layer of fat molecules (lipid bilayer)**. Bikman
 5. **Three ways to switch the signal off:** a transporter pulls it back in (reuptake), enzymes break it down, or it drifts away. ✅
 - 🟢 Bikman flags calcium as a theme that keeps coming back in the muscle and heart lectures.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking a cell aims for balance or equilibrium: the cell works to keep inside and outside **different**; equilibrium means it stops working.
 - 🔴 Thinking "energy" in biology means something like electricity or fuel: cell energy is ATP, molecules whose bonds are broken to pay for work.
 - 🔴 Thinking positive feedback is always a sign of disease: it is rare, temporary and has a purpose (childbirth), and it still ends in a return to normal.
 - 🔴 Thinking passive transport is "free": it costs nothing at that moment only because energy was spent earlier building the gradient.
 - 🔴 Thinking the body is "too acidic" in a loose sense: pH is held in an extremely narrow range by constant adjustment.
 
-## Practical Takeaway
+## In practice
 When any body measure drifts, ask three questions: **what is the sensor, where is it compared to the set point, and what makes the correction?** And whenever a signal, a muscle contraction or a nerve impulse is involved, trace it back to a salt gradient that ATP is paying to keep up. That frame will organize every system in the remaining six lectures.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. More membrane surface speeds up simple diffusion. What does this suggest about why building muscle can help control blood sugar?**
 A. Larger muscles slow glucose entry so blood sugar rises less
 B. Muscle mass only matters for strength, not for handling glucose

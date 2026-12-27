@@ -29,7 +29,7 @@ Every hormone, receptor and transporter in the other Bikman series comes down, i
 
 The lecture covers three steps in order: **(1) breaking down nutrients → (2) the citrate cycle → (3) the electron transport system + ATP synthase.**
 
-## Punchlines & Quotable Facts (Lecture 6)
+## Key points (Lecture 6)
 - **"Animals do not make lactic acid. It does not exist."** We make **lactate**; he says lactic acid applies only to bacteria. The "lactic acid burn" his old track coach blamed is the wrong molecule *and* the wrong cause. 🟡 Evidence check: at the body's normal acidity level (pH), lactic acid exists almost entirely as lactate, in humans and bacteria alike. So the useful point is the chemistry, not a split between humans and bacteria.
 - **Insulin "reigns supreme."** Its main effect is to make a cell store energy, "always, always." To understand how a cell uses energy, you have to understand insulin.
 - **Acetyl-CoA is the meeting point of all fuel use** that involves the mitochondria. Glucose, fat, ketones and lactate all flow into it, and it can be turned into anything else. 🟢 With one key exception: humans cannot turn acetyl-CoA into new glucose.
@@ -145,7 +145,7 @@ The first reaction of the cycle (acetyl-CoA → citrate, done by citrate synthas
 
 **Cancer and glucose:** it does not matter whether the glucose comes from the liver or from food. ✅ Cancer cells use glucose at **about 200 times the normal rate**. This is the basis of PET scans, which use glucose tagged with a tracer to find tumors. 🟡 The 200-times figure is not confirmed; tumor glucose uptake on PET varies widely by type of tumor. Bikman describes **Thomas Seyfried's "glucose ketone index"**: aim for blood glucose and ketones near 1:1. He reports shrinkage of some brain cancers, such as glioblastoma, and chemotherapy drugs working better. 🟡 Presented by the lecturer as new evidence, not as medical advice. Evidence check: the glucose ketone index comes from Seyfried's group. A 2026 systematic review of ketogenic diets in glioma (a type of brain tumor) found that the two randomized trials showed no difference in survival and concluded that benefit is unproven (Persiani 2026).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Metabolism" means only burning calories: it is the balance of breaking down **and** building up, linked by ATP.
 - 🔴 "Lactic acid builds up in muscle and causes the burn": animals make **lactate**, and the burn follows ATP breakdown and the acid from released hydrogen, not lactate.
 - 🔴 "Lipolysis is fat burning": lipolysis only releases fatty acids; **beta-oxidation in the mitochondria** is the burning.
@@ -153,10 +153,10 @@ The first reaction of the cycle (acetyl-CoA → citrate, done by citrate synthas
 - 🔴 "Ketoacidosis and ketosis are the same": ketoacidosis (in uncontrolled type 1 diabetes) is not nutritional ketosis.
 - 🔴 "The electron transport chain is one straight chain": Complexes I and II feed in separately, from NADH and FADH₂.
 
-## Practical Takeaway
+## In practice
 Whether your cells are building or burning depends on one signal you can influence: insulin. High insulin: store, make fat, keep fat out of the mitochondria. Low insulin: release fat, burn it, make ketones.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Acetyl-CoA can become either new fat or ketones. What decides which path it takes?**
 A. The cell senses its own fat stores and decides by itself
 B. \* The body's insulin level: high insulin drives fat-making (citrate leaves the mitochondria and is rebuilt into fat, and CAT1/CAT2 are blocked), while low insulin drives ketone-making

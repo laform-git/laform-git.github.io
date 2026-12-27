@@ -59,11 +59,11 @@ This is the lecture that explains *why* fat grows, not just *that* it grows. Bik
 - **Leptin is more than a fullness signal:** it also triggers fat breakdown, increases glucose uptake by muscle, and **holds back the beta cells** so insulin stays down. Without leptin, insulin "goes through the roof." ✅
 
 ## Why Bigger Fat Cells Cause Metabolic Trouble
-1. **The balloon problem.** A fat cell can only stretch so far before its membrane would break, and bursting is a messy death, not a tidy one. So at its maximum size the cell **becomes insulin resistant on purpose** to stop growing, protecting itself. 🔴 "On purpose" is his interpretation. 🟢 What is well supported: larger fat cells are more insulin resistant, and enlarged fat cells predicted type 2 diabetes regardless of obesity (Weyer 2000).
+1. **The size limit.** A fat cell can only stretch so far before its membrane would break, and bursting would spill its contents and provoke inflammation. So at its maximum size the cell **becomes insulin resistant on purpose** to stop growing, protecting itself. 🔴 "On purpose" is his interpretation. 🟢 What is well supported: larger fat cells are more insulin resistant, and enlarged fat cells predicted type 2 diabetes regardless of obesity (Weyer 2000).
 2. **The leak.** Once insulin resistant, the cell starts breaking down fat and **leaking free fatty acids** into the blood, even while insulin is high. ✅
 3. **The suffocation problem.** Cells must sit within roughly 100–200 micrometers of a capillary, the distance oxygen can spread (Trayhurn 2013). Giant fat cells push each other away from the blood supply and become **starved of oxygen (hypoxic).** ✅
 4. **The rescue that backfires.** Oxygen-starved fat cells release **inflammation signals (pro-inflammatory cytokines)** calling for new blood vessels to grow. This saves the cell but causes low-grade, body-wide **inflammation** (blood inflammation markers above a lean person's, with no obvious illness). ✅ (Trayhurn 2013)
-5. **The knock-on effect.** Inflammation is a main cause of insulin resistance (previous lecture), so the rest of the body gets an extra push toward insulin resistance. ✅
+5. **The wider effect.** Inflammation is a main cause of insulin resistance (previous lecture), so the rest of the body gets an extra push toward insulin resistance. ✅
 
 **The proof from injection sites:** people with type 1 diabetes are told to rotate where they inject insulin. Repeated insulin in one spot produces lumps of fat that can look like tumors. He says biopsies show fat cells at a long-used injection site differing in size from cells a few centimeters away by **100 to 1,000 times**. 🟢 Fat lumps at repeated injection sites (lipohypertrophy) are well documented, but the 100- to 1,000-fold figure is not confirmed. *Insulin makes fat cells bigger, and substantially so.*
 
@@ -95,7 +95,7 @@ The physics objection (energy cannot just disappear), answered: without an insul
 - **No health outcome improves.** Because fat cells are not replaced, the ones left carry a bigger load and grow bigger more easily, so, he says, risk can go *up.* ✅ for no improvement: removing about 10 kg of abdominal fat under the skin did not improve insulin sensitivity or heart-risk factors (Klein 2004), and fat came back within a year, moved to the abdomen (Hernandez 2011). 🟡 That risk goes *up* is not confirmed.
 - Women are described as fatter than men on average yet healthier, because they store fat almost only under the skin (buttocks and hips). Men store more around the organs. ✅
 
-## Punchlines & Quotable Facts (Lecture 7)
+## Key points (Lecture 7)
 - **"There is no fat growth unless insulin is elevated."** 🟡 Disputed (Ludwig 2021; Hall 2022).
 - **Humans are the only land mammal born obese.** A baby's fat is a heating system, not just a reserve.
 - **White fat cells expand up to 1,000 times** the size of a brown fat cell. No other cell comes close.
@@ -106,7 +106,7 @@ The physics objection (energy cannot just disappear), answered: without an insul
 - **Fat cells become insulin resistant to avoid bursting.** Here insulin resistance is a survival move.
 - **"The problem is the size of the fat cells. It's not the total mass of fat."**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking adults keep making fat cells: after the teenage years the number is mostly fixed, and adult gain happens by cells getting bigger (apart from the ~10% genetic exception).
 - 🔴 Thinking fat cells never die: they last roughly 10 years and are replaced one for one.
 - 🔴 Thinking leptin is only a hunger-off switch, or that more leptin means less obesity: typical obesity involves leptin resistance, and leptin also acts on fat breakdown, muscle glucose uptake and beta cells.
@@ -114,10 +114,10 @@ The physics objection (energy cannot just disappear), answered: without an insul
 - 🔴 Thinking the total amount of fat is the risk: his claim is that cell size relative to a personal threshold is what matters, and the same amount of fat can be healthy or unhealthy.
 - 🔴 Thinking liposuction is a metabolic fix: it removes the healthiest store and leaves health outcomes the same or worse.
 
-## Practical Takeaway
+## In practice
 In this lecture's framework, the lever on fat growth is the insulin signal, not calories alone. The goal is to keep fat cells small and under their personal threshold, rather than simply chasing a lower total amount of fat. Visceral fat and under-the-skin (subcutaneous) fat are different problems, and storing fat under the skin is the protective one. 🟡 The lecture gives the mechanisms and Bikman's lab findings; it does not give a plan, so how to act on this belongs with the "Why We Get Sick" solutions chapters and your doctor.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. The number of fat cells in adults is mostly fixed after the teenage years. How does a typical adult keep gaining fat?**
 A. By making new fat cells all the time, since fat cells die every few weeks
 B. By turning brown fat into more white fat cells
@@ -134,7 +134,7 @@ C. Glucose is the true growth signal and fat plays no part
 A. Insulin damages the cell, and the downside is that it can no longer burn fat
 B. \* The cell stops listening to insulin to avoid bursting, protecting itself, but it then leaks free fatty acids, and the inflammation signals from its oxygen-starved neighbors push the body further into insulin resistance
 C. Insulin resistance in fat cells helps the body lose fat, so there is no downside
-*Why B: Bikman frames it as the cell's survival move (the balloon picture), followed by the leak and the low-grade inflammation from suffocating cells.*
+*Why B: Bikman frames it as the cell's survival move (the size limit), followed by the leak and the low-grade inflammation from oxygen-starved cells.*
 
 **4. Why does liposuction fail to improve health outcomes, and possibly even raise metabolic risk?**
 A. It removes abdominal fat, which makes fat grow back faster

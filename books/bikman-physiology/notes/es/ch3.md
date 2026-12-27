@@ -1,10 +1,10 @@
 # Bikman — Fundamentos de Fisiología, Cap. 3: Fisiología del músculo esquelético
 
-*Desde la señal del nervio en el punto donde toca al músculo hasta la salida del calcio, el ciclo en que las piezas del músculo se agarran y jalan, la relajación, los tipos de fibra, el crecimiento del músculo, el cansancio y el mito del lactato.*
+*Desde la señal del nervio en el punto donde toca al músculo hasta la salida del calcio, el ciclo en que las piezas del músculo se agarran y atraen, la relajación, los tipos de fibra, el crecimiento del músculo, el cansancio y el mito del lactato.*
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 3 (transcripción). Tercera clase de un curso de siete clases sobre los sistemas del cuerpo; se apoya directo en las clases de señales eléctricas (Cap. 1) y de los nervios fuera del cerebro (Cap. 2). Termina con una ronda corta de preguntas de estudiantes sobre el combustible del cerebro, el lactato y las cetonas.*
 
-**En resumen:** esta clase explica cómo se aprieta un músculo. El nervio suelta un mensajero, la señal entra muy adentro de la célula del músculo y suelta calcio. Con el calcio, dos proteínas se agarran y jalan una de otra, como manos que jalan una cuerda, y el músculo se hace más corto. Para soltarse y relajarse hace falta energía (ATP). También explica los tipos de fibra, por qué el músculo crece y por qué el "ácido láctico" no es lo que causa el ardor. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase explica cómo se contrae un músculo. El nervio libera un mensajero, la señal entra muy adentro de la célula del músculo y libera calcio. Con el calcio, dos proteínas se agarran y atraen una de otra, y el músculo se acorta. Para separarse y relajarse hace falta energía (ATP). También explica los tipos de fibra, por qué el músculo crece y por qué el "ácido láctico" no es lo que causa el ardor. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
@@ -21,24 +21,24 @@ El músculo es, por peso, el tejido más grande en casi todas las personas (cerc
 ## Cómo está organizado el músculo — del músculo entero a la fibra
 - **De grande a pequeño:** músculo entero → **fascículos** (manojos de células de músculo) → **fibras** (cada fibra es una célula de músculo) → **miofibrillas** (piezas de proteína dentro de la célula) → **sarcómeros** (las unidades que trabajan y se repiten). ✅
 - **Una neurona por fibra:** a cada fibra le llega una sola neurona que mueve, en un **punto de unión entre nervio y músculo (unión neuromuscular)** (la imagen de Bikman de "los dedos de mi mano": un nervio con varios puntos de contacto en una fibra). ✅ Nota: cada fibra tiene una sola unión, pero una neurona que mueve se ramifica a muchas fibras y forma una **unidad motora** (Guyton & Hall).
-- **Respuesta por grados:** como a cada fibra le llega su propio nervio, un músculo no tiene que activarse todo al mismo tiempo. Levantar algo ligero usa solo una parte del músculo. ✅ La fuerza se gradúa usando más unidades motoras y prendiéndolas más seguido (Guyton & Hall).
+- **Respuesta por grados:** como a cada fibra le llega su propio nervio, un músculo no tiene que activarse todo al mismo tiempo. Levantar algo ligero usa solo una parte del músculo. ✅ La fuerza se gradúa usando más unidades motoras y activándolas más seguido (Guyton & Hall).
 
 ## La unión entre nervio y músculo — nada nuevo, solo nombres nuevos
 1. La señal completa recorre la **neurona que mueve**.
 2. Se abren los **canales de calcio que se abren con el voltaje** en la punta del nervio; entra el calcio.
-3. El calcio jala las **bolsitas** de **acetilcolina** hacia la orilla y las suelta en el espacio entre nervio y músculo.
-4. La acetilcolina se pega a los **receptores colinérgicos nicotínicos** de la **placa motora** (el lado del músculo). Son canales que se abren con una sustancia química.
+3. El calcio atrae las **vesículas** de **acetilcolina** hacia el borde y las libera en el espacio entre nervio y músculo.
+4. La acetilcolina se une a los **receptores colinérgicos nicotínicos** de la **placa motora** (el lado del músculo). Son canales que se abren con una sustancia química.
 5. La pared del músculo se **despolariza** y dispara su propia señal completa. ✅
 
-**El ejemplo del Botox:** la toxina botulínica no deja que las bolsitas suelten la acetilcolina. La señal llega y el calcio entra, pero no sale mensajero, así que no se le puede ordenar al músculo que se apriete. El resultado es que el músculo tratado se paraliza (su ejemplo: la cara y la frente). ✅ La toxina corta las proteínas SNARE (unas proteínas que funcionan como cierre) que dejan que las bolsitas se junten con la pared (Dong 2019).
+**El ejemplo del Botox:** la toxina botulínica no deja que las vesículas liberen la acetilcolina. La señal llega y el calcio entra, pero no sale mensajero, así que no se le puede ordenar al músculo que se contraiga. El resultado es que el músculo tratado se paraliza (su ejemplo: la cara y la frente). ✅ La toxina corta las proteínas SNARE (unas proteínas que funcionan como cierre) que dejan que las vesículas se junten con la pared (Dong 2019).
 
-## De la señal al apretón (acoplamiento excitación-contracción) — llevar la señal muy adentro
+## De la señal a la contracción (acoplamiento excitación-contracción) — llevar la señal muy adentro
 - **Túbulos T:** la señal no solo viaja por encima. Unos hundimientos con forma de letra T llevan la señal completa muy adentro de la fibra. ✅
 - **Retículo sarcoplásmico (RS):** una red como malla que corre justo al lado (sin tocarlos) de los túbulos T, cargada de calcio guardado. ✅
 - **La comparación del corcho:** la señal que baja por el túbulo T activa el **receptor DHP (dihidropiridina, el sensor de voltaje del túbulo)**, que funciona como un corcho que se saca, y eso abre los **receptores de rianodina** del RS. El calcio "brota" del RS hacia el líquido de la célula. ✅
-- **Calsecuestrina:** una molécula grande dentro del RS que guarda el calcio hasta la siguiente señal. Bikman la llama "la niñera del calcio". ✅
+- **Calsecuestrina:** una molécula grande dentro del RS que guarda el calcio hasta la siguiente señal. Bikman la llama la guardiana del calcio. ✅
 
-Que salga el calcio es solo el primer paso; prepara el apretón, no es el apretón.
+Que salga el calcio es solo el primer paso; prepara la contracción, no es la contracción.
 
 ## Cómo está hecho el sarcómero — las piezas
 
@@ -47,33 +47,33 @@ Que salga el calcio es solo el primer paso; prepara el apretón, no es el apret�
 | **Proteína** | **Miosina** ("palo de golf" con una cabeza) | **Actina** ("collar de perlas") más **tropomiosina** y **troponina** |
 | **Franja** | **Banda A** (más oscura) | **Banda I** (más clara) |
 | **Dónde se ancla** | **Línea M**, por el centro de la banda A | **Línea Z**, por el centro de la banda I |
-| **Lo clave** | **ATPasa en la cabeza** (rompe ATP); muchas cabezas que salen alrededor del filamento | **Lugares para pegarse la miosina** en cada "perla" de actina, tapados en reposo |
+| **Lo clave** | **ATPasa en la cabeza** (rompe ATP); muchas cabezas que salen alrededor del filamento | **Lugares de unión de la miosina** en cada "perla" de actina, cubiertos en reposo |
 
 - **Sarcómero = de línea Z a línea Z**, repetido una y otra vez a lo largo de la célula. Lo rayado (estriado) que se ve con un microscopio electrónico viene de que se van turnando las bandas A e I. ✅
-- **Las capas del filamento delgado:** la troponina detiene la tropomiosina en su lugar; la tropomiosina tapa los lugares de la actina donde se pega la miosina. ✅
-- **Cómo cambia la forma al apretarse:** los filamentos se deslizan y se encimen, así que la célula se vuelve **más corta y más gruesa** (cuando junta las manos para mostrarlo). ✅
+- **Las capas del filamento delgado:** la troponina detiene la tropomiosina en su lugar; la tropomiosina cubre los lugares de la actina donde se une la miosina. ✅
+- **Cómo cambia la forma al contraerse:** los filamentos se deslizan y se encimen, así que la célula se vuelve **más corta y más gruesa** (cuando junta las manos para mostrarlo). ✅
 
-## El ciclo de agarrar y jalar (puentes cruzados) — paso a paso
+## El ciclo de agarrar y tirar (puentes cruzados) — paso a paso
 
 | Paso | Qué pasa | Qué permite |
 |---|---|---|
-| **0. Reposo** | La tropomiosina tapa los lugares de unión. La cabeza de la miosina está "armada" y trae **ATP ya usado (ADP + Pi: el ATP partido en dos pedazos, el ADP y un fosfato suelto)**. | Lista pero bloqueada |
-| **1. Llega el calcio** | El calcio se pega a la **troponina**, que cambia de forma y quita de en medio a la tropomiosina. | Lugares de unión destapados |
-| **2. Se pega** | La cabeza de la miosina se agarra de la actina y forma el **puente**. | Puente hecho |
-| **3. Sale el Pi** | El fosfato suelto sale de la cabeza. | Dispara el jalón |
-| **4. El jalón** | La cabeza gira y jala la actina, el primer momento en que se acorta; el **ADP** sale al final del jalón. | Fuerza y acortamiento |
-| **5. Se suelta** | Un **ATP nuevo** se pega a la cabeza vacía y la suelta de la actina (todavía girada). | Soltarse |
+| **0. Reposo** | La tropomiosina cubre los lugares de unión. La cabeza de la miosina está "armada" y trae **ATP ya usado (ADP + Pi: el ATP partido en dos fragmentos, el ADP y un fosfato libre)**. | Lista pero bloqueada |
+| **1. Llega el calcio** | El calcio se une a la **troponina**, que cambia de forma y quita de en medio a la tropomiosina. | Lugares de unión destapados |
+| **2. Se une** | La cabeza de la miosina se agarra de la actina y forma el **puente**. | Puente hecho |
+| **3. Sale el Pi** | El fosfato libre sale de la cabeza. | Dispara el tirón |
+| **4. El tirón** | La cabeza gira y atrae la actina, el primer momento en que se acorta; el **ADP** sale al final del tirón. | Fuerza y acortamiento |
+| **5. Se libera** | Un **ATP nuevo** se une a la cabeza vacía y la libera de la actina (todavía girada). | Liberarse |
 | **6. Se vuelve a armar** | La ATPasa **rompe el ATP** en ADP + Pi y vuelve a armar la cabeza. | Lista para otra vuelta |
 
-- **Se repite mientras haya calcio.** Pasa en milésimas de segundo, millones de veces por músculo cada vez que se aprieta. ✅
+- **Se repite mientras haya calcio.** Pasa en milésimas de segundo, millones de veces por músculo cada vez que se contrae. ✅
 - **El resumen de una línea de Bikman:** el calcio manda en el filamento delgado; el ATP manda en el filamento grueso. ✅
 
 ## Relajarse — donde el ATP importa dos veces
 - **Parar la señal:** cuando la neurona deja de disparar, el "corcho" DHP/rianodina vuelve a su lugar. ✅
 - **Las bombas SERCA** (bombas de calcio que regresan el calcio al RS) bombean el calcio de regreso al RS. Como es una bomba que usa ATP y va contra la diferencia, es **bombear con energía (transporte activo)**. ✅
-- **El calcio se va, la troponina se afloja, la tropomiosina vuelve a tapar los lugares de unión** y el apretón termina. ✅
-- **El ATP solo hace falta para dos cosas:** (1) soltar y volver a armar la cabeza de la miosina, y (2) bombear el calcio de regreso al RS. ✅ 🟢 Revisión de la evidencia: los libros agregan un tercer uso, la bomba de sodio-potasio que vuelve a armar las diferencias de partículas con carga en la pared del músculo después de cada señal completa (Guyton & Hall).
-- 🟢 **Lo curioso:** el ATP quizá importa más para relajarse que para apretarse, pero hay que relajarse antes de poder apretarse otra vez.
+- **El calcio se va, la troponina se afloja, la tropomiosina vuelve a cubrir los lugares de unión** y la contracción termina. ✅
+- **El ATP solo hace falta para dos cosas:** (1) liberar y volver a armar la cabeza de la miosina, y (2) bombear el calcio de regreso al RS. ✅ 🟢 Revisión de la evidencia: los libros agregan un tercer uso, la bomba de sodio-potasio que vuelve a armar las diferencias de partículas con carga en la pared del músculo después de cada señal completa (Guyton & Hall).
+- 🟢 **Lo curioso:** el ATP quizá importa más para relajarse que para contraerse, pero hay que relajarse antes de poder contraerse otra vez.
 
 ## Tipos de fibra del músculo
 
@@ -81,7 +81,7 @@ Que salga el calcio es solo el primer paso; prepara el apretón, no es el apret�
 |---|---|---|---|
 | **Apodo** | Lenta y de resistencia ("motor diésel de un camión grande") | Rápida ("carro deportivo") | La más rápida, la más potente |
 | **Combustible principal** | Sobre todo grasa | Quema combustible mucho más rápido que la tipo I | Quema combustible mucho más rápido que la tipo I |
-| **Qué tan rápido se aprieta** | Lento | Rápido | Muy rápido |
+| **Qué tan rápido se contrae** | Lento | Rápido | Muy rápido |
 | **La ATPasa de la miosina** | Más lenta | Rápida | Rápida |
 | **Qué tan rápido quita el calcio** | Más lento | Más rápido | Más rápido |
 | **Potencia / cansancio** | Poca potencia, puede "seguir todo el día" | Potencia mediana, se cansa con el tiempo | Mucha potencia, se cansa muy rápido |
@@ -97,7 +97,7 @@ Que salga el calcio es solo el primer paso; prepara el apretón, no es el apret�
 
 ## El cansancio y el mito del lactato
 - **Cansancio (fatiga)** = el músculo ya no puede seguir dando la misma fuerza. Dos causas, que pueden ir juntas: **falta de combustible** (poco común, pero puede pasar en cosas muy largas como un maratón) y **se juntan restos del trabajo** (más común). ✅
-- Que se junte **potasio** estorba a la célula para manejar el calcio, y eso desordena el ciclo de agarrar y jalar. 🟢 Revisión de la evidencia: el potasio que se junta afuera de las fibras baja sobre todo qué tan fácil se activan; el fosfato suelto que queda de romper el ATP y la fosfocreatina (una reserva rápida de energía del músculo) es una causa importante de cansancio que estorba la salida del calcio y la fuerza del jalón (Allen 2008).
+- Que se junte **potasio** estorba a la célula para manejar el calcio, y eso desordena el ciclo de agarrar y tirar. 🟢 Revisión de la evidencia: el potasio que se junta afuera de las fibras baja sobre todo qué tan fácil se activan; el fosfato libre que queda de romper el ATP y la fosfocreatina (una reserva rápida de energía del músculo) es una causa importante de cansancio que estorba la salida del calcio y la fuerza del tirón (Allen 2008).
 - Los **iones de hidrógeno** vienen de romper el ATP, hacen más ácido el músculo y activan los **receptores del dolor**. El "ardor" es un cambio de pH, no de temperatura. ✅ 🟢 Revisión de la evidencia: en experimentos con personas, el ardor necesitó protones, lactato y ATP juntos actuando sobre los nervios de los sentidos del músculo (Pollak 2014).
 - **Lactato, no ácido láctico:** Bikman dice que los humanos hacemos **lactato**, no ácido láctico. El lactato no cambia el pH y es un combustible que se puede usar: el hígado lo puede volver otra vez azúcar y el cerebro lo puede quemar directo. ✅ en cuanto al lactato como combustible (Brooks 2018). 🟡 Revisión de la evidencia sobre el pH: al pH del cuerpo, el ácido láctico está casi todo separado en lactato más un protón (un ion de hidrógeno, lo que hace ácido un líquido), así que "no hay ácido láctico" solo es cierto en ese sentido. Robergs 2004 dice que los protones vienen de romper el ATP, no del lactato; Böning & Maassen 2008 dicen que hacer ácido láctico es la causa principal de que la sangre se haga ácida con el ejercicio. Todavía se discute.
 - **De dónde viene el mito:** un músculo trabajando se hace más ácido y el lactato en la sangre sube al mismo tiempo, así que parece que uno causa el otro, pero los dos son solo señales de una célula muy activa. ✅
@@ -108,32 +108,32 @@ Que salga el calcio es solo el primer paso; prepara el apretón, no es el apret�
 - **Hacer ejercicio al empezar un ayuno** hace que se llegue más rápido a la cetosis (cuando el cuerpo usa cetonas) (su grupo publicó un artículo sobre esto), porque baja el azúcar y la insulina y hace que se queme grasa más rápido. 🟢 Revisión de la evidencia: en el estudio de su grupo con 20 adultos que probaron las dos formas, la caminadora al empezar un ayuno de 36 horas subió las cetonas (BHB) durante el ayuno, pero el ejercicio no bajó más la insulina (Deru 2021).
 - **Problemas del cerebro:** dice que el cerebro usando menos azúcar es algo que tienen en común varias enfermedades (migraña, Alzheimer, Parkinson, trastorno bipolar) y que subir las cetonas ayuda en cada una: pensar más claro en el Alzheimer, migrañas que se paran "casi al momento". Dice claro que esto no es curar la enfermedad. 🟡 Lo dice en una respuesta a preguntas, sin datos en la clase. 🟡 Revisión de la evidencia: la dieta keto es un tratamiento probado para la epilepsia que no responde a las medicinas (Martin-McGill 2020); para el Alzheimer solo hay estudios pequeños y cortos (por ejemplo, Phillips 2021, 26 pacientes, 12 semanas), y las pruebas en migraña y trastorno bipolar todavía son tempranas. Lo de "casi al momento" no tiene apoyo.
 
-## Frases clave y datos para recordar (Clase 3)
+## Ideas clave (Clase 3)
 - **"Por peso, casi todas las personas tienen más músculo que cualquier otra cosa."** 🟡 El músculo es el tejido más grande en adultos delgados (cerca del 31–38% del peso; Janssen 2000), pero en personas con obesidad la grasa puede pesar más.
-- **El ATP solo hace falta para dos partes:** volver a armar la cabeza y regresar el calcio. No todo en el apretón quema ATP directo.
-- **"El ATP de verdad importa más para que el músculo se relaje que para que se apriete."**
+- **El ATP solo hace falta para dos partes:** volver a armar la cabeza y regresar el calcio. No todo en la contracción quema ATP directo.
+- **"El ATP de verdad importa más para que el músculo se relaje que para que se contraiga."**
 - **El calcio es el "descorche"; el receptor DHP es el corcho, el receptor de rianodina es la apertura.**
 - **"Los humanos no hacen ácido láctico. No tienen ni una pizca de ácido láctico en su cuerpo en este momento."** 🟡 Vea la revisión en la parte del lactato: es cierto en el sentido de que está casi todo separado, pero si hacer lactato vuelve ácida la sangre todavía se discute.
 - **El ardor del músculo es un cambio de pH por iones de hidrógeno, no calor, y no lactato.**
 - **Crecer el músculo: el mismo número de células, cada una más grande.**
 - **Con las mismas cantidades, el cerebro saca cerca del 70% de su energía de las cetonas.** 🟢 Los estudios de ayuno largo dan cerca de dos tercios (Owen 1967; Cahill 2006).
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "El ácido láctico causa el ardor del músculo": no hay ácido láctico en el cuerpo, el lactato no cambia el pH y es un combustible. El ardor va con los iones de hidrógeno de romper el ATP. 🟡 Lo del combustible es firme; lo del pH se discute (Robergs 2004; Böning & Maassen 2008).
-- 🔴 "El músculo crece agregando células": según esta forma de ver, crecer es hipertrofia, con el mismo número de células y más proteína que se aprieta en cada una.
-- 🔴 "El ATP mueve el apretón y el calcio solo lo dispara": el ATP también hace falta para soltar y para bombear el calcio; sin ATP nuevo la miosina se queda pegada y el músculo no se puede relajar.
-- 🔴 "Todo el músculo siempre se aprieta junto": como a cada fibra le llega su nervio, se puede activar por grados y por partes.
-- 🔴 "Apretar el músculo es una sola cosa": son tres cosas unidas (la señal eléctrica, la salida del calcio, el ciclo de los filamentos), y cada una tiene su propio punto donde puede fallar o donde se puede intervenir (por ejemplo, el Botox en la primera).
+- 🔴 "El músculo crece agregando células": según esta forma de ver, crecer es hipertrofia, con el mismo número de células y más proteína que se contrae en cada una.
+- 🔴 "El ATP mueve la contracción y el calcio solo lo dispara": el ATP también hace falta para liberar y para bombear el calcio; sin ATP nuevo la miosina se queda unida y el músculo no se puede relajar.
+- 🔴 "Todo el músculo siempre se contrae junto": como a cada fibra le llega su nervio, se puede activar por grados y por partes.
+- 🔴 "Contraer el músculo es una sola cosa": son tres cosas unidas (la señal eléctrica, la salida del calcio, el ciclo de los filamentos), y cada una tiene su propio punto donde puede fallar o donde se puede intervenir (por ejemplo, el Botox en la primera).
 
-## Conclusión práctica
+## En la práctica
 La clase es de cómo funciona y no da ninguna receta de entrenamiento, así que lo práctico es entender tres cosas. El ardor que se siente como dolor del músculo es una señal de pH más que un problema del lactato. La resistencia y la potencia dependen de distintos tipos de fibra con distinto gusto de combustible. Y el tamaño del músculo es el tamaño de la célula. Las preguntas de los estudiantes agregan una idea que suena práctica: hacer ejercicio al empezar un ayuno lleva más rápido a la cetosis (cuando el cuerpo quema grasa y hace cetonas). Es algo que reporta Bikman y que conviene ver como una pista más que como un método.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
-**1. Como el ATP hace falta tanto para soltar la miosina como para que SERCA regrese el calcio, ¿qué esperarías que le pase a un músculo que se queda sin ATP a media contracción?**
-A. Se relaja de inmediato porque no hay energía para seguir apretado
+## Preguntas para aprender
+**1. Como el ATP hace falta tanto para liberar la miosina como para que SERCA regrese el calcio, ¿qué esperarías que le pase a un músculo que se queda sin ATP a media contracción?**
+A. Se relaja de inmediato porque no hay energía para seguir contraído
 B. Se queda débil pero se puede relajar normal una vez que se quita el calcio
-C. \* Se puede quedar trabado apretado, porque la miosina no se puede soltar de la actina y el calcio no se puede bombear de regreso al RS, así que el apretón no se puede soltar
-*Por qué C: la clase muestra que pegarse el ATP es lo que suelta la miosina de la actina y lo que mueve a SERCA, así que la falta de ATP bloquea el relajarse en vez de causarlo. Esta idea se saca con lógica de lo que dice la clase, no es un caso que Bikman describa.*
+C. \* Se puede quedar bloqueado en contracción, porque la miosina no se puede liberar de la actina y el calcio no se puede bombear de regreso al RS, así que la contracción no se puede liberar
+*Por qué C: la clase muestra que unirse el ATP es lo que libera la miosina de la actina y lo que mueve a SERCA, así que la falta de ATP bloquea el relajarse en vez de causarlo. Esta idea se saca con lógica de lo que dice la clase, no es un caso que Bikman describa.*
 
 **2. Un amigo dice que una serie fuerte "arde" porque se junta ácido láctico en el músculo. Según esta clase, ¿cuál es la mejor corrección?**
 A. \* No hay ácido láctico en el cuerpo; el ardor viene de los iones de hidrógeno que salen al romper el ATP, que hacen ácido el músculo y activan los receptores del dolor, mientras que el lactato sube al mismo tiempo pero no lo causa
@@ -142,18 +142,18 @@ C. El ardor es porque el músculo se calienta mientras trabajan las cabezas de l
 *Por qué A: Bikman dice que el lactato no cambia el pH, que el ardor es un cambio de pH y no de temperatura, y que el lactato y lo ácido solo pasan al mismo tiempo en una célula activa.*
 
 **3. La toxina botulínica (Botox) y la unión entre nervio y músculo: ¿qué paso bloquea y qué hace el músculo?**
-A. Bloquea el receptor nicotínico de la placa, así que la acetilcolina sale pero no se puede pegar
-B. \* Bloquea que las bolsitas suelten lo que traen, así que el calcio igual entra en la punta del nervio pero la acetilcolina nunca sale, y el músculo no recibe ninguna señal para apretarse
-C. Bloquea el receptor de rianodina, así que el RS no puede soltar calcio
-*Por qué B: en la clase, la señal recorre la neurona y el calcio entra, pero las bolsitas no pueden soltar la acetilcolina, así que el músculo se paraliza.*
+A. Bloquea el receptor nicotínico de la placa, así que la acetilcolina sale pero no se puede unir
+B. \* Bloquea que las vesículas liberen lo que traen, así que el calcio igual entra en la punta del nervio pero la acetilcolina nunca sale, y el músculo no recibe ninguna señal para contraerse
+C. Bloquea el receptor de rianodina, así que el RS no puede liberar calcio
+*Por qué B: en la clase, la señal recorre la neurona y el calcio entra, pero las vesículas no pueden liberar la acetilcolina, así que el músculo se paraliza.*
 
 **4. ¿Por qué la fibra tipo IIX se cansa más rápido pero da más potencia que la tipo I?**
 A. Tiene menos cabezas de miosina, y eso ahorra energía
 B. Guarda más calcio, y eso atrasa el cansancio
-C. \* Tiene una ATPasa de miosina más rápida y maneja el calcio más rápido, así que termina las vueltas de agarrar y jalar y quema combustible mucho más rápido, y eso da mucha potencia y velocidad pero se cansa rápido
-*Por qué C: la clase une qué tan rápido se aprieta con qué tan rápida es la ATPasa y qué tan rápido se quita el calcio, y describe la tipo IIX como de mucha potencia, mucha velocidad y que se cansa muy rápido, contra la tipo I, de poca potencia pero que puede seguir todo el día.*
+C. \* Tiene una ATPasa de miosina más rápida y maneja el calcio más rápido, así que termina las vueltas de agarrar y tirar y quema combustible mucho más rápido, y eso da mucha potencia y velocidad pero se cansa rápido
+*Por qué C: la clase une qué tan rápido se contrae con qué tan rápida es la ATPasa y qué tan rápido se quita el calcio, y describe la tipo IIX como de mucha potencia, mucha velocidad y que se cansa muy rápido, contra la tipo I, de poca potencia pero que puede seguir todo el día.*
 
-**La idea para recordar: el calcio enciende el apretón del músculo y el ATP lo apaga; sin energía, el músculo no puede relajarse.**
+**La idea para recordar: el calcio activa la contracción del músculo y el ATP lo desactiva; sin energía, el músculo no puede relajarse.**
 
 ---
 **Referencias:**

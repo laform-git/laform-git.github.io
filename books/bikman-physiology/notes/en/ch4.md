@@ -63,7 +63,7 @@ Skeletal muscle needs a nerve for every fiber; the heart makes its own rhythm. T
 How much the heart pumps depends on **how strongly the ventricles squeeze** and **how full they are before squeezing** (end-diastolic volume). The Frank-Starling law: **the more the ventricles fill and stretch, the stronger they contract**. On a graph, more filling gives a bigger stroke volume. In practice: when you run and blood comes back to the heart faster, the heart fills more and automatically squeezes harder to push it all out. ✅
 
 ## The Lungs — Layout and the Two Things That Control Airflow
-- Windpipe (trachea) → bronchi → bronchioles, like an upside-down root system, ending in **alveoli** (tiny balloons). Each alveolus is wrapped in a net of capillaries. Red blood cells arrive loaded with CO₂, drop it into the alveolus, and pick up oxygen. ✅
+- Windpipe (trachea) → bronchi → bronchioles, like an upside-down root system, ending in **alveoli** (tiny air sacs). Each alveolus is wrapped in a net of capillaries. Red blood cells arrive loaded with CO₂, drop it into the alveolus, and pick up oxygen. ✅
 - **Airflow depends on (1) the pressure difference between the outside air and the alveoli and (2) how wide the airways are.** ✅
 
 **Pressure (Boyle's law: when volume goes up, pressure goes down, and the reverse):**
@@ -112,7 +112,7 @@ Spirometry is a breathing test. It produces a **spirogram**, a trace that rises 
 - In some women, for an unknown reason, the placenta releases **free-floating VEGF receptors** that soak up VEGF. VEGF falls, the kidney filter leaks protein, and the kidneys fail. 🟢 This free-floating receptor is called sFlt-1 (Maynard 2003; Levine 2004). This, not the placenta itself, is what threatens the mother. 🟡 He says the cause of the receptor release is unknown.
 - Once seizures begin, it is **eclampsia**, which he says is usually fatal. The only cure is delivering the placenta (and so the baby); he says the kidneys and blood pressure recover within hours. 🔴 Evidence check: eclampsia is a dangerous emergency, but with prompt care most women survive. Magnesium sulfate roughly halves the risk of seizures (Magpie 2002), and the risk of death is far higher where medical care is scarce (Fishel Bartal & Sibai 2022). After delivery, blood pressure often takes days to weeks to settle, and preeclampsia can even first appear after birth (ACOG 2020). The medical balancing act is buying the baby time, often by giving the mother **cortisol-type steroids (anti-inflammatory, not muscle-building)** to speed up the baby's lung development. ✅ (betamethasone or dexamethasone; McGoldrick 2020)
 
-## Punchlines & Quotable Facts (Lecture 4)
+## Key points (Lecture 4)
 - **"You can't really appreciate one without the other."** Heart and lungs as one system.
 - **Lub-dub is valves closing, not blood moving.**
 - **Diastole and systole belong to the ventricles, not "the heart."** The atria actually contract during diastole.
@@ -124,7 +124,7 @@ Spirometry is a breathing test. It produces a **spirogram**, a trace that rises 
 - **The brain senses hydrogen, not CO₂,** yet CO₂ is how the hydrogen gets there.
 - **Low vital capacity = restrictive; low FEV1 = obstructive.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Diastole is the heart relaxing, systole the heart contracting": correct to the ventricles relaxing and filling versus the ventricles squeezing; the atria contract at the end of diastole.
 - 🔴 "The heart sounds are blood rushing": they are valves snapping shut, mainly the left-side ones.
 - 🔴 "Heart muscle works like skeletal muscle": the same grab-and-pull cycle, but it starts itself, spreads cell to cell, has no T-tubules, and takes calcium from outside first. ✅ Correction: ventricle cells do have T-tubules (Bers 2002).
@@ -132,10 +132,10 @@ Spirometry is a breathing test. It produces a **spirogram**, a trace that rises 
 - 🔴 "The brain makes us breathe in response to low oxygen": the central drive is the hydrogen ion (pH) produced from CO₂; this lecture does not describe oxygen as the main central signal. ✅ The peripheral sensors do drive breathing when oxygen is low (Guyton & Hall).
 - 🔴 "Breathing out happens because the lungs squeeze themselves": it is a pressure change from smaller lung volume (Boyle's law).
 
-## Practical Takeaway
+## In practice
 The heart adjusts automatically to demand (Frank-Starling, the automatic nervous system), and breathing adjusts automatically to the body's fuel use (the CO₂ and hydrogen-ion sensors). When something goes wrong, the pattern is usually mechanical: a valve that will not open or close (murmur), a lung that will not stretch (restrictive, low vital capacity), or an airway that will not empty (obstructive, low FEV1).
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A doctor hears the usual lub-dub stretched into a "luuub-dub." Since heart sounds come from valves closing, what does Bikman say this suggests?**
 A. The atria are contracting too weakly to fill the ventricles
 B. The capillaries in the lungs are failing to swap gases

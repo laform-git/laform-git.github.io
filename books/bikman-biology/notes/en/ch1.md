@@ -31,7 +31,7 @@ Bikman wants a checklist, not a feeling. Something is alive only if it meets all
 | 6 | **Response to stimuli** | Notices changes around it and reacts (over time, this feeds adaptation) |
 | 7 | **Homeostasis** | Adjusts itself to keep its inside steady |
 
-✅ **Homeostasis, explained with pictures.** Homeostasis means keeping the inside of the body steady. Bikman gives several pictures. A thermostat senses cold and turns on the furnace, senses heat and turns on the air conditioning. In a cold plunge, the body shivers to protect its temperature; if your body temperature dropped to match the water, you would die. In the heat, you sweat, and the evaporating sweat cools the skin. Another picture is a band conductor quieting the brass section. Bikman stresses that the thermostat is only a comparison; a thermostat is not alive.
+✅ **Homeostasis** means keeping the inside of the body steady. Bikman offers several comparisons. A thermostat senses cold and turns on the furnace, senses heat and turns on the air conditioning. In a cold plunge, the body shivers to protect its temperature; if body temperature fell to match the water, the person would die. In the heat, evaporating sweat cools the skin. Another comparison is a band conductor quieting the brass section. Bikman stresses that the thermostat is only a comparison; a thermostat is not alive.
 
 ✅ **Verdicts.** A cell is alive. Animals and plants are alive. A **seed is alive**: it responds to water and conditions, and it grows. A **virus is not alive**: it does not grow, does not keep its inside steady, and cannot reproduce on its own. It only looks alive because it takes over a living cell. Rocks and walls are not alive. 🟡 Evidence check: whether viruses count as alive depends on how you define life, and biologists disagree. Bikman's checklist matches one side (Moreira 2009). Others argue for a wider definition that includes viruses (Forterre 2010).
 
@@ -55,8 +55,8 @@ Biologists sort cells into two families. Prokaryotes are simple cells with no in
 - **Bacteria:** live everywhere else, in and on animals and plants (gut, skin). A person has roughly 30 trillion of their own cells and roughly one bacterium for each human cell. ✅ The old claim of "10 times more bacteria than human cells" has been challenged. About 1 to 1 is now widely accepted (Sender 2016: about 38 trillion bacteria against 30 trillion human cells). These bacteria are a normal part of how the body works, not a problem.
 - **Endosymbiotic theory (Bikman stresses that it is a theory):** the idea of how complex cells began. A simple cell's outer skin folded inward, which gave rise to the nucleus and other inner rooms. It also swallowed another simple cell, a bacterium. The two found a way to help each other, and the swallowed bacterium became the **mitochondrion**, the cell's energy producer. That is why the mitochondrion still has its own separate DNA. The chloroplast, the part of a plant cell that captures sunlight, is the plant version of the same story. 🟡 Bikman points out that we do not know exactly how life began; this is the leading explanation, not settled fact. 🟢 Evidence check: the idea that mitochondria came from bacteria is strongly supported. The open questions are what the host cell was and how the nucleus formed. Current data point to a kind of archaea called an Asgard archaeon as the host (Roger 2017; Imachi 2020).
 
-## The Cell as a Factory — And the Organelles
-Bikman compares a cell to a factory. A factory needs instructions (its protocols), tools to build machines, and the machines themselves (a muscle cell has different machines than a kidney cell). It needs an energy supply and someone to manage it (store energy or burn it). It needs separate rooms for separate jobs. And everything is built on site.
+## How the Cell Is Organized — The Organelles
+Bikman compares a cell to an industrial plant. It needs instructions (its protocols), tools to build machines, and the machines themselves (a muscle cell has different machines than a kidney cell). It needs an energy supply and someone to manage it (store energy or burn it). It needs separate rooms for separate jobs. And everything is built on site.
 
 Organelles are the cell's inner rooms and machines:
 
@@ -66,12 +66,12 @@ Organelles are the cell's inner rooms and machines:
 | **Endoplasmic reticulum (ER)** | A flat, folded network of membrane around the nucleus. Genetic information passes through it on the way out. **Smooth ER:** makes fats, stores calcium (especially in muscle and nerve cells), and helps clear poisons. **Rough ER:** covered with ribosomes, tiny machines that read RNA and build protein from it |
 | **Golgi apparatus** | Sits next to the ER. Finishes and packages new proteins (the finishing step is called post-translational processing) so they can reach the edge of the cell and leave |
 | **Mitochondria** | The "powerhouse." Makes the cell's main energy molecules. Two energy steps happen here: the Krebs cycle (also called the citrate cycle) and electron transport |
-| **Lysosome and peroxisome** | Clean-up crews that break things down, including some poisons. Not covered further in this course |
+| **Lysosome and peroxisome** | Break down waste, including some poisons. Not covered further in this course |
 | **Centrosome** | Organizes microtubules (tiny tubes) and sets the direction in which a dividing cell pulls apart |
 | **Cytoskeleton and microfilaments** | A network of threads that gives the cell its shape. Microfilaments allow movement, such as muscle squeezing, and cytokinesis, the final split when a cell divides. (He also lists sperm swimming, but the sperm tail is actually driven by microtubules) |
 | **Chloroplast** (plants) | The plant version of the mitochondrion. It captures energy from sunlight rather than from food |
 
-- ✅ **Cytoplasm vs. cytosol:** the cytosol is the watery fluid inside the cell (the "water balloon" part). The cytoplasm is the cytosol plus every organelle except the nucleus.
+- ✅ **Cytoplasm vs. cytosol:** the cytosol is the watery fluid inside the cell. The cytoplasm is the cytosol plus every organelle except the nucleus.
 
 ## The Cell Membrane — The Working Barrier
 - ✅ **Three names, one thing:** cell membrane, plasma membrane, phospholipid bilayer. It must be **semi-permeable**, meaning it lets some things through and not others. A membrane that let everything through would be useless. So would one that let nothing through.
@@ -88,9 +88,9 @@ Organelles are the cell's inner rooms and machines:
 | **Enzymes** | Proteins that change one molecule into another. They can sit on the inner surface of the membrane or float free in the cytosol |
 | **Surface receptors** | Let the cell pick up signals from other cells |
 | **Identity markers** | "Same team" flags. When immune cells fail to recognize them, the body attacks itself (autoimmune disease) |
-| **Adhesion molecules** | Velcro-like grips that hold organs together |
+| **Adhesion molecules** | Bonds that hold organs together |
 
-✅ **Insulin as a worked example.** Bikman's version: insulin attaches to its receptor, which spans the whole membrane ("knocking on the door"). The signal passes through an enzyme next to it in the membrane. The result is a transporter opening so glucose (blood sugar) can enter. He uses this to show receptor, enzyme and transporter working together. 🟢 Evidence check: in fact the insulin receptor is itself the enzyme (a type called a tyrosine kinase). In muscle and fat cells, its signal moves GLUT4 glucose transporters from storage inside the cell up to the membrane. It does not open a door that is already there (Saltiel 2021).
+✅ **Insulin as a worked example.** Bikman's version: insulin attaches to its receptor, which spans the whole membrane. The signal passes through an enzyme next to it in the membrane. The result is a transporter opening so glucose (blood sugar) can enter. He uses this to show receptor, enzyme and transporter working together. 🟢 Evidence check: in fact the insulin receptor is itself the enzyme (a type called a tyrosine kinase). In muscle and fat cells, its signal moves GLUT4 glucose transporters from storage inside the cell up to the membrane. It does not open a door that is already there (Saltiel 2021).
 
 ## What Crosses and What Doesn't
 - ✅ **Gets through easily:** small molecules, uncharged molecules (non-polar), fats ("like attracts like"), and water. This is why **steroid hormones**, such as estrogens and androgens like testosterone, move freely through the membrane. 🟢 Evidence check: water does cross the bare membrane, but slowly. Fast water movement depends on special water channels called aquaporins (Agre 2004).
@@ -105,26 +105,26 @@ Organelles are the cell's inner rooms and machines:
 ## Plant Cells
 Plants are eukaryotes and meet every one of the life criteria. Plant cells have the same flexible membrane, plus a stiff outer wall made of **cellulose**. The wall still lets things pass, but it makes the cell tougher.
 
-## Punchlines & Quotable Facts (Lecture 1)
+## Key points (Lecture 1)
 - **"Everything that is alive wants to live."** The idea behind adaptation and homeostasis.
 - **A seed is alive; a virus is not.** The clearest use of the seven-point checklist.
 - **About 30 trillion human cells, roughly 38 trillion bacteria.** The updated ratio of about 1 to 1, replacing the old 10 to 1 claim.
 - **The mitochondrion was once a free-living bacterium (endosymbiotic theory).** That is why it has its own DNA.
 - **The pores of the nucleus are too small for DNA but let RNA through.** The physical reason behind the central dogma (DNA makes RNA, RNA makes protein), taught in a later lecture.
 - **"Like attracts like."** Why fats and steroid hormones pass through a membrane made of fat.
-- **"Thank goodness for cholesterol."** The case, from the membrane and from hormones, against treating cholesterol as pure villain.
+- **"Thank goodness for cholesterol."** The case, from the membrane and from hormones, against treating cholesterol as only a threat.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking a virus is alive: it fails the checklist (no growth, no steady inside, cannot reproduce alone). It only acts alive inside a host cell.
 - 🔴 Thinking bacteria outnumber human cells 10 to 1: the accepted figure now is about 1 to 1.
-- 🔴 Treating cholesterol only as a villain on a blood test: it is a building block of every cell membrane and the base of all steroid hormones.
+- 🔴 Treating cholesterol only as a risk marker on a blood test: it is a building block of every cell membrane and the base of all steroid hormones.
 - 🔴 Thinking the membrane is a wall: it is a selective, flexible barrier. How flexible depends on its mix of fats and on cholesterol.
 - 🔴 Thinking cytoplasm means the watery fluid: that is the cytosol. Cytoplasm is the cytosol plus all organelles outside the nucleus.
 
-## Practical Takeaway
+## In practice
 When a later lecture talks about a hormone, drug or nutrient getting into a cell, ask the membrane question first. Is it small, uncharged or fat-soluble? Then it passes through. Is it large or charged? Then it needs a transporter or receptor. That one question separates steroid hormones from insulin and glucose.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A researcher finds a particle that cannot grow, cannot keep its inside steady, and cannot reproduce by itself, but makes copies after entering a cell. How does Bikman's checklist classify it?**
 A. Alive, because it can reproduce
 B. Alive, because it adapts to its surroundings
@@ -149,7 +149,7 @@ B. It is a chloroplast that lost its ability to capture light
 C. \* It probably descends from a bacterium that an early simple cell swallowed and kept, with both sides benefiting
 *Why C: the lecture presents the mitochondrion's own DNA as a trace of this origin, and calls it a theory rather than settled fact.*
 
-**The point to remember: a cell is a living factory wrapped in a smart, flexible skin, and that skin, built from fats and cholesterol, decides what gets in.**
+**The point to remember: the cell is the basic unit of life, and its flexible membrane, built from fats and cholesterol, decides what enters.**
 
 ---
 **References:**

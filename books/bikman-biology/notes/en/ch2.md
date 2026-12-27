@@ -4,7 +4,7 @@
 
 *Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 2 (transcript, ~9,400 words). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series. Builds directly on Ch.1 (the cell and its membrane); the next chapter is the Central Dogma.*
 
-**In brief:** molecules are always moving, and they spread from crowded places to less crowded ones on their own. Water follows dissolved substances like salt and sugar. With those two rules, plus a set of doors and pumps in the cell's skin, this lecture explains why some diabetes drugs make people urinate a lot, why drinking far too much water can kill, and how sugar and cholesterol carriers get into cells.
+**In brief:** molecules are always moving, and they spread from high to low concentration on their own. Water follows dissolved substances like salt and sugar. With those two rules, plus the transporters and pumps in the cell membrane, this lecture explains why some diabetes drugs make people urinate a lot, why drinking far too much water can kill, and how sugar and cholesterol carriers get into cells.
 
 **Words in this note:**
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
@@ -59,7 +59,7 @@ Tonicity describes how concentrated the fluid around a cell is compared with the
 | **Hypotonic ECF** | Outside fluid too diluted | Into the cell from the ECF | Cell swells and can burst |
 
 - **Water intoxication:** a water-drinking contest on a radio show ended in a death, because the woman diluted her ECF too far. ✅ The case is real: in January 2007, Jennifer Strange, 28, died of water intoxication after a contest on KDND-FM in Sacramento. In 2009 a jury awarded her family $16.5 million (ABC News/AP 2009).
-- **The wrong IV bag:** if a hospital drips in a hypotonic (too diluted) IV bag, the ECF grows in volume while its concentration drops. Cells then take in water and swell, until the body gets rid of the extra water and holds on to its salts. If the swelling goes too far, the cell bursts. Bikman calls this **hydropic degeneration** (his water-balloon picture). ✅ 🟡 He uses the term for bursting. In disease science the term usually means cell swelling, so treat his definition as classroom shorthand.
+- **The wrong IV bag:** if a hospital drips in a hypotonic (too diluted) IV bag, the ECF grows in volume while its concentration drops. Cells then take in water and swell, until the body gets rid of the extra water and holds on to its salts. If the swelling goes too far, the cell bursts. Bikman calls this **hydropic degeneration**. ✅ 🟡 He uses the term for bursting. In disease science the term usually means cell swelling, so treat his definition as classroom shorthand.
 
 ## Crossing the Membrane — The Transport Toolkit
 The cell has to recognize a molecule, decide whether it moves at all, and decide how much. There are two broad systems: **structures built into the membrane** and **transport in vesicles** (small bubbles).
@@ -83,10 +83,10 @@ The high point of the lecture is a single cell from the lining of the gut (an in
 - 🟡 The transcript is garbled where he sums this up: it calls the symport step "active" and says the uniporter moves "sodium out." The standard reading, which fits the rest of his explanation: the pump is the step that costs energy, and the symporter is powered by the sodium difference the pump creates.
 - **SGLT2** does the same sodium-plus-glucose job in the kidney, returning filtered glucose to the blood. **SGLT1** is the gut version. ✅ (Ghezzi 2018)
 - **The GLUT family:** all other glucose movement in the body uses glucose transporters (GLUTs). The **GLUT4** type, found in muscle and fat, is kept tucked inside the cell and only comes to the surface when insulin attaches to its receptor. About **12 other glucose transporters** are always ready (in brain nerve cells and the kidney, for example), so they pull glucose in as soon as levels rise, with no insulin needed. ✅ 🟢 Evidence check: humans have 14 GLUT proteins. Not all of them carry mainly glucose (GLUT5 carries fructose, fruit sugar, for example), and the roles of several are still unclear (Mueckler 2013).
-- **Muscle's back door:** working muscle can open its own glucose transporters just by contracting, with no insulin needed. When it settles down, it goes back to waiting for insulin. ✅ (Richter 2013) For context, he compares how much energy different tissues burn (their metabolic rate): fat very little, muscle more and able to rise steeply with exercise, the kidney the most (Bikman says about 10 times). 🟢 Evidence check: per kilogram at rest, the kidneys and heart burn the most (about 440 kcal/kg/day), against about 13 for skeletal muscle and 4.5 for fat. So the kidney runs at roughly 30 times resting muscle (Wang 2010).
+- **An alternative route in muscle:** working muscle can open its own glucose transporters just by contracting, with no insulin needed. When it settles down, it goes back to waiting for insulin. ✅ (Richter 2013) For context, he compares how much energy different tissues burn (their metabolic rate): fat very little, muscle more and able to rise steeply with exercise, the kidney the most (Bikman says about 10 times). 🟢 Evidence check: per kilogram at rest, the kidneys and heart burn the most (about 440 kcal/kg/day), against about 13 for skeletal muscle and 4.5 for fat. So the kidney runs at roughly 30 times resting muscle (Wang 2010).
 
 ## Drugs That Block the Transporters (Gliflozins)
-- Drug names ending in **-gliflozin** are SGLT inhibitors, meaning they block the SGLT doors. ✅
+- Drug names ending in **-gliflozin** are SGLT inhibitors, meaning they block the SGLT transporters. ✅
 - **SGLT1 blockers:** glucose stays in the gut. That creates an osmotic pull that draws water into the gut and causes severe diarrhea. Bikman says that is why they are very rarely used. ✅ 🟢 Evidence check: no drug that blocks only SGLT1 is approved. Sotagliflozin, which blocks both SGLT1 and SGLT2, was approved by the FDA in 2023 for heart failure, and diarrhea is one of its known side effects (Siddiqui 2026).
 - **SGLT2 blockers:** glucose stays in the kidney tube. Its osmotic pull produces much more urine, constant thirst and a worry about dehydration. Glucose in the urinary tract also feeds bacteria (the lecture's picture: like a food station for marathon runners), so he says UTIs become more frequent and more serious. 🟡 Evidence check: a review of 86 trials (50,880 patients) found genital infections about 3 times more common on SGLT2 blockers, but no overall rise in UTIs (only dapagliflozin 10 mg showed one) (Puckrin 2018). He adds, a little sharply, that the alternative is eating less glucose.
 
@@ -103,32 +103,32 @@ A **vesicle** is a small pocket wrapped in its own double layer of fat molecules
 
 - **LDL is not cholesterol itself.** Bikman describes it as a large particle of fats and proteins. The cell takes it in to get at the cholesterol and fats it carries, because cholesterol is "a molecule for life." ✅ (Goldstein 2009)
 
-## Punchlines & Quotable Facts (Lecture 2)
+## Key points (Lecture 2)
 - **Molecules never stop moving.** A gradient is just crowded molecules spreading out by chance. No instructions needed.
 - **More than 10 times more potassium inside the cell than outside**, held there only by spending energy.
 - **Diffusion moves the dissolved substance; osmosis moves the water.** The end of osmosis: matched concentration, unmatched volume.
 - **"Diabetes" means too much urine**, caused by glucose holding water in the kidney tube by osmosis.
 - **Blocking SGLT1 gives diarrhea; blocking SGLT2 gives heavy urination and UTIs.** Both come from osmosis plus glucose feeding bacteria, not from random side effects.
 - **One gut cell uses all three kinds of transport:** pump, symporter, uniporter.
-- **Muscle has a back door:** contracting opens its glucose transporters without insulin.
-- **LDL gets in by receptor-mediated endocytosis:** the cell "knocks, then wraps around."
+- **Muscle has an alternative route:** contracting opens its glucose transporters without insulin.
+- **LDL gets in by receptor-mediated endocytosis:** the cell recognizes the particle, then encloses it.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking water movement and solute movement are the same: diffusion moves the solute, osmosis moves the water, and osmosis ends with equal concentration but *unequal volume*.
-- 🔴 Thinking glucose always needs insulin to enter a cell: only muscle and fat (GLUT4 type) depend on insulin. The liver, brain, kidney and others use doors that are always open, and exercising muscle can skip insulin.
+- 🔴 Thinking glucose always needs insulin to enter a cell: only muscle and fat (GLUT4 type) depend on insulin. The liver, brain, kidney and others use transporters that are always open, and exercising muscle can skip insulin.
 - 🔴 Thinking movement down a gradient is directed: it is random motion plus crowding. Only moving *against* a gradient costs energy.
 - 🔴 Thinking "cell drinking" (pinocytosis) means taking in water: it is taking in dissolved molecules in a vesicle. Water itself moves by osmosis.
 - 🔴 Thinking LDL is cholesterol: it is a carrier particle of fat and protein that cells take in by receptor-mediated endocytosis.
 
-## Practical Takeaway
-The same two physical rules explain most of the lecture: things flow from crowded to empty for free, and water follows dissolved substances. Drug side effects (SGLT blockers), medical dangers (water intoxication, the wrong IV bag, swelling) and insulin biology (which cells wait for insulin) all come from those rules plus the set of doors and pumps.
+## In practice
+The same two physical rules explain most of the lecture: things move from high to low concentration without energy, and water follows dissolved substances. Drug side effects (SGLT blockers), medical dangers (water intoxication, the wrong IV bag, swelling) and insulin biology (which cells wait for insulin) all come from those rules plus the available transporters and pumps.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. After a starchy meal, glucose flows into the liver with no insulin and no energy spent, while in muscle and fat it needs insulin. What explains the difference?**
 A. The liver spends ATP (the cell's energy currency) to pull glucose in, while muscle and fat do not
 B. Glucose spreads only into cells that are larger
-C. \* The liver's glucose transporters are always open, so glucose simply flows from high to low; muscle and fat keep their GLUT4 doors inside the cell until insulin signals them to come to the surface
-*Why C: this is the lecture's passive-transport example plus the point about insulin-dependent doors. Entry down a gradient costs no energy, and insulin acts as the gatekeeper only in muscle and fat.*
+C. \* The liver's glucose transporters are always open, so glucose simply flows from high to low; muscle and fat keep their GLUT4 transporters inside the cell until insulin signals them to come to the surface
+*Why C: this is the lecture's passive-transport example plus the point about insulin-dependent transporters. Entry down a gradient costs no energy, and insulin controls entry only in muscle and fat.*
 
 **2. A patient on an SGLT2 blocker urinates heavily and gets UTIs easily. Which explanation fits the lecture?**
 A. \* Blocking SGLT2 leaves glucose in the kidney tube, its osmotic pull holds water there (more urine), and the glucose in the urinary tract feeds bacteria
@@ -148,7 +148,7 @@ B. Because the inside of the gut has an energy source that pushes sodium into th
 C. \* Because the sodium-potassium pump on the blood side keeps sodium inside the cell very low, creating a slope that sodium runs down, with glucose linked to it through the symporter
 *Why C: the lecture shows the pump (which costs energy) setting up the sodium difference that the symporter then uses. The symporter needs both molecules attached, so it is not an open channel.*
 
-**The point to remember: things flow from crowded to empty for free, water follows dissolved substances, and a few kinds of doors and pumps decide what gets into a cell, which explains diabetes symptoms and drug side effects alike.**
+**The point to remember: substances move from high to low concentration without energy, water follows what is dissolved, and a few transporters and pumps decide what gets into a cell, which explains diabetes symptoms and drug side effects alike.**
 
 ---
 **References:**

@@ -24,8 +24,8 @@ La hormona de la tiroides marca qué tan rápido trabaja cada célula del cuerpo
 ## La idea que marca todo
 La hormona de la tiroides actúa en **todas y cada una de las células del cuerpo**; no es una hormona con un trabajo pequeño o limitado. ✅ Por su papel central en el metabolismo (la especialidad de Bikman) y por su papel decisivo, y sin vuelta atrás, en el desarrollo del cerebro del bebé antes de nacer, es una de las hormonas más importantes de todo el sistema de hormonas.
 
-## Frases clave y datos para recordar (Clase 3)
-- **La tiroides fabrica 20 veces más T4 que T3, y aun así la T3 es unas 100 veces más activa que la T4.** (La T4 tiene cuatro yodos y la T3 tres.) Es la paradoja que toda la clase quiere explicar. 🟡 Revisión de la evidencia: la tiroides suelta unas 13 veces más T4 que T3, y cerca de 80% de la T3 del cuerpo se fabrica a partir de la T4 fuera de la tiroides (Peeters y Visser, Endotext). La T3 se pega a los receptores de la hormona tiroidea con una fuerza unas 10 a 30 veces mayor que la T4, así que "unas 100 veces" exagera la diferencia (Wejaphikul 2019).
+## Ideas clave (Clase 3)
+- **La tiroides fabrica 20 veces más T4 que T3, y aun así la T3 es unas 100 veces más activa que la T4.** (La T4 tiene cuatro yodos y la T3 tres.) Es la paradoja que toda la clase quiere explicar. 🟡 Revisión de la evidencia: la tiroides libera unas 13 veces más T4 que T3, y cerca de 80% de la T3 del cuerpo se fabrica a partir de la T4 fuera de la tiroides (Peeters y Visser, Endotext). La T3 se une a los receptores de la hormona tiroidea con una fuerza unas 10 a 30 veces mayor que la T4, así que "unas 100 veces" exagera la diferencia (Wejaphikul 2019).
 - **"Atraviesa la puerta directamente… como un fantasma."** Viene del Cap. 1, aplicado aquí a cómo la T3 entra en la célula y va directo al núcleo.
 - **La T3 inversa como una versión "villana… rarísima" de la T3.** Así describe Bikman una forma de la T3 que no funciona y que quizá existe para mantener "ocupada" a la tiroides cuando hay hambre, sin acelerar el metabolismo.
 - **El "hipertiroidismo" que le volvía a una mujer cada temporada resultó ser tejido de tiroides que se colaba sin querer en la carne molida que su familia preparaba en casa.** Un caso real y publicado, de verdad insólito (los médicos lo llaman tirotoxicosis facticia: exceso de hormona de tiroides que viene de fuera). 🟡 Revisión de la evidencia: el episodio mejor documentado es un brote de 121 casos en 1984–85 en Minnesota y estados vecinos, causado por carne molida hecha con recortes de cuello que tenían tejido de tiroides (Hedberg 1987); la versión de una sola familia no se pudo comprobar.
@@ -35,12 +35,12 @@ La hormona de la tiroides actúa en **todas y cada una de las células del cuerp
 ## Cómo se fabrica la hormona tiroidea — todo el camino, con la enzima TPO
 Una sola enzima, la **TPO (tiroperoxidasa)**, participa en casi todos los pasos. Lo que quiere decir Bikman: un medicamento que frene solo esta enzima puede parar toda la línea de producción.
 
-1. **Entrada del yoduro:** el yoduro (NO el yodo puro; Bikman insiste en esta diferencia química) pasa de la sangre a la célula de la tiroides por una puerta llamada **NIS** (simportador sodio-yoduro: una puerta que mete juntos sodio y yoduro). Esta puerta mete el yoduro aunque vaya "cuesta arriba", aprovechando el empuje del sodio. La energía viene indirectamente de la bomba de sodio y potasio, que gasta ATP; no existe una bomba aparte para el yoduro. ✅ (Portulano 2014)
-2. **La pendrina** (otra puerta de la célula) pasa luego el yoduro de la célula al **coloide** (el centro lleno de líquido del folículo); una vez ahí, el yoduro ya no vuelve a salir tal como entró. ✅ 🟡 Revisión de la evidencia: no se sabe bien qué papel exacto tiene la pendrina en la tiroides; otro canal, la anoctamina-1, podría llevar buena parte de este yoduro (Rousset, Endotext).
+1. **Entrada del yoduro:** el yoduro (NO el yodo puro; Bikman insiste en esta diferencia química) pasa de la sangre a la célula de la tiroides por un transportador llamado **NIS** (simportador sodio-yoduro: un transportador que mete juntos sodio y yoduro). Este transportador mete el yoduro aunque vaya "cuesta arriba", aprovechando el empuje del sodio. La energía viene indirectamente de la bomba de sodio y potasio, que gasta ATP; no existe una bomba aparte para el yoduro. ✅ (Portulano 2014)
+2. **La pendrina** (otro transportador de la célula) pasa luego el yoduro de la célula al **coloide** (el centro lleno de líquido del folículo); una vez ahí, el yoduro ya no vuelve a salir tal como entró. ✅ 🟡 Revisión de la evidencia: no se sabe bien qué papel exacto tiene la pendrina en la tiroides; otro canal, la anoctamina-1, podría llevar buena parte de este yoduro (Rousset, Endotext).
 3. **Oxidación (primer trabajo de la TPO):** la TPO usa agua oxigenada (peróxido de hidrógeno) para convertir el yoduro (I⁻) en yodo que se pueda usar. ✅
-4. **Pegado del yodo (segundo trabajo de la TPO):** el yodo se pega a unas piezas llamadas tirosinas de una proteína grande, la **tiroglobulina**. Con un yodo se forma MIT (monoyodotirosina); con dos, DIT (diyodotirosina). ✅
+4. **Unión del yodo (segundo trabajo de la TPO):** el yodo se une a unas piezas llamadas tirosinas de una proteína grande, la **tiroglobulina**. Con un yodo se forma MIT (monoyodotirosina); con dos, DIT (diyodotirosina). ✅
 5. **Unión de piezas (tercer trabajo de la TPO):** dos DIT juntas → **T4**; una MIT y una DIT juntas → **T3** (la forma menos común y más activa). ✅
-6. **Salida a la sangre:** la tiroglobulina vuelve a entrar en la célula, se deshace en unos compartimentos de limpieza (los lisosomas), y la T4 y la T3 sueltas salen a la sangre. (Esto es lo contrario de la etapa anterior, en la que las piezas entraban AL coloide.) ✅
+6. **Salida a la sangre:** la tiroglobulina vuelve a entrar en la célula, se deshace en unos compartimentos de limpieza (los lisosomas), y la T4 y la T3 libres salen a la sangre. (Esto es lo contrario de la etapa anterior, en la que las piezas entraban AL coloide.) ✅
 
 🟢 **Sin yoduro no hay nada que hacer**: si no hay yoduro en la comida, no hay hormona tiroidea, punto, por bien que funcionen los demás pasos. Esto importa porque las dietas de lugares lejos del mar (el ejemplo de Bikman: vivir en Utah o Arizona, sin costa) suelen traer menos yoduro, a menos que se busque a propósito (sal yodada, mariscos, algas).
 
@@ -57,12 +57,12 @@ Una sola enzima, la **TPO (tiroperoxidasa)**, participa en casi todos los pasos.
 | TSH | T3 | Diagnóstico |
 |---|---|---|
 | Normal | Normal | Tiroides normal (los médicos dicen "eutiroideo"; "eu-" quiere decir normal) |
-| **Baja** | **Alta** | **Hipertiroidismo primario**: la glándula no hace caso y sigue fabricando hormona aunque el "jefe" trata de apagarla |
+| **Baja** | **Alta** | **Hipertiroidismo primario**: la glándula no hace caso y sigue fabricando hormona aunque la hipófisis trata de desactivarla |
 | **Alta** | **Alta** | Hipertiroidismo, pero no se sabe si es secundario o terciario (la glándula SÍ obedece a la TSH, así que no es primario; pero no se puede saber si el problema es la hipófisis o si solo pasa una orden del hipotálamo que no podemos medir) |
 | **Alta** | **Baja** | **Hipotiroidismo primario**: la glándula no hace caso aunque la hipófisis grite más fuerte |
 | **Baja** | **Baja** | Hipotiroidismo, pero no se sabe si es secundario o terciario; el mismo problema de medición que arriba |
 
-✅ **Es el mismo razonamiento del Cap. 2, aplicado:** el nivel que no obedece a su "jefe" es donde está la falla. Cuando la TSH y la T3 se mueven juntas (las dos altas o las dos bajas), la glándula no tiene la culpa; pero para saber si el problema es la hipófisis o el hipotálamo hace falta la prueba de estímulo del Cap. 2, porque la TRH sigue sin poder medirse directamente. 🟢 Revisión de la evidencia: en la práctica, los médicos miran la TSH junto con la **T4 libre** (la T4 suelta, la que no va pegada a su transportador), no con la T3 (la T3 se usa sobre todo cuando se sospecha una tiroides acelerada). Una TSH baja, o "normal" cuando no debería serlo, con la T4 libre baja, apunta a un problema central, en la hipófisis o el hipotálamo (Jonklaas 2014; Ross 2016).
+✅ **Es el mismo razonamiento del Cap. 2, aplicado:** el nivel que no responde a la orden es donde está la falla. Cuando la TSH y la T3 se mueven juntas (las dos altas o las dos bajas), la glándula no tiene la culpa; pero para saber si el problema es la hipófisis o el hipotálamo hace falta la prueba de estímulo del Cap. 2, porque la TRH sigue sin poder medirse directamente. 🟢 Revisión de la evidencia: en la práctica, los médicos miran la TSH junto con la **T4 libre** (la que no va unida a su transportador), no con la T3 (la T3 se usa sobre todo cuando se sospecha una tiroides acelerada). Una TSH baja, o "normal" cuando no debería serlo, con la T4 libre baja, apunta a un problema central, en la hipófisis o el hipotálamo (Jonklaas 2014; Ross 2016).
 
 ## Tiroides acelerada (hipertiroidismo) — señales, causas y la enfermedad de Graves
 **Señales generales** (todas vienen de un metabolismo acelerado): pérdida de peso, no aguantar el calor, sed y respiración agitada, pulso y presión altos (a veces latidos irregulares), temblor en los músculos, piel húmeda. ✅
@@ -103,16 +103,16 @@ Una sola enzima, la **TPO (tiroperoxidasa)**, participa en casi todos los pasos.
 - **Grasa parda y blanca:** acelera todavía más la grasa parda (que ya quema mucha energía) y hace que la grasa blanca se vuelva "beige" (más mitocondrias, más energía que se va en calor; 🟢 demostrado sobre todo en roedores).
 - **Neuronas:** que las células madre se conviertan en neuronas, que se formen conexiones entre ellas (sinapsis) y que se forme su recubrimiento (la mielina, que hace más rápida la señal); todo depende de la hormona tiroidea. Por eso la falta de hormona tiroidea en el bebé es grave y permanente si no se trata. ✅
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que un bocio (tiroides que se ve agrandada) dice si la tiroides va acelerada o lenta: puede darse con cualquier nivel de hormona, incluso normal; siempre hacen falta los análisis, no basta con verla o tocarla.
 - 🔴 Pensar que la enfermedad de Graves funciona como otras enfermedades autoinmunes (destruyendo tejido): es única porque *estimula* la tiroides en vez de destruirla, y por eso acelera la tiroides en vez de hacerla lenta.
-- 🔴 Pensar que la T4 es la hormona tiroidea "principal" porque se fabrica mucho más: la T3 es varias veces más activa (se pega a los receptores con una fuerza unas 10 a 30 veces mayor; Wejaphikul 2019). La T4 funciona sobre todo como reserva o materia prima que los tejidos convierten según lo que necesiten.
+- 🔴 Pensar que la T4 es la hormona tiroidea "principal" porque se fabrica mucho más: la T3 es varias veces más activa (se une a los receptores con una fuerza unas 10 a 30 veces mayor; Wejaphikul 2019). La T4 funciona sobre todo como reserva o materia prima que los tejidos convierten según lo que necesiten.
 - 🔴 Pensar que no importa a qué hora se toma la medicina de la tiroides: un estudio bien controlado encontró que tomarla al acostarse daba una TSH un poco mejor que tomarla en la mañana, sin diferencia en cómo se sentían las personas (Bolk 2010).
 
-## Conclusión práctica
+## En la práctica
 Para leer un análisis de tiroides, mira juntas la TSH y la hormona de tiroides: si se mueven en sentido contrario, la falla está en la glándula; si se mueven juntas, está más arriba. Y recuerda que sin yodo en la comida no hay hormona.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Si la enfermedad de Graves es una enfermedad autoinmune que ESTIMULA la tiroides en vez de destruirla, ¿por qué importa eso para leer bien un análisis de tiroides acelerada?**
 A. No importa; todos los problemas de tiroides se diagnostican y tratan igual, sin importar la causa
 B. \* Saber que en Graves la tiroides se acelera por anticuerpos que se hacen pasar por TSH (no por daño a la glándula) explica por qué la TSH sale baja (la retroalimentación negativa normal ante el exceso de T3 que provocan los anticuerpos) mientras la T3 sigue alta. Eso la clasifica bien como hipertiroidismo primario según la tabla, y explica las señales propias de Graves (ojos saltones, piel de naranja) que otra causa no daría

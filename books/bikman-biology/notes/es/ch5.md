@@ -13,7 +13,7 @@
 - **AMH**: hormona antimülleriana, que refleja la reserva de óvulos
 - **DHT**: dihidrotestosterona, una forma más potente de testosterona
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta clase toma la maquinaria para copiar el ADN y usar los genes de la clase anterior y muestra cómo la usa la célula en la práctica para dividirse. Es la base de cómo crecemos, cómo se reparan los tejidos, cómo nos reproducimos y — en el último tercio — de cómo se decide el sexo y cómo el desarrollo puede no coincidir con los genes.
@@ -21,8 +21,8 @@ Esta clase toma la maquinaria para copiar el ADN y usar los genes de la clase an
 ## Palabras de los cromosomas (lo primero que hay que tener claro)
 - **Diploide (doble):** las células del cuerpo tienen **46 cromosomas = 23 pares**, uno de cada par viene de la mamá y el otro del papá. ✅
 - **Haploide (sencilla):** las células para reproducirse (espermatozoide, óvulo) tienen **23 cromosomas**, sin pareja. ✅
-- **Cromosoma y cromátida:** después de copiar el ADN, cada cromosoma queda pegado a una copia gemela por el centro (centrómero). Bikman sigue llamando a eso UN cromosoma (46 en total) aunque ahora haya 92 cromátidas (mitades). ✅
-- **Cromatina y cromosoma:** el ADN es una maraña suelta de hilos en el núcleo (cromatina) y solo se vuelve un cromosoma que se ve, en forma de palito, cuando se enrolla muy apretado. ✅
+- **Cromosoma y cromátida:** después de copiar el ADN, cada cromosoma queda unido a una copia gemela por el centro (centrómero). Bikman sigue llamando a eso UN cromosoma (46 en total) aunque ahora haya 92 cromátidas (mitades). ✅
+- **Cromatina y cromosoma:** el ADN es una red laxa de hilos en el núcleo (cromatina) y solo se vuelve un cromosoma que se ve, en forma de bastón, cuando se enrolla muy apretado. ✅
 - **Cariotipo:** una foto de laboratorio de los cromosomas, recortados y acomodados para que cada par quede lado a lado. Dentro de la célula no están acomodados así. ✅
 - **Autosomas y cromosomas sexuales:** los pares 1-22 son autosomas; el par 23 es el par de los cromosomas sexuales (XX normalmente mujer, XY hombre). ✅
 
@@ -40,17 +40,17 @@ El ciclo de la célula es una serie de pasos programados y con el tiempo muy bie
 | **Interfase: G1 (Pausa 1)** | La célula revisa cómo está todo el cuerpo: "¿estoy en condiciones de comprometerme a dividirme?" También es una etapa de crecer — se duplican las partes de la célula (mitocondrias, RE, peroxisomas, lisosomas); el centrosoma empieza a duplicarse al pasar de G1 a S y termina hacia G2 (Nigg 2018). | 46 |
 | **Interfase: S (Síntesis)** | Se copia el ADN; cada cromosoma queda con una copia gemela. | 46 cromosomas, cada uno ahora doble (92 cromátidas) |
 | **Interfase: G2 (Pausa 2)** | Segunda revisión a fondo: ¿la copia salió sin errores? Si sí, se compromete a dividirse. | Igual |
-| **Profase** | La cromatina se enrolla y forma cromosomas; la cubierta del núcleo se deshace; los centrosomas se van a los lados opuestos y sacan unos hilos (el huso). | 46 (92 cromátidas) |
-| **Metafase** | Los hilos del huso se pegan a cada cinetocoro y alinean todos los cromosomas en medio. | Igual |
+| **Profase** | La cromatina se enrolla y forma cromosomas; la membrana del núcleo se deshace; los centrosomas se van a los lados opuestos y sacan unos hilos (el huso). | 46 (92 cromátidas) |
+| **Metafase** | Los hilos del huso se unen a cada cinetocoro y alinean todos los cromosomas en medio. | Igual |
 | **Anafase** | Las cromátidas gemelas se separan, jaladas hacia lados opuestos. | 46 hacia cada lado |
-| **Telofase** | La cubierta del núcleo se vuelve a formar alrededor de cada grupo de cromosomas; la célula está estirada pero sigue unida. | 46 por núcleo |
+| **Telofase** | La membrana del núcleo se vuelve a formar alrededor de cada grupo de cromosomas; la célula está estirada pero sigue unida. | 46 por núcleo |
 | **Citocinesis** | Un anillo de hilos se aprieta como el cordón de una bolsa y estrangula la célula hasta partirla en dos. | Dos células, 46 cada una |
 
 ✅ La interfase es el paso previo común de la mitosis y la meiosis; lo que la célula puede hacer por naturaleza decide qué camino sigue.
 
 **Tres piezas que no hay que confundir** ✅
 - **Centrómero:** el centro del cromosoma enrollado.
-- **Cinetocoro:** la proteína pegada al centrómero donde se agarran los hilos del huso (fíjate en la raíz "cinético", movimiento).
+- **Cinetocoro:** la proteína unida al centrómero donde se agarran los hilos del huso (de la raíz "cinético", movimiento).
 - **Centrosoma:** la parte de la célula que ancla y dirige los hilos del huso.
 
 ## Mitosis y meiosis
@@ -60,30 +60,30 @@ El ciclo de la célula es una serie de pasos programados y con el tiempo muy bie
 | **Qué células la hacen** | Prácticamente todas las células del cuerpo | Solo las células que dan óvulos o espermatozoides, en los ovarios y los testículos (se mencionan las espermatogonias y las ovogonias; para ser exactos, estas se dividen por mitosis y son sus células hijas, los espermatocitos y ovocitos primarios, las que hacen la meiosis) |
 | **Divisiones** | Una | Dos (meiosis I, meiosis II) |
 | **Tipo de división** | Igual (mismo número de cromosomas) | Meiosis I lo reduce (de 46 a 23); meiosis II lo deja igual |
-| **Intercambio de pedazos (entrecruzamiento)** | No | Sí, en la profase I (los pares se juntan e intercambian pedazos) |
+| **Intercambio de fragmentos (entrecruzamiento)** | No | Sí, en la profase I (los pares se juntan e intercambian fragmentos) |
 | **Resultado** | 2 células hijas, 46 cromosomas, iguales | 4 células, 23 cromosomas, cada una con genes únicos |
 | **Para qué** | Crecer, reemplazar células, mantener los tejidos | Reproducirse y que haya variedad en los genes |
 
 **La meiosis paso a paso** ✅
 - Empieza después de la misma interfase, así que cada cromosoma ya tiene su cromátida gemela.
-- **Profase I:** los cromosomas de cada par (por ejemplo, el cromosoma 10 de la mamá y el del papá) se juntan, se tocan e intercambian pedazos de genes equivalentes antes de separarse. Genes como el de "diez dedos" no muestran una mezcla que se note; los de la estatura, la complexión y el color de piel sí.
+- **Profase I:** los cromosomas de cada par (por ejemplo, el cromosoma 10 de la mamá y el del papá) se juntan, se tocan e intercambian fragmentos de genes equivalentes antes de separarse. Genes como el de "diez dedos" no muestran una mezcla que se note; los de la estatura, la complexión y el color de piel sí.
 - **Meiosis I:** se separan los pares (no las cromátidas gemelas), y quedan dos células con 23 cromosomas cada una, cada cromosoma todavía doble.
 - **Meiosis II:** se parece a la mitosis; se separan las cromátidas gemelas, y quedan cuatro células con 23 cromosomas sencillos. Ya no hay más intercambio.
-- Sin intercambio de pedazos, todos los hijos de los mismos papás serían iguales; la variedad protege a la especie. 🔴 Revisión de la evidencia: no es así. Aun sin intercambio, el reparto al azar de los 23 pares de cromosomas le da a cada papá o mamá unos 8.4 millones (2^23) de óvulos o espermatozoides posibles; el intercambio agrega todavía más variedad.
+- Sin intercambio de fragmentos, todos los hijos de los mismos papás serían iguales; la variedad protege a la especie. 🔴 Revisión de la evidencia: no es así. Aun sin intercambio, el reparto al azar de los 23 pares de cromosomas le da a cada papá o mamá unos 8.4 millones (2^23) de óvulos o espermatozoides posibles; el intercambio agrega todavía más variedad.
 
 ## Cuando la división falla
 Para Bikman, son tantas las cosas que pueden fallar que es un milagro que la división salga bien tan seguido; todos los problemas que siguen son poco comunes. ✅
 
-**Errores al intercambiar pedazos (cuatro tipos)**
+**Errores al intercambiar fragmentos (cuatro tipos)**
 
 | Error | Qué pasa | Ejemplo de la clase |
 |---|---|---|
-| **Duplicación** | Un pedazo se copia de más por accidente al intercambiar | El gen MYC (un gen que empuja a la célula a crecer), una causa común de cáncer de mama |
-| **Inversión** | Un pedazo se mete al revés | Cromosoma 16, algunas leucemias mieloides agudas (LMA, un cáncer de la sangre) |
+| **Duplicación** | Un fragmento se copia de más por accidente al intercambiar | El gen MYC (un gen que empuja a la célula a crecer), una causa común de cáncer de mama |
+| **Inversión** | Un fragmento se mete al revés | Cromosoma 16, algunas leucemias mieloides agudas (LMA, un cáncer de la sangre) |
 | **Translocación** | Intercambio entre cromosomas que no son pareja | 14 y 21 (robertsoniana), leucemia mieloide crónica (LMC, otro cáncer de la sangre) |
-| **Deleción** | Un pedazo no pasa y se pierde | Cromosoma 5, "cri du chat" (llanto como de maullido de gato, poco peso al nacer, cabeza pequeña) |
+| **Deleción** | Un fragmento no pasa y se pierde | Cromosoma 5, "cri du chat" (llanto como de maullido de gato, poco peso al nacer, cabeza pequeña) |
 
-🟡 Bikman atribuye estos errores al intercambio de pedazos de la meiosis. Los ejemplos de cáncer como MYC, LMA y LMC normalmente se describen como cambios que aparecen en células del cuerpo durante la vida, algo que la clase no separa; toma las enfermedades que menciona como ejemplos suyos, no como una explicación completa. En concreto: la LMC se define por la translocación 9;22 (el cromosoma Filadelfia, BCR-ABL1), no por la 14;21 (Shammas 2025); una translocación robertsoniana 14;21, en cambio, es una causa conocida de síndrome de Down heredado (por translocación); la inv(16) es un tipo reconocido de LMA (Talami 2021); y tener MYC de más aparece en un grupo de cánceres de mama, no es una causa común.
+🟡 Bikman atribuye estos errores al intercambio de fragmentos de la meiosis. Los ejemplos de cáncer como MYC, LMA y LMC normalmente se describen como cambios que aparecen en células del cuerpo durante la vida, algo que la clase no separa; toma las enfermedades que menciona como ejemplos suyos, no como una explicación completa. En concreto: la LMC se define por la translocación 9;22 (el cromosoma Filadelfia, BCR-ABL1), no por la 14;21 (Shammas 2025); una translocación robertsoniana 14;21, en cambio, es una causa conocida de síndrome de Down heredado (por translocación); la inv(16) es un tipo reconocido de LMA (Talami 2021); y tener MYC de más aparece en un grupo de cánceres de mama, no es una causa común.
 
 **Aneuploidía: un número equivocado de cromosomas**
 - La **trisomía** (tres copias en vez de dos) es más común; la **monosomía** (una copia) es más rara porque casi siempre el embrión no sobrevive. ✅
@@ -124,54 +124,54 @@ Para Bikman, son tantas las cosas que pueden fallar que es un milagro que la div
 | Problema | Genes | Qué falló | Resultado |
 |---|---|---|---|
 | **Disgenesia gonadal XY (Swyer)** | XY | Falta o cambio en el SRY (solo en cerca del 10-15% de los casos; otros genes causan el resto, Idris 2025) | Sin TDF, así que cuerpo femenino y estructuras de adentro femeninas; gónadas que no funcionan, estéril, sin pubertad sola (necesita hormonas) |
-| **DSD testicular 46,XX ("hombre XX"; la clase lo llama disgenesia gonadal XX)** | XX | El SRY pasó a una X al intercambiar pedazos (el SRY se encuentra en cerca de 9 de cada 10 casos, Terribile 2019) | Estructuras de adentro y de afuera masculinas; testículos pequeños, firmes, que no fabrican espermatozoides; estéril |
+| **DSD testicular 46,XX ("hombre XX"; la clase lo llama disgenesia gonadal XX)** | XX | El SRY pasó a una X al intercambiar fragmentos (el SRY se encuentra en cerca de 9 de cada 10 casos, Terribile 2019) | Estructuras de adentro y de afuera masculinas; testículos pequeños, firmes, que no fabrican espermatozoides; estéril |
 | **El receptor de las hormonas masculinas no funciona** | XY | El cuerpo no puede detectar la testosterona | Nace viéndose como mujer por fuera, con una vagina que termina en un saco cerrado, sin estructuras sexuales adentro (la AMH quitó las femeninas; no hay señal de testosterona que sirva para las masculinas) |
 
-✅ Cuando el receptor no funciona, el cerebro no puede detectar la testosterona, así que **nunca le da la orden de frenar**. La testosterona sube muchísimo, la **aromatasa** convierte mucha de ella en estrógeno, y en la pubertad crecen pechos y caderas. El vello del cuerpo se queda como de niño y la estatura suele ser un poco mayor que la de la mujer promedio. (Hughes 2012)
+✅ Cuando el receptor no funciona, el cerebro no puede detectar la testosterona, así que **nunca le da la orden de frenar**. La testosterona sube mucho, la **aromatasa** convierte mucha de ella en estrógeno, y en la pubertad crecen pechos y caderas. El vello del cuerpo se queda como de niño y la estatura suele ser un poco mayor que la de la mujer promedio. (Hughes 2012)
 
 🟡 **"Cada pizca de estrógeno en cada hombre y cada mujer fue alguna vez testosterona"**, convertida por la aromatasa (que trabaja más en las mujeres que en los hombres). Revisión de la evidencia: todo estrógeno se fabrica a partir de una hormona masculina, pero no siempre de la testosterona: la aromatasa convierte la androstenediona en estrona y la testosterona en estradiol (Simpson 2002).
 
-## Frases clave y datos para recordar (Clase 5)
+## Ideas clave (Clase 5)
 - **"De verdad es un milagro que salgan bien tan seguido."** — la idea que se repite en toda la clase.
 - **Células humanas: 46 cromosomas (23 pares); óvulos y espermatozoides: 23.**
 - **IPMAT** — Interfase, Profase, Metafase, Anafase, Telofase (más la citocinesis como último paso aparte).
 - **Después de la pubertad, el número de células de grasa normalmente se queda fijo**; la grasa que se sube después viene sobre todo de que las células que ya hay se agrandan.
 - **La mitosis deja igual el número; la meiosis I lo reduce y la meiosis II lo deja igual.**
-- **El intercambio de pedazos explica por qué los hermanos son distintos.**
+- **El intercambio de fragmentos explica por qué los hermanos son distintos.**
 - **El cromosoma Y es de los más pequeños (los cromosomas 21 y 22 son más pequeños; NCBI GRCh38; el Y completo mide unos 62 Mb, o sea unos 62 millones de letras de ADN, Rhie 2023) pero "pelea en una categoría de peso más alta"** porque lleva el SRY.
 - **El sexo se define por la célula para reproducirse que produce una persona**, no por contar cromosomas.
 - **El camino de desarrollo de siempre es el femenino**; las estructuras masculinas solo se forman si reciben la orden.
 - **Cada molécula de estrógeno fue alguna vez una hormona masculina** (testosterona o androstenediona).
 
-## Correcciones clave para recordar
-- 🔴 Pensar que 46 cromosomas son 46 piezas sueltas: después de la etapa S un cromosoma está doble (92 cromátidas) pero se sigue contando como uno hasta que en la anafase se separan las gemelas.
-- 🔴 Pensar que la mitosis y la meiosis son máquinas distintas: las dos empiezan con la misma interfase, y la meiosis II es en el fondo una mitosis. Lo único de la meiosis es el intercambio de pedazos y la primera división que reduce el número.
+## Errores comunes
+- 🔴 Pensar que 46 cromosomas son 46 piezas separadas: después de la etapa S un cromosoma está doble (92 cromátidas) pero se sigue contando como uno hasta que en la anafase se separan las gemelas.
+- 🔴 Pensar que la mitosis y la meiosis son máquinas distintas: las dos empiezan con la misma interfase, y la meiosis II es en el fondo una mitosis. Lo único de la meiosis es el intercambio de fragmentos y la primera división que reduce el número.
 - 🔴 Pensar que la meiosis y la mitosis pasan en todos los tejidos: la meiosis pasa solo en unas pocas células de los ovarios y los testículos; todas las demás células solo pueden hacer mitosis.
 - 🔴 Pensar que lo "masculino" es lo de siempre: el camino de siempre para las gónadas y las estructuras de adentro es el femenino; formar testículos y estructuras masculinas necesita SRY, TDF, testosterona y AMH.
 - 🔴 Pensar que el número de cromosomas por sí solo define el sexo: los casos de Klinefelter, Turner y del SRY que se cambió de lugar muestran que contar cromosomas puede engañar; la prueba más clara de Bikman es el tipo de célula para reproducirse.
 - 🔴 Pensar que el número de células de grasa sigue subiendo: según esta clase, después de la pubertad la grasa sube sobre todo porque se agrandan células cuyo número ya está fijo.
 
-## Conclusión práctica
-La célula tiene dos puntos de revisión (G1 y G2) antes de comprometerse a dividirse y un mecanismo firme y ordenado (IPMAT) para separar copias iguales. La meiosis agrega la mezcla de genes y reduce a la mitad el número de cromosomas. Casi todos los problemas de la segunda mitad de esta clase vienen de un solo error en uno de estos pasos: un error al intercambiar pedazos, cromosomas que no se separan, o un gen que falta o está fuera de lugar (SRY). Conocer cómo es normalmente es lo que deja predecir cada error.
+## En la práctica
+La célula tiene dos puntos de revisión (G1 y G2) antes de comprometerse a dividirse y un mecanismo firme y ordenado (IPMAT) para separar copias iguales. La meiosis agrega la mezcla de genes y reduce a la mitad el número de cromosomas. Casi todos los problemas de la segunda mitad de esta clase vienen de un solo error en uno de estos pasos: un error al intercambiar fragmentos, cromosomas que no se separan, o un gen que falta o está fuera de lugar (SRY). Conocer cómo es normalmente es lo que deja predecir cada error.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Una célula de la piel termina la etapa S. ¿Cómo debes contar sus cromosomas, y por qué la célula todavía necesita la etapa G2 antes de dividirse?**
 A. Ahora tiene 92 cromosomas y la G2 es solo un rato de espera
-B. Tiene 46 cromosomas, y la G2 sirve solo para que crezca la cubierta de la célula
-C. \* Sigue teniendo 46 cromosomas, cada uno pegado a una gemela igual (92 cromátidas), y la G2 es una segunda revisión a fondo para confirmar que la copia salió sin errores antes de comprometerse a entrar en la profase
+B. Tiene 46 cromosomas, y la G2 sirve solo para que crezca la membrana celular
+C. \* Sigue teniendo 46 cromosomas, cada uno unido a una gemela igual (92 cromátidas), y la G2 es una segunda revisión a fondo para confirmar que la copia salió sin errores antes de comprometerse a entrar en la profase
 *Por qué C: Bikman cuenta un cromosoma doble como uno solo hasta la anafase, y describe la G2 como la revisión a fondo con la que la célula confirma que la copia salió sin errores.*
 
 **2. ¿Por qué la meiosis da cuatro células únicas mientras que la mitosis da dos iguales?**
-A. \* La meiosis tiene dos divisiones (una que reduce y luego una que deja igual) e incluye el intercambio de pedazos en la profase I, entre los cromosomas de cada par
+A. \* La meiosis tiene dos divisiones (una que reduce y luego una que deja igual) e incluye el intercambio de fragmentos en la profase I, entre los cromosomas de cada par
 B. La meiosis copia el ADN dos veces, así que cada célula recibe más información
-C. La mitosis tiene intercambio de pedazos, pero la meiosis no
-*Por qué A: la clase lo explica con dos cosas: que el número de cromosomas baja a la mitad, de 46 a 23, en dos divisiones, y el intercambio de pedazos en la profase I, que hace que cada célula tenga genes distintos.*
+C. La mitosis tiene intercambio de fragmentos, pero la meiosis no
+*Por qué A: la clase lo explica con dos cosas: que el número de cromosomas baja a la mitad, de 46 a 23, en dos divisiones, y el intercambio de fragmentos en la profase I, que hace que cada célula tenga genes distintos.*
 
 **3. Un recién nacido tiene trisomía 21. Según la clase, ¿qué es lo más probable que haya pasado?**
-A. Se perdió un pedazo del cromosoma 5 al intercambiar pedazos
+A. Se perdió un fragmento del cromosoma 5 al intercambiar fragmentos
 B. \* Los cromosomas no se separaron en la meiosis I o II, así que un óvulo o espermatozoide llevó dos copias del cromosoma 21 y se juntó con uno normal del otro papá
 C. El SRY se pasó del cromosoma Y a una X
-*Por qué B: la no disyunción se describe como que los cromosomas no se separen en alguna de las dos divisiones de la meiosis; en cualquiera de los dos casos puede quedar una copia de más que se junta con una célula normal. Perder un pedazo del cromosoma 5 es el "cri du chat", y que el SRY se pase de lugar causa el DSD testicular 46,XX ("hombre XX").*
+*Por qué B: la no disyunción se describe como que los cromosomas no se separen en alguna de las dos divisiones de la meiosis; en cualquiera de los dos casos puede quedar una copia de más que se junta con una célula normal. Perder un fragmento del cromosoma 5 es el "cri du chat", y que el SRY se pase de lugar causa el DSD testicular 46,XX ("hombre XX").*
 
 **4. Una persona con cromosomas XY tiene testículos que funcionan y fabrican testosterona, pero un cambio en sus genes hace que el cuerpo no la pueda detectar. ¿Qué predice la clase?**
 A. Un cuerpo masculino típico con pubertad normal

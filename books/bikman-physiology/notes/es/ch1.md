@@ -14,7 +14,7 @@
 - **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **TRT**: terapia de reemplazo de testosterona
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta clase pone las palabras básicas de todo el curso de fisiología (cómo funciona el cuerpo). Los nervios, el músculo, el corazón y los pulmones, el intestino, las hormonas y la grasa usan otra vez las tres ideas que se ven aquí. Son los círculos que se corrigen solos y regresan a un punto fijo, las diferencias entre adentro y afuera que necesitan energía (ATP) para mantenerse, y las señales eléctricas que salen de partículas con carga que se mueven.
@@ -22,33 +22,33 @@ Esta clase pone las palabras básicas de todo el curso de fisiología (cómo fun
 ## Lo que abarca — el cuerpo tiene muchos niveles, pero es uno solo
 La fisiología estudia el cuerpo completo: moléculas → células → tejidos y órganos → sistemas de órganos → cuerpo. El orden del curso de Bikman: la célula → los nervios fuera del cerebro → el músculo del esqueleto → el corazón y los pulmones → el aparato digestivo → las hormonas (su favorito, dice). ✅ Su forma de verlo: lo maravilloso no es solo que el cuerpo funcione, sino que todo salga bien *tan seguido*, con todas las cosas que podrían salir mal.
 
-## Frases clave y datos para recordar (Clase 1)
+## Ideas clave (Clase 1)
 - **"Que todo esté igual es la muerte."** — una célula *necesita* que adentro y afuera sean distintos; si se igualan, la célula deja de funcionar.
 - **Toda la sangre del cuerpo tiene solo como una cucharadita de azúcar (glucosa)** — una sola barra de chocolate puede traer más o menos 10 veces eso, y por eso es indispensable una señal que corrija rápido (la insulina). 🟢 Revisión de la evidencia: la sangre de un adulto de 70 kg tiene unos 4 g de glucosa, más o menos una cucharadita (Wasserman 2009); una barra de chocolate de tamaño normal suele tener unos 20–30 g de azúcar, así que 5 a 7 veces es más exacto que 10.
 - **El sodio está unas 10 veces más concentrado afuera de la célula; el potasio, unas 30 veces más adentro.** La célula gasta energía en mantener esta diferencia, no en quitarla.
 - **La mielina hace la señal unas 50 veces más rápida** que en el mismo cable del nervio sin ella — y se dice que la mielina tiene mucho colesterol y grasa. 🟢 Revisión de la evidencia: lo que dicen los libros es de 5 a 50 veces, así que 50 es lo más alto (Guyton & Hall); la mielina es lo que más colesterol tiene en el cerebro y el colesterol es indispensable para formarla (Saher 2005).
 - **"El agua va detrás de las sales (electrolitos)."** — a donde van las partículas con carga, el agua las sigue por unos canales.
-- **La lidocaína (la anestesia que pone el dentista) duerme la zona porque tapa los canales de sodio que se abren con el voltaje**, y así el nervio no se puede "encender" y no sale ninguna señal. ✅ (Hille 1977)
+- **La lidocaína (la anestesia que pone el dentista) duerme la zona porque bloquea los canales de sodio que se abren con el voltaje**, y así el nervio no se puede "encender" y no sale ninguna señal. ✅ (Hille 1977)
 - **La energía de la célula = moléculas que le dejan hacer trabajo** (ATP), no "energía" como la de una planta de luz.
 
 ## Mantenerse parejo y corregirse solo
-**Homeostasis:** el cuerpo siempre regresa a un punto fijo (lo normal) en muchísimas cosas.
+**Homeostasis:** el cuerpo siempre regresa a un punto fijo (lo normal) en muchas cosas.
 - **Temperatura del cuerpo:** se mantiene en un par de grados, más o menos 36–38 C ✅
 - **pH (qué tan ácido está):** aunque se diga que el cuerpo está "muy ácido", se mantiene en un rango muy angosto (en la sangre de las arterias, más o menos 7.35–7.45) ✅
 - **Azúcar en la sangre:** más o menos 70–110 mg/dL; muy fuera de eso es peligroso en el momento ✅ 🟢 Revisión de la evidencia: la ADA (asociación de diabetes de EE. UU.) dice que el azúcar normal en ayunas es menos de 100 mg/dL, y hasta unos 140 mg/dL (miligramos por decilitro, la unidad con que se mide el azúcar) dos horas después de tomar azúcar sigue siendo normal (ADA 2025).
 
-**Corregirse solo hacia atrás (retroalimentación negativa)** (lo normal): notar un cambio → dar una respuesta → la respuesta regresa todo al punto de partida y se apaga sola. Tres partes:
+**Corregirse solo hacia atrás (retroalimentación negativa)** (lo normal): notar un cambio → dar una respuesta → la respuesta regresa todo al punto de partida y se desactiva sola. Tres partes:
 
 | Parte | Qué hace | Termostato | Azúcar en la sangre | Parto (hacia adelante) |
 |---|---|---|---|---|
 | **Sensor** | Mide la cosa | Termómetro | Célula beta del páncreas | Cuello de la matriz (estiramiento) |
 | **Centro de control** | Compara lo que mide con el punto fijo | Termostato | Célula beta del páncreas | Hipotálamo (zona del fondo del cerebro) |
-| **El que actúa (efector)** | Da la respuesta que corrige | Calefacción / aire acondicionado | Sale insulina, que abre puertas para que el azúcar entre a las células | Oxitocina → la matriz se aprieta |
+| **El que actúa (efector)** | Da la respuesta que corrige | Calefacción / aire acondicionado | Sale insulina, que abre vías para que el azúcar entre a las células | Oxitocina → la matriz se contrae |
 
 - En el cuerpo de verdad, las tres partes suelen estar juntas: la célula beta es sensor, centro de control y de donde sale la respuesta al mismo tiempo. ✅
-- **Corregirse hacia adelante (retroalimentación positiva):** una señal que se hace más grande sola (un micrófono muy cerca de la bocina). Es rara, siempre por un rato, necesita un propósito claro y una forma de apagarse. ✅
-- **El ejemplo del parto:** el bebé empuja el cuello de la matriz → señal de estiramiento al hipotálamo → oxitocina → la matriz se aprieta → más estiramiento → más oxitocina, hasta que el nacimiento cierra el círculo. ✅ Bikman dice que casi todos los ejemplos de corregirse hacia adelante pasan en el cuerpo de la mujer, y menos en el del hombre. 🔴 Revisión de la evidencia: es su forma de verlo; también hay círculos hacia adelante en todos los cuerpos, por ejemplo la cadena que forma los coágulos y la apertura de canales de sodio en cada señal del nervio (Guyton & Hall).
-- ✅ La transcripción dice que el hipotálamo "suelta" la oxitocina. Por cómo está hecho el cuerpo, la oxitocina la fabrican neuronas del hipotálamo (núcleos supraóptico y paraventricular) y sale a la sangre desde las puntas de esos nervios en la parte de atrás de la hipófisis (una glándula pequeña debajo del cerebro), así que el hipotálamo sí es el centro de control correcto (Gimpl & Fahrenholz 2001).
+- **Corregirse hacia adelante (retroalimentación positiva):** una señal que se hace más grande sola (un micrófono muy cerca de la bocina). Es rara, siempre por un rato, necesita un propósito claro y una forma de desactivarse. ✅
+- **El ejemplo del parto:** el bebé empuja el cuello de la matriz → señal de estiramiento al hipotálamo → oxitocina → la matriz se contrae → más estiramiento → más oxitocina, hasta que el nacimiento cierra el círculo. ✅ Bikman dice que casi todos los ejemplos de corregirse hacia adelante pasan en el cuerpo de la mujer, y menos en el del hombre. 🔴 Revisión de la evidencia: es su forma de verlo; también hay círculos hacia adelante en todos los cuerpos, por ejemplo la cadena que forma los coágulos y la apertura de canales de sodio en cada señal del nervio (Guyton & Hall).
+- ✅ La transcripción dice que el hipotálamo "libera" la oxitocina. Por cómo está hecho el cuerpo, la oxitocina la fabrican neuronas del hipotálamo (núcleos supraóptico y paraventricular) y sale a la sangre desde las puntas de esos nervios en la parte de atrás de la hipófisis (una glándula pequeña debajo del cerebro), así que el hipotálamo sí es el centro de control correcto (Gimpl & Fahrenholz 2001).
 - ✅ Hasta corregirse hacia adelante sirve para mantenerse parejo: el resultado final (el bebé nacido, el cuello de la matriz ya no estirado) es regresar a un estado estable.
 
 ## Cómo pasan las cosas por la pared de la célula
@@ -63,7 +63,7 @@ La pared de la célula es una **doble capa de grasa** (bicapa lipídica) — Bik
 |---|---|---|---|
 | **Pasar solo — por la capa de grasa** | Ninguna en el momento | La molécula se cuela por las capas de grasa | Qué tan rápido depende de qué tan grande es la diferencia, cuánta pared hay y qué tan fácil se deja pasar |
 | **Pasar solo — por un canal** | Ninguna en el momento | Un hoyo abierto que cruza las dos capas | Las partículas con carga y el agua usan canales |
-| **Pasar con ayuda (difusión facilitada)** | Ninguna en el momento | Un transportador ("Pac-Man") agarra la molécula, cambia de forma y la suelta adentro, justo esa cantidad | Muy controlado; con transportador |
+| **Pasar con ayuda (difusión facilitada)** | Ninguna en el momento | Un transportador ("Pac-Man") agarra la molécula, cambia de forma y la libera adentro, justo esa cantidad | Muy controlado; con transportador |
 | **Bombear con energía directa (transporte activo primario)** | Usa ATP directo | Una bomba que funciona rompiendo ATP y que mueve moléculas cuesta arriba | La bomba de sodio-potasio (ATPasa de sodio-potasio) es el ejemplo famoso |
 | **Bombear de segunda mano — mismo lado (simporte)** | Indirecta | Una partícula va cuesta abajo y otra se va "de aventón" en el **mismo** sentido, cuesta arriba | Usa una diferencia que ya se armó antes |
 | **Bombear de segunda mano — lados contrarios (antiporte)** | Indirecta | Una partícula va cuesta abajo y otra va en sentido **contrario**, cuesta arriba | Se cruzan sin chocar |
@@ -72,9 +72,9 @@ La pared de la célula es una **doble capa de grasa** (bicapa lipídica) — Bik
 
 **Puntos clave que vale la pena guardar:**
 - **La comparación de la piedra en el cerro:** pasar solo = la piedra rueda cuesta abajo; bombear = empujar la piedra cuesta arriba. Hasta lo de "pasar solo" dependió de energía que se gastó antes para armar la diferencia. ✅
-- **Cuánta pared hay:** más pared quiere decir que se pasa solo más rápido. El ejemplo de Bikman: los músculos más grandes toman azúcar más rápido solo por tener más puertas de entrada — una razón por la que tener más músculo ayuda a controlar el azúcar en la sangre. ✅ 🟡 La clase lo une a cuánta pared hay y no dice exactamente cómo entra el azúcar. ✅ Revisión de la evidencia: el azúcar entra al músculo "con ayuda" por unos transportadores llamados GLUT4 (la insulina y apretar el músculo ponen más en la pared), no pasando solo. El músculo se lleva casi todo el azúcar que se saca de la sangre con la insulina (DeFronzo 1981), y tener más músculo comparado con el cuerpo se asocia con que la insulina funcione mejor y con menos prediabetes (Srikanthan & Karlamangla 2011).
+- **Cuánta pared hay:** más pared quiere decir que se pasa solo más rápido. El ejemplo de Bikman: los músculos más grandes toman azúcar más rápido solo por tener más vías de entrada — una razón por la que tener más músculo ayuda a controlar el azúcar en la sangre. ✅ 🟡 La clase lo une a cuánta pared hay y no dice exactamente cómo entra el azúcar. ✅ Revisión de la evidencia: el azúcar entra al músculo "con ayuda" por unos transportadores llamados GLUT4 (la insulina y contraer el músculo ponen más en la pared), no pasando solo. El músculo se lleva casi todo el azúcar que se saca de la sangre con la insulina (DeFronzo 1981), y tener más músculo comparado con el cuerpo se asocia con que la insulina funcione mejor y con menos prediabetes (Srikanthan & Karlamangla 2011).
 - **El agua sigue a las partículas con carga:** los médicos pueden hacer que se saquen sales por la orina para que el agua las siga, y así bajar la presión en personas con agua de más en el cuerpo. ✅ (lo del riñón a propósito no se ve aquí)
-- **ATP** (adenosín trifosfato): romper sus uniones de fosfato con mucha energía (hidrólisis, romperlas con ayuda de agua) suelta la energía con la que la célula "paga" el trabajo. Lo fabrican las mitocondrias (las "plantas de energía" de la célula) con grasas y azúcar. La terminación **-asa** quiere decir que es una enzima. ✅
+- **ATP** (adenosín trifosfato): romper sus uniones de fosfato con mucha energía (hidrólisis, romperlas con ayuda de agua) libera la energía con la que la célula "paga" el trabajo. Lo fabrican las mitocondrias (las "plantas de energía" de la célula) con grasas y azúcar. La terminación **-asa** quiere decir que es una enzima. ✅
 - **La bomba de sodio-potasio (ATPasa):** saca sodio y mete potasio, los dos contra su diferencia, usando una sola proteína que funciona con ATP (saca 3 de sodio y mete 2 de potasio por cada ATP). ✅ (Clausen 2017) Vuelve a armar la diferencia después de cada señal.
 
 ## Señales eléctricas a partir de partículas con carga
@@ -109,39 +109,39 @@ La pared de la célula es una **doble capa de grasa** (bicapa lipídica) — Bik
 **Cómo pasa la señal de una célula a otra (transmisión sináptica)**
 1. La señal completa llega a la punta del nervio.
 2. Se abren los canales de **calcio** que se abren con el voltaje; el calcio entra rápido (hay más afuera).
-3. El calcio jala hacia la pared unas bolsitas llenas de mensajero químico, que sueltan lo que traen en el **espacio entre las dos células** (hendidura sináptica).
-4. El mensajero químico se pega a receptores en la célula de enfrente (neurona, músculo u otro tejido) y abre canales que se abren con sustancias químicas.
-5. **Tres formas de apagar la señal:** un transportador lo vuelve a meter (recaptación), las enzimas lo deshacen o se va flotando lejos. ✅
+3. El calcio atrae hacia la pared unas vesículas llenas de mensajero químico, que liberan lo que traen en el **espacio entre las dos células** (hendidura sináptica).
+4. El mensajero químico se une a receptores en la célula de enfrente (neurona, músculo u otro tejido) y abre canales que se abren con sustancias químicas.
+5. **Tres formas de desactivar la señal:** un transportador lo vuelve a meter (recaptación), las enzimas lo deshacen o se va flotando lejos. ✅
 - 🟢 Bikman dice que el calcio va a salir una y otra vez en las clases del músculo y el corazón.
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que la meta de una célula es que todo esté parejo: la célula trabaja para que adentro y afuera sean **distintos**; que se igualen quiere decir que deja de funcionar.
 - 🔴 Pensar que la "energía" en biología es algo como luz o gasolina: la energía de la célula es el ATP, moléculas cuyas uniones se rompen para pagar el trabajo.
 - 🔴 Pensar que corregirse hacia adelante siempre es una enfermedad: es raro, por un rato y con propósito (el parto), y aun así termina regresando a lo normal.
 - 🔴 Pensar que pasar solo es "gratis": solo es gratis en el momento, porque la energía se gastó antes para armar la diferencia.
 - 🔴 Pensar que el cuerpo está "muy ácido" así nada más: el pH se mantiene en un rango muy angosto porque el cuerpo lo ajusta todo el tiempo.
 
-## Conclusión práctica
-Cuando cualquier cosa del cuerpo se salga de lo normal, haz las tres preguntas: **¿cuál es el sensor, dónde se compara con el punto fijo y quién da la respuesta?** Y siempre que haya una señal, un músculo que se aprieta o un impulso del nervio, síguelo hasta una diferencia de partículas con carga que se mantiene y que el ATP está pagando. Esa forma de ver va a ordenar cada sistema en las seis clases que siguen.
+## En la práctica
+Cuando cualquier cosa del cuerpo se salga de lo normal, haz las tres preguntas: **¿cuál es el sensor, dónde se compara con el punto fijo y quién da la respuesta?** Y siempre que haya una señal, un músculo que se contrae o un impulso del nervio, síguelo hasta una diferencia de partículas con carga que se mantiene y que el ATP está pagando. Esa forma de ver va a ordenar cada sistema en las seis clases que siguen.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Como más pared hace que se pase más rápido, ¿qué sugiere esto sobre por qué tener más músculo puede ayudar a controlar el azúcar en la sangre?**
 A. Los músculos más grandes hacen más lenta la entrada del azúcar, así que el azúcar en la sangre sube menos
 B. El músculo solo importa para la fuerza, no para el azúcar
-C. \* Una pared más grande de las células del músculo le da al azúcar más puertas de entrada, así que el músculo puede tomar azúcar más rápido, y eso ayuda a controlar el azúcar en la sangre
-*Por qué C: Bikman dice que los músculos más grandes tienen más pared y, por eso, más puertas de entrada para el azúcar, lo que hace del músculo una de las mejores formas de ayudar a controlar el azúcar en la sangre.*
+C. \* Una pared más grande de las células del músculo le da al azúcar más vías de entrada, así que el músculo puede tomar azúcar más rápido, y eso ayuda a controlar el azúcar en la sangre
+*Por qué C: Bikman dice que los músculos más grandes tienen más pared y, por eso, más vías de entrada para el azúcar, lo que hace del músculo una de las mejores formas de ayudar a controlar el azúcar en la sangre.*
 
 **2. En el parto, ¿qué forma de unir las tres partes es correcta?**
 A. \* Sensor = estiramiento del cuello de la matriz, centro de control = hipotálamo, el que actúa = la oxitocina sobre la matriz
 B. Sensor = la matriz, centro de control = el cuello de la matriz, el que actúa = el hipotálamo
 C. Sensor = la oxitocina, centro de control = la matriz, el que actúa = el cuello de la matriz
-*Por qué A: el estiramiento se nota en el cuello de la matriz, se lee en el hipotálamo y se responde con oxitocina que hace que la matriz se apriete, y eso estira más el cuello — corregirse hacia adelante con las mismas tres partes que hacia atrás.*
+*Por qué A: el estiramiento se nota en el cuello de la matriz, se lee en el hipotálamo y se responde con oxitocina que hace que la matriz se contraiga, y eso estira más el cuello — corregirse hacia adelante con las mismas tres partes que hacia atrás.*
 
-**3. Como la lidocaína duerme la zona porque tapa los canales de sodio que se abren con el voltaje, ¿por qué eso quita la sensación?**
+**3. Como la lidocaína duerme la zona porque bloquea los canales de sodio que se abren con el voltaje, ¿por qué eso quita la sensación?**
 A. Hace que salga más potasio, así que el nervio se queda hiperpolarizado para siempre
 B. \* Sin sodio que entre, el nervio no puede llegar al punto de disparo, así que no se forma ninguna señal completa y no viaja ninguna señal
 C. Destruye la mielina, así que se para el viaje a brincos
-*Por qué B: la señal completa depende de que entre sodio rápido al llegar al punto de disparo (-55 mV); si se tapa ese paso, la señal nunca empieza.*
+*Por qué B: la señal completa depende de que entre sodio rápido al llegar al punto de disparo (-55 mV); si se bloquea ese paso, la señal nunca empieza.*
 
 **4. ¿Por qué bombear de segunda mano cuenta como usar energía "indirecta"?**
 A. No usa nada de energía, como pasar solo

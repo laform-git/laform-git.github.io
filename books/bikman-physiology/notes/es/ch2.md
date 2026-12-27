@@ -1,28 +1,28 @@
 # Bikman — Fundamentos de Fisiología, Cap. 2: Fisiología del sistema nervioso
 
-*Hace el mapa de los nervios fuera del cerebro (los que traen señales hacia adentro y los que las llevan hacia afuera), cómo se suben y se apagan las señales de dolor, y cómo las dos ramas del sistema automático (simpática y parasimpática) usan distintas estaciones, receptores y mensajeros para controlar todos los órganos menos el músculo del esqueleto.*
+*Hace el mapa de los nervios fuera del cerebro (los que traen señales hacia adentro y los que las llevan hacia afuera), cómo se suben y se desactivan las señales de dolor, y cómo las dos ramas del sistema automático (simpática y parasimpática) usan distintas estaciones, receptores y mensajeros para controlar todos los órganos menos el músculo del esqueleto.*
 
 *Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 2 (transcripción). Se apoya directo en la Clase 1 (la célula, incluidas la señal completa del nervio y el paso de la señal entre células). El mismo maestro de las series de Endocrinología y Why We Get Sick; esta es la primera clase del curso que ve sistemas completos.*
 
-**En resumen:** esta clase sale de la célula y explica los nervios que van del cerebro al resto del cuerpo. Unos nervios traen al cerebro lo que sentimos y otros llevan la respuesta. Una parte del sistema funciona sola, sin que pensemos: tiene un lado de "pelear o huir" y otro de "descansar y digerir". También explica cómo el cuerpo sube o baja el dolor, y cómo la señal de "pelear o huir" le pide a la grasa que se suelte. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta clase sale de la célula y explica los nervios que van del cerebro al resto del cuerpo. Unos nervios traen al cerebro lo que sentimos y otros llevan la respuesta. Una parte del sistema funciona sola, sin que pensemos: tiene un lado de "pelear o huir" y otro de "descansar y digerir". También explica cómo el cuerpo sube o baja el dolor, y cómo la señal de "pelear o huir" le pide a la grasa que se libere. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **GABA**: el principal mensajero químico calmante del cerebro
 - **GABA-A**: el receptor del GABA sobre el que actúan las pastillas para dormir y el alcohol
 - **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **TRT**: terapia de reemplazo de testosterona
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta clase pasa de la célula al primer sistema de órganos y da el mapa de conexiones en el que se va a apoyar cada clase que sigue del curso (músculo del esqueleto, corazón y pulmones, aparato digestivo, hormonas, grasa). Dos ideas son las que más pesan para después. (1) el sistema nervioso automático controla todo menos el músculo del esqueleto por medio de dos ramas contrarias pero que trabajan juntas. (2) la misma señal se puede subir o bajar en el punto donde pasa de una célula a otra (sinapsis), por eso el dolor lo pueden subir las prostaglandinas (sustancias de la inflamación) y bajar las endorfinas (calmantes que fabrica el propio cuerpo). Bikman también termina con la grasa, la parte que más tiene que ver con su enfoque del azúcar y la energía. La señal del lado simpático es lo que les dice a las células de grasa que deshagan la grasa guardada.
 
 ## Lo que abarca — los nervios fuera del cerebro son un camino de ida y vuelta
-La clase deja fuera a propósito el cerebro (el sistema nervioso central) y se fija en los nervios **periféricos** (los de fuera del cerebro y la médula): los nervios que se comunican con el resto del cuerpo. El camino es sencillo. Un receptor de los sentidos nota algo, y eso viaja **hacia arriba** al cerebro por neuronas **que traen (aferentes)**; el cerebro decide qué hacer, y la respuesta viaja **hacia afuera** por neuronas **que llevan (eferentes)** hasta un **órgano que actúa (efector)** (su ejemplo: los músculos se mueven porque un pie está incómodo). ✅ Truco para acordarse: Aferente = Arriba al cerebro; Eferente = sale al Exterior.
+La clase deja fuera a propósito el cerebro (el sistema nervioso central) y se fija en los nervios **periféricos** (los de fuera del cerebro y la médula): los nervios que se comunican con el resto del cuerpo. El camino es sencillo. Un receptor de los sentidos nota algo, y eso viaja **hacia arriba** al cerebro por neuronas **que traen (aferentes)**; el cerebro decide qué hacer, y la respuesta viaja **hacia afuera** por neuronas **que llevan (eferentes)** hasta un **órgano que actúa (efector)** (su ejemplo: los músculos se mueven porque un pie está incómodo). ✅ Regla para recordar: Aferente = Arriba al cerebro; Eferente = sale al Exterior.
 
-## Frases clave y datos para recordar (Clase 2)
+## Ideas clave (Clase 2)
 - **Los aferentes llevan la señal al cerebro; los eferentes la sacan** — lo que se nota va hacia arriba, la respuesta hacia afuera.
 - **Todo menos el músculo del esqueleto depende del sistema nervioso automático (autónomo)** — el corazón, los pulmones, los riñones y la digestión funcionan con él, mientras que solo el músculo del esqueleto es el lado que uno mueve a propósito (somático).
-- **Sustancia P, "P de pain" (dolor en inglés)** — el mensajero químico que lleva la señal de dolor de una célula a otra; Bikman bromea que "no es tan ingenioso, pero sí muy obvio". 🟢 Revisión de la evidencia: los nervios del dolor sueltan sustancia P junto con glutamato (otro mensajero químico de los nervios), que es el que lleva casi toda la señal rápida de dolor (Basbaum 2009).
+- **Sustancia P, "P de pain" (dolor en inglés)** — el mensajero químico que lleva la señal de dolor de una célula a otra; Bikman bromea que "no es tan ingenioso, pero sí muy obvio". 🟢 Revisión de la evidencia: los nervios del dolor liberan sustancia P junto con glutamato (otro mensajero químico de los nervios), que es el que lleva casi toda la señal rápida de dolor (Basbaum 2009).
 - **Las prostaglandinas suben el dolor "de un 5 a un 11"** — hacen que los nervios del dolor sean más sensibles a la misma cantidad de sustancia P. 🟢 Revisión de la evidencia: las prostaglandinas (sobre todo la PGE2, la prostaglandina E2) hacen más sensibles las mismas puntas de los nervios del dolor y bajan lo que hace falta para que se disparen con el calor, la presión y las sustancias de la inflamación, más que actuar justo sobre la sustancia P (Basbaum 2009).
 - **Las dos ramas automáticas llegan a los mismos órganos y hacen cosas contrarias** — "dos instrumentos distintos en la misma banda", no unas jalas de cuerda.
 - **La estación (ganglio) simpática está junto a la columna; la estación parasimpática está junto al órgano.**
@@ -31,8 +31,8 @@ La clase deja fuera a propósito el cerebro (el sistema nervioso central) y se f
 
 ## Las partes del sistema nervioso — el mapa
 **Los que traen (de los sentidos, hacia el cerebro)**
-- **Del cuerpo (somatosensorial):** el tacto en la piel o en la boca, y también el movimiento de las articulaciones y cuando se aprieta un músculo (su ejemplo: con los ojos cerrados igual sabes dónde están tus brazos y piernas). ✅
-- **De los órganos (visceral):** lo que pasa más adentro, en el intestino, los riñones y otros órganos, que también manda señales al cerebro. ✅
+- **Del cuerpo (somatosensorial):** el tacto en la piel o en la boca, y también el movimiento de las articulaciones y cuando se contrae un músculo (su ejemplo: con los ojos cerrados igual se sabe dónde están los brazos y las piernas). ✅
+- **De los órganos (visceral):** lo que pasa más adentro, en el intestino, los riñones y otros órganos, que también envía señales al cerebro. ✅
 
 **Los que llevan (la respuesta, del cerebro hacia afuera)**
 - **Lo que se mueve a propósito (somático):** la parte que controlamos conscientemente. Las neuronas que mueven, desde el cerebro, activan el músculo del esqueleto y mueven los huesos (las neuronas que mueven se dejan para la clase del músculo del esqueleto). ✅
@@ -43,20 +43,20 @@ La clase deja fuera a propósito el cerebro (el sistema nervioso central) y se f
 | Receptor | Qué nota | Nota de la clase |
 |---|---|---|
 | **De la luz (fotorreceptor)** | Luz | Está en el ojo |
-| **De lo mecánico (mecanorreceptor)** | Estirar, doblar, apretar, mover | Estiramiento de la piel, pero también estiramiento y apretón del músculo |
+| **De lo mecánico (mecanorreceptor)** | Estirar, doblar, presionar, mover | Estiramiento de la piel, pero también estiramiento y contracción del músculo |
 | **De la temperatura (termorreceptor)** | Calor y frío | Sobre todo en la piel |
 | **De lo químico (quimiorreceptor)** | Cambios químicos en la sangre | El cuerpo "probando la sangre"; se deja para la clase del corazón y los pulmones |
-| **Del dolor (nociceptor)** | Dolor | Nota lo que daña el tejido y suelta el mensajero sustancia P; se ve con detalle abajo |
+| **Del dolor (nociceptor)** | Dolor | Nota lo que daña el tejido y libera el mensajero sustancia P; se ve con detalle abajo |
 
 ## El camino del dolor — subirlo, bajarlo
-**La señal en sí (un repaso de la Clase 1).** Una señal eléctrica recorre la neurona, abre los **canales de calcio que se abren con el voltaje**, entra el calcio y las bolsitas cargadas de **sustancia P** se sueltan en el espacio entre las dos células. La siguiente neurona se dispara y el cerebro lo lee como dolor. ✅ Lo que dice Bikman sobre para qué sirve: el cerebro necesita esta señal para saber que algo está dañando el cuerpo, y así moverse o ajustarse.
+**La señal en sí (un repaso de la Clase 1).** Una señal eléctrica recorre la neurona, abre los **canales de calcio que se abren con el voltaje**, entra el calcio y las vesículas cargadas de **sustancia P** se liberan en el espacio entre las dos células. La siguiente neurona se dispara y el cerebro lo lee como dolor. ✅ Lo que dice Bikman sobre para qué sirve: el cerebro necesita esta señal para saber que algo está dañando el cuerpo, y así moverse o ajustarse.
 
-**Lo que lo sube: las prostaglandinas.** El tejido dañado atrae células de defensa, sobre todo **macrófagos** (células de defensa que se comen lo dañado; "el ejemplo típico de las defensas"), que sueltan **prostaglandinas**. Estas hacen a la célula más sensible a la sustancia P, así que la misma señal se siente mucho más fuerte. ✅ **La aspirina y el ibuprofeno** funcionan en parte porque bajan la producción de prostaglandinas (bloquean las enzimas COX, que las fabrican; Vane 1971), y así la misma sustancia P da una respuesta más suave. Insiste en que es "parte de cómo funcionan" y que a veces el dolor hace falta para que el cuerpo actúe. ✅
+**Lo que lo sube: las prostaglandinas.** El tejido dañado atrae células de defensa, sobre todo **macrófagos** (células de defensa que se comen lo dañado; "el ejemplo típico de las defensas"), que liberan **prostaglandinas**. Estas hacen a la célula más sensible a la sustancia P, así que la misma señal se siente mucho más fuerte. ✅ **La aspirina y el ibuprofeno** funcionan en parte porque bajan la producción de prostaglandinas (bloquean las enzimas COX, que las fabrican; Vane 1971), y así la misma sustancia P da una respuesta más suave. Insiste en que es "parte de cómo funcionan" y que a veces el dolor hace falta para que el cuerpo actúe. ✅
 
-**Lo que lo frena: las endorfinas.** El cuerpo tiene sus propios calmantes del dolor: **endorfinas, encefalinas y dinorfina**. Tapan el canal de calcio, y así la sustancia P no se suelta en el espacio entre las células y la señal baja. ✅ También abren canales de potasio en la neurona que recibe, y eso la hace más difícil de activar (Corder 2018). Bikman dice que quizá por eso el ejercicio o meterse al agua fría, que suben las endorfinas, pueden hacer que algunas personas sientan menos el dolor. 🟢 Lo plantea como una posibilidad "en algunas personas", no como algo firme. 🟡 Revisión de la evidencia: que el ejercicio quite algo de dolor está bien probado en personas sin dolor, pero cambia mucho en el dolor que no se quita, y no está claro cómo funciona (los calmantes propios del cuerpo, los "cannabis" propios del cuerpo y otras cosas) (Rice 2019). Las pruebas sobre el agua fría son menos.
+**Lo que lo frena: las endorfinas.** El cuerpo tiene sus propios calmantes del dolor: **endorfinas, encefalinas y dinorfina**. Bloquean el canal de calcio, y así la sustancia P no se libera en el espacio entre las células y la señal baja. ✅ También abren canales de potasio en la neurona que recibe, y eso la hace más difícil de activar (Corder 2018). Bikman dice que quizá por eso el ejercicio o meterse al agua fría, que suben las endorfinas, pueden hacer que algunas personas sientan menos el dolor. 🟢 Lo plantea como una posibilidad "en algunas personas", no como algo firme. 🟡 Revisión de la evidencia: que el ejercicio quite algo de dolor está bien probado en personas sin dolor, pero cambia mucho en el dolor que no se quita, y no está claro cómo funciona (los calmantes propios del cuerpo, los "cannabis" propios del cuerpo y otras cosas) (Rice 2019). Las pruebas sobre el agua fría son menos.
 
 ## El freno de lado — la idea general
-Las endorfinas son un ejemplo de **freno de lado (inhibición lateral)**: una neurona vecina llega de lado y corta la señal en el espacio entre la célula que manda y la que recibe. ✅ 🟡 Revisión de la evidencia: en neurociencia este freno de lado se llama **freno antes de la sinapsis (inhibición presináptica)**; lo de "inhibición lateral" casi siempre se refiere a neuronas vecinas que se apagan unas a otras para que la señal sea más clara (Guyton & Hall). Para el dolor, el que tapa es la familia de las endorfinas. Para casi todas las neuronas que no son de dolor, el que tapa es el **GABA** (ácido gamma-aminobutírico), que también tapa el canal de calcio. ✅ 🟢 Revisión de la evidencia: el GABA actúa sobre todo abriendo canales de cloro (receptores GABA-A) que hacen más difícil que la neurona que recibe se dispare; sus receptores GABA-B en las puntas de los nervios son los que bajan la entrada de calcio (Guyton & Hall). Conclusión: el sistema nervioso trae una forma de bajarle a cualquier señal, y el GABA es una de las moléculas más comunes que lo hacen.
+Las endorfinas son un ejemplo de **freno de lado (inhibición lateral)**: una neurona vecina llega de lado y corta la señal en el espacio entre la célula que manda y la que recibe. ✅ 🟡 Revisión de la evidencia: en neurociencia este freno de lado se llama **freno antes de la sinapsis (inhibición presináptica)**; lo de "inhibición lateral" casi siempre se refiere a neuronas vecinas que se desactivan unas a otras para que la señal sea más clara (Guyton & Hall). Para el dolor, el que bloquea es la familia de las endorfinas. Para casi todas las neuronas que no son de dolor, el que bloquea es el **GABA** (ácido gamma-aminobutírico), que también bloquea el canal de calcio. ✅ 🟢 Revisión de la evidencia: el GABA actúa sobre todo abriendo canales de cloro (receptores GABA-A) que hacen más difícil que la neurona que recibe se dispare; sus receptores GABA-B en las puntas de los nervios son los que bajan la entrada de calcio (Guyton & Hall). Conclusión: el sistema nervioso trae una forma de bajarle a cualquier señal, y el GABA es una de las moléculas más comunes que lo hacen.
 
 ## El sistema nervioso automático — simpático contra parasimpático
 Las dos ramas **llegan a los mismos órganos y hacen cosas contrarias**. La simpática es "pelear o huir" (sube todo), la parasimpática es "descansar y digerir" (calmarse, digerir después de comer). ✅ Ninguna es buena ni mala; las dos siempre están trabajando y buscando todo el tiempo mantenerse parejo (**homeostasis**). La forma de verlo de Bikman: no son unas jalas de cuerda sino "un esfuerzo de los dos juntos", dos instrumentos en la misma banda.
@@ -73,14 +73,14 @@ Las dos ramas **llegan a los mismos órganos y hacen cosas contrarias**. La simp
 | **Receptor en el órgano** | **Adrenérgico** (de adrenalina) (cambia) | **Colinérgico** (en todo el camino) |
 | **Mensajero en el órgano** | Noradrenalina | Acetilcolina |
 
-✅ Esta tabla es lo que más se va a volver a usar de la clase. El cambio de colinérgico a adrenérgico en el camino simpático es el detalle que más fácil se olvida. ✅ Dos excepciones de libro: los nervios simpáticos de las glándulas del sudor sueltan acetilcolina, y el centro de las glándulas suprarrenales (médula suprarrenal) hace de célula de después de la estación y suelta adrenalina a la sangre (Guyton & Hall).
+✅ Esta tabla es lo que más se va a volver a usar de la clase. El cambio de colinérgico a adrenérgico en el camino simpático es el detalle que más fácil se olvida. ✅ Dos excepciones de libro: los nervios simpáticos de las glándulas del sudor liberan acetilcolina, y el centro de las glándulas suprarrenales (médula suprarrenal) hace de célula de después de la estación y libera adrenalina a la sangre (Guyton & Hall).
 
 ## Las dos familias de receptores
 
 | Característica | Colinérgico | Adrenérgico |
 |---|---|---|
-| **Responde a** | Acetilcolina (el mensajero que más hay en el cuerpo; casi todos los receptores responden a ella solo porque hay muchísima). 🟡 Revisión de la evidencia: la acetilcolina manda en los nervios de fuera del cerebro, pero en el cerebro el mensajero que más hay es el glutamato (Zhou & Danbolt 2014) | Noradrenalina (de las puntas de los nervios) y adrenalina (de las glándulas suprarrenales) |
-| **Tipos** | **Nicotínico**: siempre activa (activa la célula), abre canales de sodio y potasio, también responde a la nicotina. **Muscarínico**: se llama así por la muscarina de los hongos, puede activar o apagar | **Alfa** (1, 2) y **beta** (1, 2, 3); cada uno puede activar o apagar |
+| **Responde a** | Acetilcolina (el mensajero que más hay en el cuerpo; casi todos los receptores responden a ella solo porque hay mucha). 🟡 Revisión de la evidencia: la acetilcolina manda en los nervios de fuera del cerebro, pero en el cerebro el mensajero que más hay es el glutamato (Zhou & Danbolt 2014) | Noradrenalina (de las puntas de los nervios) y adrenalina (de las glándulas suprarrenales) |
+| **Tipos** | **Nicotínico**: siempre activa (activa la célula), abre canales de sodio y potasio, también responde a la nicotina. **Muscarínico**: se llama así por la muscarina de los hongos, puede activar o desactivar | **Alfa** (1, 2) y **beta** (1, 2, 3); cada uno puede activar o desactivar |
 | **De qué está hecho** | No se ve en esta clase | Catecolaminas, hechas a partir del aminoácido **tirosina** |
 
 - Epinefrina = adrenalina; norepinefrina = noradrenalina. ✅
@@ -97,22 +97,22 @@ Las dos ramas **llegan a los mismos órganos y hacen cosas contrarias**. La simp
 | **Vías del aire** | Se abren (broncodilatación): pasa mejor el aire, entra oxígeno y sale CO₂ más fácil | Se cierran (broncoconstricción): el aire no tiene que moverse tan rápido |
 | **Grasa** | Se activa el receptor beta-3: **se deshace la grasa (lipólisis)** | 🟡 No se ve en esta clase |
 
-✅ Bikman resalta la diferencia entre los vasos y las vías del aire: con el empujón simpático los vasos se cierran mientras las vías del aire se abren, y el parasimpático voltea las dos cosas. Explica que los vasos se cierren en el lado simpático como una forma de mover energía y oxígeno, y sacar la basura, más rápido: "no lo tapa, lo hace más angosto". 🟡 La clase presenta esto como lo general y no ve excepciones. 🟡 Revisión de la evidencia: casi ningún vaso sanguíneo tiene nervios parasimpáticos (las excepciones incluyen los genitales y las glándulas de la saliva), así que que se abran en reposo es sobre todo *menos* empujón simpático; y lo que hace sobre todo el cierre simpático es quitarle sangre a la piel y al intestino, mientras que el músculo que trabaja abre sus propios vasos con sustancias que suelta ahí mismo (Joyner & Casey 2015; Guyton & Hall).
+✅ Bikman resalta la diferencia entre los vasos y las vías del aire: con el empujón simpático los vasos se cierran mientras las vías del aire se abren, y el parasimpático voltea las dos cosas. Explica que los vasos se cierren en el lado simpático como una forma de mover energía y oxígeno, y eliminar desechos, más rápido: "no lo bloquea, lo hace más angosto". 🟡 La clase presenta esto como lo general y no ve excepciones. 🟡 Revisión de la evidencia: casi ningún vaso sanguíneo tiene nervios parasimpáticos (las excepciones incluyen los genitales y las glándulas de la saliva), así que que se abran en reposo es sobre todo *menos* empujón simpático; y lo que hace sobre todo el cierre simpático es quitarle sangre a la piel y al intestino, mientras que el músculo que trabaja abre sus propios vasos con sustancias que libera ahí mismo (Joyner & Casey 2015; Guyton & Hall).
 
 ## La grasa — el premio del azúcar y la energía
-La grasa del cuerpo es "muy sensible" al sistema simpático. La noradrenalina que suelta la fibra de después de la estación se pega al **receptor adrenérgico beta-3** de las células de grasa y activa la **lipólisis**, que deshace la grasa guardada: los triglicéridos (la forma en que se guarda la grasa) se deshacen y salen como **ácidos grasos libres** (más glicerol). ✅ 🟡 En las personas los receptores principales para deshacer grasa son el beta-1 y el beta-2, más que el beta-3 (vea la revisión en Frases clave; Lafontan & Berlan 1993). Cualquier cosa que active el sistema simpático (Bikman nombra **el ejercicio y el frío**) empuja más esto. 🟢 Es la conexión que él dice entre cómo funcionan los nervios y "cosas tan concretas como quemar grasa".
+La grasa del cuerpo es "muy sensible" al sistema simpático. La noradrenalina que libera la fibra de después de la estación se une al **receptor adrenérgico beta-3** de las células de grasa y activa la **lipólisis**, que deshace la grasa guardada: los triglicéridos (la forma en que se guarda la grasa) se deshacen y salen como **ácidos grasos libres** (más glicerol). ✅ 🟡 En las personas los receptores principales para deshacer grasa son el beta-1 y el beta-2, más que el beta-3 (vea la revisión en Frases clave; Lafontan & Berlan 1993). Cualquier cosa que active el sistema simpático (Bikman nombra **el ejercicio y el frío**) empuja más esto. 🟢 Es la conexión que él dice entre cómo funcionan los nervios y "cosas tan concretas como quemar grasa".
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que el lado simpático y el parasimpático son equipos contrarios jalando una cuerda: se completan y siempre están los dos activados, manteniendo juntos el cuerpo parejo.
 - 🔴 Pensar que las dos ramas automáticas usan la misma química en todo el camino: las dos usan receptores colinérgicos en la estación, pero en el órgano la simpática cambia a adrenérgica (noradrenalina) mientras que la parasimpática sigue siendo colinérgica (acetilcolina).
 - 🔴 Pensar que la estación simpática y la parasimpática están en el mismo lugar: las simpáticas están junto a la columna (fibra de antes corta, de después larga), las parasimpáticas están cerca del órgano (fibra de antes larga, de después corta).
-- 🔴 Pensar que el dolor es una señal fija y de un solo sentido: la sustancia P lo lleva, las prostaglandinas lo suben, y las endorfinas (para el dolor) y el GABA (para otras señales) lo tapan en el canal de calcio.
-- 🔴 Pensar que los vasos cerrados siempre son mala señal: en el pelear o huir es la forma de mover la sangre más rápido y sacar la basura del músculo que trabaja. 🟡 Más exacto: manda la sangre hacia el músculo que trabaja, cuyos propios vasos se abren (Joyner & Casey 2015).
+- 🔴 Pensar que el dolor es una señal fija y de un solo sentido: la sustancia P lo lleva, las prostaglandinas lo suben, y las endorfinas (para el dolor) y el GABA (para otras señales) lo bloquean en el canal de calcio.
+- 🔴 Pensar que los vasos cerrados siempre son mala señal: en el pelear o huir es la forma de mover la sangre más rápido y eliminar desechos del músculo que trabaja. 🟡 Más exacto: envía la sangre hacia el músculo que trabaja, cuyos propios vasos se abren (Joyner & Casey 2015).
 
-## Conclusión práctica
+## En la práctica
 El mapa de conexiones que hay que guardar: receptor de los sentidos → neurona que trae → cerebro → neurona que lleva → el que actúa. En el lado de salida, la rama de lo que se mueve a propósito es el músculo del esqueleto y la rama automática es todo lo demás, con el simpático y el parasimpático jalando cada órgano para lados contrarios con la noradrenalina y la acetilcolina. Para la grasa, la señal simpática por los receptores beta-3 es la que saca los triglicéridos guardados como ácidos grasos libres, y Bikman nombra el ejercicio y el frío como cosas que la activan.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Un corredor huye a toda velocidad de un peligro. ¿Qué efectos automáticos predice la forma de ver de Bikman?**
 A. Corazón más lento, vasos abiertos, vías del aire cerradas y el intestino moviéndose más rápido
 B. \* Latido más rápido y más fuerte, vasos cerrados, vías del aire abiertas y el intestino más lento
@@ -127,17 +127,17 @@ C. \* Fibra de antes larga, estación cerca del corazón, fibra de después cort
 
 **3. Alguien toma ibuprofeno después de lastimarse y siente la misma lesión con menos dolor. Según esta clase, ¿cuál es una parte de cómo funciona?**
 A. \* Se hacen menos prostaglandinas, así que los nervios del dolor están menos sensibles a la sustancia P
-B. Las endorfinas tapan directo los canales de calcio que se abren con el voltaje
+B. Las endorfinas bloquean directo los canales de calcio que se abren con el voltaje
 C. Sale más GABA en cada sinapsis del cuerpo
 *Por qué A: las prostaglandinas de los macrófagos en el tejido dañado suben la respuesta a la sustancia P, y la aspirina y el ibuprofeno funcionan en parte bajándolas. La opción B es el freno propio de las endorfinas, otra cosa.*
 
 **4. ¿Por qué tiene sentido, por cómo funciona, que el ejercicio o el frío puedan hacer que se deshaga más grasa?**
-A. Activan el lado parasimpático, que hace que se suelte acetilcolina en la grasa
-B. Tapan el GABA y quitan el freno de lado sobre las células de grasa
-C. \* Activan el lado simpático, y sale noradrenalina que se pega a los receptores adrenérgicos beta-3 de las células de grasa y hace que se deshaga la grasa
+A. Activan el lado parasimpático, que hace que se libere acetilcolina en la grasa
+B. Bloquean el GABA y quitan el freno de lado sobre las células de grasa
+C. \* Activan el lado simpático, y sale noradrenalina que se une a los receptores adrenérgicos beta-3 de las células de grasa y hace que se deshaga la grasa
 *Por qué C: Bikman dice que cualquier cosa que active el lado simpático, como el ejercicio o el frío, activa la lipólisis, que saca los triglicéridos guardados como ácidos grasos libres.*
 
-**La idea para recordar: los nervios llevan avisos de ida y vuelta, y dos ramas automáticas, una que acelera y otra que calma, mantienen al cuerpo en equilibrio.**
+**La idea para recordar: los nervios llevan señales de ida y vuelta, y dos ramas automáticas, una que acelera y otra que calma, mantienen al cuerpo en equilibrio.**
 
 ---
 **Referencias:**

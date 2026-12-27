@@ -24,7 +24,7 @@ Thyroid hormone sets the pace for every cell, so problems with it show up everyw
 ## The Big Idea
 Thyroid hormone affects **every single cell in the body**; it is not a narrow, special-purpose hormone. ✅ Its central role in metabolism (how the body uses fuel, Bikman's own specialty), plus its essential and irreversible role in the developing baby's brain, make it one of the highest-stakes hormones in the whole hormone system.
 
-## Punchlines & Quotable Facts (Lecture 3)
+## Key points (Lecture 3)
 - **The thyroid makes 20 times more T4 than T3, yet T3 is ~100 times more active than T4.** The central puzzle this lecture explains. 🟡 Evidence check: the thyroid releases roughly 13 times more T4 than T3, and about 80% of the body's T3 is made from T4 outside the thyroid (Peeters & Visser, Endotext). T3 attaches to thyroid hormone receptors about 10–30 times more strongly than T4, so "~100 times" overstates the gap (Wejaphikul 2019).
 - **"It goes right through the door... like a ghost."** Repeated from Ch.1, here about how T3 enters cells and heads straight for the nucleus.
 - **Reverse T3 as a "villainous... bizarro" version of T3.** Bikman's own description of an inactive mirror form of T3 that may exist to keep the thyroid "busy" during starvation without speeding up the body's fuel use.
@@ -57,12 +57,12 @@ A single enzyme, **TPO (thyroperoxidase)**, handles nearly every step. Bikman's 
 | TSH | T3 | Diagnosis |
 | --- | --- | --- |
 | Normal | Normal | Euthyroid ("eu-" = normal) |
-| **Low** | **High** | **Primary hyperthyroidism (overactive gland)**: the gland is not listening and keeps making hormone while the "boss" tries to shut it down |
+| **Low** | **High** | **Primary hyperthyroidism (overactive gland)**: the gland is not listening and keeps making hormone while the pituitary tries to shut it down |
 | **High** | **High** | Overactive thyroid, but you cannot tell secondary from tertiary (the gland IS obeying TSH, so it is not primary; but you cannot tell whether the pituitary is the source or just passing on a hypothalamus signal we cannot measure) |
 | **High** | **Low** | **Primary hypothyroidism (underactive gland)**: the gland is not listening even though the pituitary is shouting louder |
 | **Low** | **Low** | Underactive thyroid, but you cannot tell secondary from tertiary; the same measuring limit as above |
 
-✅ **This is a worked example of the exact reasoning from Ch.2.** Whichever level fails to respond to its "boss" is where the fault lies. When TSH and T3 move together (both high or both low), the gland is not to blame, but telling a pituitary cause from a hypothalamus cause needs the stimulation test described in Ch.2, since TRH still cannot be measured directly. 🟢 Evidence check: in practice doctors pair TSH with **free T4** rather than T3 (T3 is used mainly when an overactive thyroid is suspected), and a low or wrongly normal TSH with a low free T4 points to a central (pituitary or hypothalamus) problem (Jonklaas 2014; Ross 2016).
+✅ **This is a worked example of the exact reasoning from Ch.2.** Whichever level fails to respond to its orders is where the fault lies. When TSH and T3 move together (both high or both low), the gland is not to blame, but telling a pituitary cause from a hypothalamus cause needs the stimulation test described in Ch.2, since TRH still cannot be measured directly. 🟢 Evidence check: in practice doctors pair TSH with **free T4** rather than T3 (T3 is used mainly when an overactive thyroid is suspected), and a low or wrongly normal TSH with a low free T4 points to a central (pituitary or hypothalamus) problem (Jonklaas 2014; Ross 2016).
 
 ## Overactive Thyroid — Signs, Causes and Graves Disease
 **General signs of an overactive thyroid** (all come from a sped-up metabolism): weight loss, can't stand heat, thirst and panting, higher heart rate and blood pressure (sometimes an irregular heartbeat), muscle tremors, moist skin. ✅
@@ -103,16 +103,16 @@ A single enzyme, **TPO (thyroperoxidase)**, handles nearly every step. Bikman's 
 - **Brown and white fat:** pushes brown fat's already high energy use even higher, and makes white fat more brown-like ("beiging": more mitochondria, more heat production; 🟢 shown mainly in rodents).
 - **Nerve cells:** turning stem cells into nerve cells, forming connections between nerves (synaptogenesis), and coating nerves to speed up signals (myelination) all depend on thyroid hormone. This explains why a lack of thyroid hormone in an unborn baby is devastating and permanent if not treated. ✅
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Thinking a goiter (visibly enlarged thyroid) shows whether someone's thyroid is overactive or underactive: it can occur at any hormone level, including normal. It always needs actual blood test values, not just looking or feeling.
 - 🔴 Thinking Graves disease works like other autoimmune diseases (destroying tissue): it uniquely *stimulates* the thyroid rather than destroying it, which is why it causes an overactive thyroid rather than an underactive one.
 - 🔴 Thinking T4 is the "main" active thyroid hormone because far more of it is made: T3 is several times more active (it attaches to receptors about 10–30 times more strongly; Wejaphikul 2019). T4 works mainly as a reserve and starting material that the body's tissues convert when needed.
 - 🔴 Thinking the timing of thyroid medicine does not matter: a randomized trial found bedtime dosing gave slightly better TSH than morning dosing, with no difference in quality of life (Bolk 2010).
 
-## Practical Takeaway
+## In practice
 A thyroid problem is judged by blood tests (TSH plus thyroid hormone), not by the size of the gland, and iodine in the diet is the one ingredient the thyroid cannot do without.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Graves disease is an autoimmune condition that STIMULATES rather than destroys the thyroid. Why does this matter for reading an overactive-thyroid blood test correctly?**
 A. It does not matter; all thyroid disorders are diagnosed and treated the same way, whatever the cause
 B. \* Knowing that Graves-driven overactivity comes from antibodies imitating TSH (not from damage to the gland) explains why TSH is pushed down (by normal negative feedback to the extra T3 the antibodies cause) while T3 stays high. That correctly places it as primary hyperthyroidism on the grid, and explains the Graves-only features (bulging eyes, skin changes) that an overactive thyroid from another cause would not produce
