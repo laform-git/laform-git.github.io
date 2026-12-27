@@ -1,4 +1,4 @@
-# 06 Carbohydrates
+# Carbohydrates — Master Note
 
 *What carbohydrates are, how chain length decides how fast they hit your blood, and why fructose — not glucose — is the sugar most tied to liver fat and ApoB.*
 

@@ -166,8 +166,8 @@
         {
           "id": "carbohydrates",
           "en": {
-            "title": "06 Carbohydrates",
-            "h1": "06 Carbohydrates",
+            "title": "Carbohydrates — Master Note",
+            "h1": "Carbohydrates — Master Note",
             "file": "en/carbohydrates.md",
             "aka": [
               "Carbohydrates — Master Note",
@@ -175,8 +175,8 @@
             ]
           },
           "es": {
-            "title": "06 Carbohidratos",
-            "h1": "06 Carbohidratos",
+            "title": "Carbohidratos — Nota maestra",
+            "h1": "Carbohidratos — Nota maestra",
             "file": "es/carbohydrates.md",
             "aka": [
               "Carbohidratos — Nota maestra",
@@ -187,16 +187,16 @@
         {
           "id": "magnesium-glucose",
           "en": {
-            "title": "07 Magnesium",
-            "h1": "07 Magnesium",
+            "title": "Magnesium and Glucose",
+            "h1": "Magnesium and Glucose",
             "file": "en/magnesium-glucose.md",
             "aka": [
               "Magnesium and Glucose"
             ]
           },
           "es": {
-            "title": "07 Magnesio",
-            "h1": "07 Magnesio",
+            "title": "Magnesio y glucosa",
+            "h1": "Magnesio y glucosa",
             "file": "es/magnesium-glucose.md",
             "aka": [
               "Magnesio y glucosa"

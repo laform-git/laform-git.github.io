@@ -1,4 +1,4 @@
-# 06 Carbohidratos
+# Carbohidratos — Nota maestra
 
 *Qué son los carbohidratos, cómo el largo de la cadena decide qué tan rápido llegan a la sangre, y por qué la fructosa —no la glucosa— es el azúcar más ligado a la grasa en el hígado y a la ApoB.*
 

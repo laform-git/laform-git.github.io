@@ -68,7 +68,7 @@ Tres caminos, tres niveles de evidencia:
 - 🟢 **El "subidón de azúcar" es un mito:** 31 experimentos no encontraron mejor ánimo en ningún momento después del azúcar, y sí más cansancio y menos alerta en la primera hora (Mantantzis 2019).
 - Cómo (🟡): inflamación, bajones de azúcar, menos BDNF (un factor de crecimiento del cerebro; visto en ratas), hábitos de recompensa con dopamina y el estigma por el peso.
 - Memoria: la diabetes sube el riesgo de demencia cerca de 1.6–1.7 veces. 🟢
-→ Ver [[DEPRESIÓN — 03 Inflamación y Conducta de Enfermedad]], [[DEPRESIÓN — 04 Energía Cerebral Mitocondrias e Insulina]], [Resistencia a la Insulina y Deterioro Cerebral](../insulin-resistance/#es/brain-decline).
+→ Ver [[DEPRESIÓN — 03 Inflamación y Conducta de Enfermedad]], [[DEPRESIÓN — 04 Energía Cerebral Mitocondrias e Insulina]], [Deterioro Cerebral](../insulin-resistance/#es/brain-decline).
 
 ---
 

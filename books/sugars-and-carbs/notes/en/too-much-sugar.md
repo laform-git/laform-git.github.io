@@ -68,7 +68,7 @@ Three routes, three strengths of evidence:
 - 🟢 **The "sugar rush" is a myth:** 31 experiments found no mood lift at any time after sugar, and more tiredness and less alertness in the first hour (Mantantzis 2019).
 - How (🟡): inflammation, blood-sugar crashes, lower BDNF (a brain growth factor; shown in rats), dopamine reward habits, and weight stigma.
 - Memory: diabetes raises dementia risk about 1.6–1.7 times. 🟢
-→ See [[DEPRESSION — 03 Inflammation and Sickness Behaviour]], [[DEPRESSION — 04 Brain Energy Mitochondria and Insulin]], [Insulin Resistance and Brain Decline](../insulin-resistance/#en/brain-decline).
+→ See [[DEPRESSION — 03 Inflammation and Sickness Behaviour]], [[DEPRESSION — 04 Brain Energy Mitochondria and Insulin]], [Brain Decline](../insulin-resistance/#en/brain-decline).
 
 ---
 

@@ -1,4 +1,4 @@
-# 07 Magnesium
+# Magnesium and Glucose
 
 *Insulin cannot work properly without magnesium. Low magnesium worsens insulin resistance, and high blood sugar drains magnesium — a loop. Supplementing helps mainly when there is a deficiency.*
 
