@@ -1,226 +1,106 @@
-
 # Bikman — Why We Get Sick, Ch.2: Understanding Insulin Resistance
-*This lecture introduces the personal fat threshold — the genetically and nutritionally determined ceiling on safe fat storage — and explains why exceeding it, not total fat mass, is what triggers insulin resistance.*
+*Why the same amount of body fat harms one person and spares another.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 2 + Q&A (transcript). Continuation of Ch.1 — see that note for the foundational cascade, ceramides, and hypertrophy/hyperplasia setup this chapter builds on.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Why We Get Sick," Lecture 2 and questions. The evidence checks were added for these notes.*
 
-**In brief:** every body has a limit on how much fat it can store safely, its "personal fat threshold." Below that limit the body handles insulin well; above it, fat cells swell, run short of oxygen and start causing insulin resistance. The limit depends on genes and diet, which is why two people with the same amount of fat can be in very different health. This chapter also covers brown fat, abdominal fat around the organs, the hormones fat makes, and the times when insulin resistance is normal (puberty, pregnancy).
+**In brief:** each body can store a certain amount of fat safely. Below that limit it handles insulin well; beyond it, fat cells become too large, run short of oxygen and begin to cause insulin resistance. Genes and diet set the limit, which is why two people of equal weight can be in very different health. The lecture also covers abdominal and brown fat, the hormones that fat produces, light and food at night, and the times of life when insulin resistance is normal.
 
-**Words in this note:**
-- **BMI**: body mass index, weight compared with height
-- **PPAR**: a family of switches that control how cells burn and store fat
-- **HbA1c**: a blood test showing average blood sugar over about three months
-- **HOMA-IR**: a score calculated from fasting sugar and fasting insulin to estimate insulin resistance
-- **ATP**: adenosine triphosphate, the cell's energy currency
-- **AMP**: adenosine monophosphate, a sign the cell is low on energy
-- **USDA**: U.S. Department of Agriculture
-- **CDC**: U.S. Centers for Disease Control and Prevention
-- **TG**: triglycerides, the main fat in the blood
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
+*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
 
-## Why This Matters
+## The personal fat threshold
+The first lecture showed what goes wrong in an overfilled fat cell. This one asks when that point is reached. Bikman's answer is that it differs from person to person. What matters is storage capacity more than the amount stored: two people with equal body fat can fall on opposite sides of insulin resistance.
 
-Ch.1 showed that ceramides (harmful fat molecules) drive insulin resistance, and that fat cells fail in two ways: they run out of room, and they run out of blood supply. Ch.2 answers the natural next question: **how much fat can a body actually store before this starts, and why is that limit different from person to person?** It also covers the secondary causes (seed oils, uric acid), the hormone signals fat cells send (adiponectin, leptin), and the genetics behind who stores fat by enlarging cells (hypertrophy) and who by adding new ones (hyperplasia).
+A study of young men in the United States shows it clearly (Chandalia 2007). South Asian and white men of similar BMI were compared. The South Asian men carried more fat, 22% against 15%, and their fat cells were about twice as large, even when the fat under the skin of the abdomen was matched. They were also clearly more insulin resistant. 🟢 Some populations reach the limit at a lower weight, which helps explain why diabetes is common in countries where obesity, by the usual measures, is not extreme.
 
-## Scope-Setting Claim — The Personal Fat Threshold
+**What sets the limit.** Part of it is genetic. A regulator called PPAR gamma governs the making of new fat cells. ✅ (Rosen 2006) Where it works well, fat can spread among many small cells. How far common variants explain differences between populations is still open. 🟡 Bikman's own answer is genetics and nutrition together.
 
-Every body has a ceiling on how much fat it can store safely: the **personal fat threshold**. Below it, the body stays sensitive to insulin. Above it, the body becomes insulin resistant, for exactly the reasons given in Ch.1 (oversized cells, lack of oxygen, ceramides).
+**It can be raised.** Drugs called thiazolidinediones, which create new small fat cells, improve insulin sensitivity even though patients gain weight. 🟢 (Yki-Järvinen 2004)
 
-**The key insight:** the threshold is about *how much the body can store*, not how much fat it carries. Two people can carry the same amount of fat and end up on opposite sides of insulin resistance, because their thresholds differ.
+## When there is nowhere to store fat
+In *lipodystrophy*, inherited or acquired, the body has little or no fat tissue. Patients look lean and are among the most insulin resistant people doctors see, because the energy goes to the liver and pancreas instead. 🟢 (Hussain 2016) Fat tissue, in other words, protects the other organs. The danger lies in exceeding its capacity.
 
-## Punchlines & Quotable Facts (Lecture 2)
+## Where the fat is
+- **Subcutaneous fat,** under the skin, has room to expand and can add new cells. It is the safer place.
+- **Visceral fat,** around the abdominal organs, occupies a confined space. It tends to grow by enlarging its cells, and it contains many macrophages, immune cells that release inflammatory signals.
 
-- **"You probably do [have hyperinsulinemia]."** Bikman's direct challenge to anyone who thinks they are exempt from too much insulin. The modern way of eating (breakfast + snacks + lunch + snacks + dinner) keeps most people's insulin raised nearly all day.
-- **"You cannot fake the metabolism of the body."** Said about liposuction: when surgery removes fat under the skin, fat gets stored instead around the organs inside the abdomen (visceral fat).
-- **"There's no such thing as an essential carbohydrate."** Stated plainly, and flagged by Bikman himself as something to unpack later, not as the last word in the debate.
-- **"Insulin has a lot of enemies, but it can handle them."** About glucagon, cortisol, epinephrine and growth hormone, which all work against insulin's sugar-lowering effect. Insulin still usually wins because it is so powerful.
-- **Fasting insulin 2.5 times higher after just one week of eating too much carbohydrate,** while fasting blood sugar stayed exactly the same the whole time. The most concrete experimental proof of Ch.1's "silent phase." 🟡 Figure not verified; see the evidence check in the overfeeding section below (Boden 2015).
-- **Soybean oil: from a literal industrial lubricant to the #1 most-eaten fat in the American diet,** in about a century. 🟢 Soybean oil use per person rose more than 1000-fold from 1909 to 1999 (Blasbalg 2011); 🟡 the "lubricant" detail is not verified.
-- **"You cannot beat it."** On the body's determination to store extra energy somewhere, even after fat is removed by surgery.
-- **"Insulin resistance is not always bad."** The whole section on normal, healthy insulin resistance (puberty, pregnancy, ovulation) exists to correct an oversimplified "insulin resistance = disease" message from Ch.1.
+This is why waist size says more than weight. 🟢 (Ross 2020)
 
-**The real-world proof: a study of South Asian and white men**
+**Liposuction** makes the same point. It removes subcutaneous fat only. In a randomized trial of women without obesity, the fat taken from hips and thighs had returned within a year, mostly to the abdomen. 🟢 (Hernandez 2011) Whether it settled specifically around the organs was not clearly shown. 🟡
 
-- Young men with a similar BMI, compared by ethnic background (the South Asian men actually carried more body fat: 22% vs 15%) (Chandalia 2007).
-- The South Asian men's fat cells were **about 2 times larger** (average cross-section about 3,500 vs about 1,650 µm²) than the white men's, and the difference remained when the amount of abdominal fat under the skin was matched (Chandalia 2007). In other words, the white men's fat tissue managed more hyperplasia (more, smaller cells), while the South Asian men's fat tissue was forced into hypertrophy (fewer, much bigger cells).
-- Result: despite a similar BMI, the South Asian men were clearly more insulin resistant on clamp testing (the most precise test of insulin sensitivity), and larger fat cells went with worse insulin sensitivity and less adiponectin (Chandalia 2007).
-- This directly explains the world map of metabolic disease from Ch.1 (where South Asia was named as the worst-hit region). It is not just diet; it is an inborn difference in how fat is stored.
+**With age,** the number of fat cells stays nearly constant through adult life (Spalding 2008). Bikman says it declines after about 70, so that the same fat is carried by fewer, larger cells. 🟡 Not verified.
 
-**Genetics behind the threshold: PPAR gamma** (from the Q&A)
-
-- PPAR gamma is a master gene switch that controls **adipogenesis** (making new fat cells, that is, hyperplasia). ✅ Rock solid (Rosen 2006); 🟡 how much common versions of PPAR gamma explain differences between ethnic groups is unproven.
-- PPAR gamma working well → more ability to make new fat cells → higher threshold.
-- A weaker or altered PPAR gamma → cannot make new fat cells → forced into hypertrophy, whatever the diet.
-- Bikman's answer to "what decides hypertrophy vs. hyperplasia": **genetics AND nutrition**, not one or the other.
-
-## The Threshold Can Be Raised (Without Losing Fat) — Mechanism Preview
-
-Bikman says there is a real way to push oversized-cell fat toward the healthier, more-cells pattern. He saves the details for a later "solutions" lecture, but states the logic plainly: **with the same or even more total fat, if the threshold is raised, an insulin-resistant body can become insulin-sensitive again,** simply by increasing storage capacity rather than losing fat. Noted as an open thread; the mechanism is not given yet. 🟢 Believable: medicines that create new, small fat cells (thiazolidinediones) improve insulin sensitivity even though people gain weight on them (Yki-Järvinen 2004).
-
-## The Opposite Extreme — Lipodystrophy (when the threshold is zero)
-
-- A real medical condition, inborn or caused by the immune system, in which fat cells cannot be made or are destroyed. The result is total or near-total absence of body fat, including fat in the face and cheeks.
-- Patients look lean or athletic but are severely sick in their metabolism. Insulin still tries to store incoming energy, and with no fat tissue available, it pushes fat into the **liver and pancreas** instead, causing fatty liver disease and fatty pancreas disease.
-- **Key insight:** this proves that fat tissue's job is protective, not just about looks. People with lipodystrophy develop some of the most severe insulin resistance and type 2 diabetes doctors ever see, exactly because they have nowhere safe to put extra energy. It changes how we see "cursing your fat cells": the alternative to storing fat in fat cells is fat in the organs, which is worse. 🟢 Strong evidence: lipodystrophies (inborn or acquired) lead to severe insulin resistance and its complications (Hussain 2016).
-
-## Insulin's Energetic Effect — The Joslin & Benedict Studies
-
-- **Historical study (early 1900s):** Elliott Joslin (a founder of modern diabetes care) and Francis Benedict (the father of measuring metabolic rate, the energy the body burns) studied patients with what we now call type 1 diabetes (the body makes no insulin). They found the metabolic rate was abnormally high for the patients' body size, which nobody could explain at the time.
-- **Follow-up (1984), same finding with modern equipment:** in poorly controlled type 1 diabetes, metabolic rate was about 15% higher than predicted (about 2,040 vs 1,770 kcal a day). When insulin was given into a vein, the metabolic rate fell back to the predicted value (Nair 1984). 🟡 The "immediately, minute by minute" detail is the lecturer's.
-- **Why this matters for the calories-versus-hormones debate:** this is direct evidence from the body that insulin does not only decide *where* energy goes; it also changes *how much* energy the body burns overall. It ends the false choice of "it's hormones OR it's calories": insulin has a real, measurable effect on energy burned, not only a storage-signal effect. 🟡 Evidence check: the extra energy use was tied to faster protein breakdown and rebuilding and faster sugar production in severe insulin shortage (Nair 1984); it does not show that everyday insulin levels noticeably lower the metabolic rate.
-
-## Diabulimia — A Disturbing Real-World Confirmation
-
-- People with type 1 diabetes (no natural insulin) can deliberately skip or cut back their insulin to stay thin while eating freely. Without insulin, the body cannot store incoming energy as fat and instead **wastes it**, passing sugar and ketones out in urine and breath.
-- This eating disorder has a name: **diabulimia**. It causes severe illness (high blood sugar, high ketones) and a higher risk of death, but visible thinness. It is a truly dangerous confirmation of Ch.1's principle that fat storage needs insulin, now seen as something people deliberately exploit at serious cost to their health. 🟢 In women with type 1 diabetes, cutting back insulin was linked to a 3-fold higher risk of death over 11 years (Goebel-Fabbri 2008).
-- Included here as medical evidence for the mechanism, not as guidance. It is clearly flagged because it involves an eating disorder: a real mechanism, not a suggestion.
-
-## Brown Fat vs. White Fat vs. Beige Fat
-
-| Type | Where the color comes from | Energy burned | Job |
+## White, brown and beige fat
+| Type | What distinguishes it | Energy use | Function |
 | --- | --- | --- | --- |
-| **White fat** | One huge fat droplet, almost no mitochondria (the cell's energy producers) | The lowest of any cell type measured in Bikman's lab | Store energy |
-| **Brown fat** | Packed with mitochondria (which are reddish-brown) | About 10 times higher than white fat, similar to muscle | Burn energy → heat, through UCP1 |
-| **Beige fat** | White fat that has been "upgraded" to burn more | About 3 times higher than ordinary white fat (not as high as true brown) | In between; brought on, not inborn |
+| **White** | One large droplet of fat, few mitochondria | Very low | Stores energy |
+| **Brown** | Dense with mitochondria | About 10 times that of white fat | Burns fuel to produce heat |
+| **Beige** | White fat that has gained mitochondria | About 3 times that of white fat | Intermediate; acquired |
 
-- **UCP1 (uncoupling protein 1):** the part that lets brown-fat mitochondria burn fuel just for heat, without making usable energy for the cell. Bikman compares it to a car with a manual gearbox: revving the engine (burning fuel) without letting out the clutch (so the car does not move, and the cell does no work).
-- **A real result from Bikman's own lab:** sitting in cold water up to the collarbone for one week raised white fat's energy burning about 3 times through "beiging" (more mitochondria), confirmed by fat samples taken before and after. A real intervention shown in the lab, not just theory. 🔴 The lecturer's description of his own lab's data; the figure of about 3 times was not independently verified.
-- **Pattern through life:** babies have a lot of brown fat, because they cannot shiver to make heat and have little muscle. The share of brown fat drops as muscle grows with age. Adults keep small patches of brown fat, mainly inside the chest and around the neck, possibly to warm the blood before it reaches the brain (the brain cannot shiver). The *why* of this location is speculation, and Bikman says so himself.
-- **Why it matters in practice:** adults with more brown fat tend to resist insulin resistance and weight gain better. 🟢 In about 52,000 people scanned by PET-CT, having visible brown fat was linked to lower odds of type 2 diabetes, unhealthy blood fats (dyslipidemia) and heart disease (Becher 2021); a link, not proof of cause.
+Brown fat contains a protein, UCP1, that lets mitochondria burn fuel for heat alone. Infants, who cannot shiver, have a good deal of it; adults keep small deposits around the neck and chest. In about 52,000 people who had PET-CT scans, visible brown fat was associated with lower odds of type 2 diabetes, abnormal blood lipids and heart disease. 🟢 (Becher 2021) That is an association.
 
-## Visceral vs. Subcutaneous Fat — Why Waist Circumference Is a Real Marker
+Bikman reports that a week of cold-water immersion tripled the energy use of white fat in his laboratory. 🔴 His own data, not independently verified; so are the multiples in the table.
 
-- **Subcutaneous fat** (the fat under the skin you can pinch): can keep expanding outward with fewer physical consequences, so it is a relatively "safer" place to store fat. It can grow both by enlarging cells and by adding new ones.
-- **Visceral fat** (woven between the organs inside the abdomen): sits in a space of fixed size. As it grows, it physically squeezes the intestines, kidneys, lungs and heart, so the body actively limits how much it grows there.
-- **Because of this lack of space, visceral fat is pushed toward enlarging its cells specifically** (it cannot keep making new cells without running out of room). This means visceral fat runs into Ch.1's problems (leaking fat, lack of oxygen, inflammation signals) much faster.
-- Visceral fat is full of **macrophages** (immune cells that swallow germs and debris). They do useful work cleaning bacteria-laden blood coming from the intestines, but in excess they become a major source of cytokines and inflammation.
-- **This is the real reason to track waist size.** It stands in for visceral fat specifically, which is far more dangerous than the same amount of fat stored under the skin. 🟢 Strong evidence (Ross 2020).
+## Fat as a hormone-producing organ
+**Adiponectin** activates enzymes that break down ceramides, and so protects insulin's signal. 🟢 In cell and animal studies (Holland 2011). As fat cells enlarge, they produce less of it, just when it is needed most.
 
-## Fat as an Endocrine Organ — Adiponectin and Leptin
+**Leptin** signals satiety, and rises with body fat. When it stays high for years the brain responds less. Leptin also restrains insulin release (Kieffer 2000) 🟢, so weaker leptin signaling may let insulin rise further. How much this matters in people is unclear. 🟡
 
-Fat is also a hormone-making (endocrine) organ. Two of its hormones matter here.
+## Insulin and energy use
+In the early twentieth century Elliott Joslin and Francis Benedict noticed that patients who produced no insulin burned more energy than expected. A 1984 study confirmed it: in poorly controlled type 1 diabetes, resting expenditure was about 15% above prediction, 2,040 against 1,770 kcal a day, and it returned to normal when insulin was given (Nair 1984). Bikman takes this as evidence that insulin affects how much energy is burned as well as where it goes. The extra expenditure, however, was tied to rapid protein turnover and sugar production in severe insulin deficiency. It does not show that ordinary insulin levels slow the metabolism noticeably. 🟡
 
-**Adiponectin**
+The same biology has a tragic side. Some people with type 1 diabetes develop an eating disorder in which they withhold insulin. In women with type 1 diabetes, restricting insulin was associated with three times the risk of death over 11 years. 🟢 (Goebel-Fabbri 2008) Anyone in that situation needs prompt medical and psychological care.
 
-- Made by fat cells. It switches on enzymes that break down ceramides, so it directly protects against the exact harm described in Ch.1. 🟢 Shown in cell and animal studies (Holland 2011).
-- **The problem:** as fat cells get bigger, they make *less* adiponectin. So the fat cells that most need ceramides cleared make the least of the hormone that clears them. A real vicious flaw in the design, not just a link.
+## How food and mealtimes raise insulin
+Carbohydrate raises insulin most, protein modestly and with wide variation between people, and pure fat hardly at all. 🟢 The lecture puts the rise after carbohydrate at about ten times the fasting level, returning to baseline in about three hours in a sensitive person and up to five in a resistant one. 🟡 Those figures were not verified.
 
-**Leptin**
+This is Bikman's objection to the modern pattern of three meals with snacks between them: insulin seldom falls. The body holds only about 2,000 kcal of readily available carbohydrate, while even a lean 70 kg man at 15% body fat carries roughly 80,000 kcal as fat. While insulin stays high, that larger reserve is hard to reach, and hunger returns every few hours.
 
-- Tells the brain "I am full"; also stimulates the making of new mitochondria (🟡 the mitochondria claim is not verified).
-- Unlike adiponectin, leptin **rises** as fat increases. Leptin that stays high for a long time leads to **leptin resistance**, the same tolerance rule as with insulin ("too much of something causes resistance to that something," as in the Ch.1 punchline).
-- **How insulin and leptin interact:** leptin normally tells the pancreas to make *less* insulin (a healthy brake). As leptin resistance develops, this brake weakens, insulin production rises unchecked, and insulin resistance gets actively worse. This is a second, separate hormone feedback loop on top of the ceramide and ACC mechanism already covered. 🟢 Leptin does hold back insulin release (Kieffer 2000); 🟡 how much leptin resistance drives insulin resistance in people is unclear.
+Two pieces of evidence:
 
-## Secondary Causes (Real, But Less Rigorously Validated Than the Big Three)
+- Between 1971 and 2000 the carbohydrate intake of Americans rose while the share of energy from fat fell. 🟢 (CDC 2004)
+- He cites a week of high-carbohydrate overfeeding in which fasting insulin rose 2.5 times while fasting glucose did not change. That study was not found. 🟡 In the best-known comparable experiment, about 6,000 kcal a day of an ordinary American diet, insulin resistance appeared within two or three days, and the excess calories were responsible, not carbohydrate alone (Boden 2015).
 
-Bikman says plainly that these do not meet his standard for "primary" (shown in lab cells + animals + humans). But he considers them truly relevant, just one step lower in strength of evidence.
+## Light and food at night
+Two further links between evenings and insulin:
 
-**1. Refined seed oils (soybean, corn, canola, "vegetable oil")**
+- **Bright, blue-rich light.** Three hours of it raised insulin resistance in 19 healthy adults, in the morning as well as the evening. 🟡 (Cheung 2016) Dimming screens at night is sensible, though its metabolic benefit has not been tested.
+- **Carbohydrate late in the evening.** Bikman argues that high glucose activates the sympathetic nervous system, raises body temperature and disturbs sleep. He calls this the most common cause of insomnia, which is not an established finding. 🔴
 
-- Their main fat is **linoleic acid**, a polyunsaturated fat long favored by standard nutrition advice.
-- It turns into **4-HNE**, a damaged-fat by-product of oxidative stress (a kind of chemical wear and tear). 4-HNE actively *limits* fat tissue's ability to make new fat cells (it blocks hyperplasia), forcing existing cells to swell, whatever a person's genes or insulin levels. 🔴 The mechanism comes mainly from cell and animal studies. Evidence check: in pooled data from 20 groups of people (39,740 adults), higher blood linoleic acid went with a lower risk of type 2 diabetes (Wu 2017), and feeding trials found that swapping saturated fat for polyunsaturated fat improved blood sugar, HbA1c and HOMA-IR (Imamura 2016).
-- **The history of how much we eat is striking:** soybean oil went from being literally absent from the diet (it was used almost only as an industrial lubricant) to the most-eaten fat in the American diet, mostly through packaged and boxed foods (he cited intake data from the NIH, the US National Institutes of Health). 🟢 Soybean oil use per person rose more than 1000-fold between 1909 and 1999 and became the main source of linoleic acid (Blasbalg 2011).
-- This answers the PPAR gamma question from the Q&A: nutrition (seed oil, 4-HNE) forces fat cells to swell on top of an inherited (PPAR gamma) tendency. The two factors add up; one does not replace the other.
+There is better evidence for a related point: insulin itself works less well at night, so the same dinner costs more at ten o'clock than at six. [The Cost of Poor Sleep](../perfect-sleep/#en/00b/one-evening-two-hits) explains how a late dinner and a short night compound each other.
 
-**2. Uric acid (from processing fructose)**
+## Secondary causes
+Bikman places these a step below stress, inflammation and excess insulin.
 
-- When the liver processes fructose (fruit sugar, also in table sugar and corn syrup), it quickly uses up ATP, and the breakdown of the AMP left over makes uric acid. It is a direct by-product, though not one uric acid molecule for each fructose molecule (Johnson 2013).
-- Uric acid promotes inflammation. How it does so is still being studied in Bikman's own lab (his words: "we are doing further studies on this even now").
-- Best known as the cause of gout (uric acid crystals in the joints), but its inflammatory effect is described as body-wide, not just in the joints. 🟡 Strong animal and mechanism data; whether it causes disease in humans is debated (Johnson 2013).
-- High-fructose corn syrup: introduced in 1967 → the amount available per person peaked at about 64 lbs per person per year in 1999 and has fallen since (this is the amount available in the food supply, not measured intake) (USDA ERS 2008).
+**Refined seed oils.** Soybean oil consumption per person in the US rose more than a thousandfold during the twentieth century, mostly through packaged food. 🟢 (Blasbalg 2011) Bikman argues that linoleic acid, its main fat, breaks down into a compound (4-HNE) that prevents new fat cells from forming. 🔴 The mechanism rests mainly on cell and animal studies, and the human evidence points the other way. Among 39,740 adults, higher blood levels of linoleic acid were associated with a lower risk of type 2 diabetes (Wu 2017), and in feeding trials, replacing saturated with polyunsaturated fat improved blood sugar and insulin resistance (Imamura 2016).
 
-## Two More Sleep-Deprivation Mechanisms (Beyond Ch.1's Cortisol Point)
+**Uric acid.** Processing fructose consumes cellular energy and leaves uric acid behind. It is best known for causing gout, and it may promote inflammation more widely. 🟡 (Johnson 2013) High-fructose corn syrup entered the American food supply in 1967; its availability peaked around 1999, at about 64 pounds per person a year, and has declined since (USDA ERS 2008). See [Too Much Sugar](../sugars-and-carbs/#en/too-much-sugar).
 
-**1. Blue light at night**
+## When insulin resistance is normal
+- **Puberty.** Growth hormone produces temporary resistance that supports growth. ✅ (Moran 1999)
+- **Pregnancy.** Placental hormones and cortisol produce it, mainly in the second half, to direct nutrients to the baby. (Barbour 2007)
+- **After ovulation.** Progesterone may cause a small, brief rise in resistance and appetite; studies do not agree. 🟡
 
-- Directly and measurably raises insulin resistance, separately from its effect on sleep timing and the body clock. 🟡 Small study: 3 hours of blue-rich light raised insulin resistance (HOMA-IR) in 19 healthy adults, whether in the morning or the evening (Cheung 2016).
-- **What to do:** blocking blue light (special glasses, night mode on screens) clearly reduces this specific effect, according to Bikman. He presents it as a direct countermeasure, not a vague tip. 🟡 Not tested for this specific effect on metabolism.
+Bikman suggests that progestin-only contraception can have a mild effect of the same kind. A Cochrane review found little evidence of weight gain with most such methods; the injection DMPA showed more in some studies. 🟡 (Lopez 2016)
 
-**2. Carbohydrates in the evening → high blood sugar → higher body temperature → broken sleep**
+## Questions to learn from
 
-- High blood sugar switches on the "fight or flight" nervous system (the sympathetic nervous system), which raises body temperature. According to Bikman, a raised body temperature is the most common cause of insomnia. 🔴 Not verified; this is not an established ranking of the causes of insomnia.
+**1. Why is waist size a better warning sign than body weight?**
 
-## The Insulin Response by Macronutrient — Direct Study Data
+A. Weight and waist always change together, so it is only easier to measure
+B. *It reflects visceral fat, which has little room and tends to grow by enlarging its cells
+C. It measures muscle as well as fat
 
-How much insulin rises after each of the three main food types (macronutrients):
+*Why B: two people of equal weight can carry very different amounts of visceral fat.*
 
-- **Pure fat:** no significant insulin rise.
-- **Pure protein:** a modest rise, not significant on average, but **very different from person to person**. Some people show a real sugar and insulin response to protein alone, driven by an exaggerated **glucagon** response (glucagon is insulin's direct opposite; it raises blood sugar). Bikman's own lab is studying this individual variation.
-- **Pure carbohydrate:** a strong rise, about 10 times the starting insulin level.
-- **Same carbohydrate load, insulin-resistant vs. insulin-sensitive person:** in the insulin-sensitive person, insulin returns to its starting level in about 3 hours; in the insulin-resistant person it can take up to **5 hours**. So an insulin-resistant person spends nearly twice as long in the "fed, sugar-burning" state after the same meal. This explains why metabolic flexibility (Ch.1) gets harder as insulin resistance grows: it is not only whether the switch *can* flip, but that it flips much more slowly. 🟢 The order (carbohydrate > protein > fat) is well established; 🟡 the exact figures of 10 times and 3 versus 5 hours are not verified.
+**2. Does an inherited low threshold mean that diabetes is inevitable?**
 
-## The Modern Eating Pattern Makes This Worse — Two Real Studies
+A. Yes; genes decide the outcome
+B. *No; it means that less excess fat is needed to cause trouble, so diet, activity and sleep matter more
+C. No; genes have no influence on fat storage
 
-- **What Americans ate, 1971–2000:** the share of fat and protein both went down; the share of carbohydrate rose over the whole period. This matches the official diet advice of that time. 🟢 US survey data show carbohydrate intake rose while the share of energy from fat fell between 1971 and 2000 (CDC 2004).
-- **One-week overfeeding study:** healthy volunteers ate a high-carbohydrate diet for 7 days. Fasting blood sugar stayed flat and normal the whole time, but fasting insulin rose **2.5 times** by day 6. This is exactly Ch.1's "insulin resistance without blood sugar ever looking abnormal," now shown in an experiment, not just in theory, and in just one week. 🟡 Evidence check: the exact study and the 2.5-times figure could not be verified. In the best-known 1-week overfeeding study (about 6,000 kcal a day of a typical US diet, about 50% carbohydrate), insulin resistance appeared within 2–3 days, and the cause was the excess calories, not carbohydrate alone (Boden 2015).
-- **The "fuel truck" picture:** the body has about 2,000 calories readily available as sugar, but can store dozens of times that much as fat, even in lean people (a 70 kg man at 15% body fat carries roughly 80,000 kcal). Insulin that stays high all the time locks the body into using only the small "sugar tank" while a far bigger "fat tank" sits unused. That is why constant snacking makes people feel they need to eat every few hours, despite huge stored energy.
+*Why B: genes set the starting point. The habits that improve insulin sensitivity work at any threshold.*
 
-## Physiological (Non-Pathological) Insulin Resistance — The "Good" Version
-
-Bikman is clear that not all insulin resistance is disease. There is a separate kind tied to **growth**, driven by growth hormone (which raises blood sugar, working against insulin just as cortisol and epinephrine do), plus, in women, **progesterone** (a female hormone).
-
-**The two "Ps":**
-
-- **Puberty** (both sexes): a surge of growth hormone causes a temporary, purposeful insulin resistance that fuels growth. ✅ Rock solid (Moran 1999).
-- **Pregnancy** (women only): insulin resistance, driven mainly by hormones from the placenta (human placental lactogen, placental growth hormone, progesterone) plus cortisol, helps grow the placenta, the womb, the breast tissue and the baby itself. It is seen as normal, expected body function, mainly in the second half of pregnancy, not as disease (Barbour 2007).
-
-**Progesterone and the normal monthly cycle:**
-
-- Progesterone jumps after ovulation → a measurable, temporary insulin resistance follows the same curve → it goes away as progesterone falls. 🟡 A small effect, and not consistent across studies.
-- The same progesterone jump also increases hunger through the brain: the body building up energy reserves "just in case" a pregnancy has begun.
-- **Q&A follow-up, birth control based on progesterone-like hormones:** by keeping progesterone high without the pregnancy it normally goes with, this kind of birth control can produce some of the same tendency to insulin resistance and weight gain, a milder, non-pregnant version of the pregnancy effect. Bikman presents this as a real but not dramatic effect, separate from the cancer-risk questions around estrogen-based birth control (which he chose not to comment on further). 🟡 Evidence check: a Cochrane review (a careful summary of all trials) found little evidence of weight gain with most progestin-only methods; the injection DMPA showed more gain in some studies (Lopez 2016).
-
-## Fat Cells Through the Lifespan (Q&A)
-
-- The **number** of fat cells is essentially fixed from adulthood (Spalding 2008) until about age 70. Weight gain and loss in these years is almost entirely cells shrinking or growing, not changing in number.
-- Extreme fat loss (for example, down to about 2% body fat): existing fat cells simply shrink a lot; they are not destroyed and do not need to be "regrown."
-- **After about 70:** the *number* of fat cells actually starts to fall. Surprisingly, this can *worsen* metabolic problems in old age, because the same amount of fat is now spread over fewer cells, forcing the remaining cells to swell. 🟡 Not verified.
-- **What liposuction teaches:** it removes fat cells *under the skin* specifically (not visceral fat, which cannot be reached safely this way). If eating habits do not change, the body redirects the ongoing pressure to store insulin-driven energy into visceral fat instead, since surgery has reduced the space under the skin. In women, more abdominal fat has been documented after liposuction of the hips and buttocks. A real, surprising finding: a fat-removal procedure can move fat toward the more dangerous place. 🟢 In a randomized trial (people assigned by chance to one group or the other) in women who were not obese, fat removed from the hips and thighs had come back by 1 year, moved to the abdomen (Hernandez 2011); 🟡 that it went specifically to visceral fat was not clearly shown.
-
-## Key Corrections to Carry Forward
-
-- Thinking the amount of fat alone decides a person's metabolic risk: the *threshold* (largely inherited, and changed by seed oil intake; 🔴 the seed-oil part is the lecturer's view, see the evidence check above) decides risk more than the amount of fat itself. Two people with the same amount of fat can have opposite results.
-- Thinking all insulin resistance is bad: normal insulin resistance (puberty, pregnancy, the progesterone half of the monthly cycle) is a separate, purposeful kind, not a disease.
-- Thinking "I do not eat seed oils" just because you avoid an obvious bottle of cooking oil: soybean oil is the most-eaten fat in the American diet through packaged and boxed foods, not home cooking.
-- Thinking liposuction is a neutral way to lose fat: it can actually increase visceral fat if eating habits do not change, because it removes the *safer* storage place.
-
-## Practical Takeaway
-
-Tracking waist size has a specific reason behind it, beyond being "a general health marker." It stands in for visceral fat, which its own lack of space forces into swollen cells. So it drives the ceramide and inflammation chain from Ch.1 far more than the same amount of fat stored under the skin.
-
-## Questions to Learn From (Socratic) — with Answer Options
-
-**1. Visceral fat is forced to grow by enlarging its cells (because of its lack of space), while fat under the skin can either enlarge its cells or add new ones. What does this mean for using waist size vs. overall body weight as a risk marker?**
-
-A. They are interchangeable; total weight and waist size always move together
-B. *Waist size is the better marker, precisely because it points to the fat store that is physically forced into the more dangerous swollen-cell pattern. Two people of the same total weight can carry very different amounts of visceral fat
-C. Neither matters once ApoB is being measured directly
-
-**2. Given the one-week overfeeding study (fasting insulin up 2.5 times, blood sugar unchanged), how quickly could a good change in diet plausibly bring insulin back down, based on what this chapter shows about how fast insulin responds?**
-
-A. Insulin changes slowly and structurally, taking years to reverse whatever the diet
-B. *Since insulin rose 2.5 times in just one week of overeating, and the Joslin and Benedict data show the metabolic rate responding to insulin *within minutes*, insulin itself seems to be a fast-responding signal. But this does not mean full insulin resistance (a longer-term state involving ceramides and receptors) reverses just as fast
-C. Insulin never changes with diet; only medication changes it
-
-*Why B: it is important not to mix up the insulin *level* (which responds fast) with insulin *resistance* (a slower, structural state). This chapter's data supports the first being quick, without proving the second is equally quick.*
-
-**3. South Asian background is linked to a lower personal fat threshold (less ability to add new fat cells, more swollen cells). Does this mean ethnic background alone decides the outcome, or does it combine with other factors already covered?**
-
-A. Yes; ethnic background decides everything and overrides diet and lifestyle
-B. *No; Bikman clearly presents it as genetics (PPAR gamma versions) AND nutrition (seed oil, 4-HNE) adding up together. Ethnic background shifts the starting risk, but the seed-oil and too-much-insulin mechanisms from both chapters still apply on top of it
-C. Ethnic background has nothing to do with metabolism; it is purely a diet effect
-
-*Why B: this matters in practice. A lower personal fat threshold is not a fixed sentence, because the same steps that help anyone (lowering the insulin load, eating less seed oil) also help someone who starts with a lower threshold.*
-
-**4. Liposuction can increase visceral fat when eating habits do not change. What does this suggest about methods that reduce fat without dealing with the insulin and calorie balance?**
-
-A. Any way of reducing fat is equally good, whatever the mechanism
-B. *Reducing fat by physically removing fat cells (rather than by lowering the insulin and calorie signal that drives fat storage) does not remove the underlying pressure to store. The body redirects that pressure to the fat stores that are left, possibly to a more dangerous one
-C. Liposuction has no effect on how fat is stored later
-
-*Why B: this supports the Ch.1 finding that insulin, not just the presence of fat cells, drives storage. Removing cells does not remove the signal telling the body to store energy somewhere.*
-
-**The point to remember: what matters is not how much fat you carry but whether you have gone past your own safe storage limit, a limit set by your genes and your diet.**
+**The point to remember: health depends less on how much fat a person carries than on whether it exceeds what that body can store safely. The waist is the simplest clue.**
 
 ---
 

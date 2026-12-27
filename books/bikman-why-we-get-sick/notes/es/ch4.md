@@ -1,207 +1,107 @@
 # Bikman — Por qué enfermamos, Cap. 4: Cuestionando los orígenes de la enfermedad crónica
+*Qué puede aportar la resistencia a la insulina al Alzheimer, al síndrome de ovario poliquístico, a la testosterona baja y al cáncer, y hasta dónde llega la evidencia.*
 
-*Esta clase agrega más enfermedades a la lista de las ligadas a la resistencia a la insulina: el Alzheimer, el SOP (síndrome de ovario poliquístico), la disfunción eréctil y la testosterona baja, y el cáncer. Cuestiona la teoría de las placas de amiloide y explica cómo actúan en cada caso la insulina, la enzima aromatasa y el efecto Warburg.*
+*Fuente: Dr. Benjamin Bikman, curso "Why We Get Sick" de Peterson Academy, clase 4 y preguntas. Las revisiones de evidencia se añadieron para estas notas.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick", Clase 4 + preguntas y respuestas (transcripción). Completa la lista de enfermedades que se anunció en el Cap. 1: Alzheimer/demencia, migrañas, SOP, disfunción eréctil/testosterona baja y cáncer.*
+**En resumen:** Bikman sostiene que la resistencia a la insulina tiene un papel importante en el Alzheimer, en el síndrome de ovario poliquístico (SOP), en la testosterona baja y en el crecimiento de los cánceres. Cuestiona la explicación del Alzheimer basada en el amiloide y recuerda que el cerebro también puede funcionar con cetonas, un combustible que se obtiene de la grasa. El vínculo con la insulina tiene buen respaldo en el SOP y en la disfunción eréctil, es prometedor en el Alzheimer y es una asociación en el cáncer. Varias de sus explicaciones siguen siendo minoritarias, y así se indica.
 
-**En resumen:** esta clase aplica la idea de la resistencia a la insulina al cerebro, a la fertilidad y al cáncer. Bikman ve el Alzheimer como "resistencia a la insulina del cerebro": el cerebro deja de usar bien el azúcar, pero todavía puede usar cetonas, un combustible que sale de quemar grasa. Explica cómo la insulina alta se relaciona con el SOP, con la testosterona baja y con la disfunción eréctil, y por qué, según él, le "echa gasolina" al cáncer. Varias de estas ideas son posturas de minoría, y así se marcan. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
 
-**Palabras de esta nota:**
-- **SOP**: síndrome de ovario poliquístico, un trastorno hormonal en mujeres
-- **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
-- **TRT**: terapia de reemplazo de testosterona
-- **FDA**: la agencia de alimentos y medicamentos de EE. UU.
-- **APOE4**: variante de un gen que aumenta el riesgo de alzhéimer
-- **ARN**: una copia de trabajo del código genético
-- **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
-- **MCT**: triglicéridos de cadena media, grasas que el hígado convierte rápido en cetonas
-- **LH**: hormona luteinizante, señal del cerebro para que testículos u ovarios produzcan hormonas sexuales
-- **SHBG**: globulina fijadora de hormonas sexuales, una proteína que retiene las hormonas sexuales en la sangre
-- **ADN**: el código genético dentro de cada célula
-- **NHANES**: gran encuesta de salud y nutrición del gobierno de EE. UU.
-- **DHEA-S**: la forma almacenada de la DHEA que se mide en sangre
+## Alzheimer: el debate sobre las placas
+La teoría principal dice que el amiloide, una proteína que se acumula en placas, pone en marcha la enfermedad. Bikman presenta tres objeciones:
 
-## Por qué importa
+- **Las placas y los síntomas no siempre coinciden.** Algunas personas mueren con muchas placas y la mente clara, y otras con demencia confirmada y pocas placas.
+- **Una aprobación discutida.** En noviembre de 2020, un comité asesor de la agencia de medicamentos de Estados Unidos (FDA) votó 10 a 0, con un miembro indeciso, que la evidencia no demostraba la eficacia del aducanumab. La agencia lo aprobó en junio de 2021 porque eliminaba placas. 🟢 (Alexander 2021) Tres asesores renunciaron, y el fabricante retiró el medicamento en 2024.
+- **Un estudio desacreditado.** En 2022 se informó que un influyente artículo de 2006 sobre una forma de amiloide contenía imágenes manipuladas, y se retractó en 2024 (Lesné 2006).
 
-Este capítulo toma la misma pregunta de "¿es la causa o solo está ahí?" que el Cap. 3 hizo sobre el LDL. La aplica a las placas de amiloide (una proteína que se junta en el cerebro) en el Alzheimer, con una historia de verdad sorprendente detrás, sobre las autoridades que aprueban medicinas y sobre la honestidad en la ciencia.
+La teoría no depende de ese artículo. Es anterior, y se apoya en la genética y en muchos estudios independientes. Dos anticuerpos más recientes que eliminan amiloide frenaron un poco el deterioro durante 18 meses, con riesgo de inflamación y sangrado en el cerebro (van Dyck 2023; Sims 2023). 🟡 El amiloide sigue siendo el modelo principal, aunque pocos investigadores creen ya que lo explique todo.
 
-## La idea que marca todo — Lo parecido entre las placas y el LDL
+## Alzheimer: la visión metabólica
+En la formulación de Bikman, el Alzheimer es la resistencia a la insulina del cerebro. Esta es la evidencia que aporta:
 
-Bikman usa claramente la misma lógica del "camión de bomberos frente a la casa en llamas" del LDL (Cap. 3) para las placas de amiloide en el Alzheimer.
+- **El cerebro usa menos glucosa desde el inicio de la enfermedad,** mientras que su uso de cetonas sigue normal. 🟢 (Cunnane 2020) Su cifra de 13% no se verificó. 🟡
+- **La actividad de los genes apunta a lo mismo.** En cerebros examinados después de la muerte, su grupo encontró reducidos los genes para usar glucosa y conservados los de las cetonas en las neuronas y en la mayoría de las células de apoyo, aunque no en las que aíslan los nervios. El estudio midió actividad de genes, no uso de combustible. 🟡 (Saito 2021)
+- **APOE4,** el riesgo genético más conocido, multiplica la probabilidad unas tres veces con una copia y unas quince con dos, en poblaciones blancas (Farrer 1997). Bikman sugiere que interfiere con los receptores de insulina del cerebro. 🔴 Es una interpretación suya.
+- **Los marcadores metabólicos.** Cita un estudio finlandés en el que cinco de los ocho factores que predecían el Alzheimer eran metabólicos. No se identificó. 🟡
 
-## Frases clave y datos para recordar (Clase 4)
+El cambio puede empezar temprano. Mujeres de veintitantos años con SOP y una resistencia leve a la insulina usaban entre 9 y 14% menos glucosa en algunas zonas del cerebro, aunque no tenían síntomas (Castellano 2015).
 
-- **"El Alzheimer... quizá les gana a todas"** en lo poco que se entiende, a pesar de que se ha invertido muchísimo en investigarlo.
-- **"No son los testículos los que están dañados... es la insulina la que los está alterando."** — la forma de Bikman de explicar por qué hoy hay tantos hombres con la testosterona baja.
-- **"Agua, agua por todas partes, y ni una gota para beber"** — Bikman cita al poeta Coleridge para describir un cerebro rodeado de azúcar que no puede usar por culpa de la resistencia a la insulina.
-- **Los tumores de mama tienen 7 veces más receptores de insulina (las "antenas" que reciben la insulina) que el tejido normal del pecho; los tumores de próstata también tienen de más.** — el cáncer se adapta para aprovechar la insulina alta. 🟢 Los cánceres de mama tenían más de 6 veces los receptores de insulina del tejido normal del pecho (Papa 1990).
-- **"Quizá no encendió el fuego, pero de seguro le está echando gasolina."** — la postura clara y cuidadosa de Bikman sobre la resistencia a la insulina y el cáncer: no dice que sea la causa, sino algo que lo acelera mucho.
-- **"Si eres hombre y estás tratando de seguir una dieta baja en grasa o vegana, es un problema que se arregla solo"** — chiste de humor negro sobre cómo bajan la testosterona y la fertilidad con dietas muy bajas en grasa.
-- **Las células del cáncer usan azúcar unas 200 veces más rápido que las células normales (el efecto Warburg).** 🟡 La cifra de 200 veces no está verificada; los tumores toman mucho más azúcar que el tejido normal, pero cambia mucho (Liberti 2016).
-- **En noviembre de 2020, un grupo de expertos que asesora a la FDA (la autoridad de medicinas de EE. UU.) votó 10 a 0 (1 indeciso) que la evidencia no demostraba que una medicina para el Alzheimer funcionara; la FDA la aprobó de todos modos en junio de 2021**, según se informó, en parte para no desanimar a otros fabricantes. 🔴 Ese motivo no está verificado; la FDA dijo que la aprobaba porque reducía las placas de amiloide, por una vía de aprobación rápida (Alexander 2021).
+La insulina es solo uno de los hilos metabólicos. El sueño es otro: durante el sueño profundo se elimina buena parte de los desechos del cerebro, incluido el amiloide. [El Costo de Dormir Mal](../perfect-sleep/#es/00b) trata la falta de sueño, la demencia y el Parkinson.
 
-## Alzheimer — Un reto directo a la teoría de las placas de amiloide
+## Las cetonas como combustible del cerebro
+Cuando la insulina se mantiene baja unas 12 a 16 horas, el hígado empieza a convertir grasa en cetonas, que el cerebro usa con facilidad.
 
-**Nota para ubicar esta sección, con la misma advertencia que la del LDL del Cap. 3:** este es el resumen de Bikman, una postura de minoría, presentada con hechos reales sobre la aprobación de medicinas y la honestidad en la ciencia; no reemplaza la idea del amiloide, que sigue siendo la explicación principal entre los neurólogos a pesar de los problemas que se mencionan aquí.
+Bikman dice que el cerebro las *prefiere* y que obtiene de ellas entre 65 y 70% de su energía incluso cuando hay más glucosa. La medición en que se basa esa cifra se hizo después de cinco a seis semanas de ayuno total, cuando las cetonas están muy altas (Owen 1967). Tras una noche de ayuno, o con una dieta cetogénica común, aportan una parte menor, en proporción a su nivel en la sangre, y el cerebro siempre necesita algo de glucosa (Cunnane 2020). 🔴
 
-**Problema 1 — Las placas no van de la mano con los síntomas:**
+**En pacientes.** Una bebida con triglicéridos de cadena media mejoró las pruebas cognitivas a los 45 días en el Alzheimer leve a moderado, sobre todo en personas sin APOE4. 🟡 (Henderson 2009) Bikman describe además a un paciente que mejoró con aceite de coco, lo que ilustra la idea sin ponerla a prueba. Habla de mejoría, nunca de cura. Las dietas cetogénicas también se han estudiado en la migraña durante casi un siglo, por lo general en ensayos pequeños. 🟡
 
-- Los estudios de autopsia encuentran personas que murieron **sin pérdida de memoria** pero con muchas placas, y personas que murieron con **Alzheimer confirmado** pero con muy pocas placas. Tener placas no dice con seguridad quién tuvo la enfermedad.
+**Por qué unas grasas producen más cetonas**
 
-**Problema 2 — La aprobación del aducanumab (Aduhelm) por la FDA en 2021:**
-
-- Un grupo independiente de expertos que asesora a la FDA revisó la medicina en noviembre de 2020, consideró **poco convincente** la evidencia de que frenara la pérdida de memoria y votó en contra (10 de 11 miembros; el precio no se votó)
-- La FDA **no hizo caso a su propio grupo de expertos** y la aprobó de todos modos en junio de 2021, según se informó, en parte para no desanimar a otras compañías de hacer medicinas para el Alzheimer (una polémica bien documentada y muy difundida). 🟢 La aprobación usó la vía rápida, con base en que reducía las placas (Alexander 2021); tres miembros del grupo renunciaron como protesta, y Biogen retiró la medicina en 2024
-- La medicina sí reduce bien las placas, pero claramente *no* se demostró que eso mejorara lo único que de verdad importa (la memoria y la capacidad mental)
-
-**Problema 3 — Un estudio importante de 2006 podría haber sido un fraude:**
-
-- Un reportaje de investigación de la revista Science en 2022 encontró pruebas de que imágenes de un estudio importante de 2006 sobre una forma especial de amiloide (Aβ*56) parecen haber sido **falsificadas**; el artículo se retiró en 2024 (Lesné 2006) (es un escándalo científico real y muy difundido, confirmado por otros reportajes más allá de esta clase)
-- Esto no quiere decir que las placas de amiloide no tengan ningún papel, pero debilita una de las bases sobre las que este campo invirtió mucho en investigación y en medicinas. 🟡 Revisión de la evidencia: la idea del amiloide es anterior a ese artículo (de principios de los años noventa) y se apoya en los genes y en muchos otros estudios; los anticuerpos contra el amiloide más nuevos frenaron un poco la pérdida de memoria en 18 meses, con riesgo de inflamación y sangrado en el cerebro (van Dyck 2023; Sims 2023)
-
-**Lo que propone Bikman en su lugar — el Alzheimer como resistencia a la insulina del cerebro:**
-
-- La **variante del gen APOE4** (una forma de un gen que lleva grasas en la sangre y el cerebro) da más riesgo de Alzheimer, algo bien comprobado una y otra vez — cerca de 3 veces más con una copia y cerca de 15 veces más con dos, en poblaciones blancas (Farrer 1997); normalmente se explica porque limpia peor las placas
-- La otra explicación de Bikman: el APOE4 podría, más bien, estorbar directamente el funcionamiento de las "antenas" de insulina en el cerebro, aparte de su papel en limpiar placas (es su interpretación, no la explicación principal). 🔴
-- **El cerebro toma claramente menos azúcar (cerca de 13% menos) aun cuando la pérdida de memoria apenas empieza** — un hallazgo real y medido. 🟢 Está bien descrito que, al principio, algunas zonas del cerebro usan menos azúcar mientras siguen tomando cetonas normalmente (Cunnane 2020); 🟡 la cifra exacta de 13% no se verificó
-- **El estudio del propio laboratorio de Bikman** (cerebros de personas ya fallecidas, comparadas por edad, sexo, origen étnico, obesidad y forma de vivir, con y sin Alzheimer confirmado): todos los genes de la maquinaria del cerebro para quemar azúcar estaban claramente apagados en los cerebros con Alzheimer; los genes para quemar cetonas estaban completamente normales. Una comparación directa y controlada, con evidencia más fuerte que los estudios de observación de placas mencionados arriba. 🟡 Revisión de la evidencia: el estudio publicado (que analizó el ARN de cerebros de personas fallecidas, de tres bancos de cerebros) encontró alterados los genes para quemar azúcar; los genes para quemar cetonas no cambiaron en las neuronas, los astrocitos y la microglía (tipos de células del cerebro), pero sí estaban alterados en los oligodendrocitos (otro tipo de célula del cerebro) (Saito 2021). Mide qué tan activos están los genes, no cuánto combustible se usa de verdad.
-- **Estudio en Finlandia**: solo 8 cosas predijeron claramente el riesgo de Alzheimer en mucha gente: la edad, los estudios, tener APOE4 y **cinco marcadores distintos del metabolismo y del manejo del azúcar**. Es de relación, no de causa, pero el resultado es llamativo y sencillo: los marcadores del metabolismo dominaron la lista. 🟡 No verificado: no se pudo encontrar el estudio.
-- La forma preferida de Bikman de decirlo: **"El Alzheimer es resistencia a la insulina del cerebro"** — no le gusta el nombre popular de "diabetes tipo 3" porque complica sin necesidad una idea más sencilla.
-
-## Cetonas — El combustible preferido del cerebro (no un respaldo)
-
-- **Qué es de verdad una cetona:** algo que sale cuando se quema grasa por un buen rato. Cuando la insulina se queda baja unas 12 a 16 horas, se quema tanta grasa que el hígado empieza a convertir lo que sobra en cetonas.
-- **Corrección importante:** "el cerebro necesita o prefiere azúcar" es **falso, y se puede demostrar**. En ayunas, el azúcar puede estar en unos 5 mmol/L (milimoles por litro, una forma de medir cuánto hay en la sangre) y las cetonas en solo unos 2 mmol/L; aun así, el cerebro saca cerca de 65 a 70% de su energía de las cetonas, aunque haya menos. El cerebro prefiere las cetonas cuando hay de las dos; no solo las usa como respaldo. Es una medición directa, no una suposición. 🔴 Revisión de la evidencia: la medición clásica se hizo después de 5 a 6 semanas sin comer nada, cuando las cetonas en la sangre están mucho más altas que 2 mmol/L; en ese caso, las cetonas reemplazaron al azúcar como el combustible principal del cerebro (Owen 1967). Con los niveles de una noche sin comer o de una dieta cetogénica normal, las cetonas dan una parte menor, más o menos según cuántas haya en la sangre, y el cerebro siempre necesita algo de azúcar (Cunnane 2020).
-- **Por qué esto importa para el Alzheimer:** la maquinaria para quemar cetonas sigue completa aunque los genes para quemar azúcar estén apagados (según el estudio del laboratorio de Bikman de arriba); o sea, un cerebro con hambre y con resistencia a la insulina todavía tiene otro camino de combustible que funciona, si de verdad hay cetonas.
-- **El problema:** la mayoría de la gente casi nunca tiene muchas cetonas, porque la insulina alta todo el tiempo (el problema de la forma moderna de comer de los Cap. 2–3) mantiene apagada la quema de grasa y, por lo tanto, la fabricación de cetonas.
-
-**Cosas reales que se citan (con sus advertencias):**
-
-- **Caso con aceite de coco:** se documentó una mejora (no una cura) en pruebas de memoria para el Alzheimer (la prueba de dibujar un reloj) y en poder hacer cosas solo (vestirse) al agregar aceite de coco a la dieta. Es un solo caso: sirve de ejemplo, no es un estudio controlado.
-- **Suplementos de cetonas:** se vio que mejoran la capacidad mental al momento en personas con Alzheimer. Bikman lo dice claro las dos veces: mejora, no reversión ni cura. 🟡 Estudios pequeños con sorteo al azar: una bebida de triglicéridos de cadena media mejoró las pruebas de memoria a los 45 días en Alzheimer leve a moderado, sobre todo en personas sin APOE4 (Henderson 2009).
-- **Migrañas:** tienen en común con el Alzheimer que el cerebro usa menos azúcar; con cetosis hay mejora documentada, con casos publicados desde **1929**: una historia de investigación de verdad larga, no una moda reciente. 🟡 Estudios pequeños; el año exacto no está verificado.
-
-## El largo de las grasas — Por qué unas grasas hacen más cetonas que otras
-
-| Tipo | Se puede guardar | Ejemplos | Qué tanto hace cetonas |
+| Grasa | Almacenamiento | Fuentes | Producción de cetonas |
 | --- | --- | --- | --- |
-| **Cadena larga** (la mayoría de la grasa de la comida) | Se puede guardar O quemar; la insulina decide | Carne, lácteos, coco/aguacate/oliva (mezcladas) | Lo menos; depende totalmente de la insulina |
-| **Cadena media** | Casi no se puede guardar; casi siempre se quema | Aceite de coco, lácteos de cabra (ácidos caprílico/cáprico/caproico — su nombre viene de "cabra") | Más; se quema sin importar la insulina |
-| **Cadena corta** | No se puede guardar; se tiene que quemar | Alimentos fermentados (yogur, kimchi, leche agria) | Lo más; no tiene otra opción que quemarse |
+| Cadena larga | Se guarda o se quema, según la insulina | La mayoría de la grasa de la dieta | La más baja |
+| Cadena media | Casi no se guarda | Aceite MCT; parte del aceite de coco y de los lácteos de cabra | Más alta |
+| Cadena corta | No se guarda | La producen sobre todo las bacterias del intestino a partir de la fibra | Se quema directamente |
 
-Esto explica por qué el aceite MCT (aceite de triglicéridos de cadena media) tiene un efecto mucho mayor en las cetonas y el metabolismo de lo que se esperaría por la cantidad: no depende de que la insulina decida si se guarda o se quema, como pasa con las grasas de cadena larga. 🟡 Revisión de la evidencia: el aceite de coco es cerca de la mitad ácido láurico (de 12 carbonos), que el cuerpo maneja casi como grasa de cadena larga; el aceite MCT purificado (de 8 a 10 carbonos) es el que de verdad hace cetonas. La mayoría de las grasas de cadena corta del cuerpo las fabrican las bacterias del intestino a partir de la fibra, no vienen de la comida.
+Cerca de la mitad del aceite de coco es ácido láurico, que se comporta en gran medida como grasa de cadena larga; el aceite MCT purificado produce cetonas de manera mucho más constante. 🟡
 
-## Resistencia a la insulina en mujeres jóvenes — No es solo cosa de la edad
+## Síndrome de ovario poliquístico
+El SOP, llamado PMOS desde 2026, se diagnostica cuando están presentes dos de tres rasgos: andrógenos altos, ovulación irregular y ovarios con muchos folículos pequeños (Teede 2023). Bikman atribuye los tres a la resistencia a la insulina. Es común en el SOP y lo empeora, pero no todas las pacientes la tienen. 🟡 (Diamanti-Kandarakis 2012)
 
-- Estudio: mujeres de **20 a 29 años** con más resistencia a la insulina tenían **entre 9 y 14% menos uso de azúcar** en zonas concretas del cerebro (de adelante, de arriba y de los lados) (Castellano 2015), algo parecido a adultos mayores con pérdida de memoria confirmada, aunque estas mujeres jóvenes no tenían ningún síntoma de memoria.
-- A estas mujeres se les estaba estudiando por **SOP**, no por la memoria; lo del cerebro y el azúcar se encontró de casualidad, y sirve de puente directo a la sección de fertilidad.
+**El mecanismo.** Bikman enseña que la insulina bloquea la aromatasa, la enzima que convierte la testosterona en estrógeno, y que el ovario puede producir hasta 13 veces la testosterona habitual. 🔴 La explicación establecida es otra: la insulina alta actúa junto con la hormona luteinizante para aumentar la producción de andrógenos, y reduce la SHBG, la proteína que mantiene inactiva la testosterona en la sangre (Diamanti-Kandarakis 2012). En ambos casos la ovulación se altera, y se acumulan folículos que normalmente se liberarían o se reabsorberían.
 
-## SOP — El mecanismo de la aromatasa
+Añade que en el SOP la resistencia puede aparecer en el tejido graso cuando las pruebas de todo el cuerpo todavía son normales. El estudio no se verificó. 🟡
 
-- **Cómo se diagnostica el SOP (criterios de Rotterdam):** dos de tres — hormonas masculinas altas (testosterona), reglas que vienen muy de vez en cuando y ovarios con muchos quistes (Teede 2023); según Bikman, todo viene de una sola causa de fondo: la resistencia a la insulina. 🟡 La resistencia a la insulina es común en el SOP y lo empeora, pero no la tienen todas las mujeres con SOP y es una de varias causas (Diamanti-Kandarakis 2012).
-- **Lo que hace el ovario:** una enzima llamada aromatasa normalmente convierte la testosterona en estrógenos (todos los estrógenos, en hombres y mujeres, se fabrican a partir de hormonas masculinas: el estradiol a partir de la testosterona y la estrona a partir de la androstenediona).
-- **Lo que hace la insulina:** la insulina alta **frena directamente a la aromatasa**; la testosterona no se puede convertir en estrógeno. Resultado: los ovarios pueden fabricar **hasta 13 veces más testosterona** de lo normal, y les falta estrógeno. 🔴 Revisión de la evidencia: lo que está comprobado es otra cosa: la insulina alta trabaja junto con la LH (una hormona del cerebro) para que el ovario fabrique más hormonas masculinas, y baja la SHBG (la proteína que las lleva amarradas en la sangre), y así sube la testosterona libre (Diamanti-Kandarakis 2012). La cifra de 13 veces no está verificada.
-- **Por qué no hay ovulación:** el desbalance entre testosterona y estrógeno no deja que haya ovulación, y sin la señal de "ya se puede retirar" que manda la ovulación, los folículos (bolsitas donde madura el óvulo) nunca terminan y se van juntando, ciclo tras ciclo, como quistes. De ahí sale directamente el nombre de la enfermedad.
-- **Un hallazgo sutil pero importante:** las mujeres con SOP pueden tener *normales* los marcadores de resistencia a la insulina de todo el cuerpo y aun así tener resistencia a la insulina *importante* en las células de grasa, lo que confirma (otra vez) que la grasa es la primera ficha de dominó y que las medidas de todo el cuerpo pueden no ver la resistencia cuando apenas empieza. Refuerza la idea de la cadena de órganos de los Cap. 1–2, ahora con pacientes reales. 🟡 No se verificó el estudio exacto.
+## Testosterona baja y disfunción eréctil
+Se cree que dos procesos bajan la testosterona en los hombres con exceso de peso y resistencia a la insulina:
 
-## Disfunción eréctil y testosterona baja — Dos mecanismos que se suman
+- **Se produce menos.** Una peor sensibilidad a la insulina va con menor producción en los testículos (Pitteloud 2005). También influyen una SHBG más baja y señales más débiles del cerebro, y bajar de peso eleva la testosterona. 🟡 (Corona 2013)
+- **Se convierte más.** El tejido graso contiene aromatasa y transforma la testosterona en estradiol.
 
-**1. La insulina frena directamente a los testículos:** la insulina alta frena directamente la fabricación de testosterona en los testículos. Los testículos no están dañados; químicamente se les está ordenando que bajen el ritmo. 🟡 Revisión de la evidencia: una peor respuesta a la insulina se relaciona con menos testosterona fabricada en las células de Leydig de los testículos (Pitteloud 2005), pero en la obesidad lo principal es que baja la SHBG, que la grasa convierte más testosterona en estradiol y que el cerebro manda menos señal de LH; bajar de peso sube la testosterona (Corona 2013).
+Bikman concluye que los testículos suelen estar sanos y que la insulina explica la mayor parte del descenso en la población. 🔴 Lo segundo es su opinión. Las dietas bajas en grasa también redujeron un poco la testosterona en un análisis conjunto de seis estudios con 206 hombres. 🟢 (Whittaker 2021)
 
-**2. Las células de grasa haciendo de "ovario":** cuando las células de grasa se agrandan, empiezan a fabricar aromatasa (la misma enzima de la sección del SOP) y convierten en estrógeno la testosterona que todavía se fabrica. Un golpe doble de verdad: se fabrica menos testosterona, y más de la que se fabrica se convierte.
+**La disfunción eréctil puede ser una señal vascular temprana.** Las arterias que intervienen dependen del óxido nítrico, y la resistencia a la insulina lo afecta. 🟢 (Muniyappa 2013) En un hombre joven es motivo para revisar la glucosa, la presión y los lípidos.
 
-**Lo que afirma Bikman sobre por qué hoy hay tantos hombres con la testosterona baja:** "No es porque los testículos estén dañados... es la insulina la que los está alterando", presentado como la explicación principal de por qué baja la testosterona en toda la población, en vez de pensar que los testículos de cada hombre fallan. Es una afirmación fuerte de causa, con un mecanismo que la apoya, pero no viene de un estudio con sorteo al azar; conviene tomarla como el resumen de Bikman más que como algo en lo que todos estén de acuerdo. 🔴
+## Cáncer
+Bikman no afirma que la resistencia a la insulina cause cáncer. Su posición es que lo acelera:
 
-**Grasa en la comida y testosterona:** varios estudios citados muestran que las dietas bajas en grasa van con menos testosterona y menos espermatozoides en los hombres. 🟢 Un análisis que juntó 6 estudios (206 hombres) encontró que las dietas bajas en grasa bajaron un poco la testosterona (Whittaker 2021); 🟡 lo de los espermatozoides no está verificado.
+- La insulina es una señal de crecimiento, y la glucosa alta aporta combustible.
+- Los tumores de mama tenían más de seis veces los receptores de insulina del tejido normal. 🟢 (Papa 1990)
+- En adultos de Estados Unidos sin diabetes, una insulina en ayunas de 10 µU/mL o más fue acompañada de cerca del doble de muertes por cáncer. 🟡 (Tsujimoto 2017) Es una asociación. No se verificó su cifra del triple de riesgo en los hombres.
 
-**La disfunción eréctil como señal temprana de resistencia a la insulina:** es el mismo mecanismo de óxido nítrico y vasos que se abren de la sección de presión alta del Cap. 3: los vasos sanguíneos del pene necesitan abrirse gracias al óxido nítrico, y los vasos con resistencia a la insulina no pueden fabricar suficiente. Bikman señala que algunos médicos la ven como una de las **primeras** señales de resistencia a la insulina en hombres jóvenes que, por lo demás, están sanos. 🟢 Mismo mecanismo: la resistencia a la insulina estorba que los vasos se relajen con el óxido nítrico (Muniyappa 2013).
+**La teoría metabólica.** Otto Warburg observó hace un siglo que los tumores consumen mucha glucosa y la fermentan aunque haya oxígeno. Las tomografías PET aprovechan ese consumo. El aumento varía mucho de un tumor a otro; no se verificó la cifra tan repetida de 200 veces. 🟡 (Liberti 2016) Thomas Seyfried va más lejos y sostiene que el cáncer empieza en mitocondrias dañadas; cita experimentos en los que mitocondrias normales contuvieron a células con núcleo tumoral (Seyfried 2014). 🔴 La explicación aceptada es que primero vienen las mutaciones, y muchas células de cáncer tienen mitocondrias que funcionan.
 
-## Cáncer — La teoría del metabolismo (Warburg / Seyfried)
+**El tratamiento cetogénico.** El grupo de Seyfried baja la glucosa y eleva las cetonas en pacientes con ciertos tumores, entre ellos el glioblastoma. La clase califica los resultados de excelentes. Una revisión de 2025 encontró solo estudios pequeños de viabilidad y no pudo sacar conclusiones firmes sobre la supervivencia. 🔴 (McKerill 2025) Ninguna dieta debe sustituir ni modificar el tratamiento del cáncer sin el equipo de oncología.
 
-**Dos teorías que compiten:**
+## De las preguntas
+- **Los suplementos de cetonas** pueden ayudar a un cerebro afectado o a un atleta de resistencia. Para la salud metabólica, el beneficio viene de bajar la insulina, y un suplemento no lo hace.
+- **La salud mental.** *Brain Energy*, de Christopher Palmer, extiende la visión metabólica a la depresión, el trastorno bipolar y la esquizofrenia. La hipótesis es reciente y los ensayos son pequeños. 🔴
+- **Proteína vegetal y animal.** Bikman prefiere la animal por sus aminoácidos completos. La fermentación mejora las fuentes vegetales.
+- **Las metas de insulina** deberían ser, en su opinión, las mismas para todos los grupos étnicos. La utilidad de los marcadores habituales sí varía entre grupos. 🟡 (Sumner 2005)
 
-- **Teoría de los genes (la común):** el cáncer empieza por cambios (mutaciones) en el ADN del núcleo de la célula que hacen que crezca sin control
-- **Teoría del metabolismo (más antigua de lo que la mayoría cree, viene de Otto Warburg hace unos 100 años):** el cáncer empieza en mitocondrias (los "motores" de la célula) dañadas
+## Preguntas para aprender
 
-**Los experimentos de intercambiar partes de la célula (el núcleo o las mitocondrias), revisados por el grupo de Seyfried — de verdad ingeniosos (Seyfried 2014):**
+**1. En el Alzheimer se conserva en gran medida la capacidad del cerebro para usar cetonas. ¿Demuestra eso que una dieta cetogénica lo previene?**
 
-- Mitocondrias de tumor + núcleo sano → la célula se volvió **cancerosa**
-- Mitocondrias sanas + núcleo de tumor → la célula se portó **normal**, creciendo con control
-- Reta directamente la idea de que todo es de los genes: en este experimento, lo que decidió el resultado fueron las mitocondrias, no el núcleo
-- Explicación propuesta: las mitocondrias dañadas causan daño por oxidación (sustancias llamadas especies reactivas de oxígeno) → *eso* daña el núcleo → y así aparecen las mutaciones a las que normalmente se culpa como causa de fondo. Las mutaciones del núcleo son reales e importan, pero podrían venir después de un problema de las mitocondrias, y no ser el origen. Es una cadena de causas que propone este grupo de investigación; todavía no es la idea principal entre los médicos del cáncer, pero es una línea de investigación seria y publicada, no una ocurrencia sin base. 🔴 Postura de minoría: la idea de las mutaciones sigue siendo la común, y muchas células de cáncer conservan mitocondrias que funcionan aunque usen el efecto Warburg (Liberti 2016).
+A. Sí; todos deberían seguirla
+B. *No; apoya la idea de estudiar las cetonas como combustible adicional, y los ensayos pequeños muestran mejoría, no prevención
+C. No; las cetonas no llegan al cerebro
 
-**El efecto Warburg:**
+*Por qué B: un mecanismo que funciona es una razón para hacer un ensayo de prevención. No lo sustituye.*
 
-- Las células de cáncer se quedan atoradas fermentando azúcar fuera de las mitocondrias (como lo hacen las bacterias) en vez de quemar distintos combustibles con flexibilidad, como pueden hacerlo las células sanas
-- Las células de cáncer usan azúcar **unas 200 veces** más rápido que las células normales (🟡 la cifra de 200 veces no está verificada; el aumento cambia mucho según el tumor)
-- En esto se basa de verdad el estudio de imagen PET para el cáncer: se inyecta azúcar marcada, y se junta donde haya células de cáncer, porque dependen muchísimo del azúcar
+**2. ¿Qué afirmación sobre la insulina y el cáncer tiene mejor respaldo?**
 
-**Por qué la resistencia a la insulina alimenta esto en particular:**
+A. La insulina alta causa la mayoría de los cánceres
+B. *La insulina alta se asocia con peores resultados y puede ayudar a crecer a tumores que ya existen
+C. La insulina no tiene relación con el cáncer
 
-- Insulina alta = una señal de crecimiento que llega a todas las células, también a las de cáncer
-- Azúcar alta = el combustible que va con esa señal de crecimiento, y alimenta a la célula de cáncer que depende de fermentar azúcar
-- **Tumores de mama: unas 7 veces más receptores de insulina que el tejido normal del pecho; los tumores de próstata también tienen de más** (🟢 más de 6 veces en el cáncer de mama, según Papa 1990) — parece que las células de cáncer aumentan por su cuenta su respuesta a la insulina.
-- **Hombres con resistencia a la insulina: 3 veces más probabilidad de morir de cáncer.** Un aumento parecido de muertes en mujeres con resistencia a la insulina y cáncer de mama, sin importar la obesidad, las enfermedades del corazón o fumar. 🟡 Revisión de la evidencia: en datos de la encuesta NHANES de EE. UU., los adultos sin diabetes con la insulina en ayunas en 10 µU/mL (microunidades por mililitro, la unidad de la insulina) o más tuvieron cerca del doble de muertes por cáncer (Tsujimoto 2017); estudio de observación. Lo de 3 veces en hombres no se verificó.
+*Por qué B: la insulina favorece el crecimiento y muchos tumores tienen receptores de más, pero los datos en personas son de observación.*
 
-**La postura cuidadosa y clara de Bikman (vale la pena conservarla fiel a su sentido):** **no** dice que la resistencia a la insulina cause el cáncer; seguramente otra cosa lo empieza (quizá el daño a las mitocondrias, según Seyfried). Pero la resistencia a la insulina claramente **acelera** mucho un cáncer que ya existe. "Quizá no encendió el fuego, pero de seguro le está echando gasolina."
-
-**Uso médico (de las preguntas y respuestas) — la relación entre azúcar y cetonas:**
-
-- El grupo de Seyfried trata algunos cánceres (por ejemplo, el glioblastoma, un tumor del cerebro que no se puede operar) con cetosis como tratamiento: bajan el azúcar a unos 3.5 mmol/L mientras suben las cetonas hasta igualar o pasar ese nivel, para dejar a propósito sin combustible a la célula de cáncer que depende del azúcar
-- Lo describen como "fantásticamente eficaz" en algunos tipos de cáncer; Bikman no lo presenta como una forma de reparar las mitocondrias, sino de quitarle a la célula de cáncer el único combustible del que depende. 🔴 Revisión de la evidencia: los estudios en glioblastoma hasta ahora son pequeños y solo prueban si se puede hacer, y una revisión de 2025 no pudo sacar conclusiones firmes sobre si alarga la vida (McKerill 2025)
-
-## Lo más importante de las preguntas y respuestas
-
-**De dónde viene la proteína (suero de leche o vegetal) y la insulina:** lo que le hace a la insulina depende de los aminoácidos (las piezas de la proteína) que tiene, no de dónde viene la proteína. La proteína animal se describe como completa siempre; las proteínas vegetales (incluso la soya, que se considera la vegetal más completa) pueden tener pocos de algunos aminoácidos y traer "antinutrientes" (ácido fítico, taninos, inhibidores de tripsina) que estorban la digestión. Eso se corrige en parte fermentándolas a la manera tradicional.
-
-**Suplementos de cetonas — a quién le sirven de verdad:** sirven sobre todo para personas con pérdida de memoria o riesgo de Alzheimer (le dan combustible directo al cerebro) o deportistas de resistencia (un combustible extra); pero para una persona con sobrepeso o diabetes que quiere mejorar su metabolismo, el beneficio viene de *bajar la insulina*, no de tomar cetonas como suplemento. Las cetonas en suplemento no dan ese beneficio de bajar la insulina. Un matiz importante: tomar cetonas no reemplaza resolver de verdad la insulina alta.
-
-**Problemas de salud mental y resistencia a la insulina:** Bikman menciona el libro *Brain Energy* del Dr. Chris Palmer, que aplica la idea de enfermedad del metabolismo en el cerebro a la esquizofrenia, el trastorno bipolar, la ansiedad y la depresión. Bikman cree que es un efecto real y reconocido en esa área, aunque no es lo que él investiga directamente. 🔴 Idea nueva; la evidencia se limita a estudios piloto pequeños.
-
-**Los rangos normales de insulina según el origen étnico:** Bikman dice que los rangos ideales de insulina **no** cambian según el origen étnico ni el tipo de cuerpo; a diferencia del límite personal de grasa (que sí cambia), el número de insulina se debe leer igual para todos. Los números concretos se dejan para una clase posterior de "soluciones". 🟡 Se discute: el propio Cap. 5 da límites ajustados por origen étnico para otros marcadores, y qué tan bien funcionan los marcadores cambia según el origen étnico (Sumner 2005).
-
-## Correcciones clave para recordar
-
-- Pensar que está comprobado y resuelto que las placas de amiloide causan el Alzheimer: problemas reales con la aprobación de medicinas y con la honestidad en la ciencia (la aprobación de la FDA en 2021 contra la opinión de sus expertos, el reportaje de 2022 sobre imágenes alteradas y el retiro del artículo en 2024) lo complican más de lo que normalmente se reconoce, aunque sigue siendo la explicación principal entre los neurólogos.
-- Pensar que "el cerebro necesita azúcar": se puede demostrar que es falso cuando hay cetonas; el cerebro prefiere las cetonas aunque haya más azúcar. 🔴 Ver la revisión de la evidencia arriba: las cetonas se vuelven el combustible principal del cerebro solo cuando están muy altas (muchos días sin comer), y el cerebro sigue necesitando algo de azúcar (Owen 1967; Cunnane 2020).
-- Pensar que la testosterona baja quiere decir que los testículos fallan: según este capítulo, casi siempre es la insulina frenando a los testículos y las células de grasa convirtiendo la testosterona en estrógeno; los testículos normalmente no están dañados.
-- Pensar que el cáncer es solo una enfermedad del ADN del núcleo: el experimento de Seyfried de intercambiar mitocondrias es un reto serio y publicado a esa idea, aunque no ha reemplazado a la teoría de los genes como la idea principal entre los médicos del cáncer.
-
-## Conclusión práctica
-
-Ahora hay una explicación concreta de cómo funciona el aceite MCT: las grasas de cadena media casi no se pueden guardar y se queman primero, sin importar cómo esté la insulina.
-
-## Preguntas para aprender (socráticas) — con opciones de respuesta
-
-**1. Si los genes para quemar cetonas siguen normales en los cerebros con Alzheimer mientras los de quemar azúcar están apagados (según el estudio del propio laboratorio de Bikman), ¿quiere decir que todos deberían hacer cosas para tener cetonas, como prevención, sin importar cómo esté su memoria hoy?**
-
-A. Sí; esto demuestra que todos deberían estar en cetosis para siempre para prevenir el Alzheimer
-B. *El hallazgo apoya que las cetonas son un *camino de combustible alternativo* real que vale la pena entender, sobre todo para quien tiene factores de riesgo de resistencia a la insulina; pero el propio Bikman dice que lo que hay hoy (aceite de coco, suplementos de cetonas) da *mejora*, no *prevención* ni *cura*; la evidencia apoya que tener cetonas protege o ayuda, no que sea una forma comprobada de prevenir
-C. Las cetonas no tienen ninguna importancia comprobada para la salud del cerebro en ninguna etapa de la vida
-
-*Por qué B: es importante no exagerar un mecanismo real y bien documentado convirtiéndolo en una garantía de prevención que la evidencia citada en realidad no respalda.*
-
-**2. Si Bikman compara el LDL en una placa (Cap. 3) con el amiloide en una placa (este capítulo), ¿cuál es la diferencia principal en qué tan fuerte es la evidencia de estos dos argumentos de "solo está ahí"?**
-
-A. Los dos argumentos tienen exactamente la misma fuerza y se deben tomar igual
-B. *El caso del Alzheimer tiene evidencia extra sobre la honestidad en la ciencia (el fraude encontrado en 2022, la decisión de la FDA en contra de sus expertos) que no tiene igual en el caso del LDL, aunque los dos siguen siendo posturas de minoría frente a la idea común de cada campo
-C. El caso del LDL es más fuerte porque las guías de los cardiólogos están más establecidas que las de los neurólogos
-
-*Por qué B: los dos argumentos tienen una lógica parecida, pero se apoyan en evidencias distintas; conviene no pensar que valen lo mismo solo porque usan la misma comparación.*
-
-**3. Si las mujeres con SOP pueden tener normales los marcadores de resistencia a la insulina de todo el cuerpo y aun así tener resistencia importante en las células de grasa, ¿qué quiere decir esto sobre confiar en los análisis normales de insulina y azúcar para descartar que la resistencia a la insulina influya en un problema de salud?**
-
-A. Si los marcadores de insulina de todo el cuerpo salen normales, se descarta por completo que la resistencia a la insulina influya
-B. *Los marcadores de todo el cuerpo pueden no ver la resistencia a la insulina cuando apenas empieza o cuando está solo en un tejido, sobre todo en las células de grasa, donde empieza; un resultado normal no descarta del todo que la resistencia a la insulina influya, sobre todo en problemas de un solo tejido
-C. Los análisis de insulina de todo el cuerpo no sirven para nada y nunca se deberían hacer
-
-*Por qué B: es la lección directa del estudio del SOP: la grasa, como "primera ficha de dominó", puede estar bastante afectada antes de que los marcadores de todo el cuerpo lo noten, algo que ya se vio en tres grupos distintos (cómo avanza en general la resistencia a la insulina, el SOP y, por extensión, quizá otros).*
-
-**La idea para recordar: la insulina alta no se queda en el azúcar; puede afectar al cerebro, a la fertilidad y al crecimiento del cáncer.**
+**La idea para recordar: la resistencia a la insulina alcanza el cerebro, las hormonas reproductivas y probablemente el crecimiento de los tumores. Es un factor entre varios, y uno de los pocos que los hábitos diarios pueden cambiar.**
 
 ---
 
-**Referencias:**
+**Referencias (títulos originales en inglés):**
 
 1. Papa V, Pezzino V, Costantino A, et al. Contenido elevado de receptores de insulina en el cáncer de mama humano [*título original: Elevated insulin receptor content in human breast cancer*]. *J Clin Invest* 1990;86:1503-10. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/2243127/)
    - Los tumores de mama tenían más de 6 veces los receptores de insulina del tejido mamario normal.

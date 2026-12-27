@@ -1,192 +1,93 @@
 # Bikman — Por qué enfermamos, Cap. 5: Resistir la resistencia a la insulina (Soluciones)
+*Cómo detectar la resistencia a la insulina, y qué pueden hacer los medicamentos, el ejercicio, la cirugía y la alimentación.*
 
-*Esta clase da los números para saber si hay resistencia a la insulina (insulina en ayunas, HOMA-IR, TG/HDL y el Puntaje de Resistencia a la Insulina de la Grasa) y pone en orden las medicinas, el ejercicio, la cirugía y la dieta según qué tan bien atacan de verdad la resistencia a la insulina, y no solo el azúcar.*
+*Fuente: Dr. Benjamin Bikman, curso "Why We Get Sick" de Peterson Academy, clase 5. Las revisiones de evidencia se añadieron para estas notas.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" ("Por qué nos enfermamos"), Clase 5 (transcripción). Esta es la clase de "soluciones" que se fue dejando pendiente en los Cap. 1–4: primero los análisis y, luego, las cuatro herramientas para actuar: medicinas, ejercicio, cirugía y dieta.*
+**En resumen:** esta es la clase práctica. Empieza con las pruebas, desde una cinta métrica hasta la insulina en ayunas, y después valora los medicamentos, el ejercicio, la cirugía y la alimentación según atiendan la resistencia a la insulina o solo el azúcar. Para Bikman, reducir los carbohidratos es el paso más eficaz en las personas con resistencia. Varios de sus juicios sobre los medicamentos son más severos de lo que permite la evidencia, y así se indica.
 
-**En resumen:** esta clase pasa a lo práctico: cómo saber si tienes resistencia a la insulina y qué se puede hacer. Repasa los análisis, desde la curva de azúcar hasta cálculos sencillos con un solo piquete, y señales que se ven en casa, como la piel oscura del cuello o la cintura comparada con la estatura. Luego da su opinión sobre las medicinas para la diabetes, el ejercicio, la cirugía y la dieta; Bikman prefiere comer menos carbohidratos, y la revisión de fuentes marca dónde los estudios no le dan la razón del todo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
 
-**Palabras de esta nota:**
-- **HOMA-IR**: puntaje calculado con el azúcar y la insulina en ayunas para estimar la resistencia a la insulina
-- **TG**: triglicéridos, la grasa principal de la sangre
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
-- **TZD**: tiazolidinedionas, un tipo de medicamento para la diabetes
-- **ADA**: Asociación Americana de Diabetes
-- **SOP**: síndrome de ovario poliquístico, un trastorno hormonal en mujeres
-- **GLP-1**: hormona del intestino que baja el apetito y el azúcar; también un tipo de medicamento (como la semaglutida)
-- **SGLT2**: bomba del riñón que regresa el azúcar a la sangre; también un tipo de medicamento para la diabetes que la bloquea
-- **SGLT1**: bomba que jala el azúcar desde el intestino
-- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
-- **AMPK**: el sensor de combustible de la célula, se enciende cuando falta energía
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+*Esto es educación general. Las decisiones sobre pruebas y medicamentos corresponden a un médico, y ningún medicamento recetado debe suspenderse por estas notas.*
 
-## Por qué importa
+## Señales que no necesitan laboratorio
+- **La cintura frente a la estatura.** La cintura debe medir menos de la mitad de la estatura. 🟢 (Ashwell 2012)
+- **La piel oscurecida y aterciopelada** en el cuello, las axilas o la ingle (*acantosis nigricans*) es un signo bien establecido de resistencia a la insulina, aunque puede tener otras causas. 🟢 (Rendon 1989)
+- **Los acrocordones,** pequeñas verrugas blandas de la piel, también se asocian con ella. Bikman dice que ambos desaparecen cuando mejora la insulina; no se verificó. 🟡
 
-Todos los capítulos anteriores dejaron para esta clase las metas en números y lo que se puede hacer en la práctica.
+## Análisis de sangre
+**Insulina en ayunas.** La meta de Bikman es de unos 6 µIU/mL. 🔴 Es una meta suya y no un límite de diagnóstico: las pruebas de insulina no están estandarizadas entre laboratorios (Wallace 2004), y la Asociación Americana de la Diabetes no usa la insulina para diagnosticar (ADA 2026).
 
-## Frases clave y datos para recordar (Clase 5)
+**HOMA-IR** es la insulina en ayunas multiplicada por la glucosa en ayunas (mg/dL) y dividida entre 405. Para él, menos de 1.5 indica sensibilidad, de 1.6 a 3.9 resistencia, y más de 3.9 probable diabetes. No hay un límite universal; los propuestos van de cerca de 1.9 a 3.5. 🟡 (Gayoso-Diz 2013) Hay un ejemplo resuelto en [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance/como-medirla).
 
-- **"Este es el evangelio del metabolismo"** — así presenta Bikman este capítulo: la resistencia a la insulina se quita rápido, aunque no para siempre si no se mantienen los cambios.
-- **"Darle insulina a un diabético tipo 2 es como darle otra copa de vino a un alcohólico, esperando que el vino le quite el alcoholismo."** — sobre las sulfonilureas (pastillas que hacen soltar más insulina) y la insulina inyectada en la diabetes causada por resistencia a la insulina. 🔴 Opinión del profesor; en un estudio de 6 años con sorteo al azar, la insulina glargina no aumentó los problemas del corazón ni el cáncer (ORIGIN 2012), y la insulina sigue siendo un tratamiento normal cuando hace falta.
-- **Según los propios estudios con sorteo al azar de la metformina: cambiar la forma de vivir funciona más del doble que la medicina para la diabetes más recetada del mundo.** 🟢 En el Programa de Prevención de la Diabetes, cambiar la forma de vivir bajó 58% los casos nuevos de diabetes, contra 31% con metformina, en adultos con prediabetes (Knowler 2002).
-- **"No todas las calorías son iguales"** — dicho después de mostrar un estudio con las mismas calorías en el que comer exactamente las mismas calorías dio resultados distintos en el metabolismo solo por cambiar la proporción de carbohidratos, grasas y proteínas. 🟡 Se discute: en un estudio muy controlado, en el que se medía todo lo que comían, con las mismas calorías, quitar grasa hizo perder más grasa del cuerpo que quitar carbohidratos (Hall 2015).
-- **58 estudios con sorteo al azar comparan dietas bajas en carbohidratos y bajas en grasa: en 29, la baja en carbohidratos hizo perder claramente más peso. En cero, la baja en grasa hizo perder claramente más peso. Ni uno solo publicado, nunca.** 🟡 Revisión de la evidencia: es un conteo, no un análisis formal revisado por otros científicos. Los análisis que juntan estudios encuentran una ventaja pequeña de la dieta baja en carbohidratos, de cerca de 1 kg a un año o más (Tobias 2015), y el gran estudio DIETFITS no encontró diferencia a los 12 meses (Gardner 2018).
-- **El estudio más antiguo de dieta baja en carbohidratos contra baja en grasa: el Libro de Daniel** — Daniel y sus compañeros rechazan la carne y el vino del rey y piden verduras y legumbres... y Bikman señala que terminaron "con mejor aspecto y más robustos" de lo esperado; un dato antiguo e irónico que cita como contexto, no como evidencia médica.
-- **Las medicinas TZD (tiazolidinedionas, explicadas abajo) pueden hacer subir 20 libras (unos 9 kg) de grasa en un mes** mientras, en teoría, mejoran la respuesta a la insulina — el efecto de medicina más contradictorio de toda la clase. 🔴 Revisión de la evidencia: lo normal con las TZD es subir unos cuantos kilos en varios meses, en parte por retener líquidos (Yki-Järvinen 2004); 20 libras en un mes no es lo normal.
+**Triglicéridos divididos entre HDL.** Una razón de 3.0 o más identificó la resistencia en adultos con sobrepeso con 64% de sensibilidad y 68% de especificidad (McLaughlin 2003). Bikman usa límites más bajos según el origen étnico: cerca de 1.0 para personas negras, 1.5 para blancas y asiáticas, y 2.0 para hispanas y del sur de Asia. No se encontró un estudio que los pusiera a prueba, y en afroamericanos la razón no funcionó mejor que el azar. 🟡 (Sumner 2005)
 
-## Análisis — del más sencillo al más preciso
+**El índice adiposo,** su favorito, multiplica la insulina en ayunas por los ácidos grasos libres. La insulina alta debería frenar la salida de grasa; cuando los dos están altos, las células de grasa son resistentes. Es una medida de investigación reconocida, sin límites clínicos validados. 🟡 (Søndergaard 2017) Sus metas, menos de 5 en hombres y menos de 8 en mujeres, dependen de las unidades.
 
-**Prueba en movimiento (la más compleja de los análisis de rutina; la mejor prueba en investigación es la "pinza" de insulina, que mide cuánto azúcar absorbe el cuerpo con la insulina fija (DeFronzo 1979)): Curva de tolerancia a la glucosa (PTOG)**
+**El péptido C** se libera junto con la insulina y se elimina más despacio. Sirve en quienes se inyectan insulina, porque refleja solo la que produce su propio páncreas.
 
-- Se toma un líquido con azúcar y se mide la sangre cada 30 minutos durante 2 horas
-- **Solo el azúcar:** debe bajar a menos de 100 mg/dL a las 2 horas. 🟡 Es la meta más estricta de Bikman; los criterios normales consideran sano un valor a las 2 horas menor de 140 mg/dL (ADA 2026)
-- **Insulina (si se mide al mismo tiempo):** lo más alto debe llegar justo en el **minuto 30** — si llega más tarde (60, 90 minutos o más), es una señal de alarma de resistencia a la insulina aunque el azúcar se vea bien. Es una forma más fina de ver el problema que el azúcar solo, y va con la idea de "la insulina cambia antes que el azúcar" de los cuatro capítulos anteriores. 🟢 Que la insulina llegue tarde a su punto más alto (60 a 120 minutos) predijo mucho más riesgo de diabetes tipo 2 a 10 años en estadounidenses de origen japonés (Hayashi 2013).
+**La prueba de tolerancia a la glucosa con insulina.** Después de beber glucosa se toma sangre cada 30 minutos durante dos horas. La glucosa a las dos horas se considera normal por debajo de 140 mg/dL (ADA 2026); Bikman prefiere menos de 100. 🟡 Dice más el momento de la insulina: debe llegar al máximo hacia los 30 minutos, y un máximo entre los 60 y los 120 predijo un riesgo mucho mayor de diabetes en diez años. 🟢 (Hayashi 2013) El estándar de investigación es el clamp de insulina, demasiado laborioso para la consulta (DeFronzo 1979).
 
-**Pruebas fijas (con un solo piquete):**
+## Qué causas se pueden cambiar
+De las tres causas primarias, Bikman considera la inflamación la más difícil de atender. El estrés y el exceso de insulina están más al alcance. Para la noche recomienda:
 
-- **Insulina en ayunas:** meta de **unos 6 µUI/mL** (microunidades por mililitro, la unidad de la insulina) (aproximada — la insulina sube y baja a lo largo del día, así que un solo resultado un poco más alto no es motivo de alarma automática). 🔴 Es la meta ideal del profesor, no un límite para diagnosticar: los análisis de insulina no están estandarizados (Wallace 2004) y los criterios para diagnosticar de la ADA (Asociación Americana de la Diabetes) no usan la insulina (ADA 2026)
-- **Péptido C:** sale junto con la insulina cuando se fabrica (una molécula de cada uno a la vez), pero tarda mucho más en eliminarse de la sangre — por eso hay mucho más que insulina. No se puede usar en lugar del nivel de insulina. Sirve sobre todo para personas que ya se inyectan insulina, porque su "insulina" medida solo mostraría la de la jeringa, no la que fabrica su cuerpo.
-- **HOMA-IR:** (insulina en ayunas × azúcar en ayunas) ÷ 405
-    - Menos de 1.5 = buena respuesta a la insulina; de 1.6 a 3.9 = resistencia a la insulina; más de 3.9 = probablemente ya en rango de diabetes tipo 2. 🟡 Se discute — no hay un límite que valga para todos; en un estudio de población, los límites iban de cerca de 1.9 a 3.5 según el criterio usado (Gayoso-Diz 2013)
-- **Relación TG/HDL (triglicéridos entre colesterol HDL):** Bikman da **límites distintos según el origen étnico**, más estrictos que el límite fijo de 3.0 o más del estudio de McLaughlin (McLaughlin 2003) — personas negras, cerca de 1.0; blancas y asiáticas, cerca de 1.5; hispanas e indias, cerca de 2.0.
-    - Esta es una fuente distinta y más detallada que la comprobación original de McLaughlin; tómala como un ajuste, no como un reemplazo, porque se cita mucho menos en los estudios que el límite de 3.0. 🟡 Revisión de la evidencia: no se encontró un estudio que compruebe estos límites por origen étnico. En adultos con sobrepeso, un TG/HDL de 3.0 o más detectó la resistencia a la insulina con cerca de 64% de acierto en quienes la tenían y 68% en quienes no (McLaughlin 2003), y en afroamericanos el TG/HDL no funcionó mejor que adivinar (Sumner 2005).
-- **⭐ La favorita de Bikman — Puntaje de Resistencia a la Insulina de la Grasa:** insulina × ácidos grasos libres (AGL, la grasa suelta en la sangre)
-    - **La lógica:** la insulina alta debería frenar que la grasa se suelte, así que los AGL deberían estar BAJOS cuando la insulina está ALTA. Si las células de grasa tienen resistencia a la insulina (demasiado grandes, en su tamaño máximo), sueltan grasa *aunque* la insulina esté alta. Así se da algo que no debería pasar: insulina ALTA y AGL ALTOS al mismo tiempo. 🟡 El Adipo-IR (insulina en ayunas × ácidos grasos libres) es una medida reconocida en investigación para la resistencia a la insulina de la grasa (Søndergaard 2017), pero no tiene límites comprobados para usar en consulta; las metas de menos de 5 y menos de 8 dependen de las unidades que se usen y son del profesor.
-    - **Metas según sexo:** hombres menos de 5, mujeres menos de 8 (las mujeres sueltan y usan más grasa de forma natural, cerca de 40% más quema de grasa en promedio, por el efecto del estradiol, sobre todo en la grasa de caderas y glúteos)
-    - **Por qué es especial:** detecta justo la resistencia en la célula de grasa — explica directamente lo del SOP del Cap. 4, donde el HOMA-IR de todo el cuerpo salía normal pero este puntaje sí encontró el problema. Es la prueba que lo detecta más temprano de toda la lista, lo que va con que la grasa sea la "primera ficha de dominó". 🔴 Interpretación del profesor; no está comprobado.
+- **Tres horas** entre los últimos carbohidratos y la hora de dormir, para que la glucosa y la insulina bajen antes del sueño.
+- **Al menos seis horas** sin cafeína. Es un mínimo: 400 mg tomados seis horas antes de acostarse todavía alteraron el sueño. 🟡 (Drake 2013)
 
-**Pruebas en casa (sin sacar sangre):**
+Las dos medidas protegen el sueño, y el sueño a su vez protege la sensibilidad a la insulina. Ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b/por-donde-empezar).
 
-- **Acantosis nigricans:** piel más oscura, gruesa y con textura como de papel de china en el cuello u otros pliegues (axilas, ingle) — Bikman dice que, por sí sola, es casi una "prueba positiva" de resistencia a la insulina. El cambio de textura se nota en todos los colores de piel, aunque lo oscuro se note menos. 🟢 Es una señal en la piel bien conocida de resistencia a la insulina (Rendon 1989), aunque no es prueba por sí sola: puede tener otras causas.
-- **Verrugas de colgajo (acrocordones):** bolitas pequeñas que cuelgan de un "tallito", distintas de los lunares — también una señal que se puede ver directamente. Las dos se quitan rápido cuando se corrige la resistencia a la insulina, sin tratamiento del dermatólogo — de verdad sirven como aviso en tiempo real. 🟡 Las verrugas de colgajo se relacionan con la resistencia a la insulina; que las dos se quiten rápido no está verificado.
-- **Relación cintura-estatura:** la medida de la cintura × 2 debe ser **menor que la estatura**. Sencillo, solo con una cinta de medir. 🟢 Que la cintura sea menos de la mitad de la estatura es una meta de revisión bien apoyada (Ashwell 2012).
+## Ejercicio
+El consejo de Bikman es breve: el mejor ejercicio es el que la persona seguirá haciendo. El músculo que se contrae capta glucosa sin necesitar insulina, así que ambas bajan durante la actividad. El ejercicio regular, además, desarrolla el tejido que guarda la glucosa. Una caminata después de cenar actúa a la hora en que la insulina funciona peor.
 
-## Las tres causas principales, vistas como "palancas"
+## Alimentación
+**El razonamiento.** Los carbohidratos son lo que más eleva la insulina, la proteína lo hace de forma moderada y la grasa casi nada. Una dieta baja en grasa suele ser alta en carbohidratos, y exige más justo del sistema que está fallando. En un estudio controlado con personas con diabetes tipo 2, una dieta alta en carbohidratos produjo más glucosa, más necesidad de insulina y más triglicéridos que una rica en grasa monoinsaturada. 🟢 (Garg 1988) El consenso de 2019 de la Asociación Americana de la Diabetes dice que reducir los carbohidratos es lo que más evidencia tiene para mejorar el azúcar, y también acepta la dieta mediterránea, la vegetariana y otras. 🟢 (Evert 2019)
 
-De estrés, inflamación e insulina alta (las tres causas principales del Cap. 1): Bikman dice claramente que **la inflamación es la palanca más difícil de mover** — cuesta confirmar siquiera que hay un problema, y no está claro qué hacer exactamente cuando se encuentra. **El estrés y la insulina alta son las dos palancas que sí se pueden mover**, y la insulina alta recibe la mayor atención porque es lo que más cambia las cosas.
+**El peso.** Bikman cita un recuento de 58 ensayos aleatorios: en 29 la pérdida fue significativamente mayor con dietas bajas en carbohidratos, y en ninguno con dietas bajas en grasa. Un recuento no dice nada del tamaño de la diferencia. Los análisis formales encuentran una ventaja de cerca de 1 kg al cabo de un año o más. 🟡 (Tobias 2015) En condiciones estrictas y con iguales calorías, reducir la grasa eliminó un poco más de grasa corporal que reducir los carbohidratos (Hall 2015).
 
-**Qué hacer con el estrés, ahora con números:**
+**El ensayo DIRECT, de dos años,** comparó tres dietas. Las pérdidas medias fueron de 4.7 kg con pocos carbohidratos, 4.4 kg con la mediterránea y 2.9 kg con poca grasa. El primer grupo fue el que más mejoró su perfil de colesterol; entre los participantes con diabetes, la mediterránea dio mejores resultados en glucosa e insulina. 🟡 (Shai 2008)
 
-- Comer en la noche: deja **unas 3 horas** entre lo último que comas con muchos carbohidratos y la hora de dormir, para que el azúcar y la insulina bajen antes de dormir — así se evita directamente el efecto de "acelerado y desvelado" del sistema nervioso de alerta a la hora de dormir del Cap. 3.
-- Cafeína: **6 horas** antes de dormir alcanzan para que el cuerpo procese la cafeína y no suba el azúcar ni el ritmo del corazón por la adrenalina. 🟡 Revisión de la evidencia: 400 mg de cafeína tomados 6 horas antes de dormir todavía empeoraron claramente el sueño (Drake 2013); 6 horas es lo mínimo, no una garantía.
+**¿El nivel de insulina predice la mejor dieta?** Bikman dice que las personas resistentes solo responden a dietas bajas en carbohidratos. Un ensayo de 16 semanas con 21 mujeres coincidió (Cornier 2005). DIETFITS, con 609 adultos durante 12 meses, no: la insulina inicial no predijo a quién le iría mejor con cada dieta. 🟡 (Gardner 2018)
 
-## Tipos de medicinas — el orden claro de Bikman ("el evangelio según Ben")
+Una lectura equilibrada es que reducir los carbohidratos refinados es una buena primera opción en la resistencia a la insulina, que el patrón mediterráneo también tiene buen respaldo, y que la dieta que una persona puede mantener importa más que una pequeña diferencia promedio.
 
-**Metformina** (con pros y contras)
+## Medicamentos
+**La metformina** mejora la sensibilidad a la insulina y reduce la glucosa que produce el hígado. En el Programa de Prevención de la Diabetes redujo 31% los casos nuevos, y el cambio de estilo de vida, 58%. 🟢 (Knowler 2002) En adultos mayores también atenuó parte del beneficio del ejercicio. 🟢 (Konopka 2019) Para quien ya es activo, vale la pena comentarlo con el médico.
 
-- Mejora de verdad la respuesta a la insulina (el músculo toma más azúcar y el hígado fabrica menos)
-- **Pero:** funciona en parte dañando un poco las mitocondrias (los "motores" de la célula) — y así le quita directamente parte del beneficio al ejercicio, tanto en las mitocondrias COMO en la respuesta a la insulina, si la toma alguien que hace ejercicio seguido. Un choque real: la medicina y lo mejor que se puede hacer en la forma de vivir se estorban entre sí. 🟢 En adultos mayores, la metformina redujo las mejoras del ejercicio en la respuesta a la insulina y en cómo funcionaban las mitocondrias del músculo (Konopka 2019).
-- Cambiar la forma de vivir, por sí solo, le gana más del doble en estudios con sorteo al azar — Bikman lo presenta como razón para pensar en serio antes de dar esta medicina por costumbre a una persona activa.
+**Los medicamentos GLP-1** (semaglutida, liraglutida) reducen el apetito y la glucosa. Bikman prefiere la dosis eficaz más baja, por un tiempo limitado y con un cambio en la alimentación. Le preocupa que las dosis altas creen células de grasa nuevas que permanecen al terminar el tratamiento. 🔴 Ningún estudio en personas lo ha demostrado. El peso sí se recupera, cerca de dos terceras partes en el año siguiente a dejarla (Wilding 2022), y se explica porque vuelve el apetito. Dice que las dosis para bajar de peso son de cinco a diez veces las de la diabetes; la diferencia real es de 1.2 a 2 veces. 🟡 En personas con obesidad y enfermedad del corazón, sin diabetes, la semaglutida redujo 20% los eventos cardiovasculares graves. 🟢 (Lincoff 2023)
 
-**Medicinas GLP-1 (semaglutida/Ozempic, liraglutida, etc.)** (con pros y contras, según la dosis)
+**Los inhibidores de SGLT2** hacen que los riñones eliminen glucosa. Son los que menos le gustan: comer menos azúcar, dice, lograría lo mismo. La evidencia es más favorable. La empagliflozina redujo 38% la muerte cardiovascular y 35% los ingresos por insuficiencia cardiaca en personas con diabetes tipo 2. ✅ El efecto secundario más común son las infecciones genitales por hongos. (Zinman 2015)
 
-- En **dosis bajas, que imitan lo que hace el cuerpo:** bajan de verdad el azúcar que fabrica el hígado (vuelven a dar la orden de guardar glucógeno) y bajan un poco el apetito — una forma de verdad buena de mejorar la respuesta a la insulina
-- En las **dosis altas que se usan para bajar de peso** (de 5 a 10 veces más altas): quitar el apetito se convierte en náuseas fuertes, no en llenura real. 🟡 Revisión de la evidencia: las dosis para bajar de peso son solo de 1.2 a 2 veces las de diabetes (semaglutida 2.4 mg contra hasta 2 mg; liraglutida 3.0 mg contra 1.8 mg). Las náuseas son el efecto secundario más común, pero el apetito baja aun sin ellas
-- **Lo contradictorio de las células de grasa (la verdadera preocupación):** en dosis altas, las medicinas GLP-1 hacen **fabricar células de grasa nuevas (hiperplasia)** mientras al mismo tiempo vacían la grasa de las células que ya hay — mientras se toma la medicina, el resultado son células de grasa más pequeñas (que se achican) pero MÁS. Esto sube el límite personal de grasa (bueno: mejor respuesta a la insulina), pero aumenta para siempre la *capacidad de guardar* grasa. 🔴 Revisión de la evidencia: ningún estudio en personas ha demostrado que las medicinas GLP-1 fabriquen células de grasa nuevas. Que se recupere peso al dejarlas está bien documentado — dos tercios del peso perdido regresaron en un año al dejar la semaglutida (Wilding 2022) — pero se explica porque vuelve el apetito, no porque se haya demostrado que se hagan células de grasa nuevas.
-- **Al dejar la medicina:** desaparece el empujón para vaciar la grasa, pero las células de grasa nuevas no — y queda más capacidad de guardar grasa a largo plazo que antes de empezar, lo que Bikman describe como dejar a la persona casi amarrada a necesitar la medicina para siempre. Es una preocupación de fondo, sobre cómo funciona el patrón de "hacer células nuevas y luego dejar la medicina", no una afirmación de que la medicina no sirva para nada.
-- **Lo que recomienda Bikman:** la dosis más baja que funcione, por un tiempo limitado, junto con un cambio real en la dieta — no rechazar por completo este tipo de medicinas. 🟢 Beneficio más allá del peso: la semaglutida bajó 20% los problemas graves del corazón y las arterias en personas con obesidad y enfermedad del corazón sin diabetes (Lincoff 2023).
+**Las tiazolidinedionas** llevan la grasa a células nuevas y más pequeñas y mejoran la sensibilidad a la insulina. El precio es subir de peso, por lo general unos kilos, en parte líquido. Las 20 libras en un mes que menciona la clase no son lo típico. 🔴 (Yki-Järvinen 2004)
 
-**Inhibidores de SGLT** (los que menos le gustan a Bikman)
+**La insulina y las sulfonilureas** reciben su crítica más fuerte, porque elevan la insulina en personas que ya tienen demasiada. Cita más cáncer y más enfermedad del corazón entre quienes las usan. En un estudio canadiense, la mortalidad por cáncer fue 1.9 veces mayor con insulina y 1.3 veces mayor con sulfonilureas que con metformina (Bowker 2006), pero a quienes se les receta insulina suelen estar más enfermos desde el principio. En un ensayo aleatorio de seis años, la insulina glargina no aumentó ni los eventos cardiovasculares ni el cáncer. 🔴 (ORIGIN 2012) La insulina sigue siendo necesaria para muchos pacientes, y siempre en la diabetes tipo 1.
 
-- No dejan que el azúcar se absorba en el intestino (SGLT-1) o que el riñón lo recupere (SGLT-2). Bajan el azúcar y la insulina obligando a que el azúcar se elimine en vez de absorberse
-- **Efectos secundarios, explicados:** el azúcar que no se absorbe en el intestino atrae agua → diarrea; la orina con azúcar alimenta a las bacterias → mucho más riesgo de infecciones de las vías urinarias. 🟡 Las infecciones de hongos en los genitales son el efecto secundario más común de las medicinas del riñón (SGLT2), que son las más usadas (Zinman 2015); el riesgo de infecciones urinarias sube solo un poco, y la diarrea va sobre todo con bloquear el SGLT1 del intestino
-- Lo que dice Bikman directamente: si la alternativa a estos efectos secundarios es simplemente comer menos azúcar, ¿para qué elegir la medicina? ✅ Revisión de la evidencia: los inhibidores de SGLT2 tienen beneficios más allá del azúcar: la empagliflozina bajó 38% las muertes del corazón y 35% las hospitalizaciones por insuficiencia cardiaca en diabetes tipo 2 (Zinman 2015).
+## Cirugía
+**La cirugía bariátrica** limita lo que se come o se absorbe, y también cambia las hormonas del intestino. Después del bypass gástrico el GLP-1 sube con fuerza, lo que ayuda a explicar la rápida mejoría de la glucosa. La clase dice que así se descubrió el GLP-1. En realidad se identificó en los años ochenta, y el primer medicamento de esa clase surgió de investigaciones sobre el veneno del monstruo de Gila (Drucker 2017).
 
-**Tiazolidinedionas (TZD/glitazonas)** (mecanismo fascinante, pero en la vida real cuestan más de lo que dan)
+**La liposucción** no tiene el mismo efecto. Quitar hasta 44% de la grasa subcutánea del abdomen a 15 mujeres con obesidad no cambió la sensibilidad a la insulina, la presión, los lípidos ni la inflamación entre 10 y 12 semanas después. 🟢 (Klein 2004) En otro ensayo la grasa volvió en un año, sobre todo al abdomen. 🟡 (Hernandez 2011) Bikman concluye que lo que cuenta es el tamaño de las células que quedan.
 
-- Hacen directamente que las células de grasa demasiado grandes (con resistencia a la insulina) pasen a un estado de más células pequeñas (con buena respuesta a la insulina) — atacan de verdad el problema de fondo (el límite personal de grasa), no solo el azúcar
-- **Pero:** suben el límite agregando células de grasa, y la gente suele subir **unas 20 libras (unos 9 kg) de grasa en un solo mes** — la razón más común para dejar la medicina, y al dejarla las células de grasa vuelven a agrandarse y regresa la resistencia. 🔴 Lo de 20 libras al mes no es lo normal; ver la revisión de la evidencia arriba (Yki-Järvinen 2004).
+## Preguntas para aprender
 
-**Sulfonilureas / insulina inyectada para la diabetes tipo 2** (lo que menos le gusta a Bikman)
+**1. En una prueba de tolerancia la glucosa es normal, pero la insulina llega al máximo a los 90 minutos. ¿Qué sugiere?**
 
-- Suben directamente la insulina en la sangre para obligar a bajar el azúcar — tratan el síntoma (el azúcar) dando más de la verdadera causa de fondo (la insulina alta)
-- **Consecuencias documentadas, no solo teóricas:** la dosis de insulina sube y sube durante 6 meses en las personas tratadas; el peso sube aunque esas mismas personas coman *menos* calorías (se explica porque la insulina baja directamente la energía que quema el cuerpo, el mismo mecanismo de los datos de Joslin/Benedict del Cap. 2)
-- **Cerca de 90% más riesgo de cáncer** en personas tratadas con insulina o sulfonilureas. 🟡 Revisión de la evidencia: en un estudio canadiense, quienes usaban insulina tuvieron 1.9 veces, y quienes usaban sulfonilureas 1.3 veces, las muertes por cáncer de quienes usaban metformina (Bowker 2006): es de observación y probablemente con sesgo, porque a los pacientes más enfermos se les da insulina. En el estudio ORIGIN, con sorteo al azar, 6 años de insulina glargina no aumentaron el cáncer (ORIGIN 2012)
-- **Hasta 3 veces más muertes del corazón** en las personas con diabetes que necesitan las dosis más altas de insulina, aunque tengan "buen" control del azúcar. 🟡 De observación y no verificado; en los datos con sorteo al azar, la insulina glargina no cambió los problemas del corazón ni para bien ni para mal (ORIGIN 2012)
-- La postura de Bikman: estas medicinas nunca pueden arreglar el problema de fondo del metabolismo — solo manejan síntomas, no corrigen, y los datos sugieren que pueden empeorar las enfermedades que causa la propia resistencia a la insulina (cáncer, enfermedades del corazón). 🔴 Interpretación del profesor a partir de datos de observación
+A. Nada, porque la glucosa es normal
+B. *Resistencia temprana a la insulina; un máximo tardío predice diabetes aunque la glucosa sea normal
+C. Diabetes tipo 1
 
-## Ejercicio — corto pero real
+*Por qué B: la insulina debe llegar al máximo hacia los 30 minutos. Un retraso significa que el sistema ya está compensando.*
 
-- **"El mejor ejercicio es el que vas a hacer"** — Bikman dice claro que importa más hacerlo seguido que hacerlo perfecto; dio ejemplos que van desde CrossFit hasta caminar despacio con amigos, y los dos valen según la persona
-- **Cómo funciona:** el músculo que se contrae toma azúcar por un camino que no necesita insulina — o sea, durante el ejercicio el azúcar sale de la sangre sin depender de la insulina, y bajan al momento tanto el azúcar como la insulina
+**2. A una persona que hace ejercicio con regularidad le ofrecen metformina para la prediabetes. ¿Qué conviene hablar con el médico?**
 
-## Cirugía — dos tipos muy distintos
+A. Nada; las dos cosas nunca interactúan
+B. *Si el estilo de vida puede bastar, ya que superó a la metformina en el ensayo más grande y el medicamento puede atenuar algunos beneficios del ejercicio
+C. Dejar el ejercicio para que el medicamento funcione mejor
 
-**Cirugía del estómago o del intestino para el metabolismo (bypass gástrico, manga gástrica):**
+*Por qué B: las dos opciones pueden ser correctas según el paciente. Los datos del ensayo ayudan a elegir.*
 
-- Funciona obligando a comer menos o a absorber menos comida — en la práctica, una restricción de energía fuerte y forzada
-- **Antecedente histórico, según Bikman:** lo que puede hacer el GLP-1 como tratamiento se *descubrió* al estudiar por qué estas cirugías mejoraban el metabolismo — se encontró que los intestinos reacomodados fabricaban más GLP-1 por sí solos. 🔴 Revisión de la evidencia: la historia está mal. El GLP-1 se descubrió en los años ochenta a partir del gen del proglucagón, y la primera medicina de GLP-1 (exenatida) salió de investigar el veneno del monstruo de Gila (un lagarto); que el GLP-1 sube después del bypass gástrico se describió después, y ayuda a explicar los efectos de la cirugía (Drucker 2017).
-
-**Liposucción — ahora con un estudio concreto, que amplía lo del Cap. 2:**
-
-- Quitar hasta **44%** de la grasa de debajo de la piel del abdomen **no mejoró nada del metabolismo** — confirma que lo que de verdad importa para el metabolismo es el *tamaño* de las células de grasa, no cuántas hay. 🟢 En 15 mujeres con obesidad, la liposucción del abdomen no cambió la respuesta a la insulina, la presión, las grasas de la sangre ni la inflamación 10 a 12 semanas después (Klein 2004); 🟡 la explicación por el tamaño de las células es una interpretación.
-- La misma lógica de antes: la grasa vuelve a crecer en otras partes (brazos, glúteos, caderas) si no cambia la forma de comer, porque no se ha atacado la presión de fondo de la insulina y la energía para guardar grasa en algún lado. 🟡 En el único estudio con sorteo al azar, la grasa volvió sobre todo al abdomen (Hernandez 2011).
-
-## Dieta — lo más importante
-
-**Qué tanto sube la insulina cada tipo de alimento, dicho claro:**
-
-- Grasa sola: no sube la insulina, confirmado directamente en el laboratorio de Bikman
-- Proteína sola: la sube a medias, más en personas con diabetes tipo 2
-- Carbohidrato solo: lo que más la sube, por mucho
-
-**Por qué las dietas bajas en grasa suelen fallarle a las personas con resistencia a la insulina:**
-
-- Una dieta baja en grasa, por fuerza, termina siendo **más alta en carbohidratos** — justo lo contrario de lo que necesita alguien cuyo problema de fondo es el manejo de los carbohidratos y la insulina
-- Estudios de los años ochenta ya encontraron que las dietas bajas en grasa *empeoraban* los marcadores del metabolismo en personas con diabetes tipo 2. 🟢 Por ejemplo, en un estudio en el que se controló todo lo que comían, y cada persona probó las dos dietas, la dieta alta en carbohidratos dio más azúcar, necesitó más insulina y subió más los triglicéridos que una dieta alta en grasa monoinsaturada (Garg 1988)
-- **El propio informe de 2019 de la Asociación Americana de la Diabetes (ADA) sobre alimentación** dice que comer menos carbohidratos en total es lo que tiene más evidencia para mejorar el azúcar (Evert 2019) — una institución de la medicina común llegando a lo mismo que Bikman ha dicho por años. 🟢 El mismo informe acepta varias formas de comer (por ejemplo, mediterránea, baja en grasa, vegetariana), no una sola dieta para todos
-
-**Comparaciones directas de estudios con sorteo al azar citadas (varios estudios distintos):**
-
-- Un estudio: la dieta baja en carbohidratos bajó varias veces más el azúcar en ayunas y la insulina en ayunas que la baja en grasa (🟡 no se verificó el estudio exacto)
-- Estudio con tres grupos (baja en grasa con calorías contadas, mediterránea con calorías contadas y baja en carbohidratos sin contar calorías): el grupo bajo en carbohidratos bajó tanto de peso que los investigadores tuvieron que subirle 6 veces los carbohidratos (de 20 g a 120 g al día) para frenarlo y que el estudio siguiera siendo válido — y aun así les ganó a los grupos con calorías contadas en todos los marcadores del metabolismo que se midieron. 🟡 Revisión de la evidencia: en este estudio de 2 años (DIRECT), el grupo bajo en carbohidratos empezó con 20 g al día por 2 meses y luego subía poco a poco, como estaba planeado, hasta un máximo de 120 g al día; era parte del diseño, no un ajuste a medio camino. Bajaron 4.7 kg (baja en carbohidratos), 4.4 kg (mediterránea) y 2.9 kg (baja en grasa); la baja en carbohidratos mejoró más la relación del colesterol, pero en las personas con diabetes la mediterránea dio mejor azúcar e insulina en ayunas (Shai 2008)
-- **Comparando a personas con buena respuesta a la insulina y con resistencia (repetido en dos estudios distintos):** a las personas con buena respuesta a la insulina les va bien con *cualquiera* de las dos dietas; las personas con resistencia a la insulina muestran **una respuesta real y clara solo con la dieta baja en carbohidratos**, no con la baja en grasa, aun con las mismas calorías. Es un hallazgo clave y personal. La "mejor dieta" de verdad cambia según cómo esté la resistencia a la insulina al empezar, no hay una sola respuesta para todos. 🟡 Revisión de la evidencia: un estudio pequeño de 16 semanas en 21 mujeres encontró este patrón (Cornier 2005), pero el gran estudio DIETFITS (609 adultos) encontró que cuánta insulina soltaba cada persona al principio no predijo a quién le iría mejor con baja en carbohidratos o baja en grasa (Gardner 2018).
-- **Peso perdido según cuánta insulina suelta cada persona:** las personas a las que les sube mucho la insulina con el azúcar perdieron **más del doble de peso** con la dieta baja en carbohidratos que con la baja en grasa; a las que les sube poco les fue bien con cualquiera de las dos. 🟡 No se confirmó en DIETFITS (Gardner 2018)
-
-**El conteo de estudios, dicho con precisión:** de 58 estudios con sorteo al azar publicados que comparan baja en carbohidratos y baja en grasa — en 48, la baja en carbohidratos tendió a hacer perder más peso (en 29 la diferencia fue clara), en 7 tendió a ganar la baja en grasa (en ninguno de forma clara) y en 3 no hubo diferencia. **Ningún estudio con sorteo al azar ha encontrado jamás que la dieta baja en grasa haga perder claramente más peso.** 🟡 Revisión de la evidencia: este conteo no es un análisis formal revisado por otros científicos. Los análisis formales encuentran una ventaja pequeña de la dieta baja en carbohidratos, de cerca de 1 kg a un año o más (Tobias 2015), y un estudio en el que se controló todo lo que comían encontró que, con las mismas calorías, quitar grasa hizo perder más grasa del cuerpo que quitar carbohidratos (Hall 2015).
-
-## Correcciones clave para recordar
-
-- Pensar que las medicinas GLP-1 dan beneficios "gratis" para el metabolismo, sin ninguna desventaja de fondo: el patrón de "hacer células nuevas y luego dejar la medicina" es un problema real a largo plazo, con explicación, no solo que la persona vuelve a comer de más. 🔴 No demostrado en personas; ver la revisión de la evidencia arriba (Wilding 2022).
-- Pensar que un límite fijo de TG/HDL de 3.0 vale para todos: este capítulo da límites más estrictos y distintos según el origen étnico (🟡 no comprobados; ver la revisión de la evidencia arriba — Sumner 2005).
-- Pensar que la "mejor dieta" es la misma para todos, sin importar cómo esté su insulina: varios estudios con sorteo al azar muestran que las personas con resistencia y con buena respuesta a la insulina responden distinto a las mismas dietas (🟡 el estudio más grande dice lo contrario — Gardner 2018).
-
-## Conclusión práctica
-
-Para empezar, basta una cinta de medir: la cintura por 2 debe ser menor que la estatura. Si quieres más detalle, pide insulina en ayunas junto con el azúcar, y habla con tu médico antes de cambiar cualquier medicina.
-
-## Preguntas para aprender (socráticas) — con opciones de respuesta
-
-**1. Con el mecanismo de "hacer células nuevas y luego dejar la medicina" de las GLP-1 — si alguien usara este tipo de medicinas, ¿qué reduciría la desventaja a largo plazo en la capacidad de guardar grasa que se describe aquí?**
-
-A. Usar la dosis más alta posible para bajar lo más posible de peso a corto plazo
-B. *Usar la dosis más baja que funcione, por el menor tiempo necesario, junto con cambios en la dieta que ataquen directamente la resistencia a la insulina — justo lo que recomienda Bikman, porque limita cuántas células de grasa nuevas se hacen y aun así aprovecha parte del beneficio para la respuesta a la insulina
-C. No hay forma de evitar la desventaja; nunca se debería usar la medicina, en ningún caso
-
-*Por qué B: Bikman no rechaza por completo este tipo de medicinas — recomienda concretamente usar poca dosis por poco tiempo mientras la dieta ataca la causa de fondo, en vez de depender solo de la medicina para siempre.*
-
-**2. Si las personas con resistencia y con buena respuesta a la insulina respondieron de forma de verdad distinta a las mismas dietas bajas en carbohidratos y bajas en grasa en varios estudios con sorteo al azar — ¿qué quiere decir esto para los consejos generales sobre la "mejor dieta"?**
-
-A. Hay una dieta que es la mejor para todos, y estos estudios simplemente estuvieron mal hechos
-B. *La dieta correcta parece depender de cómo esté la resistencia a la insulina de cada persona — a alguien que ya responde bien a la insulina le puede ir bien con cualquiera de las dos, mientras que alguien con resistencia a la insulina (como el tipo de persona que describen estos estudios) tiene una ventaja real y concreta con comer menos carbohidratos
-C. La dieta no cambia para nada la resistencia a la insulina, sin importar qué se coma
-
-*Por qué B: es el hallazgo directo, repetido en al menos dos estudios distintos citados — la misma dieta da resultados reales distintos según cómo esté la insulina al empezar, y por eso los consejos generales de dieta necesitan una advertencia.*
-
-**3. Si la metformina le quita en parte al ejercicio sus beneficios para las mitocondrias y para la respuesta a la insulina — ¿qué debería tomar en cuenta alguien que hace ejercicio seguido y está pensando en tomar metformina?**
-
-A. La metformina y el ejercicio se ayudan por completo, sin ningún choque que tomar en cuenta
-B. *Las dos cosas pueden estorbarse en parte, como se describe aquí — vale la pena hablar con el médico que la receta sobre si cambiar la forma de vivir, por sí solo, podría ser mejor para alguien que ya hace ejercicio seguido, ya que los estudios con sorteo al azar muestran que cambiar la forma de vivir le gana más del doble a la metformina
-C. Siempre hay que darle prioridad a la metformina sobre el ejercicio porque es más "precisa"
-
-*Por qué B: es un choque real y concreto que señala Bikman.*
-
-**La idea para recordar: la resistencia a la insulina se puede detectar a tiempo y se puede mejorar, sobre todo con cambios en la forma de comer y de vivir.**
+**La idea para recordar: una cinta métrica y una prueba de insulina en ayunas pueden mostrar el problema a tiempo. La comida, el movimiento y el sueño atienden su causa; los medicamentos ayudan, y muchas personas los necesitan.**
 
 ---
 
-**Referencias:**
+**Referencias (títulos originales en inglés):**
 
 1. ORIGIN Trial Investigators; Gerstein HC, Bosch J, et al. Insulina basal y desenlaces cardiovasculares y de otro tipo en la disglucemia [*título original: Basal insulin and cardiovascular and other outcomes in dysglycemia*]. *N Engl J Med* 2012;367:319-28. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/22686416/)
    - Seis años de insulina glargina no aumentaron los eventos cardiovasculares ni el cáncer.

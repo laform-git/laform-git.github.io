@@ -8,15 +8,15 @@
 
 ## 1. Comer — La glucosa entra a la sangre
 
-La comida se descompone en glucosa (azúcar), que pasa a tu sangre. Ahora tu cuerpo necesita sacar ese azúcar de la sangre y meterlo en tus células, donde se quema para obtener energía. ✅ Totalmente sólido.
+La comida se descompone en glucosa (azúcar), que pasa a tu sangre. Ahora tu cuerpo necesita sacar ese azúcar de la sangre y meterlo en tus células, donde se quema para obtener energía. ✅ La evidencia más sólida.
 
 ## 2. El páncreas responde — La insulina
 
-Tu páncreas nota que el azúcar en la sangre está subiendo y libera insulina. La insulina les indica a las células que absorban esa glucosa, y sube y baja a la par del azúcar. ✅ Totalmente sólido. (En sentido estricto, esto ocurre sobre todo en el músculo y la grasa; el cerebro y el hígado absorben la mayor parte de su glucosa sin necesitar insulina (Arnold 2018).)
+Tu páncreas nota que el azúcar en la sangre está subiendo y libera insulina. La insulina les indica a las células que absorban esa glucosa, y sube y baja a la par del azúcar. ✅ La evidencia más sólida. (En sentido estricto, esto ocurre sobre todo en el músculo y la grasa; el cerebro y el hígado absorben la mayor parte de su glucosa sin necesitar insulina (Arnold 2018).)
 
 ## 3. Cuando funciona — Las células se alimentan y tú ni lo notas
 
-En un cuerpo sano, esto ocurre en silencio, todo el día, todos los días. El azúcar sube después de comer, la insulina responde, las células toman el azúcar que necesitan y ambos números vuelven a bajar. Sin síntomas, sin problema. ✅ Totalmente sólido.
+En un cuerpo sano, esto ocurre en silencio, todo el día, todos los días. El azúcar sube después de comer, la insulina responde, las células toman el azúcar que necesitan y ambos números vuelven a bajar. Sin síntomas, sin problema. ✅ La evidencia más sólida.
 
 ## 4. Empieza el problema — Las células responden menos
 
@@ -32,7 +32,7 @@ El combustible que las células del músculo y de la grasa no aceptan termina en
 
 ## 7. La grasa no se queda en el hígado — Cómo la acumula el cuerpo
 
-La insulina alta no es solo una señal de "deja entrar el azúcar": también es la señal más fuerte del cuerpo para "guarda grasa, no la quemes". En el tejido graso que todavía responde con normalidad, la insulina alta hace que las células grasas absorban grasa y la suelten menos para usarla como energía. ✅ Totalmente sólido. Pero conforme avanza la resistencia a la insulina, el propio tejido graso se vuelve resistente: suelta a la sangre más ácidos grasos de los que debería, y esos alimentan la grasa del hígado de la Parada 6 (Samuel 2016). 🟢 Evidencia sólida. Cuando la grasa más segura, la que está bajo la piel, ya no puede crecer, el exceso se desborda hacia los lugares menos saludables: alrededor de los órganos (grasa visceral) y dentro y alrededor del hígado. 🟢 Evidencia sólida para este patrón de desbordamiento; 🟡 en debate que la insulina alta, por sí sola, dirija la grasa hacia esos lugares (una postura de conferencistas como Bikman que va más allá de la evidencia).
+La insulina alta no es solo una señal de "deja entrar el azúcar": también es la señal más fuerte del cuerpo para "guarda grasa, no la quemes". En el tejido graso que todavía responde con normalidad, la insulina alta hace que las células grasas absorban grasa y la suelten menos para usarla como energía. ✅ La evidencia más sólida. Pero conforme avanza la resistencia a la insulina, el propio tejido graso se vuelve resistente: suelta a la sangre más ácidos grasos de los que debería, y esos alimentan la grasa del hígado de la Parada 6 (Samuel 2016). 🟢 Evidencia sólida. Cuando la grasa más segura, la que está bajo la piel, ya no puede crecer, el exceso se desborda hacia los lugares menos saludables: alrededor de los órganos (grasa visceral) y dentro y alrededor del hígado. 🟢 Evidencia sólida para este patrón de desbordamiento; 🟡 en debate que la insulina alta, por sí sola, dirija la grasa hacia esos lugares (una postura de conferencistas como Bikman que va más allá de la evidencia).
 
 Cuando el tejido graso crece más allá de lo que puede contener de forma saludable, empieza a comportarse como un órgano inflamado por derecho propio, liberando señales inflamatorias (citocinas) a la sangre. Esto es algo distinto del daño al hígado y al corazón que se describe abajo: no se trata solo de "demasiada grasa acumulada en algún lado", sino de tejido graso que produce por sí mismo una inflamación leve pero constante en todo el cuerpo. Esa inflamación, a su vez, hace que las células respondan todavía menos a la insulina, y así se cierra un círculo vicioso que empeora las Paradas 4–5 desde adentro; no es solo un efecto secundario. 🟢 Evidencia sólida (Hotamisligil 2006).
 
@@ -42,7 +42,7 @@ Esa misma grasa desviada eleva tus triglicéridos, baja tu colesterol HDL "bueno
 
 ## 9. La presión arterial también sube
 
-La insulina alta les indica a tus riñones que retengan más sal y agua, lo que aumenta el volumen total de líquido en tus vasos sanguíneos, como echarle más agua a una manguera (DeFronzo 1975). También se asocia con paredes de los vasos más rígidas. Dos efectos distintos, ambos empujando tu presión arterial hacia arriba al mismo tiempo. ✅ Totalmente sólido que la insulina hace que los riñones retengan sal; 🟢 evidencia sólida de que la resistencia a la insulina y la presión alta van de la mano. 🟡 En debate qué tanto la insulina alta por sí misma causa hipertensión a largo plazo: en la obesidad, las causas principales son la grasa que aprieta los riñones, un sistema de hormonas que regula la presión (renina-angiotensina-aldosterona) y un sistema nervioso de "alerta" demasiado acelerado, y la insulina alta es solo uno de varios factores (Hall 2015).
+La insulina alta les indica a tus riñones que retengan más sal y agua, lo que aumenta el volumen total de líquido en tus vasos sanguíneos, como echarle más agua a una manguera (DeFronzo 1975). También se asocia con paredes de los vasos más rígidas. Dos efectos distintos, ambos empujando tu presión arterial hacia arriba al mismo tiempo. ✅ La evidencia más sólida: la insulina hace que los riñones retengan sal; 🟢 evidencia sólida de que la resistencia a la insulina y la presión alta van de la mano. 🟡 En debate qué tanto la insulina alta por sí misma causa hipertensión a largo plazo: en la obesidad, las causas principales son la grasa que aprieta los riñones, un sistema de hormonas que regula la presión (renina-angiotensina-aldosterona) y un sistema nervioso de "alerta" demasiado acelerado, y la insulina alta es solo uno de varios factores (Hall 2015).
 
 ## 10. La parada más grave — El cerebro
 

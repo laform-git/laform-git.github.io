@@ -48,7 +48,7 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 ### Almidón (cientos a miles de unidades de glucosa)
 
 - Es la reserva de energía de las plantas. Viene en dos formas: **amilosa** (una cadena recta, que se digiere más despacio) y **amilopectina** (una cadena con muchas ramas, y cada punta es un lugar donde las enzimas pueden cortar → se digiere más rápido). ✅
-- El **almidón resistente** escapa a la digestión del intestino delgado y alimenta a las bacterias del colon. Cocer y luego enfriar la papa, el arroz o la pasta lo aumenta (a esto se le llama retrogradación). ✅ El mecanismo es sólido; el beneficio sobre la glucosa es modesto. 🟡
+- El **almidón resistente** escapa a la digestión del intestino delgado y alimenta a las bacterias del colon. Cocer y luego enfriar la papa, el arroz o la pasta lo aumenta (a esto se le llama retrogradación). ✅ La evidencia del mecanismo es sólida; el beneficio sobre la glucosa es modesto. 🟡
 
 ### Glucógeno: los carbohidratos que guardamos
 

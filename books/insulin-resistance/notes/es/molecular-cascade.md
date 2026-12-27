@@ -41,7 +41,7 @@ En la resistencia a la insulina el receptor suele funcionar. La falla está en l
 ### Paso 2 — El receptor se activa a sí mismo (autofosforilación)
 
 - Las dos partes de adentro se ponen etiquetas de fosfato la una a la otra, en unos puntos llamados tirosinas.
-- ✅ Sólido como roca: es como lo explica cualquier libro de texto.
+- ✅ La evidencia más sólida: es como lo explica cualquier libro de texto.
 
 ### Paso 3 — Entra IRS-1 (el primer relevo)
 
@@ -61,7 +61,7 @@ En la resistencia a la insulina el receptor suele funcionar. La falla está en l
 - PIP3 atrae a PDK1 y a Akt hacia la pared de la célula.
 - PDK1 le pone a Akt una etiqueta en un punto (Thr308) y mTORC2 otra en otro punto (Ser473).
 - Hacen falta las dos etiquetas para que Akt quede totalmente activo.
-- ✅ Sólido como roca: las dos etiquetas son de libro de texto (que mTORC2 pone la de Ser473 lo mostró Sarbassov 2005).
+- ✅ La evidencia más sólida: las dos etiquetas son de libro de texto (que mTORC2 pone la de Ser473 lo mostró Sarbassov 2005).
 
 ### Paso 6 — Akt produce 4 efectos a la vez
 
@@ -69,23 +69,23 @@ En la resistencia a la insulina el receptor suele funcionar. La falla está en l
 
 - Akt apaga el freno AS160.
 - Las vesículas con GLUT4 suben a la superficie de la célula y el azúcar entra.
-- ✅ Sólido como roca.
+- ✅ La evidencia más sólida.
 
 **Efecto 2 — Se guarda azúcar como reserva**
 
 - Akt bloquea a GSK3 → la célula guarda azúcar como glucógeno más rápido.
-- ✅ Sólido como roca.
+- ✅ La evidencia más sólida.
 
 **Efecto 3 — El hígado deja de fabricar azúcar**
 
 - Akt saca a FOXO1 del núcleo → se silencian los genes que fabrican azúcar (PEPCK y G6Pasa).
-- ✅ Sólido como roca.
+- ✅ La evidencia más sólida.
 - En el cuerpo entero, buena parte de este freno rápido al azúcar del hígado es indirecto: la insulina frena la salida de grasa de las células de grasa y frena al glucagón (la hormona que sube el azúcar). No es solo esta señal directa dentro del hígado. 🟢 (Petersen & Shulman 2018)
 
 **Efecto 4 — Se fabrica grasa y proteína**
 
 - Akt activa a mTORC1 y a SREBP-1c → la célula pasa a modo guardar y construir.
-- ✅ Sólido como roca: en condiciones normales, Akt → mTORC1 → SREBP-1c pone a fabricar grasa.
+- ✅ La evidencia más sólida: en condiciones normales, Akt → mTORC1 → SREBP-1c pone a fabricar grasa.
 - Esta rama sigue funcionando en parte aunque haya resistencia a la insulina: la resistencia frena la entrada de azúcar Y al mismo tiempo sigue empujando a guardar grasa.
 - 🟢 Esto está bien documentado y se llama "resistencia selectiva del hígado a la insulina": azúcar alta y triglicéridos altos al mismo tiempo (Brown & Goldstein 2008). 🟡 La causa se discute. Una idea es que la rama de SREBP-1c sigue escuchando a la insulina. Otra es que lo que hace fabricar grasa al hígado es el exceso de materia prima (azúcar que el músculo resistente no absorbió, más grasa que llega a la sangre), en buena parte sin depender de la insulina (Petersen 2007; Petersen & Shulman 2018).
 

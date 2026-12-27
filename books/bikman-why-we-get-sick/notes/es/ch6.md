@@ -1,163 +1,108 @@
 # Bikman — Por qué enfermamos, Cap. 6: Dominar el control de la insulina (Final)
+*El plan práctico: qué cambiar primero, qué puede esperar y qué números seguir.*
 
-*Esta clase de cierre presenta los cuatro pilares de la alimentación en el orden correcto, lo que se puede hacer con el calor y el frío, y metas concretas en números, como "tarea", para revertir la resistencia a la insulina.*
+*Fuente: Dr. Benjamin Bikman, curso "Why We Get Sick" de Peterson Academy, clase 6 y preguntas. Las revisiones de evidencia se añadieron para estas notas.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" ("Por qué nos enfermamos"), Clase 6 + preguntas y respuestas (clase final, transcripción). Con esto se cierra la historia de seis capítulos: qué es la resistencia a la insulina (Cap.1–2), por qué importa (Cap.3–4) y ahora cómo ponerlo todo en práctica (Cap.5–6).*
+**En resumen:** la regla principal de Bikman tiene que ver con el orden. Primero bajar la insulina, eligiendo carbohidratos enteros, comiendo suficiente proteína y sin evitar las grasas naturales. Solo después, si todavía hace falta, comer menos o ayunar. Empezar por el hambre es una lucha que el hambre suele ganar. La clase también trata los horarios de comida, el calor y el frío, sus metas para los análisis y una manera en que se puede diagnosticar mal a quien come pocos carbohidratos. Sus metas son más estrictas que los rangos habituales.
 
-**En resumen:** esta última clase da el plan práctico de Bikman en cuatro pilares de la comida: controlar los carbohidratos, darle prioridad a la proteína, no tenerle miedo a la grasa natural y fijarse en el horario de las comidas. Insiste en el orden: primero bajar la insulina y después, si hace falta, comer menos. También habla del calor (sauna) y del frío, y da metas en números para los análisis. Algunas de esas metas son más estrictas que los rangos normales, y la revisión de fuentes lo señala. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
 
-**Palabras de esta nota:**
-- **OMS**: Organización Mundial de la Salud
-- **GLP-1**: hormona del intestino que baja el apetito y el azúcar; también un tipo de medicamento (como la semaglutida)
-- **HOMA-IR**: puntaje calculado con el azúcar y la insulina en ayunas para estimar la resistencia a la insulina
-- **TG**: triglicéridos, la grasa principal de la sangre
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **CAC**: puntaje de calcio coronario, un estudio del corazón que busca placa endurecida
-- **SGLT2**: bomba del riñón que regresa el azúcar a la sangre; también un tipo de medicamento para la diabetes que la bloquea
-- **SOP**: síndrome de ovario poliquístico, un trastorno hormonal en mujeres
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
-- **TZD**: tiazolidinedionas, un tipo de medicamento para la diabetes
+*Quien toma medicamentos para la diabetes o la presión debe hablar con un médico antes de reducir los carbohidratos o ayunar. Puede ser necesario ajustar las dosis, y una baja de azúcar puede ser peligrosa.*
 
-## Por qué importa
+## Por qué importa el orden
+"Comer menos y hacer más ejercicio" es, observa Bikman, una excelente manera de llegar con mucha hambre a una comida abundante. Cuando eso va primero, con la insulina todavía alta y la grasa guardada poco disponible, la mayoría no puede sostenerlo.
 
-Este es el verdadero capítulo del "cómo". Da los cuatro pilares de la alimentación en un orden concreto y pensado, lo que se puede hacer con el calor y el frío, y metas concretas en números, como "tarea", que por fin le dan objetivos claros a todo lo que se construyó en los cinco capítulos anteriores.
+Él invierte la secuencia. Primero se cambia el tipo de carbohidrato, para que baje la insulina y la grasa guardada quede disponible. Cuando el apetito se ha calmado, se reduce la energía si aún hace falta, de preferencia alargando las horas sin comer. Desde esta perspectiva, un estancamiento es el momento de añadir el siguiente paso. No significa que la dieta haya fallado.
 
-## La idea que ordena todo: qué va primero
+## 1. Elegir bien los carbohidratos
+- **Preferir verduras y fruta enteras** al pan, el cereal y el arroz.
+- **Comer la fruta entera.** Hacerla jugo o licuarla quita o altera la fibra que retrasa la absorción.
+- **Dejar los carbohidratos para el final.** En un estudio pequeño con adultos con diabetes tipo 2, comer primero las verduras y la proteína redujo claramente la glucosa y la insulina después de la misma comida. 🟢 (Shukla 2015) El 50% que menciona la clase depende del momento en que se mide. 🟡
+- **El vinagre** con la comida reduce el aumento de la glucosa y la insulina. 🟢 (Shishehbor 2017)
+- **Los alimentos fermentados** tienen menos azúcar, porque las bacterias ya consumieron una parte.
+- **Los endulzantes.** La alulosa, la stevia y la fruta del monje tienen poco o ningún efecto en la insulina; algunos polialcoholes, uno moderado. La stevia en sobres puede contener dextrosa, que es glucosa. Más en [Cada azúcar y endulzante](../sugars-and-carbs/#es/sweeteners).
 
-**La crítica central de Bikman a 60 años de consejos de alimentación de siempre:** "come menos y haz más ejercicio" como *primer* paso es, literalmente, la receta perfecta para tener la mayor hambre posible antes de una comida grande; él lo explica con el ejemplo de un bufé. Hacer esto *primero* (en vez de bajar primero la insulina) arma una pelea contra el hambre que, en un mundo donde sobra la comida, el hambre va a terminar ganando.
+**¿Son esenciales los carbohidratos?** Bikman dice que no, y el Instituto de Medicina de Estados Unidos reconoció que el mínimo compatible con la vida parece ser cero cuando hay suficiente proteína y grasa. El mismo informe recomienda 130 g al día, según lo que usa el cerebro. 🟢 (IOM 2005) El cuerpo necesita glucosa en la sangre, y puede fabricarla.
 
-**El orden correcto:** primero bajar la insulina (cuidando la *calidad* de los carbohidratos, no solo comiendo menos) → así se suelta la grasa guardada del propio cuerpo para usarla como combustible → *después*, si todavía hace falta, comer menos a propósito (de preferencia con ayuno intermitente) cuando el cuerpo ya se acostumbró a quemar grasa y de verdad hay menos hambre. Esta es la respuesta de Bikman a la pregunta sobre el estancamiento en las preguntas y respuestas, más abajo: no es que la dieta baja en carbohidratos "deje de funcionar", sino que justo ese es el momento de agregar el ayuno, no de dejar el plan.
+**Sobre la fibra va demasiado lejos.** La descarta como innecesaria. En los estudios reunidos, quienes comían más fibra tuvieron entre 15 y 30% menos muertes, enfermedad del corazón, derrames, diabetes tipo 2 y cáncer de intestino que quienes comían menos. 🟢 (Reynolds 2019)
 
-## Frases clave y datos para recordar (Clase 6)
+## 2. Dar prioridad a la proteína
+Bikman recomienda cerca de 1.5 g por kilo de peso ideal. El mínimo oficial es 0.8; los grupos de expertos aconsejan de 1.0 a 1.2 en adultos mayores sanos, y más durante una enfermedad. 🟢 (Bauer 2013) Las personas con enfermedad del riñón necesitan una indicación individual.
 
-- **"El hambre siempre gana."** — dicho casi como una ley de la conducta humana en un mundo donde sobra la comida; la razón principal para bajar la insulina antes de comer menos.
-- **"Si Dios hubiera querido que nos bebiéramos una manzana, la manzana habría salido del árbol en forma de raspado."** — el argumento de Bikman contra hacer jugos o licuados con la fruta entera.
-- **"Así es como Dios quiso que fueran. En nuestra soberbia, los hemos separado."** — sobre comer la proteína y la grasa juntas en vez de separadas (por ejemplo, proteína en polvo sin grasa, sola).
-- **"No existe un carbohidrato esencial"** — repetido del Cap.2, ahora apoyado claramente en una declaración de la Academia Nacional de Ciencias de que lo mínimo de carbohidratos en la dieta es cero. 🟢 El Instituto de Medicina escribió que lo mínimo compatible con la vida "parece ser cero" si se comen suficientes proteínas y grasas, pero aun así recomendó comer 130 g al día, con base en lo que usa en promedio el cerebro de azúcar (IOM 2005).
-- **"Sí necesitamos azúcar en la sangre. No necesitamos carbohidratos en la dieta."** — la diferencia clave que Bikman insiste en que la gente deje de confundir.
-- **Bastan 8 horas sin carbohidratos para perder la "primera ola" de insulina** — lo que explica por qué alguien que come bajo en carbohidratos puede "reprobar" por un rato una curva de tolerancia a la glucosa (PTOG) aunque responda mejor a la insulina, no peor. 🟡 La cifra de 8 horas y lo de la primera ola no están verificados; ver la revisión de la evidencia en la sección de preguntas y respuestas (OMS 1999).
-- **Sesiones de sauna de 12 minutos, cuatro veces, bajaron el cortisol 30%.** 🟡 No verificado.
-- **Fuera lo que fuera el maná para los israelitas, "no era fibra"** — Bikman rechaza de golpe que la fibra sea un nutriente esencial (preguntas y respuestas). 🟢 Revisión de la evidencia: en análisis que juntan estudios, quienes comían más fibra tenían entre 15 y 30% menos muertes, enfermedades del corazón, embolias, diabetes tipo 2 y cáncer de colon que quienes comían menos (Reynolds 2019).
+**La necesidad aumenta con la edad.** El músculo de más edad responde menos a la misma cantidad de proteína, así que una persona de 65 años necesita más que una de 25 para obtener el mismo efecto. 🟢 (Bauer 2013)
 
-## Los cuatro pilares, en detalle
+**Los alimentos enteros funcionan mejor que los aislados.** Después del ejercicio de fuerza, los huevos enteros estimularon más la formación de músculo que las claras con igual proteína. 🟡 (van Vliet 2017) Bikman dice que la grasa duplica el efecto, cifra que no se verificó. Prefiere la proteína animal y, entre las vegetales, las fermentadas.
 
-**1. Controlar los carbohidratos**
+## 3. No evitar la grasa natural
+La grasa de la carne, los lácteos, el pescado, las aceitunas, el aguacate y el coco tiene poco efecto en la insulina y hace que la comida satisfaga. Su objeción es a los aceites refinados de semillas. Como se vio en la clase 2, los estudios en personas no la respaldan con tanta fuerza como él la presenta.
 
-- No es "cero carbohidratos": se trata de preferir frutas y verduras **enteras** (con su fibra completa) en vez de granos, pan, cereal y arroz, que suben mucho más la insulina
-- **Nunca hacer jugos ni licuados** — quitarle la fibra a la fruta quita el freno natural que hace que el azúcar y el almidón lleguen despacio a la sangre
-- **El orden en que comes importa, aunque sea la misma comida:** en un estudio citado, comer la proteína y la grasa *antes* que los carbohidratos (en vez de los carbohidratos primero) bajó **50%** la subida de azúcar con *la misma* comida — algo de verdad gratis, que no cuesta nada. 🟢 En un estudio pequeño en adultos con diabetes tipo 2, comer las verduras y la proteína antes que los carbohidratos bajó claramente el azúcar y la insulina después de comer (Shukla 2015); 🟡 cuánto baja depende del momento en que se mida
-- **Fermentar como herramienta para bajar carbohidratos:** las bacterias se comen los almidones y azúcares de los alimentos fermentados (lácteos, verduras) sin tocar la proteína ni la grasa; además fabrican grasas de cadena corta que hacen bien
-- **Vinagre de manzana (ácido acético, una grasa de cadena corta de 2 carbonos):** baja la subida de azúcar porque cambia cómo se digieren el almidón y el azúcar *y* hace que el músculo tome el azúcar más rápido; Bikman lo señala como uno de los "trucos" con evidencia que más se pasan por alto. 🟢 Un análisis que juntó estudios encontró que el vinagre bajó el azúcar y la insulina después de comer (Shishehbor 2017)
-- **Endulzantes, en orden:** los polialcoholes (xilitol, eritritol, etc.: endulzantes que se parecen químicamente al azúcar y al alcohol) suben algo la insulina, menos que el azúcar; la alulosa, el aspartame, la stevia y la fruta del monje casi no la suben — pero cuidado con el relleno de dextrosa (un azúcar) en los productos de stevia empaquetados, que puede quitarle el sentido a elegirla
+Añade que las grasas saturadas y monoinsaturadas elevan de 15 a 20 veces el GLP-1, la hormona intestinal que imitan los medicamentos nuevos. 🟡 La cifra no se verificó. En adultos sanos, el aceite de oliva elevó el GLP-1 más que la mantequilla (Thomsen 1999), y los aumentos naturales están muy por debajo de los niveles que alcanzan los medicamentos (Drucker 2017).
 
-**2. Darle prioridad a la proteína**
+## 4. Cuidar el horario
+**No comer entre comidas, sobre todo en la noche.** Tres comidas sin bocadillos le dan tiempo a la insulina para bajar.
 
-- Meta: **unos 1.5 g por kilo de peso** (usar el peso ideal si hay bastante sobrepeso). 🟡 Está por encima de lo recomendado de 0.8 g por kilo; un grupo de expertos recomienda de 1.0 a 1.2 g por kilo al día para adultos mayores sanos, y más si hay enfermedad (Bauer 2013)
-- Se necesita **más proteína con la edad** — con los años, al cuerpo le cuesta más convertir la proteína que se come en músculo y hueso; o sea, una persona de 65 años necesita *más* proteína que una de 25 para lograr lo mismo, no menos. 🟢 La "resistencia anabólica" en la vejez (el músculo responde menos a la proteína) está bien documentada (Bauer 2013).
-- Proteína animal > cualquier proteína vegetal, incluida la soya (la mejor opción vegetal) — porque tiene todos los aminoácidos completos y no trae "antinutrientes" (ácido fítico, taninos, inhibidores de tripsina)
-- **Las proteínas vegetales fermentadas son una excepción real** — fermentarlas baja los antinutrientes y los metales pesados (un análisis independiente citado encontró que las proteínas vegetales en polvo eran las más contaminadas con plomo y arsénico — 🟡 no se encontró el análisis; no verificado)
-- **Comer la proteína CON grasa, no sola:** una proporción de 1 a 1 entre proteína y grasa (como un huevo entero) hace **más o menos el doble** de músculo que la proteína sola, en los estudios en personas citados. 🟡 Revisión de la evidencia: después de ejercicio de fuerza, el huevo entero hizo fabricar más proteína de músculo que las claras con la misma cantidad de proteína (van Vliet 2017); lo de "el doble" no está verificado. Algo parecido en la historia: el "hambre de conejo" de los primeros exploradores que solo comían carne muy magra — diarrea fuerte porque no podían digerir bien la proteína sin grasa, por cómo funcionan los ácidos de la bilis. 🟡 Lo de los ácidos de la bilis no está verificado; la "intoxicación por proteína" se suele explicar porque el hígado tiene un límite para sacar el nitrógeno de la proteína.
+**Una cena temprana importa más que saltarse el desayuno.** Bikman recomienda un desayuno sustancioso, una comida moderada y una cena pequeña. En un ensayo de cuatro semanas, un desayuno grande redujo el hambre, aunque la pérdida de peso y el gasto de energía fueron iguales que con una cena grande (Ruddick-Collins 2022). Un ensayo anterior encontró más pérdida de peso con el desayuno grande (Jakubowicz 2013). 🟡 Hay además una razón metabólica directa: la insulina funciona peor al final del día, y una cena tardía altera la noche que sigue. Ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b/una-noche-dos-golpes).
 
-**3. No tenerle miedo a la grasa**
+**El ayuno va al final y es opcional.** Los esquemas comunes son una ventana de seis horas para comer, una comida al día, días alternos, o dos días por semana de unas 500 a 650 kcal (Harvie 2011). Ninguno conviene durante el embarazo, con bajo peso o a quien haya tenido un trastorno alimentario.
 
-- Las grasas naturales (grasas animales, grasas de frutas como coco, aguacate y oliva) están bien y tienen los tres tipos de grasa (saturada, mono y poliinsaturada) con poca poliinsaturada de forma natural — la preocupación es con los *aceites de semillas refinados*, no con la grasa en general, como en los Cap.2–3
-- **Detalle nuevo de este capítulo:** las grasas saturadas y monoinsaturadas hacen soltar entre 15 y 20 veces más **GLP-1** que el nivel de base; la grasa poliinsaturada sola, cuando mucho, la mitad o un tercio de eso. Una razón directa, que no se había visto, de por qué las grasas naturales ayudan a la misma hormona (GLP-1) que imitan las medicinas del Cap.5: "no tenerle miedo a la grasa" no es solo evitar daño, sino ayudar activamente a un camino que mejora la respuesta a la insulina. 🟡 Revisión de la evidencia: la cifra de 15 a 20 veces no está verificada. En adultos sanos, una comida con aceite de oliva (monoinsaturado) subió más el GLP-1 que una con mantequilla (saturada) (Thomsen 1999), y las subidas naturales de GLP-1 después de comer son mucho menores que las que dan las medicinas (Drucker 2017).
+## Calor y frío
+**El sauna.** En hombres finlandeses, el uso frecuente se asoció con menor mortalidad cardiovascular y total durante unos 20 años. 🟡 (Laukkanen 2015) Bikman sugiere el calor para quienes no pueden hacer ejercicio. También informa que cuatro sesiones de 12 minutos bajaron 30% el cortisol, lo cual no se verificó. 🟡 Se equivoca al decir que sudar quema calorías como correr: la evaporación se lleva calor que viene sobre todo del cuarto. 🔴
 
-**4. Fijarse en el reloj (comer menos: al final, y si se quiere)**
+**El frío.** Al tiritar, casi todos los músculos piden combustible, y el frío activa la grasa parda. En su laboratorio, las cetonas elevaron unas tres veces el gasto de energía de la grasa blanca, de forma parecida al frío, mientras que la insulina apagó la grasa parda. 🔴 Datos de su propio grupo, sin verificar. Las personas con enfermedad del corazón deben consultar a un médico antes de probar cualquiera de los dos extremos.
 
-- Lo mínimo: quitar las botanas, sobre todo las de la noche — así se forman, en la práctica, "miniayunos" entre tres comidas completas
-- **Ayunar saltándose el desayuno o saltándose la cena — no es lo mismo, según los estudios citados:** saltarse el desayuno (comer solo comida y cena) da más hambre y más fabricación de grasa al día siguiente; saltarse la cena (desayuno y comida normales, sin cena o con muy poca) da más llenura al día siguiente. 🟡 Revisión de la evidencia: en un estudio de 4 semanas en el que cada persona probó las dos formas, un desayuno grande bajó el hambre, pero no cambió la energía quemada ni el peso perdido comparado con una cena grande (Ruddick-Collins 2022); un estudio anterior encontró más pérdida de peso con un desayuno grande (Jakubowicz 2013).
-- **"Desayuna como rey, come como príncipe y cena como mendigo"** — el resumen de Bikman, que reconoce que es más difícil en la vida social (la cena en familia), pero mejor para el metabolismo
-- **Confirmación con las mismas calorías:** aun con las mismas calorías en total, comer temprano una dieta baja en grasa y alta en carbohidratos dio bastante más hambre a lo largo del día que una versión baja en carbohidratos — lo mismo que el estudio con las mismas calorías del Cap.5, ahora reforzado para el horario de las comidas
-- **Formas de ayuno mencionadas:** 18:6 (18 horas de ayuno y 6 horas para comer), OMAD (una comida al día), 1:1 (ayuno de 24 horas un día sí y un día no) o 5:2 (5 días comiendo normal y 2 días a la semana comiendo muy poco, unas 500 a 650 calorías — no ayunos de 48 horas) (Harvie 2011) — solo se nombran, no se comparan a fondo en esta parte de la transcripción
-
-## Calor y frío: los dos funcionan
-
-**Calor (sauna, baño caliente):**
-
-- Mejora la circulación de la sangre casi como el ejercicio, según los estudios citados — se sugiere claramente como sustituto del ejercicio para personas en silla de ruedas o que no pueden levantarse de la cama. 🟡 En hombres de Finlandia, ir seguido a la sauna se relacionó con menos muertes del corazón y por cualquier causa en unos 20 años (Laukkanen 2015); estudio de observación
-- **Sudar cuesta energía:** más o menos media caloría por unas cuantas gotas de sudor; una sesión en la que se sudan unos 500 g cuesta unas 300 calorías — parecido a correr unas cuantas millas. 🔴 Revisión de la evidencia: evaporar 500 g de sudor se lleva unas 290 calorías de calor, pero en la sauna ese calor viene sobre todo del ambiente, no de quemar combustible de más; fabricar el sudor gasta poca energía, así que una sesión de sauna no quema calorías como correr
-- **Baja el cortisol:** cuatro sesiones de sauna de 12 minutos bajaron el cortisol 30% — baja directamente una de las tres causas principales de resistencia a la insulina del Cap.1 (el estrés). 🟡 No verificado
-
-**Frío (tiritar, meterse en agua fría):**
-
-- Al tiritar se usan casi todos los músculos a la vez (a diferencia del ejercicio, que suele usar solo algunos) — sube la necesidad de combustible en todo el cuerpo y baja el azúcar y la insulina
-- Activa directamente la grasa parda (lo visto en los Cap.2–4) — quema grasa y azúcar justo para hacer calor
-- Puede hacer que la grasa blanca de debajo de la piel se vuelva "beige", y que queme más energía, acercándose (sin llegar) a la grasa parda
-
-**Hallazgo del propio laboratorio de Bikman: lo que hacen la insulina y las cetonas en la grasa parda y en la blanca:**
-
-- **La insulina hace que la grasa parda se porte más como grasa blanca** — frena lo mucho que quema normalmente, de acuerdo con la orden general de la insulina de "deja de gastar energía"
-- **Las cetonas hacen que la grasa blanca se porte más como grasa parda** — en las muestras de grasa de personas del propio Bikman, estar en cetosis, por sí solo, hizo que la grasa blanca (del abdomen) quemara cerca de 3 veces más, algo parecido a meterse completo en agua fría. **Un hallazgo de verdad práctico: para quien no quiera meterse en agua fría, llegar a la cetosis activa la grasa blanca más o menos igual.** 🔴 Datos del propio laboratorio del profesor; no los verificó nadie más.
-
-## La tarea: metas concretas en números (como lo dice el propio Bikman)
-
-| Marcador | Meta | Nota |
+## Los números que conviene seguir
+| Marcador | Meta de Bikman | Comentario |
 | --- | --- | --- |
-| Insulina en ayunas | **unos 6 µUI/mL** o menos |  |
-| HOMA-IR | **unos 1.5**, ajustado por origen étnico (más cerca de 1 o de 2 en algunos grupos) |  |
-| Índice de resistencia a la insulina de la grasa (Adipose-IR) | Hombres menos de 5, mujeres menos de 8 | Necesita medir ácidos grasos libres (AGL/NEFA, la grasa suelta en la sangre) en ayunas — no viene en los análisis normales |
-| Relación TG/HDL | **unos 1.5**, ajustada por origen étnico |  |
-| Puntaje de calcio coronario (CAC: una tomografía que cuenta el calcio en las arterias del corazón) | **unos 0** | Lo que recomienda Bikman claramente: hacerlo *antes* de empezar una medicina para el colesterol, para saber si de verdad hay placa |
-| Cetonas en la mañana (aparato con piquete en el dedo) | **3 mmol/L o más** (milimoles por litro), varias mañanas a la semana | Si no se logra en una semana de controlar la cena y las botanas, seguramente la insulina sigue muy alta |
+| Insulina en ayunas | Unos 6 µIU/mL o menos | No existe un límite estándar |
+| HOMA-IR | Cerca de 1.5 | Varía según el laboratorio y el origen étnico |
+| Índice adiposo | Menos de 5 en hombres, menos de 8 en mujeres | Requiere medir ácidos grasos libres; sin validación clínica |
+| Triglicéridos ÷ HDL | Cerca de 1.5 | Menos confiable en personas de origen africano |
+| Calcio coronario | Cerca de 0 | Conviene hablarlo antes de empezar una estatina |
+| Cetonas en la mañana | 3 mmol/L o más, varios días por semana | Más alto de lo que la mayoría necesita |
 
-Esta tabla te da un tablero de números de verdad completo.
+🟡 Son ideales, no límites de diagnóstico. La cetosis nutricional suele describirse desde unos 0.5 mmol/L, así que la última meta es alta; exige supervisión médica en la diabetes tipo 1 y en quien toma un inhibidor de SGLT2. Las guías de Estados Unidos apoyan el estudio de calcio coronario para orientar la decisión sobre estatinas en adultos de riesgo intermedio (Grundy 2019).
 
-🟡 Revisión de la evidencia sobre la tabla: son las metas ideales de Bikman, más estrictas que los rangos normales de laboratorio (ver las revisiones del Cap.5). Una meta de cetonas en la mañana de 3 mmol/L o más es alta — normalmente se habla de cetosis por la dieta desde unos 0.5 mmol/L — y quien toma inhibidores de SGLT2 o tiene diabetes tipo 1 necesita supervisión médica para buscar cetonas. Las guías de EE. UU. apoyan el puntaje de calcio coronario (CAC) para ayudar a decidir si usar estatinas en adultos con riesgo intermedio (Grundy 2019).
+## Una prueba que puede engañar
+Una persona que come muy pocos carbohidratos puede "reprobar" una prueba de tolerancia a la glucosa y ser bastante sensible a la insulina. El páncreas, por falta de costumbre, libera despacio su primera descarga de insulina. Bikman sugiere comer algo de carbohidrato unas seis horas antes. La preparación estándar es más larga: al menos 150 g al día durante tres días, y de 30 a 50 g la noche anterior. 🟡 (WHO 1999) Conviene informar al médico sobre la dieta antes de la prueba.
 
-## Lo más importante de las preguntas y respuestas: varias cierran directamente temas abiertos de capítulos anteriores
+## De las preguntas
+- **La dieta carnívora.** Bikman reconoce que no hay ensayos rigurosos. Los testimonios le parecen convincentes; no constituyen evidencia.
+- **El origen étnico.** Duda de que algunas poblaciones estén adaptadas a dietas altas en carbohidratos, ya que la resistencia a la insulina es común en varias de ellas. Lo ofrece como razonamiento, sin datos de ensayos.
+- **Las sensibilidades a alimentos** podrían empeorar la resistencia por medio de la inflamación. Es razonable, pero no se verificó. 🔴
+- **Las primeras señales en el cerebro.** Se ha medido un menor uso de glucosa en mujeres de veintitantos años con SOP. 🟢 (Castellano 2015) Ese estudio de imagen es una herramienta de investigación; los marcadores comunes de insulina son el sustituto disponible.
 
-**Dieta carnívora:** Bikman lo dice claro: **no hay estudios clínicos serios publicados**. Su apoyo se basa en casos sueltos, aunque le convence lo que se repite en esos casos (la psoriasis, la presión alta y los problemas de fertilidad mejoran rápido). La presenta como una forma de comer válida y completa (sobre todo la carne de res, borrego y otros rumiantes), pero señala que el verdadero límite es si se puede mantener en la vida social y familiar, no si da todos los nutrientes. En esa misma respuesta rechaza claramente que la fibra sea un nutriente esencial. 🟢 Comer fibra se relaciona siempre con mejor salud (Reynolds 2019).
+## Por dónde empezar
+1. Quitar las bebidas endulzadas y la comida después de la cena.
+2. Cenar temprano, con la proteína y las verduras primero.
+3. Caminar después de cenar e interrumpir los periodos largos sentado.
+4. Proteger siete horas o más de sueño.
+5. Después de unas semanas, medir de nuevo: cintura, insulina en ayunas, triglicéridos y HDL.
 
-**La pregunta del "estancamiento" — resuelve directamente la sección de dieta del Cap.5:** que la báscula se detenga con la dieta baja en carbohidratos no quiere decir que la dieta "dejó de funcionar"; es la señal esperada para *agregar* el ayuno intermitente a un cuerpo que ya se acostumbró a quemar grasa, según la idea de qué va primero que se explicó arriba.
+El tercer y el cuarto paso vienen de [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance) y [El Costo de Dormir Mal](../perfect-sleep/#es/00b); la clase les dedica poco tiempo, y la evidencia que los respalda es sólida. 🟢
 
-**Origen étnico y respuesta a la dieta baja en carbohidratos:** Bikman dice que no hay estudios controlados que comparen dietas bajas en carbohidratos entre orígenes étnicos, pero rechaza directamente la idea de que "algunos grupos están adaptados a dietas altas en carbohidratos", y señala que las culturas que *más* dependen de los carbohidratos (Asia, Medio Oriente) tienen las tasas *más altas*, no las más bajas, de resistencia a la insulina del mundo — lo contrario de lo que esperaría la idea de "estar bien adaptados". Lo marca claramente como una suposición razonada suya, no como evidencia directa de estudios.
+## Preguntas para aprender
 
-**Por qué quien come bajo en carbohidratos puede "reprobar" una curva de tolerancia a la glucosa — de verdad importante, evita un error real al leer el resultado:**
+**1. A una persona que come pocos carbohidratos le van a hacer una prueba de tolerancia a la glucosa. ¿Cuál es la mejor preparación?**
 
-- La insulina sale en dos olas: la **primera ola** (insulina ya "empacada" que las células beta sueltan de inmediato) y la **segunda ola** (insulina recién fabricada)
-- Bastan **8 horas** sin carbohidratos para que las células beta bajen su reserva de la primera ola, porque no la necesitan. 🟡 Revisión de la evidencia: la cifra de 8 horas y este mecanismo no están verificados, pero la trampa en la prueba es real: las instrucciones normales de la curva de tolerancia piden comer sin restricciones al menos los 3 días anteriores, con más de 150 g de carbohidratos al día (OMS 1999)
-- Resultado: quien come bajo en carbohidratos y de pronto recibe mucha azúcar soltará la insulina *más despacio* al principio — y eso parece resistencia a la insulina en una curva normal, aunque en general responda **mejor** a la insulina
-- **La solución práctica que da Bikman:** comer algunos carbohidratos en las 6 horas, más o menos, antes de una curva de tolerancia programada para "recordarles" a las células beta que tengan lista la insulina de la primera ola — de verdad útil y nada obvio para cualquiera a quien le hagan esta prueba mientras come bajo en carbohidratos. 🟡 La preparación normal es más larga: 150 g de carbohidratos al día o más durante 3 días, más una cena con 30 a 50 g de carbohidratos la noche anterior (OMS 1999)
+A. Ninguna; la dieta no afecta el resultado
+B. *Al menos 150 g de carbohidratos al día durante tres días, después de informar al médico sobre la dieta
+C. Un ayuno de 24 horas
 
-**Alergias a alimentos y resistencia a la insulina:** sí hay relación — la alergia o sensibilidad a un alimento enciende las defensas y las citocinas, que es justo la segunda causa principal del Cap.1 (la inflamación); comer una y otra vez el alimento que causa la reacción daría subidas repetidas de resistencia a la insulina cada vez que se come. 🔴 Tiene lógica por el camino de la inflamación, pero no está verificado.
+*Por qué B: de otro modo, una primera descarga lenta de insulina puede parecer resistencia.*
 
-**Lo más temprano que se puede detectar la resistencia a la insulina en el cerebro:** se ha medido que el cerebro toma menos azúcar desde los **20 a 30 años** (🟢 por ejemplo, en mujeres jóvenes con SOP — Castellano 2015), mucho antes de cualquier síntoma de memoria — pero esta prueba en concreto (una imagen directa del azúcar en el cerebro) sigue siendo una herramienta de investigación, no algo que se pueda pedir en la consulta. La alternativa práctica de Bikman: usar los marcadores normales de resistencia a la insulina como la mejor forma disponible hoy de estimar el riesgo en el cerebro, ya que la prueba directa no existe fuera de la investigación.
+**2. La pérdida de peso se detuvo después de dos meses con menos carbohidratos. ¿Qué haría Bikman?**
 
-## Correcciones clave para recordar
+A. Dejar la dieta, porque ya no funciona
+B. *Mantenerla y añadir un intervalo más largo sin comer, ahora que hay menos hambre
+C. Añadir bocadillos para reactivar el metabolismo
 
-- Pensar que si alguien que come bajo en carbohidratos reprueba una curva de tolerancia es porque se volvió resistente a la insulina: muchas veces es un efecto falso de que la primera ola de insulina se ajustó por comer menos carbohidratos, y se quita comiendo algunos carbohidratos poco antes de la prueba — una trampa real y nada obvia en los análisis.
-- Pensar que saltarse el desayuno es lo mismo, para el metabolismo, que saltarse la cena en el ayuno intermitente: los estudios citados muestran que NO es lo mismo — saltarse la cena es mejor para el metabolismo, aunque más difícil en la vida social. 🟡 Menos hambre, sí; más peso perdido no se ha demostrado siempre (Ruddick-Collins 2022).
-- Pensar que "come menos y haz más ejercicio" es un buen primer paso: como lo explica claramente Bikman, hacerlo antes de atender la insulina crea exactamente las condiciones para fracasar por el hambre.
-- Pensar que con la edad se necesita menos proteína: este capítulo dice lo contrario (🟢 va de acuerdo con lo que recomiendan los expertos para adultos mayores — Bauer 2013).
+*Por qué B: su orden es primero la insulina y después la energía. El estancamiento marca el paso de una a otra.*
 
-## Conclusión práctica
-
-Empieza por lo más sencillo: quita las botanas, sobre todo las de la noche, come la proteína y la verdura antes que los carbohidratos, y no hagas jugos con la fruta. Si te van a hacer una curva de tolerancia a la glucosa, avisa al médico si comes bajo en carbohidratos.
-
-## Preguntas para aprender (socráticas) — con opciones de respuesta
-
-**1. Si bastan 8 horas sin carbohidratos para causar un efecto falso y pasajero de "primera ola de insulina" en una curva de tolerancia a la glucosa, y te fueran a hacer esa prueba mientras comes bajo en carbohidratos, ¿qué sugeriría este capítulo hacer antes?**
-
-A. Nada — el resultado saldría bien sin importar lo que hayas comido en los últimos días
-B. *Comer algunos carbohidratos en las 6 horas, más o menos, antes de la prueba, como lo aconseja claramente Bikman — si no, el resultado podría parecer resistencia sin serlo, y solo mostraría que las células beta se ajustaron, no una verdadera resistencia a la insulina
-C. Ayunar 24 horas o más antes, para tener la insulina de base más baja y exacta
-
-*Por qué B: es una trampa concreta y real en los análisis, dicha directamente en las preguntas y respuestas.*
-
-**2. Con los datos de GLP-1 (la grasa saturada o monoinsaturada lo sube de 15 a 20 veces; la poliinsaturada, solo la mitad o un tercio de eso), ¿cómo cambia el argumento de "no tenerle miedo a la grasa", más allá de solo evitar el daño de los aceites de semillas?**
-
-A. No agrega nada a lo que ya se sabía sobre evitar los aceites de semillas
-B. *Cambia la forma de ver la grasa natural: ayuda activamente a un camino hormonal concreto y bueno (el GLP-1) — el mismo que imitan las medicinas del Cap.5 — en vez de solo "la grasa no es tan mala como se creía"
-C. Quiere decir que los aceites de semillas en realidad son mejores porque suben menos la hormona
-
-*Por qué B: es un detalle nuevo de este capítulo — pasa "no tenerle miedo a la grasa" de una idea de defensa (la grasa no es la mala) a una idea activa (la grasa está haciendo algo bueno).*
-
-**La idea para recordar: primero baja la insulina con lo que comes y cuándo lo comes; comer menos viene después y cuesta mucho menos.**
+**La idea para recordar: primero hay que bajar la insulina, y entonces comer menos se vuelve más fácil. Conviene empezar por lo que se bebe, por lo que se come en la noche y por cómo se duerme.**
 
 ---
 
-**Referencias:**
+**Referencias (títulos originales en inglés):**
 
 1. Institute of Medicine. Ingestas dietéticas de referencia de energía, carbohidratos, fibra, grasa, ácidos grasos, colesterol, proteínas y aminoácidos [*título original: Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids*]. Washington, DC: National Academies Press; 2005. [DOI (en inglés)](https://doi.org/10.17226/10490)
    - Afirma que el límite inferior de carbohidratos en la dieta aparentemente es cero, aunque fija una ingesta recomendada de 130 g/día.

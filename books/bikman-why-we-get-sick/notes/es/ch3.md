@@ -1,155 +1,80 @@
 # Bikman — Por qué enfermamos, Cap. 3: Resistencia a la insulina — Más allá de lo básico
+*Por qué la resistencia a la insulina pasa inadvertida, cómo se convierte en diabetes y qué le hace a la presión y al corazón.*
 
-*Esta clase explica por qué casi no se diagnostica la resistencia a la insulina en la consulta médica, sigue paso a paso, órgano por órgano, cómo la resistencia a la insulina se convierte en diabetes tipo 2, y cuestiona la idea común de que el colesterol LDL es lo que causa las enfermedades del corazón y la presión alta.*
+*Fuente: Dr. Benjamin Bikman, curso "Why We Get Sick" de Peterson Academy, clase 3. Las revisiones de evidencia se añadieron para estas notas.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Why We Get Sick" (Por qué enfermamos), Clase 3 (transcripción). Sigue de los Cap.1–2: este capítulo pasa de "qué es la resistencia a la insulina" a "qué enfermedades causa de verdad", empezando por la diabetes tipo 2 y las enfermedades del corazón.*
+**En resumen:** la medicina mide el azúcar en la sangre, pero la insulina cambia primero, muchas veces por años. Esta clase sigue la resistencia a medida que alcanza el músculo, el hígado y el páncreas, y explica tres maneras en que la insulina alta eleva la presión. También presenta el cuestionamiento de Bikman a la idea aceptada de que el colesterol LDL causa enfermedad del corazón. Es una posición minoritaria, y la evidencia más sólida está en su contra.
 
-**En resumen:** esta clase explica por qué casi nunca se detecta la resistencia a la insulina: desde siempre medimos el azúcar, que es fácil, y no la insulina. Luego muestra, órgano por órgano (músculo, hígado y páncreas), cómo la resistencia a la insulina se convierte en diabetes tipo 2. Después Bikman critica la idea común de que el colesterol LDL causa las enfermedades del corazón; esa es una postura de minoría, y la revisión de fuentes lo señala. Al final explica tres formas en que la insulina alta sube la presión. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
 
-**Palabras de esta nota:**
-- **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
-- **NHANES**: gran encuesta de salud y nutrición del gobierno de EE. UU.
-- **HOMA-IR**: puntaje calculado con el azúcar y la insulina en ayunas para estimar la resistencia a la insulina
-- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
-- **TG**: triglicéridos, la grasa principal de la sangre
-- **LDL-C**: el colesterol que va en las LDL
-- **ADN**: el código genético dentro de cada célula
-- **AHA**: Asociación Americana del Corazón
-- **HbA1c**: análisis que muestra el promedio de azúcar en sangre de unos tres meses
-- **MCT**: triglicéridos de cadena media, grasas que el hígado convierte rápido en cetonas
+## Por qué pasa inadvertida
+Una parte de la razón es histórica. *Diabetes* viene de una palabra griega que significa pasar a través, por la orina excesiva; *mellitus*, dulce como la miel, lo añadió Thomas Willis en el siglo XVII (Karamanou 2016). La enfermedad siempre se ha definido por el azúcar.
 
-## Por qué importa
+El resto es práctico. La glucosa se mide con una gota de sangre y un aparato barato. La insulina no se pudo medir hasta que Rosalyn Yalow y Solomon Berson desarrollaron el radioinmunoensayo en 1960 (Yalow 1960), trabajo que le valió a Yalow el Premio Nobel (Nobel 1977). La insulina en ayunas todavía no forma parte de la atención de rutina, y por eso la resistencia muchas veces no tiene nombre hasta que ya es diabetes.
 
-Los Cap.1–2 explicaron el mecanismo y la idea del límite personal de grasa. Este capítulo responde **por qué seguimos sin detectar la resistencia a la insulina en la consulta** (medimos lo que no es, por razones de historia y de técnica), Luego explica exactamente cómo la resistencia a la insulina se convierte en diabetes tipo 2, órgano por órgano. Y presenta una crítica detallada y con evidencia a la idea común de que el LDL causa las enfermedades del corazón.
+## De la resistencia a la diabetes
+**El músculo.** El músculo esquelético es el mayor consumidor de glucosa: cerca de 80% en las condiciones del clamp de insulina, la prueba de laboratorio más precisa, y una parte menor después de una comida normal (DeFronzo 2009). Cuando el músculo responde mal, la glucosa se queda en la sangre. También por eso importa tanto la inactividad: el tejido que debería retirar la glucosa está en reposo.
 
-## La idea central: por qué seguimos sin detectarla
+**El hígado.** La insulina le indica al hígado que guarde glucosa y deje de producirla. En un hígado resistente esa instrucción falla, mientras la fabricación de grasa sigue a toda marcha. El hígado, entonces, suelta azúcar y acumula grasa al mismo tiempo. 🟢 (Brown 2008)
 
-- **Razón histórica:** "Diabetes" quiere decir "pasar a través": se le puso ese nombre por orinar demasiado, y "mellitus" (dulce como la miel) se agregó mucho después, en el siglo XVII, cuando Thomas Willis describió el sabor dulce de la orina (Karamanou 2016); los médicos antiguos ya habían notado que la orina tenía azúcar. Desde la Antigüedad, la enfermedad se ha definido por el *azúcar*.
-- **Razón científica o técnica:** el azúcar es facilísimo de medir (una gota de sangre, un aparato barato y ahora parches que miden todo el día). La insulina no: hizo falta el **trabajo de Rosalyn Yalow, premiado con el Nobel**, sobre una técnica llamada radioinmunoanálisis (medir hormonas con anticuerpos y una pequeña marca radiactiva; con Solomon Berson, 1960; Nobel en 1977), para que se pudiera medir la insulina siquiera (Yalow 1960), y todavía hoy no se mide de rutina en la consulta.
-- **La consecuencia, que viene del Cap.1:** la insulina puede estar alta *décadas* antes de que el azúcar cambie, pero como siempre hemos buscado solo el azúcar y solo el azúcar es fácil de medir, la resistencia a la insulina pasa sin que nadie la note hasta que ya se convirtió en diabetes completa.
+**Las células alfa.** Estas células del páncreas producen glucagón, que eleva el azúcar. Normalmente la insulina las contiene. Cuando se vuelven resistentes, el glucagón sube y le ordena al hígado soltar todavía más glucosa. 🟢 (DeFronzo 2009)
 
-## Frases clave y datos para recordar (Clase 3)
+Cuando los tres han fallado y las células beta ya no pueden compensar, el resultado es la diabetes tipo 2.
 
-- **"No existe la diabetes tipo 2 sin resistencia a la insulina."** — repetido aquí con más fuerza todavía, como base de todo el capítulo.
-- **"La diabetes tipo 1 y la tipo 2... no deberían estar en la misma familia."** — una es una enfermedad de insulina de más; la otra, de insulina que falta; solo comparten el síntoma del azúcar. 🔴 Es una forma de verlo; la diabetes tipo 2 tiene tanto resistencia a la insulina como un páncreas que va fabricando cada vez peor la insulina (Kahn 2003).
-- **"Doble diabetes"** — algo real que va en aumento: personas con diabetes tipo 1 que desarrollan resistencia a la insulina como en la tipo 2 por su propia insulina inyectada, porque el consejo de "come lo que quieras, solo cúbrelo con insulina" lleva a inyectarse dosis altas todo el tiempo. 🟡 El término se usa en la literatura médica (Kietsiriroje 2019); también influyen subir de peso, la historia familiar y la forma de vivir, y se discute cuánto se debe a la propia insulina inyectada.
-- **"¿Por qué hay un camión de bomberos en una casa en llamas?"** — la comparación central de Bikman para preguntarse si el LDL causa que se tapen las arterias (aterosclerosis) o si solo está ahí respondiendo al problema (quizá a una infección).
-- **Las personas con el LDL más bajo tenían el mayor riesgo de Alzheimer, según los datos de Shanghái citados.** — presentado como lo contrario de la idea de que "menos colesterol siempre es mejor". 🟡 No verificado: no se pudo encontrar el estudio de Shanghái.
-- **El Sydney Diet Heart Study y el Minnesota Coronary Experiment se quedaron sin publicar durante décadas** porque cambiar la grasa saturada por aceites de semillas *subió* las muertes por cualquier causa; se descubrió solo cuando unos investigadores revisaron cajas en el sótano de un científico. 🟡 Revisión de la evidencia: los dos estudios se publicaron incompletos; no está demostrado que se escondieran a propósito. Sydney encontró más muertes por cualquier causa en el grupo de aceite de cártamo (Ramsden 2013); Minnesota no encontró menos muertes (Ramsden 2016); ver detalles más abajo.
-- **"Puedes comer toda la sal que quieras", si tu insulina funciona bien.** El estudio nacional que dividió a la gente en cuatro grupos según la sal no encontró ningún efecto sobre las muertes en personas de peso normal (con buena respuesta a la insulina), pero sí un efecto fuerte en personas con sobrepeso (con resistencia a la insulina) comiendo la misma sal. 🟢 Coincide con el seguimiento de la encuesta NHANES I (He 1999); estudio de observación.
-- **Comer muy poca sal puede DAR más resistencia a la insulina** — lo contrario de la idea de que poca sal siempre protege. 🟡 Una dieta baja en sal por 7 días subió un poco la medida de resistencia a la insulina (HOMA-IR) en adultos sanos (Garg 2011); no se saben los efectos a largo plazo.
+**La tipo 1 y la tipo 2 son enfermedades distintas.** Bikman dice que no deberían estar en la misma familia: una empieza con ausencia de insulina, la otra con resistencia a ella. El contraste es útil, pero incompleto, porque en la tipo 2 también disminuye la producción de insulina. 🔴 (Kahn 2003) Algunas personas con tipo 1 desarrollan además resistencia, lo que a veces se llama "diabetes doble" (Kietsiriroje 2019). Influyen el peso, la historia familiar y el estilo de vida; se debate cuánto se debe a las dosis altas de insulina. 🟡
 
-## La cadena de órganos: cómo la resistencia a la insulina se convierte en diabetes tipo 2
+## Tres maneras en que la insulina alta eleva la presión
+1. **El sistema nervioso simpático.** La insulina alta favorece el estado de alerta del cuerpo. Los vasos se estrechan y el corazón trabaja más. 🟢 (Hall 2015)
+2. **La pared de los vasos.** Normalmente la insulina hace que el revestimiento de los vasos libere óxido nítrico, que los relaja. En los vasos resistentes la señal es débil y permanecen más estrechos. 🟢 (Muniyappa 2013)
+3. **Los riñones.** La insulina alta los hace retener sodio, y con él, agua. 🟢 (DeFronzo 1975)
 
-**Músculo (el que más azúcar consume):**
+Dormir poco añade una cuarta presión, porque la presión arterial no baja en la noche como debería; ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b).
 
-- El músculo es cerca de 40% del peso del cuerpo y se lleva **cerca de 80%** del azúcar en una prueba de laboratorio con insulina (la "pinza"); después de una comida normal se lleva menos, porque el hígado también recoge bastante. Lo logra porque la insulina abre unas "puertas" llamadas GLUT4 (DeFronzo 2009).
-- Cuando el músculo se vuelve resistente a la insulina, el cuerpo pierde de un golpe la mayor parte de su capacidad para sacar el azúcar de la sangre: el azúcar no tiene a dónde ir y se acumula en la sangre.
+## ¿La sal importa igual para todos?
+En un seguimiento de 19 años de una encuesta nacional de Estados Unidos, un mayor consumo de sodio predijo derrames y muerte cardiovascular en adultos con sobrepeso, pero no en los de peso normal. 🟢 (He 1999) Bikman interpreta el peso como un indicador de resistencia a la insulina. El estudio fue de observación y se basó en el registro de un solo día de comida. 🟡
 
-**Hígado:**
+Añade que restringir la sal puede empeorar la resistencia a la insulina. Una semana con poca sal la elevó un poco en adultos sanos; se desconoce el efecto a largo plazo. 🟡 (Garg 2011)
 
-- El hígado hace dos trabajos que manda la insulina: la **lipogénesis** (fabricar grasa nueva) y la **glucogénesis** (guardar el azúcar como glucógeno, una reserva para después)
-- En un hígado resistente, **fabricar grasa sigue funcionando completo**, mientras que **guardar el azúcar se descompone**: la insulina ya no puede ordenarle al hígado que guarde azúcar
-- Peor todavía: en vez de solo no guardar, el hígado **deshace la reserva de glucógeno que ya tenía y suelta azúcar a la sangre**, lo contrario de lo que la insulina le está pidiendo. 🟢 Esta resistencia del hígado "a medias" (sigue fabricando grasa, pero no deja de soltar azúcar) está bien descrita (Brown 2008); 🟡 el problema principal es que no se frena la fabricación de azúcar en general, más que solo que se deshaga el glucógeno
+Nada de esto anula la recomendación establecida. Reducir el sodio baja la presión, y en un ensayo aleatorio grande un sustituto de sal redujo los derrames y las muertes. ✅ (Neal 2021) Importa sobre todo a quienes tienen presión alta o enfermedad del riñón.
 
-**Células alfa (del páncreas, las que fabrican glucagón; no las células beta, que fabrican insulina):**
+## El cuestionamiento al LDL
+Bikman considera que el origen de la placa en las arterias no está resuelto. Compara el LDL con un camión de bomberos frente a una casa en llamas: que esté ahí no demuestra que inició el fuego. Estos son sus argumentos y lo que puede decirse de cada uno:
 
-- Normalmente la insulina frena el glucagón que fabrican las células alfa (el glucagón hace lo contrario de la insulina: sube el azúcar)
-- Cuando las células alfa se vuelven resistentes a la insulina, ese freno falla: el glucagón sube sin control y le ordena directamente al hígado que suelte todavía más azúcar. 🟢 Evidencia fuerte (DeFronzo 2009)
-- **Resultado cuando caen las tres fichas de dominó:** azúcar alta sin control, es decir, diabetes tipo 2 completa
+**El nivel de LDL y la muerte.** En unos 137,000 ingresos hospitalarios por enfermedad coronaria, casi la mitad de los pacientes tenía el LDL por debajo de 100 mg/dL, mientras que 55% tenía el HDL bajo. 🟡 (Sachdeva 2009) En 108,000 daneses, la mortalidad más baja se dio con un LDL de unos 140 mg/dL. 🟢 (Johannesen 2020) También cita un estudio de Shanghái en el que el LDL más bajo coincidía con el mayor riesgo de Alzheimer; no se identificó. 🟡 Estos estudios solo observan, y una enfermedad grave baja por sí misma el colesterol, lo que puede hacer que un LDL bajo parezca peligroso.
 
-## Enfermedades del corazón: una crítica seria a la idea común del LDL
+**El tipo de partícula.** Las partículas de LDL pequeñas y densas se asociaron con cerca del triple de riesgo de infarto. 🟢 (Austin 1988) La resistencia a la insulina empuja el LDL hacia ese tipo, eleva los triglicéridos y baja el HDL. Reducir los carbohidratos lo revierte, incluso sin bajar de peso. 🟢 (Krauss 2006)
 
-**Nota para ubicar esta sección:** Bikman dice claramente que lo que causa exactamente que se formen las placas en las arterias es de verdad **una teoría, no algo resuelto**. Esta sección presenta sus argumentos contra la idea común centrada en el LDL usando datos de estudios, no solo opinión. Tómalo como tomarías el resumen de cualquier científico: datos que convencen, pero una postura de minoría frente a las guías de los cardiólogos.
+**Grasa saturada y aceites de semillas.** Dos ensayos aleatorios de los años sesenta y setenta cambiaron la grasa saturada por aceites ricos en ácido linoleico, y sus datos completos se publicaron décadas después. En Sídney murieron más personas en el grupo del aceite (Ramsden 2013). En Minnesota bajó el colesterol, pero no las muertes (Ramsden 2016). El dato tan citado de 22% más riesgo de muerte por cada 30 mg/dL menos de colesterol es una asociación dentro del ensayo de Minnesota, no su resultado aleatorio, y solo una cuarta parte de los participantes siguió la dieta un año o más. 🟡 Una revisión en una importante revista de cardiología cuestionó los límites estrictos a la grasa saturada (Astrup 2020). Una revisión Cochrane de 15 ensayos encontró que reducirla bajó 17% los eventos cardiovasculares, con poco efecto en las muertes (Hooper 2020).
 
-**¿El LDL o el colesterol predicen quién muere? Cuatro estudios citados dicen que casi no:**
+**La infección.** En las placas suele encontrarse ADN de bacterias, y el LDL puede unirse a bacterias y a sus toxinas, de modo que Bikman propone que el LDL llega en respuesta a una infección. La enfermedad de las encías sí se asocia con la de las arterias, aunque no se ha demostrado que la cause. 🟡 (Lockhart 2012) No se pudieron verificar sus cifras sobre el hilo dental (50% menos riesgo) ni sobre el LDL bajo y la muerte por cáncer (15 veces más), y es probable que la segunda se explique en gran parte porque la enfermedad baja el colesterol. 🔴
 
-- Registro dirigido por la UCLA, unas 137,000 hospitalizaciones por enfermedad del corazón: casi la mitad tenía el LDL por debajo de 100 mg/dL al llegar al hospital, mientras que 55% tenía el HDL bajo (menos de 40 mg/dL) (Sachdeva 2009); el LDL al llegar no señalaba a estos pacientes. 🟡 Es una sola foto al momento de llegar al hospital, no un estudio de cómo el LDL predice el riesgo con el tiempo
-- Estudio de población: las muertes más bajas se dieron con un LDL de unos 140 mg/dL, cerca de 40% *por encima* del límite "ideal" de siempre; a medida que la gente bajaba más el LDL, subían las muertes. Por cada 1 mmol/L (unos 30 mg/dL) que bajaba el colesterol, el riesgo de morir subía cerca de 15% en estos datos. 🟢 Un estudio danés de unas 108,000 personas encontró las muertes por cualquier causa más bajas con un LDL de unos 140 mg/dL, en una curva en forma de U (Johannesen 2020); 🟡 la cifra de 15% no se pudo verificar, y el colesterol bajo en estos estudios refleja en parte que la persona ya estaba enferma o débil (la enfermedad baja el colesterol, no al revés).
-- Estudio de Shanghái: el LDL más bajo se relacionó con el riesgo **más alto** de Alzheimer
-- **Estos son estudios de observación**, no estudios con sorteo al azar; el propio Bikman señala este límite. Las dos líneas de evidencia existen; aquí no se terminan de poner de acuerdo. ✅ Revisión de la evidencia: los estudios con sorteo al azar de estatinas e inhibidores de PCSK9 (medicinas que bajan el LDL) y los estudios genéticos (aleatorización mendeliana: comparar a personas que nacieron con genes que bajan el LDL) muestran que bajar el LDL reduce los infartos y las embolias en proporción a cuánto baja el LDL (Ference 2017).
+**Lo que pesa en contra.** ✅ Tres líneas de evidencia independientes coinciden: las diferencias heredadas en el LDL, los estudios de población a largo plazo y los ensayos aleatorios con varios tipos de medicamentos. En todas, un LDL más bajo significa menos infartos y derrames, en proporción a cuánto baja y por cuánto tiempo (Ference 2017). El LDL es una causa establecida de la enfermedad de las arterias.
 
-**LDL tipo A y tipo B:**
+La conclusión razonable toma en cuenta las dos partes. La resistencia a la insulina daña las arterias de maneras que un análisis común de colesterol puede no mostrar, y el LDL sigue importando. Ninguna de las dos cosas es motivo para dejar un medicamento recetado sin hablar con el médico que lo indicó.
 
-- Tipo A: partículas más grandes, más ligeras y menos densas ("pelota de playa"), bastante inofensivas
-- Tipo B: partículas más pequeñas y densas ("pelota de golf"), que se meten más fácil en la pared de la arteria; tener el tipo B confirmado sube el riesgo de infarto **más de 3 veces** según los datos citados (🟢 Austin 1988)
-- La resistencia a la insulina empuja directamente el LDL hacia el tipo B, y al mismo tiempo sube los triglicéridos y baja el HDL.
-- **Se puede revertir, dicho directamente:** se ha demostrado que los cambios en la dieta que quitan la resistencia a la insulina pasan el LDL del tipo B de vuelta al A, sin que cambie necesariamente el LDL total. 🟢 Comer menos carbohidratos bajó el LDL pequeño y denso, aun sin contar la pérdida de peso (Krauss 2006).
+## Preguntas para aprender
 
-**Grasa saturada y aceites de semillas: evidencia de estudios, no solo opinión:**
+**1. ¿Por qué un hígado resistente puede fabricar grasa y soltar azúcar al mismo tiempo?**
 
-- Una revisión publicada en el Journal of the American College of Cardiology (escrita por los propios cardiólogos) no encontró un beneficio claro en comer menos grasa saturada, y señaló que la grasa saturada tiende a pasar el LDL al tipo A, el más inofensivo (Astrup 2020). 🟡 Revisión de la evidencia: una revisión Cochrane de 15 estudios con sorteo al azar encontró que comer menos grasa saturada bajó 17% los problemas del corazón y las arterias en total, con poco o ningún efecto en las muertes (Hooper 2020).
-- **Sydney Diet Heart Study** y **Minnesota Coronary Experiment** (los dos, estudios con sorteo al azar de los años sesenta; los dos se quedaron sin publicar por décadas y se recuperaron y volvieron a analizar en los últimos 10 años, más o menos): cambiar la grasa saturada por aceites de semillas poliinsaturados **bajó el LDL pero subió las muertes por cualquier causa**. Hubo 22% más riesgo de morir por cada 30 mg/dL que bajaba el colesterol (total) en el estudio de Minnesota. Son estudios con sorteo al azar de verdad, no de observación: la evidencia más fuerte de este capítulo, y de verdad incómoda para la idea simple de "menos LDL = mejor". 🟡 Revisión de la evidencia: Sydney (1966–73) encontró más muertes por cualquier causa en el grupo de aceite de cártamo (Ramsden 2013). Minnesota (1968–73) no encontró menos muertes al comparar los grupos sorteados; la cifra de 22% es una relación dentro del estudio, no un resultado del sorteo, y solo cerca de una cuarta parte de las personas siguió las dietas un año o más (Ramsden 2016). Los análisis que juntan muchos estudios encuentran que comer menos grasa saturada baja un poco los problemas del corazón y las arterias (Hooper 2020).
-- **Posible explicación:** los aceites de semillas refinados (poliinsaturados, procesados en fábricas, que se deterioran y se oxidan fácilmente) podrían hacer que los macrófagos (células de defensa) reaccionen distinto al LDL que los lleva: una "carga podrida" que convierte a un macrófago normal en una "célula espumosa" (la que forma la placa), en vez de la reacción normal e inofensiva con el LDL que lleva grasa saturada. Bikman lo presenta como algo razonable, pero no demostrado del todo; marcado como interpretación. 🔴
+A. Deja de responder por completo a la insulina
+B. *Su control del azúcar deja de responder a la insulina, mientras que la fabricación de grasa sigue respondiendo
+C. No recibe insulina
 
-**La idea de la infección / el LDL como el que llega primero a ayudar:**
+*Por qué B: la resistencia es selectiva. La insulina alta sigue impulsando la grasa aunque ya no contenga la glucosa.*
 
-- Las placas de las arterias muchas veces tienen bacterias, un hallazgo real y conocido. 🟡 Seguido se encuentra material genético de bacterias en las placas; no está demostrado que causen la enfermedad
-- Se ha visto que el LDL puede pegarse a bacterias y microbios y dejarlos sin efecto, y luego eliminarlos por el hígado: una función real de defensa, aparte de su trabajo de llevar grasa
-- **Relación con las encías:** lavarse los dientes y usar hilo dental todos los días (no enjuague bucal) se relacionó con cerca de 50% menos riesgo de enfermedad del corazón en un artículo de 2023 citado, lo que encaja con un camino de infección de la boca a las arterias. 🟡 No se pudieron verificar el artículo de 2023 ni la cifra de 50%; la Asociación Americana del Corazón (AHA) concluye que la enfermedad de las encías se relaciona con las enfermedades de las arterias aun descontando otros factores conocidos, pero no está demostrado que las cause (Lockhart 2012)
-- Un LDL bajo se relaciona con más muertes por infección grave y con un riesgo **15 veces** mayor de morir de cáncer, según los datos citados; se presenta como señal de que el papel de defensa del LDL quizá se está subestimando, no como una causa comprobada. 🔴 La cifra de 15 veces no se ha verificado; en general se piensa que el colesterol bajo antes de morir de cáncer o de una infección lo causa la propia enfermedad (no al revés)
-- **La comparación del "camión de bomberos":** que el LDL esté en una placa podría querer decir que está *respondiendo* a una infección o un daño, y no que *causa* la placa; una idea alternativa, que el propio Bikman marca claramente como teoría
+**2. ¿Qué sugiere el estudio sobre la sal?**
 
-## Presión alta: tres formas distintas en que la insulina la sube
+A. El sodio no le hace daño a nadie
+B. *El sodio puede ser más riesgoso para quienes tienen sobrepeso o resistencia a la insulina, aunque reducirlo sigue ayudando a quienes tienen presión alta
+C. Todos deberían eliminar la sal
 
-**1. Se activa el sistema nervioso de "alerta"**
+*Por qué B: el estudio fue de observación, y los ensayos aleatorios apoyan reducir el sodio cuando la presión es alta.*
 
-- La insulina alta empuja al cuerpo a estar más en modo "pelear o huir" (sistema simpático) que en modo "descansar y digerir" (sistema parasimpático); así se cierran los vasos sanguíneos y el corazón late con más fuerza, y las dos cosas suben la presión. 🟢 Evidencia fuerte de que el sistema de alerta se activa en la presión alta ligada a la obesidad (Hall 2015).
-
-**2. Fabricación de óxido nítrico (cómo funciona la pared de los vasos)**
-
-- En un vaso sanguíneo que responde bien a la insulina, la insulina hace fabricar óxido nítrico → el vaso se relaja → baja la presión (lo mismo que aprovecha la nitroglicerina durante un infarto)
-- En un vaso con resistencia a la insulina, esa señal falla: menos óxido nítrico, vasos más cerrados, presión más alta. 🟢 Evidencia fuerte (Muniyappa 2013)
-
-**3. Cómo el riñón maneja la sal**
-
-- Normalmente los riñones ajustan por su cuenta el balance de sal y agua según lo que haga falta
-- La insulina alta **obliga al riñón a quedarse con más sodio** (y con el agua que va con él) aunque el cuerpo no lo necesite, y eso aumenta la cantidad de sangre y la presión. 🟢 Evidencia fuerte (DeFronzo 1975)
-
-**El estudio de lo contradictorio de la sal: de verdad va contra lo que uno pensaría, y es directamente útil:**
-
-- Encuesta nacional, con la gente dividida en cuatro grupos según cuánta sal comía (hasta 4 veces más sal en el grupo más alto que en el más bajo)
-- **Personas de peso normal (en su mayoría con buena respuesta a la insulina):** la sal no tuvo ningún efecto en las embolias, las muertes del corazón ni las muertes por cualquier causa, en ningún grupo
-- **Personas con sobrepeso (en su mayoría con resistencia a la insulina):** los mismos grupos de sal, pero aquí la sal sí se relacionó con todos los resultados. Esto coincide con el seguimiento de la encuesta NHANES I (19 años): más sodio predijo embolias y muertes del corazón solo en adultos con sobrepeso (He 1999). 🟡 De observación, basado en un solo recuerdo de lo que se comió en 24 horas
-- **Lo contradictorio:** comer menos sal puede por sí mismo subir la insulina (el cuerpo "se asusta" y trata de guardar sodio usando el papel normal de la insulina de retener sal); o sea, en una persona con buena respuesta a la insulina, quitar mucha sal podría, en teoría, empeorar la resistencia a la insulina en vez de ayudar. Se presenta como un hallazgo nuevo, todavía no como recomendación médica; no reemplaza las indicaciones normales sobre la sal para nadie que ya tenga presión alta o enfermedad de los riñones. 🟡 Una dieta baja en sal por 7 días subió un poco la resistencia a la insulina en adultos sanos (Garg 2011). ✅ Comer menos sal baja la presión, y en un estudio grande con sorteo al azar un sustituto de sal redujo las embolias y las muertes (Neal 2021).
-
-## Correcciones clave para recordar
-
-- Pensar que la diabetes tipo 1 y la tipo 2 son versiones de la misma enfermedad: funcionan casi al revés (falta de insulina contra insulina de más con resistencia) y solo comparten el síntoma del azúcar.
-- Pensar que está comprobado cómo el LDL causa que se tapen las arterias: según Bikman, cómo se forma la placa sigue siendo de verdad una teoría (✅ revisión de la evidencia: los estudios con sorteo al azar y los estudios genéticos demuestran que el LDL causa la enfermedad de las arterias, así que esta es una postura de minoría — Ference 2017).
-- Pensar que comer poca sal siempre protege: su efecto en el corazón parece depender mucho de cómo responde la persona a la insulina, no de una regla igual para todos.
-- Pensar que la grasa saturada es peor que los aceites de semillas solo por el LDL: dos estudios con sorteo al azar de los años sesenta, que se quedaron sin publicar, encontraron lo contrario en las muertes por cualquier causa cuando los aceites de semillas reemplazaron a la grasa saturada, aunque el LDL bajó. 🟡 Solo Sydney mostró más muertes; Minnesota no mostró beneficio (Ramsden 2013; Ramsden 2016), y al juntar los estudios se ve un beneficio pequeño de comer menos grasa saturada (Hooper 2020).
-
-## Conclusión práctica
-
-Como la insulina sube años antes que el azúcar, vale la pena preguntarle al médico por medirla, no solo el azúcar. Para la presión y el corazón, esta clase sugiere mirar también la respuesta a la insulina; las guías del LDL siguen vigentes y conviene hablarlas con el médico.
-
-## Preguntas para aprender (socráticas), con opciones de respuesta
-
-**1. Si en el estudio de lo contradictorio de la sal no hubo efecto en personas con buena respuesta a la insulina y sí un efecto fuerte en personas con resistencia, comiendo la misma sal, ¿qué quiere decir esto sobre aplicar las reglas generales de sal a una persona en particular?**
-
-A. Las reglas de sal deberían ser las mismas para todos, sin importar cómo esté su metabolismo
-B. *Lo que una cantidad de sal le hace al corazón probablemente depende de cómo responde la persona a la insulina; o sea, mejorar la propia respuesta a la insulina podría importar más para el riesgo de la sal que la cantidad de sal por sí sola, aunque esto no reemplaza las indicaciones de sal para quien tiene presión alta o enfermedad de los riñones
-C. Todos deberían quitar la sal por completo de su dieta, por si acaso
-
-*Por qué B: es un matiz, no un permiso para ignorar las recomendaciones normales, sobre todo para cualquier persona con presión alta o enfermedad de los riñones ya diagnosticada, donde comer menos sal tiene su propia evidencia, aparte de este tema de la resistencia a la insulina.*
-
-**2. Si la insulina normalmente frena el glucagón de las células alfa, y ese freno falla con la resistencia a la insulina, ¿por qué el cuerpo no puede simplemente fabricar todavía más insulina para volver a frenar el glucagón, como lo hace en otros lugares?**
-
-A. Sí puede, para siempre; por eso la diabetes tipo 2 nunca llega a tener azúcar alta por el glucagón
-B. *Cuando las propias células alfa se vuelven resistentes a la insulina (no solo el músculo o el hígado), ninguna cantidad extra de insulina vuelve a poner el freno: la resistencia está en la forma en que la célula alfa recibe la señal, no es un problema de dosis; por eso, cuando cae esta ficha de dominó, se está en una etapa más avanzada y más difícil de revertir que cuando la resistencia está solo en la grasa
-C. El glucagón en realidad no responde para nada a la insulina, así que esto nunca fue posible
-
-*Por qué B: así se distingue un problema que se puede compensar (no llega suficiente insulina a un tejido que todavía responde) de uno de fondo (el tejido ya no responde, sin importar la dosis de insulina).*
-
-**La idea para recordar: la insulina alta daña mucho antes de que suba el azúcar, y también sube la presión por tres caminos distintos.**
+**La idea para recordar: la insulina sube antes que el azúcar, y por sí sola eleva la presión. Una glucosa normal tranquiliza, pero no resuelve la pregunta.**
 
 ---
 
-**Referencias:**
+**Referencias (títulos originales en inglés):**
 
 1. Karamanou M, Protogerou A, Tsoucalas G, et al. Hitos en la historia de la diabetes mellitus: los principales contribuyentes [*título original: Milestones in the history of diabetes mellitus: the main contributors*]. *World J Diabetes* 2016;7:1-7. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/26788261/)
    - Thomas Willis añadió el término "mellitus" en el siglo XVII por el sabor dulce de la orina.
