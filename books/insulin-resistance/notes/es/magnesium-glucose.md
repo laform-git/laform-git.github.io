@@ -81,7 +81,7 @@ Refinar los granos les quita casi todo el magnesio: otra razón por la que los c
 - **Diuréticos:** algunos aumentan la pérdida de magnesio. ✅
 - Con **berberina:** no hay interacción conocida; los dos mejoran la sensibilidad a la insulina por caminos distintos. 🟡
 
-## Correcciones clave
+## Errores comunes
 
 - 🔴 "El magnesio revierte la resistencia a la insulina" → quita el obstáculo de una deficiencia; el trabajo pesado lo hace la dieta.
 - 🔴 "Si el magnesio en sangre está normal, todo está bien" → el suero es una mala ventana a las reservas del cuerpo.

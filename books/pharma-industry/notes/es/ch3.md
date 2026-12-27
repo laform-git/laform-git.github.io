@@ -79,7 +79,7 @@ Posner dice claramente que los vendedores y los médicos no eran corruptos: no h
 ## Medicinas de copia y juegos con las patentes
 - En **1960, en las 10 compañías más grandes, 25% del dinero para investigación se fue a medicinas de verdad nuevas y 75% a medicinas de copia.** Posner: "Eso debería ser al revés". 🟡 (según lo dijo; sin verificar)
 - Cuando se vence una patente, las medicinas genéricas suelen bajar el precio **más o menos dos tercios en el primer año** (él dice en los primeros nueve meses). 🟢 Revisión de la evidencia: cuánto baja depende de cuántos genéricos lleguen. Un análisis de la FDA encontró precios de 31 a 39% más bajos que la marca con un genérico, de 73 a 79% más bajos con cuatro y más de 95% más bajos con seis o más (Conrad 2019).
-- La segunda jugada: cambiar un poquito tu *propia* medicina cuando se acerca el vencimiento y volver a sacarla como "nueva y mejorada". **"Nuevo y mejorado, en la industria farmacéutica, quiere decir más tiempo de patente".** ✅
+- La segunda jugada: cambiar un poco tu *propia* medicina cuando se acerca el vencimiento y volver a sacarla como "nueva y mejorada". **"Nuevo y mejorado, en la industria farmacéutica, quiere decir más tiempo de patente".** ✅
 - Mercado lleno hacia 1960–61: medicinas tan parecidas que "podías haberlo echado a la suerte", que solo se diferenciaban en el precio y la patente.
 - Historia aparte: a principios del siglo XX una compañía era dueña del nombre **"adrenaline"**; las versiones de la competencia tenían que usar otros nombres. ✅ (no se nombra a la compañía; era el "Adrenalin" de Parke-Davis, aquí sin verificar)
 
@@ -95,7 +95,7 @@ Posner dice claramente que los vendedores y los médicos no eran corruptos: no h
 - **Campañas para "conocer" enfermedades** que convierten en enfermedad la experiencia normal; "toda búsqueda en Google termina en la muerte".
 - La idea central: **la demanda se crea, no se atiende.** Llega a lo más alto a mediados de los sesenta con el Librium y el Valium (Cap. 5). 🟡
 
-## Frases clave y datos para recordar (Clase 3)
+## Ideas clave (Clase 3)
 - **"La publicidad podía transformar la ciencia. No hace mejor a la ciencia; hace que la ciencia se venda mejor".**
 - **107 muertos, la mayoría niños,** por el Elixir Sulfanilamida, y el único cargo fue que no tenía alcohol.
 - **"La medicina es para la gente. No es para las ganancias".** George Merck, 1950.
@@ -108,7 +108,7 @@ Posner dice claramente que los vendedores y los médicos no eran corruptos: no h
 - **Los casos de publicidad engañosa exigían que fuera "falsa a propósito".**
 - **"La demanda se crea, no se atiende".**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Siempre se probó que las medicinas fueran seguras": no antes de 1938, y la ley de 1938 pedía seguridad, no que funcionaran.
 - 🔴 "Una medicina nueva es una medicina mejor": el Terramycin se diferenciaba del Aureomycin por unos cuantos átomos (Posner dice un átomo de oxígeno), y tres cuartas partes de la investigación de 1960 se fueron a medicinas de copia.
 - 🔴 "Menos efectos secundarios en la lista quiere decir más segura": en una medicina nueva, muchas veces quiere decir que todavía no se han reportado (Posner: vuelvan a ver en 10 años).
@@ -116,10 +116,10 @@ Posner dice claramente que los vendedores y los médicos no eran corruptos: no h
 - 🔴 "Las leyes que no dejaban cambiar la marca eran por la seguridad del paciente": según Posner, protegían las ventas exclusivas de las medicinas con patente.
 - 🔴 "La resistencia a los antibióticos solo tiene que ver con las recetas a personas": los animales de granja, las granjas de peces y los cultivos recibieron dosis grandes desde los años cincuenta.
 
-## Conclusión práctica
+## En la práctica
 Posner las presenta como opiniones suyas, y dice claramente que "no es consejo médico": (1) pregúntale a tu médico, con palabras sencillas, qué pruebas hay de que una medicina nueva funciona, más allá de la publicidad; (2) pregunta si una **medicina genérica más antigua** funcionaría igual de bien, porque suele ser más barata y sus efectos secundarios ya se conocen después de 15 a 25 años; (3) cuando una medicina nueva diga tener "menos efectos secundarios", recuerda que en parte es porque es nueva; (4) dile al médico que no te da miedo un genérico, porque los médicos no ganan comisión y muchas veces recetan la medicina más nueva por costumbre; (5) desconfía de las palabras "nuevo", "mejorado" y "de avanzada".
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Con la historia del Terramycin, ¿qué dice Posner que lo volvió el antibiótico más vendido?**
 A. Funcionaba mejor que el Aureomycin en estudios cara a cara
 B. \* Una patente por la diferencia de un átomo más el lanzamiento de $10 millones de Sackler, con vendedores y noticias antes de salir a la venta

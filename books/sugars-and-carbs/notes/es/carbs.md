@@ -53,7 +53,7 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 ### Glucógeno: los carbohidratos que guardamos
 
 - Es la versión animal del almidón, muy ramificada. Se guarda en el **hígado** (repone la glucosa de la sangre entre comidas) y en el **músculo** (solo alimenta al músculo). ✅
-- Cuando el glucógeno está lleno, es más probable que los carbohidratos de sobra se conviertan en grasa. ✅
+- Cuando las reservas de glucógeno están llenas, es más probable que los carbohidratos de sobra se conviertan en grasa. ✅
 
 ### Fibra: cadenas que no podemos cortar
 
@@ -76,25 +76,26 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 
 - **Glucosa:** sube el azúcar en sangre, dispara la insulina, se usa en todo el cuerpo, y lo que sobra se guarda como glucógeno. ✅
 - **Fructosa:** en dosis pequeñas la limpia la pared del intestino delgado; en dosis grandes o rápidas se desborda hacia el **hígado**, que convierte lo que sobra en grasa nueva (los científicos lo llaman **lipogénesis de novo**). ✅
-- Grasa en el hígado → el hígado manda a la sangre más partículas de grasa (**VLDL**) → más triglicéridos y más **ApoB** (la proteína que llevan las partículas que tapan las arterias); con el tiempo, peor sensibilidad a la insulina en el hígado. ✅ El mecanismo está bien respaldado; es más fuerte en estudios de sobrealimentación. 🟡 para el tamaño del efecto con un consumo normal.
+- Grasa en el hígado → el hígado manda a la sangre más partículas de grasa (**VLDL**) → más triglicéridos y más **ApoB** (la proteína de las partículas que obstruyen las arterias); con el tiempo, peor sensibilidad a la insulina en el hígado. ✅ El mecanismo está bien respaldado; es más fuerte en estudios de sobrealimentación. 🟡 para el tamaño del efecto con un consumo normal.
 - **La dosis y la velocidad importan.** La fruta entera = dosis pequeña, lenta y envuelta en fibra. Refresco, jugo, café endulzado = dosis grande y rápida que rebasa la capacidad del intestino. ✅
 
 ## 6 · Velocidad: índice y carga glucémica
 
 - **Índice glucémico (IG):** qué tan rápido un alimento sube la glucosa en sangre comparado con la glucosa pura (100). ✅
 - **Carga glucémica (CG):** IG × gramos de carbohidrato por porción; el número que cuenta en la vida real. La sandía: IG alto, CG baja. ✅
-- Lo que baja el pico: fibra, proteína, grasa, algo ácido, comer los carbohidratos **al final** de la comida, almidones enfriados y caminar después de comer. ✅ / 🟡 (el orden de los alimentos y la caminata tienen efectos constantes pero modestos)
+- Lo que baja el pico: fibra, proteína, grasa, algo ácido, comer los carbohidratos **al final** de la comida, almidones enfriados y caminar después de comer, sobre todo después de cenar, cuando la insulina funciona peor. ✅ / 🟡 (el orden de los alimentos y la caminata tienen efectos constantes pero modestos)
 - La fructosa tiene un **IG bajo** justamente porque no sube la glucosa en sangre; IG bajo no significa inofensivo para el metabolismo. ✅
 
 ## 7 · La relación con la resistencia a la insulina
 
 - Cargas grandes y repetidas de glucosa → picos repetidos de insulina → con el tiempo las células responden menos. ✅
-- La grasa en el hígado que causa la fructosa añade resistencia a la insulina **hepática**: el hígado sigue fabricando glucosa y grasa aunque la insulina le diga que pare. ✅
+- La grasa en el hígado que causa la fructosa añade resistencia a la insulina **hepática**: el hígado sigue fabricando glucosa y grasa aunque la insulina debería detenerlo. ✅
+- Pasar muchas horas sentado, dormir poco y cenar tarde empujan en la misma dirección; ver [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance) y [El Costo de Dormir Mal](../perfect-sleep/#es/00b). 🟢
 - Resultado: glucosa en ayunas y HbA1c más altas, triglicéridos altos, HDL baja, LDL pequeño y denso. ✅
 
-## Correcciones clave para recordar
+## Errores comunes
 
-- 🔴 "El azúcar es azúcar" → la glucosa y la fructosa siguen caminos distintos; la fructosa es la que llena de grasa el hígado.
+- 🔴 "El azúcar es azúcar" → la glucosa y la fructosa siguen caminos distintos; la fructosa es la que más grasa acumula en el hígado.
 - 🔴 "IG bajo = sano" → la fructosa y algunos alimentos procesados tienen IG bajo y aun así dañan en cantidad.
 - 🔴 "La fruta es tan mala como el refresco" → el mismo azúcar, pero distinta dosis, velocidad y fibra.
 - 🔴 "Todos los carbohidratos complejos son lentos" → el pan blanco y el arroz blanco son complejos (almidón) pero se digieren rápido.
@@ -102,7 +103,7 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 
 ## Preguntas para aprender
 
-**1. ¿Por qué el jugo de fruta llena más de grasa el hígado que la fruta entera de la que salió?**
+**1. ¿Por qué el jugo de fruta acumula más grasa en el hígado que la fruta entera?**
 
 A. El jugo tiene otro tipo de azúcar
 
@@ -128,7 +129,7 @@ C. El queso no tiene el enlace de la galactosa
 
 ---
 
-*Fecha: 2026-11-05 | Fuente: bioquímica estándar. Diagramas originales (en inglés).*
+*Fuente: bioquímica estándar. Diagramas originales (en inglés).*
 
-**La idea para recordar: no todos los azúcares son iguales; la fibra frena la subida del azúcar y la fructosa de más va directo al hígado.**
+**La idea para recordar: no todos los azúcares son iguales; la fibra frena la subida del azúcar y el exceso de fructosa llega al hígado.**
 

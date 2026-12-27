@@ -101,7 +101,7 @@ This is the lecture where the earlier advice is turned into a personal plan. Lug
 - **"There is one best diet" is a myth.** The best one is the one you can stick to, that feeds you well, fills you up, and does not damage your relationship with food; avoid fad and binge diets.
 - **Women will not get "bulky."** He says muscle is hard to gain for men and women alike.
 
-## Punchlines & Quotable Facts (Lecture 5)
+## Key points (Lecture 5)
 - **"Food doesn't have moral value."**
 - **"Absence of evidence is not evidence of absence."**
 - **"Diets do work. You just have to adhere to them."**
@@ -111,7 +111,7 @@ This is the lecture where the earlier advice is turned into a personal plan. Lug
 - **"You can't damage your metabolism."**
 - **Keto is the only pattern he says clearly changes the brain's chemistry.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Assuming one food (or one "bad" meal) decides your health: the whole pattern over years does.
 - 🔴 Assuming the scale shows fat loss: early keto losses are mostly water; the amount of carbs alone shifts stored water and distorts the number.
 - 🔴 Assuming the Mediterranean diet is low in meat: lamb and cured meats are common; what sets it apart is food quality and olive oil.
@@ -120,10 +120,10 @@ This is the lecture where the earlier advice is turned into a personal plan. Lug
 - 🔴 Assuming dieting damages metabolism, or that age alone explains weight gain: the adjustment can be reversed, and moving less explains most of the age effect.
 - 🔴 Chasing the "best diet": the winner is the one you can keep up.
 
-## Practical Takeaway
+## In practice
 Choose a good-quality pattern you enjoy, set a calorie shortfall using the 15 x weight starting point (smaller if you are lean), keep protein near 0.7 to 0.8 g per lb, keep lifting as hard as ever, keep carbs and fats at a sensible level, and move more in daily life rather than doing hard cardio. Adjust by results, not by rules. Fat loss is not the only goal: avoid having too little muscle.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A lean person and a person with a lot of body fat both want to lose weight. According to the lecture, why should the lean person aim for a slower pace?**
 A. Lean people have a slower thyroid, so calories burn more slowly
 B. Muscle burns fewer calories than fat, so lean people must cut more

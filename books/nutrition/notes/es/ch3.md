@@ -54,7 +54,7 @@ Esta es la clase de los "estándares": pone la vara con la que el resto de la se
 ## Lo que hace dañinos a los AUP
 **Aceites de semillas refinados (aceites RBD)**
 - RBD = refinados, blanqueados y desodorizados (por sus siglas en inglés): soya, canola, maíz (en su lista también semilla de uva, girasol y cártamo). No es lo mismo que el aceite de ajonjolí que se ha usado por miles de años, y no se exprimen como el aceite de oliva. ✅
-- **Quitarles el olor (desodorizar)** (con calor muy alto que quita el olor y lo amargo) es el paso que, según él, crea un poquito de **grasas trans artificiales**; pasa hasta en las versiones exprimidas a máquina, exprimidas en frío u orgánicas. 🟢 Tiene algo de apoyo: los aceites de soya refinados tienen poquitas grasas trans por la desodorización, cerca de 0.6–3 % del aceite en un análisis de cinco marcas (Martin 2006). Los aceites exprimidos a máquina se suelen refinar y desodorizar de todos modos, pero los de verdad exprimidos en frío (vírgenes) no, así que lo que dice no aplica a ellos.
+- **Quitarles el olor (desodorizar)** (con calor muy alto que quita el olor y lo amargo) es el paso que, según él, crea una pequeña cantidad de **grasas trans artificiales**; pasa hasta en las versiones exprimidas a máquina, exprimidas en frío u orgánicas. 🟢 Tiene algo de apoyo: los aceites de soya refinados tienen pocas grasas trans por la desodorización, cerca de 0.6–3 % del aceite en un análisis de cinco marcas (Martin 2006). Los aceites exprimidos a máquina se suelen refinar y desodorizar de todos modos, pero los de verdad exprimidos en frío (vírgenes) no, así que lo que dice no aplica a ellos.
 - **Las grasas parcialmente hidrogenadas** son la fuente dañina de grasas trans (prohibidas hace unos diez años); **las grasas totalmente hidrogenadas** se portan más como grasas saturadas y no son grasas trans, según lo que él entiende. 🟡
 - **Se deterioran fácil con el oxígeno** porque casi todo es grasa poliinsaturada. Comemos algunos de ellos hasta **mil veces más que hace 100 años**. ✅ (su cifra; el aceite de soya por persona en EE. UU. subió más de 1,000 veces entre 1909 y 1999, Blasbalg 2011)
 - **Por qué el sistema los deja pasar:** bajan el colesterol LDL comparados con la grasa saturada. Lo que contesta Lugavere: las grasas en la sangre son solo una señal entre muchas de la salud, no hay datos de largo plazo de otras cosas y el sistema "solo ve" las grasas en la sangre. 🟡 se discute; es su argumento, no algo en lo que todos estén de acuerdo. Revisión de la evidencia: sí hay datos de largo plazo en personas. Grupos juntados con análisis de sangre (68,659 personas, seguidas hasta 32 años) unieron más ácido linoleico con menos enfermedad del corazón y menos muertes por el corazón (Marklund 2019), y entre 221,054 adultos de EE. UU. seguidos hasta 33 años, comer más aceites vegetales (incluidos soya y canola) se asoció con 16 % menos muertes en general y comer más mantequilla con 15 % más (Zhang 2025). Un nuevo análisis de un estudio al azar viejo que cambió grasa saturada por aceite de maíz encontró menos colesterol pero no menos muertes (Ramsden 2016), y eso mantiene abierto el debate.
@@ -92,7 +92,7 @@ Esta es la clase de los "estándares": pone la vara con la que el resto de la se
 3. Mucho nutriente por bocado y reponer micronutrientes que el cuerpo aproveche bien.
 4. Macronutrientes que ayuden al músculo: el músculo como una señal de fuerza y salud que se pasa por alto. La proteína es lo siguiente en la serie.
 
-## Frases clave y datos para recordar (Clase 3)
+## Ideas clave (Clase 3)
 - **Una diferencia de 800 calorías solo por la calidad de la comida** (−300 contra +500 kcal en el estudio de Hall). 🟡 Sus cifras; el artículo da una diferencia de unas 500 kcal al día (Hall 2019).
 - **"Las calorías importan, pero no es lo único que importa"**: la calidad decide la cantidad.
 - **El trigo, el maíz y el arroz dan ~60 % de las calorías** de la dieta promedio (su cifra).
@@ -101,17 +101,17 @@ Esta es la clase de los "estándares": pone la vara con la que el resto de la se
 - **Quitarle el olor al aceite como "el Programa de Protección de Testigos de la industria de la comida"**: todo aceite refinado termina sin sabor y sin nombre.
 - **"No son los nutrientes el problema... es cómo los conseguimos."**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que el problema es un solo macronutriente: para él, los carbohidratos, la grasa y el sodio no son el problema en sí; lo es el ambiente de los AUP.
 - 🔴 Pensar que solo las calorías deciden cuánto se come: en el estudio de Hall, con el mismo acceso y las mismas instrucciones, el tipo de comida dio una diferencia de unas 500 kcal al día (Lugavere dice 800).
 - 🔴 Pensar que todos los "aceites de semillas" son iguales: el de ajonjolí y otros aceites exprimidos no son como los aceites RBD de soya, canola y maíz.
-- 🔴 Pensar que agregar hidrógeno siempre crea grasas trans: según Lugavere, solo hacerlo a medias (parcialmente) las crea; ahora también salen poquitas grasas trans al quitarle el olor al aceite. 🟢 poquitas, confirmado en aceites refinados (Martin 2006).
+- 🔴 Pensar que agregar hidrógeno siempre crea grasas trans: según Lugavere, solo hacerlo a medias (parcialmente) las crea; ahora también salen pocas grasas trans al quitarle el olor al aceite. 🟢 en poca cantidad, confirmado en aceites refinados (Martin 2006).
 - 🔴 Tomar que un aceite baje el LDL como prueba de que es sano: lo que objeta es que las grasas en la sangre son una medida entre muchas (se discute; vea Temas abiertos).
 
-## Conclusión práctica
+## En la práctica
 Usa las Cinco R y la prueba de "¿lo podría hacer en mi cocina?" como filtro rápido. Arma tus comidas con comida poco procesada que tenga proteína. Y ve la comida frita de restaurante y el azúcar agregado como los lugares más claros para recortar. No cambies el fijarte en cómo comes en general por el miedo a un solo nutriente. Lugavere piensa según la dosis y es práctico, no de "cero absoluto".
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. En el estudio de Hall con personas internadas, los participantes comieron lo que quisieron de dietas poco procesadas y luego ultraprocesadas. ¿Qué muestra el resultado de forma más directa sobre el equilibrio de energía?**
 A. Las calorías no importan una vez que se controla la calidad de la comida
 B. Los participantes comieron de menos con las dos dietas porque estaban en un hospital

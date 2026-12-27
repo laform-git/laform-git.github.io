@@ -101,7 +101,7 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 - 🟢 Protein before bed (for example, a shake) seems to help recovery for fitness competitors, but he calls it "splitting hairs" for most people.
 - 🟡 **The heat from digesting protein:** about 30% of protein calories are burned in digestion, making heat, while the body wants to cool down for sleep. This is Satchin Panda's idea; Lugavere says he has not seen evidence for it.
 
-## Punchlines & Quotable Facts (Lecture 4)
+## Key points (Lecture 4)
 - **"You don't want to major in the minors."**
 - **The average person eats across about 16 hours a day.**
 - **Early TRE improved blood sugar and systolic blood pressure with calories controlled, yet gives no fat-loss advantage over calorie control.**
@@ -110,17 +110,17 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 - **The 30 g per meal limit is a myth.**
 - **The anabolic window = a jar of rocks: big rocks (daily protein) first, sand (timing) second.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Intermittent fasting is a special fat-loss mechanism": the lecture says it is no better than calorie control; its value is as a guardrail and a possible tool for metabolism.
 - 🔴 "You must gulp down protein within 30 minutes after a workout": largely debunked; total daily protein matters most. The exception is training on an empty stomach.
 - 🔴 "Your body can only use 30 g of protein per meal": a myth.
 - 🔴 "When you eat matters as much as what you eat": food quality wins; timing is the secondary 20%.
 - 🔴 "Fasting is harmless": it is a helpful stress, but it adds to your total stress load and may cost muscle and (in one cited study) testosterone.
 
-## Practical Takeaway
+## In practice
 Choose one steady eating window that leans early in the day, eat the first meal about an hour after waking and the last meal 2 to 3 hours before bed, keep protein at or above about 1.6 g/kg spread across the day, and treat everything else as optional fine-tuning. If a fasting window costs you protein, training, sleep or social dinners, the lecture's own logic says drop it. This is the lecturer's framework, not medical instruction.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A friend says intermittent fasting melts fat in a way ordinary calorie control cannot. Based on this lecture, what is the best response?**
 A. They are right; fasting has a unique fat-burning mechanism
 B. Fasting only works if the window is shorter than 8 hours

@@ -2,7 +2,7 @@
 
 *Qué significan el índice y la carga glucémica, qué alimentos comunes son altos, medios y bajos, cómo frenar un pico y dónde engañan los números.*
 
-**En resumen:** el índice glucémico (IG) dice qué tan rápido un alimento sube el azúcar en la sangre comparado con la glucosa pura. La carga glucémica (CG) también cuenta cuánto carbohidrato trae una porción normal, así que es el número más útil. Bajo suele ser mejor, pero no siempre: hay alimentos de IG bajo que son chatarra, y alimentos de IG alto que están bien en porciones normales.
+**En resumen:** el índice glucémico (IG) dice qué tan rápido un alimento sube el azúcar en la sangre comparado con la glucosa pura. La carga glucémica (CG) también cuenta cuánto carbohidrato trae una porción normal, así que es el número más útil. Bajo suele ser mejor, pero no siempre: hay alimentos de IG bajo muy poco nutritivos, y alimentos de IG alto que están bien en porciones normales.
 
 ## 1 · Los dos números
 
@@ -81,8 +81,8 @@ Promedios de muchos estudios de distintos laboratorios (Atkinson 2008, Tabla 1, 
 Justo debajo: pan integral 74 y arroz blanco hervido 73. ✅
 
 - **El más alto de esta nota:** la papa russet al horno, IG 111 (tabla de arriba). Es una sola prueba, no un promedio, por eso no entra en el top 10. 🟡
-- **Fíjate en el patrón:** 4 de los 10 son productos de arroz y 3 de papa. El procesado (instantáneo, inflado, molido, en puré) sube el número. ✅
-- **El IG no lo es todo:** la sandía está en el top 10, pero una taza tiene una carga glucémica baja (8) porque es casi toda agua. La porción decide el golpe real. ✅
+- **El patrón:** 4 de los 10 son productos de arroz y 3 de papa. El procesado (instantáneo, inflado, molido, en puré) sube el número. ✅
+- **El IG no lo es todo:** la sandía está en el top 10, pero una taza tiene una carga glucémica baja (8) porque es casi toda agua. La porción decide el efecto real. ✅
 - **Por qué cambian los números:** la tabla de arriba usa porciones típicas de un estudio (arroz blanco 66, integral 50); este top 10 usa el promedio de muchos laboratorios (arroz blanco 73, integral 68). La variedad, el tiempo de cocción y el laboratorio cambian el resultado. 🟡
 
 Azúcares para comparar: glucosa 100 · sacarosa ~63–65 · miel 58 · lactosa ~46 · fructosa ~25 · maltitol 35 · xilitol 13 · eritritol 0 (ver [[Cada azúcar y endulzante]]).
@@ -102,25 +102,27 @@ Azúcares para comparar: glucosa 100 · sacarosa ~63–65 · miel 58 · lactosa 
 
 ## 4 · Cómo frenar un pico
 
-1. **Agrega fibra, proteína o grasa** a la comida: hacen que el estómago se vacíe más despacio. 🟢
-2. **Come el carbohidrato al final** de la comida. 🟡 Efecto constante pero modesto.
-3. **Escoge entero en vez de molido**: avena en hojuela gruesa en vez de instantánea, frijol entero en vez de harina. 🟢
-4. **Pasta al dente; cocina y enfría los almidones** (papa, arroz, pasta) para formar almidón resistente. 🟢 mecanismo · 🟡 tamaño del beneficio
-5. **Agrega ácido** (vinagre, limón). 🟡
-6. **Camina 10–15 minutos después de comer.** 🟡 Constante, modesto.
-7. **No pongas azúcar en las bebidas.** 🟢 El carbohidrato líquido es la dosis más rápida.
+1. **Agregar fibra, proteína o grasa** a la comida: hacen que el estómago se vacíe más despacio. 🟢
+2. **Comer el carbohidrato al final** de la comida. 🟡 Efecto constante pero modesto.
+3. **Escoger entero en vez de molido**: avena en hojuela gruesa en vez de instantánea, frijol entero en vez de harina. 🟢
+4. **Pasta al dente; cocinar y enfriar los almidones** (papa, arroz, pasta) para formar almidón resistente. 🟢 mecanismo · 🟡 tamaño del beneficio
+5. **Agregar ácido** (vinagre, limón). 🟡
+6. **Caminar 10–15 minutos después de comer,** sobre todo después de cenar. 🟡 Efecto constante, modesto.
+7. **No poner azúcar en las bebidas.** 🟢 El carbohidrato líquido es la dosis más rápida.
 
 ## 5 · Por qué importa
 
-🟢 Las dietas con IG o CG altos se asocian con diabetes tipo 2. Picos grandes y repetidos significan picos grandes y repetidos de insulina, uno de los caminos hacia la resistencia a la insulina; ver [[Resistencia a la Insulina]] y [[Demasiada azúcar — lo que le hace al cuerpo]].
+🟢 Las dietas con IG o CG altos se asocian con diabetes tipo 2. Picos grandes y repetidos significan picos grandes y repetidos de insulina, uno de los caminos hacia la resistencia a la insulina; ver [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance) y [[Demasiada azúcar — lo que le hace al cuerpo]].
 
-## Correcciones clave
+## Errores comunes
 
 - 🔴 "IG bajo = sano" → hay que ver la CG, la fibra y qué tan procesado está.
 - 🔴 "La fruta tiene mucha azúcar, evítala" → casi toda la fruta entera tiene IG y CG bajos.
 - 🔴 "El pan integral es de IG bajo" → solo si el grano es entero o grueso.
 
-**Fíjate en la porción y en qué tan procesado está, no solo en el IG: los alimentos enteros y con fibra, en porciones normales, mantienen estable el azúcar.**
+La hora también cuenta: el mismo plato eleva más el azúcar tarde en la noche, porque la insulina funciona peor; ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b). 🟢
+
+**La idea para recordar: importan la porción y el grado de procesamiento, no solo el IG. Los alimentos enteros y con fibra, en porciones normales, mantienen estable el azúcar.**
 
 Relacionado: [[Carbohidratos — Nota maestra]] · [[Cada azúcar y endulzante]] · [[Demasiada azúcar — lo que le hace al cuerpo]]
 

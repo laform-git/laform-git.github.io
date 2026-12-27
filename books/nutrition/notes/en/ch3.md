@@ -93,7 +93,7 @@ This is the "standards" lecture: it sets the yardstick the rest of the series us
 3. Food rich in nutrients, and topping up micronutrients in forms the body can use well.
 4. A nutrient mix that supports muscle: muscle as an overlooked sign of vitality. Protein comes next in the series.
 
-## Punchlines & Quotable Facts (Lecture 3)
+## Key points (Lecture 3)
 - **An 800-calorie swing from food quality alone** (−300 vs. +500 kcal in the Hall trial). 🟡 His figures; the paper reports a difference of about 500 kcal a day (Hall 2019).
 - **"Calories matter, but they're not all that matter"**: quality decides quantity.
 - **Wheat, corn and rice supply ~60% of calories** in the average diet (his figure).
@@ -102,17 +102,17 @@ This is the "standards" lecture: it sets the yardstick the rest of the series us
 - **Deodorization as "the food industry's equivalent of the Witness Protection Program"**: every refined oil ends up bland and without identity.
 - **"It's not the nutrients that are the problem... it's how we're getting them."**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 Assuming the problem is one nutrient group: his position is that carbs, fat and sodium are not the issue in themselves; the UPF mix is.
 - 🔴 Assuming calories alone decide how much we eat: in the Hall trial, the same access and instructions led to a difference of about 500 kcal a day depending on the type of food (Lugavere says 800).
 - 🔴 Assuming all "seed oils" are the same: sesame and other pressed oils differ from RBD soybean, canola and corn oils.
 - 🔴 Assuming all hydrogenation creates trans fat: according to Lugavere, only partial hydrogenation does; trans fats now also come in small amounts from deodorization. 🟢 Small amounts confirmed in refined oils (Martin 2006).
 - 🔴 Treating a lower LDL as proof an oil is healthy: his objection is that blood fats are one measure among many (disputed; see Open Threads).
 
-## Practical Takeaway
+## In practice
 Use the Five R's and the "could I make this in my kitchen?" test as a quick filter, build meals around minimally processed foods that contain protein, and treat fried restaurant food and added sugar as the clearest places to cut back. Do not swap attention to the overall pattern for fear of a single nutrient. Lugavere's approach is about dose and is practical, not zero-tolerance.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. In the Hall inpatient trial, subjects ate freely from minimally processed and then ultra-processed diets. What does the result most directly show about energy balance?**
 A. Calories do not matter once food quality is controlled
 B. Subjects ate to a deficit on both diets because they were in a hospital

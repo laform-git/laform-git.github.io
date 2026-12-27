@@ -1,15 +1,15 @@
 # Every Sugar and Sweetener
 
-*Every sugar and sweetener in one place: what it is, how sweet it is, what it does to blood sugar, the downsides of each, and why the best amount of added sugar is as close to zero as you can manage.*
+*Every sugar and sweetener in one place: what it is, how sweet it is, what it does to blood sugar, the downsides of each, and why the best amount of added sugar is as close to zero as possible.*
 
 **In brief:** there are five families. Real sugars and syrups raise blood sugar and add calories. Sugar alcohols raise it a little or not at all. Allulose, a "rare sugar", barely counts. The very strong sweeteners (stevia, monk fruit, sucralose, aspartame) add sweetness with almost no calories. "Natural" on a label does not mean better: honey, agave and maple syrup are still sugar. This note exists to help you eat less sugar in every form. It is not a menu of "healthier sugars."
 
 ## The bottom line first
 
-**Your body does not need added sugar. Not a gram.** ✅
+**The body does not need added sugar.** ✅
 
-- Your liver makes all the glucose you need from protein and fat. Added sugar supplies no nutrient you can't get elsewhere.
-- Above small amounts it works against you: liver fat, high triglycerides and ApoB, uric acid, insulin resistance.
+- The liver makes all the glucose the body needs from protein and fat. Added sugar supplies no nutrient that is not available elsewhere.
+- Above small amounts it does harm: liver fat, high triglycerides and ApoB, uric acid, insulin resistance.
 
 **Three rules**
 
@@ -89,22 +89,22 @@ They are partly absorbed, so fewer calories and a smaller blood-sugar effect. FD
 
 ## How to choose: best to worst
 
-1. **Best: no added sweetness.** Water, unsweetened coffee and tea, whole fruit. Your taste resets in a few weeks. ✅
-2. **If you must sweeten:** a little stevia, pure monk fruit (no erythritol) or allulose; they have no blood-sugar effect. 🟢
+1. **Best: no added sweetness.** Water, unsweetened coffee and tea, whole fruit. Taste adjusts in a few weeks. ✅
+2. **If sweetness is needed:** a little stevia, pure monk fruit (no erythritol) or allulose; they have no blood-sugar effect. 🟢
 3. **Use moderately:** erythritol and xylitol, until the heart questions are answered. 🟡
 4. **Treat as sugar:** honey, maple, coconut, brown and raw sugar. Small amounts, rarely. 🟡
 5. **Avoid:** agave, HFCS, rice syrup, juice, maltitol "sugar-free" sweets, and any sugar in a drink (soda, juice, sweet coffee). 🔴 Liquid sugar is the fastest, biggest dose.
 
-## Key Corrections
+## Common mistakes
 
-- 🔴 "I need some sugar for energy" → your liver makes all the glucose you need. Added sugar is never required.
+- 🔴 "I need some sugar for energy" → the liver makes all the glucose needed. Added sugar is never required.
 - 🔴 "Agave is healthier because it is low GI" → it is low GI because it is mostly fructose, which loads the liver.
 - 🔴 "Raw, brown or coconut sugar is a health food" → still mostly sucrose.
 - 🔴 "Honey is natural, so it's fine" → still free sugar, 40% fructose.
 - 🔴 "Sugar-free means no effect on blood sugar" → maltitol raises it.
-- 🔴 "Diet soda helps you lose weight" → WHO found no long-term weight benefit. Water beats both.
+- 🔴 "Diet soda helps you lose weight" → WHO found no long-term weight benefit. Water is better than either.
 
-**Your body never needs added sugar. Cut the sugar you drink first, then the rest. Sweetness without sugar is possible, but the healthiest habit is simply less sweetness.**
+**The point to remember: the body does not need added sugar. Drinks come first, then the rest. Sweetness without sugar exists, but the healthiest habit is to get used to less of it.**
 
 Related: [[Carbohydrates — Master Note]] · [[Sugar — The Case Against Added Sugar]] · [[Sugar — Fructose vs Glucose]] · [[Too Much Sugar — What It Does to the Body]] · [[Glycemic Index — Good and Bad]]
 

@@ -47,7 +47,7 @@ Esta es la clase de "cómo pensar" de la serie. Antes de juzgar cualquier afirma
 
 ## Ser vegano
 - Lo que piensa: no está en contra de que alguien lo escoja, pero quiere que lo haga **sabiendo bien lo que implica**. Dice que hay "pocas o ninguna prueba" de que una dieta vegana sea mejor, y la llama muy restrictiva, con faltas de nutrientes, menos proteína, menos músculo y más ultraprocesados. 🟡 Es lo que él dice; no cita estudios en la clase, y describe las pruebas de quienes la defienden como cifras de riesgo débiles y "ensaladas de palabras sobre mecanismos". Revisión de la evidencia: el cuadro es mezclado. En el grupo EPIC-Oxford, los vegetarianos tuvieron 22% menos enfermedad de las arterias del corazón pero 20% más derrames cerebrales en total que los que comen carne, sobre todo de los que sangran (Tong 2019), y la Academia de Nutrición y Dietética dice que las dietas vegetarianas y veganas bien planeadas son sanas (Melina 2016).
-- Critica la lógica de "vegano más B12": la B12 es el único nutriente indispensable que, hasta donde se sabe, solo viene de productos de animales, pero la comida tiene "muchísimos nutrientes" que todavía no tienen nombre. ✅ (vea lo de ver la comida solo como nutrientes)
+- Critica la lógica de "vegano más B12": la B12 es el único nutriente indispensable que, hasta donde se sabe, solo viene de productos de animales, pero la comida tiene "muchos nutrientes" que todavía no tienen nombre. ✅ (vea lo de ver la comida solo como nutrientes)
 
 ## Ver la comida solo como nutrientes (nutricionismo) — el peligro
 - **Nutricionismo:** ver la comida como la suma de sus nutrientes sueltos. Su ejemplo: **Soylent**, una comida ultraprocesada lista para tomar que describe como "una bomba de aceite de canola y azúcar con un montón de micronutrientes". ✅
@@ -58,7 +58,7 @@ Esta es la clase de "cómo pensar" de la serie. Antes de juzgar cualquier afirma
 
 | Característica | Comida de animales | Comida de plantas |
 | --- | --- | --- |
-| **Nutrientes por bocado** | Ocupó todos los primeros lugares en un artículo de 2020 de Ty Beal (él dice "creo que de 2020"; el artículo es Beal y Ortenzi 2022) sobre los nutrientes que más importan, menos las hojas verdes oscuras | Las hojas verdes oscuras tienen muchísimos nutrientes |
+| **Nutrientes por bocado** | Ocupó todos los primeros lugares en un artículo de 2020 de Ty Beal (él dice "creo que de 2020"; el artículo es Beal y Ortenzi 2022) sobre los nutrientes que más importan, menos las hojas verdes oscuras | Las hojas verdes oscuras tienen muchos nutrientes |
 | **Qué tanto se aprovecha** | Se aprovecha muy bien; sin cosas que estorben la absorción ni que atrapen minerales ("lo que ves es lo que obtienes") | Algunos minerales se aprovechan menos |
 | **Proteína** | Buena calidad, se digiere bien, buena mezcla de aminoácidos, incluida la **leucina** (la que limita la construcción de músculo); llena | No es el tema de esta clase |
 | **Lo suyo** | Tiene sustancias de plantas guardadas en la grasa de los animales que comen pasto (betacaroteno en la grasa de la res de pastoreo, catequinas); pero las plantas siguen siendo la mejor fuente por cantidad | **Fibra** (bacterias del intestino, llenarse), **folato** (hojas verdes oscuras), **vitamina C**, sustancias de estrés bueno, colores |
@@ -81,7 +81,7 @@ Esta es la clase de "cómo pensar" de la serie. Antes de juzgar cualquier afirma
 - Los genes influyen (en qué tanto se llena uno, en buscar recompensas) pero **no son la causa principal**; es una mezcla de genes y ambiente, como en toda enfermedad que dura. ✅
 - La obesidad "responde mucho" a la dieta y al estilo de vida, a diferencia de la enfermedad del corazón, que cuesta más revertir una vez que está. Dice que hasta las personas con obesidad por genes pueden bajar de peso con el plan correcto. 🟡 Dice que hay "muchas pruebas", pero no las muestra aquí. Revisión de la evidencia: los estudios en gemelos ponen cuánto se hereda el IMC en cerca de 47–90%, con un punto medio de 75% (Elks 2012), así que los genes influyen mucho en quién sube de peso en un mismo ambiente; que la obesidad haya subido tan rápido en las últimas décadas apunta al ambiente (Loos 2022). Decir que "no son la causa principal" le quita peso a los genes.
 
-## Frases clave y datos para recordar (Clase 6)
+## Ideas clave (Clase 6)
 - **"Cada vez que oyes la palabra riesgo, quiere decir correlación".**
 - **2,000% (fumar y cáncer de pulmón) contra ~30% (carne roja y cáncer):** la comparación que usa para mostrar qué tan débiles son las relaciones en nutrición.
 - **Subir 25% un riesgo real de 4% da 5%.**
@@ -91,7 +91,7 @@ Esta es la clase de "cómo pensar" de la serie. Antes de juzgar cualquier afirma
 - **La fibra tiene calorías porque las bacterias del intestino la vuelven ácidos grasos de cadena corta.**
 - **Las plantas son químicas brillantes:** el sabor amargo es una señal de defensa de la planta que nos da un estrés bueno.
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 El "riesgo" en un titular no es prueba: quiere decir correlación, normalmente dada como riesgo relativo sin la cifra real. Pide las dos.
 - 🔴 La carne roja no es la principal fuente de grasa saturada en la dieta de EE. UU. (según los datos del USDA que muestra): mandan los platillos con varias cosas, los lácteos y los dulces.
 - 🔴 Las relaciones "sanas" en la población (para las plantas y para no comer carne) están revueltas con el sesgo de la gente que se cuida y con el dinero.
@@ -99,10 +99,10 @@ Esta es la clase de "cómo pensar" de la serie. Antes de juzgar cualquier afirma
 - 🔴 La fibra no está "vacía": alimenta a las bacterias del intestino y da energía que se puede usar en forma de ácidos grasos de cadena corta.
 - 🔴 La obesidad no es "solo genes" ni "solo fuerza de voluntad": es una mezcla de genes y ambiente, y responde mucho al estilo de vida.
 
-## Conclusión práctica
+## En la práctica
 Cuando veas algo que se dice de la nutrición, pásalo por cuatro filtros: (1) ¿es correlación o un estudio al azar?, (2) ¿es riesgo relativo o real?, (3) ¿qué cosas revueltas (el sesgo de la gente que se cuida) lo podrían explicar?, (4) ¿es un solo estudio o un análisis de muchos? Luego da prioridad a la comida entera de animales y de plantas en vez de afinar alrededor de un solo nutriente. Lo que opina de comidas en particular (ser vegano, la grasa de la leche) son conclusiones suyas en esta clase: tómalas como ideas por comprobar, no como cosas probadas.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Un titular dice que una comida "sube 25% tu riesgo de diabetes tipo 2". Según esta clase, ¿cuál es la siguiente pregunta más útil?**
 A. ¿Qué famoso la come?
 B. ¿El estudio es al azar con 25 voluntarios?

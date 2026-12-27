@@ -166,7 +166,7 @@ Insulin binds → receptor self-activates → IRS-1 tagged → PI3K lights PIP3 
 
 ---
 
-## Practical Takeaway
+## In practice
 
 Draining ectopic fat (fat stored where it does not belong) from muscle and liver — through exercise, caloric deficit, or reducing refined carbohydrate load — is the most direct way to clear both interruptions and restore insulin sensitivity. 🟢 In people with type 2 diabetes, losing about 8 kg cut liver fat by about 80% and normalized liver insulin resistance and fasting glucose (Petersen 2005); in the DiRECT trial, an intensive weight-loss program put 46% of people with recent type 2 diabetes into remission (blood sugar back below the diabetes line without diabetes drugs) at 12 months (Lean 2018). Calorie deficit is the proven driver; cutting refined carbohydrate helps mainly by lowering calories and liver fat production 🟡.
 

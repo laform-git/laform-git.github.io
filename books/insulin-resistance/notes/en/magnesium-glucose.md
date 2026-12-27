@@ -79,7 +79,7 @@ Refining grains strips most of their magnesium — another reason refined carbs 
 - **Diuretics:** some raise magnesium loss. ✅
 - With **berberine:** no known interaction; both improve insulin sensitivity by different routes. 🟡
 
-## Key Corrections
+## Common mistakes
 
 - 🔴 "Magnesium reverses insulin resistance" → it removes a deficiency obstacle; diet does the heavy lifting.
 - 🔴 "Normal blood magnesium means you're fine" → serum is a poor window into body stores.

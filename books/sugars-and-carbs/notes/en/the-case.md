@@ -1,131 +1,91 @@
 # The Case Against Added Sugar
 
-*Robert Lustig's argument against added sugar, what holds up, and where it goes too far.*
+*Dr. Robert Lustig's argument against added sugar: what holds up, and where it goes too far.*
 
-**In brief:** your body runs on glucose, but it can make all the glucose it needs. Added sugar is optional. Table sugar is half glucose and half fructose. Glucose is used by every cell. Fructose is handled first by the gut, and big, fast doses (soda, juice) spill over to the liver, which turns them into fat. That is the heart of Dr. Robert Lustig's case. Most of it holds up; a few of his strongest words ("poison", "just like alcohol", "like a drug") go further than the evidence. Each claim below carries its evidence label.
+**In brief:** the body runs on glucose, but it can make all the glucose it needs, so added sugar is optional. Table sugar is half glucose and half fructose. Glucose is used by every cell; fructose is handled first by the small intestine, and large, fast doses such as soda and juice reach the liver, which turns them into fat. That is the center of Lustig's case, and most of it stands. A few of his strongest words ("poison," "just like alcohol," "like a drug") go beyond the evidence.
+
+*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
 
 ## The argument
+Robert Lustig, a pediatric endocrinologist at the University of California, San Francisco, has argued for two decades that added sugar, and fructose above all, harms the body slowly and in proportion to the dose. He sets out the case in *Fat Chance* (2012) and *Metabolical* (2021).
 
-Dr. Robert Lustig, a children's hormone specialist at the University of California, San Francisco, has argued for two decades that added sugar, and above all **fructose**, harms the body slowly and in proportion to the dose. His books *Fat Chance* (2012) and *Metabolical* (2021) set out the case.
+His claim is specific: added sugar, not fruit and not carbohydrates in general, is a main driver of obesity, type 2 diabetes, fatty liver, heart disease and high blood pressure.
 
-**His claim:** added sugar (not fruit, not all carbohydrates) is a main driver of the rise in obesity, type 2 diabetes, fatty liver, heart disease and high blood pressure.
+## The body needs glucose, not sugar
+- Every cell can burn glucose; the brain alone uses about 120 g a day. ✅
+- The liver makes glucose from protein and fat (*gluconeogenesis*), releases stored glucose between meals, and can supply the brain with ketones when glucose is scarce. ✅
+- Starchy foods, fruit and vegetables already provide glucose. There is no nutritional requirement for added sugar. ✅
 
-## You need glucose, not sugar
-
-- ✅ Every cell can burn glucose, and the brain alone uses about 120 g a day.
-- ✅ The body makes its own glucose from protein and fat (the liver does this, called *gluconeogenesis*), releases stored glucose between meals, and can switch to fat-based fuel (*ketones*) when glucose is low.
-- ✅ So there is **no need** to eat added sugar. Starchy foods, fruit and vegetables already provide glucose.
-
-## Glucose vs fructose: two different roads
-
+## Glucose and fructose take different routes
 | | Glucose | Fructose |
 |---|---|---|
-| Who uses it | Every cell in the body | The small intestine first; large, fast doses reach the liver |
-| Insulin | Raises insulin | Little direct insulin rise, so no blood-sugar "alarm" |
-| At high, fast doses | Blood-sugar and insulin spikes | Liver fat, uric acid, liver insulin resistance |
+| Where it is used | Every cell in the body | First the small intestine; large, fast doses reach the liver |
+| Effect on insulin | Raises it | Raises it very little |
+| In large, fast doses | High blood sugar and high insulin | Liver fat, uric acid, insulin resistance in the liver |
 
 ![](media/carbs_3_glucose_vs_fructose.png)
 
-🟢 Small doses of fructose are cleared by the small intestine; big, fast doses spill to the liver (Jang 2018, in mice). Older notes said fructose goes to the liver "only" and is "7 times more damaging, 100 times more oxidative stress": those figures had no source and were removed.
+In mice, the small intestine clears small doses of fructose and the excess passes to the liver (Jang 2018). 🟢 Table sugar (sucrose) delivers both at once: its glucose raises insulin while its fructose loads the liver.
 
-**Table sugar (sucrose)** is 50% glucose and 50% fructose, so it does both at once: the glucose half raises insulin, and the fructose half loads the liver.
+**Fruit is not the problem.** Whole fruit holds a modest amount of fructose bound up with fiber and water, and it arrives slowly. Soda, juice and processed food deliver a large amount in minutes.
 
-**The danger is not fruit.** Whole fruit holds a small dose wrapped in fiber and water, so it arrives slowly. The problem is soda, juice, high-fructose corn syrup and processed food, where a large dose arrives fast.
+## What a large dose does in the liver
+1. **It becomes fat** (*de novo lipogenesis*). In a controlled study, drinks sweetened with fructose raised the liver's production of fat more than drinks sweetened with glucose, and lowered insulin sensitivity (Stanhope 2009). 🟢
+2. **It consumes the cell's energy.** The enzyme that processes fructose has no built-in limit, so ATP falls and inflammatory signals rise. Shown mostly in laboratory and animal studies. 🟡
+3. **It produces uric acid,** linked to gout (Choi 2008) 🟢 and possibly to blood pressure. 🟡
+4. **It raises triglycerides,** and with them cardiovascular risk. 🟢
+5. **It promotes fatty liver** (now called MASLD), by a route that alcohol shares. 🟢
+6. **It makes the liver resistant to insulin.** 🟢
 
-## What the liver does with a fructose flood
+## From sugar to disease
+Too much added sugar, above all in drinks → fat in the liver → the liver responds poorly to insulin → insulin resistance throughout the body, with high insulin → high triglycerides, low HDL, high blood pressure and abdominal fat → type 2 diabetes, heart disease and some cancers.
 
-When large, fast doses reach the liver:
+Sugar is one large driver among several. Excess calories, inactivity, genetics, short sleep and late dinners lead to the same place. The full picture is in [Insulin Resistance](../insulin-resistance/#en/insulin-resistance), and the evidence for each illness is in [[Too Much Sugar — What It Does to the Body]].
 
-1. **Makes fat** (called *de novo lipogenesis*, "making new fat"). ✅ In controlled studies, fructose-sweetened drinks raised liver fat-making; glucose drinks did not.
-2. **Uses up cell energy.** The enzyme that processes fructose has no brake, so it burns through the cell's energy (ATP) and triggers inflammation signals. 🟡 Shown mostly in lab and animal studies.
-3. **Makes uric acid.** Linked to gout 🟢 (Choi 2008) and possibly to blood pressure and heart risk 🟡.
-4. **Raises triglycerides** (blood fats) → heart risk. 🟢
-5. **Fatty liver** (now called MASLD) → the same road alcohol uses. 🟢
-6. **Liver insulin resistance** → the liver stops answering insulin. 🟢
-
-## The chain of disease
-
-```
-TOO MUCH ADDED SUGAR, ESPECIALLY DRINKS
-        ↓
-FAT IN THE LIVER
-        ↓
-LIVER STOPS ANSWERING INSULIN
-        ↓
-WHOLE-BODY INSULIN RESISTANCE + HIGH INSULIN
-        ↓
-METABOLIC SYNDROME
-(high triglycerides · low HDL · small dense LDL · high blood pressure · abdominal fat)
-        ↓
-TYPE 2 DIABETES · HEART DISEASE · SOME CANCERS
-```
-
-🔴 Interpretation: insulin resistance has other causes too (genes, inactivity, too many calories overall). Sugar is a large driver, not the only one. The evidence for each illness is in [[Too Much Sugar — What It Does to the Body]].
-
-## Sugar coats proteins (AGEs)
-
-When extra glucose stays in the blood, it sticks to proteins and fats, forming **AGEs** (advanced glycation end products), a bit like rust from the inside. ✅ The HbA1c blood test measures exactly this: the share of red blood cells coated with sugar over about 3 months.
-
-AGEs are linked to damage in blood vessels, kidneys, eyes, nerves, skin and brain. 🟢
+## Sugar and proteins
+Glucose that stays in the blood attaches to proteins and fats and forms *advanced glycation end products* (AGEs). ✅ The HbA1c test measures one case of it: the share of hemoglobin with glucose attached, over about three months. AGEs are linked to damage in blood vessels, kidneys, eyes, nerves and skin. 🟢
 
 ## Why it is more than calories
+Lustig's point is that sugar acts on the hormones that govern hunger and fat storage:
 
-Lustig's point is that sugar affects the hormones that control hunger and fat storage, not only the calorie count:
+- **Leptin,** the satiety hormone. He argues that fructose and constantly high insulin blunt its signal in the brain. Partial support. 🟡
+- **Insulin.** While it stays high, fat cells store fat and hold on to it. 🟢
+- **Dopamine.** Sugar activates the brain's reward system ✅ and reinforces the habit. 🟡 "As addictive as drugs" has been shown mainly in animals and is debated in people.
 
-1. **Leptin** (the "I'm full" signal): he argues fructose and constant high insulin block leptin in the brain, so hunger stays on. 🟡 Hypothesis with partial support.
-2. **Insulin:** high insulin all day keeps cells in storage mode and holds fat in place. 🟢
-3. **Dopamine and habit:** sugar does switch on the brain's reward system ✅ and trains repeat eating. 🟡 "Addictive like drugs" is shown mostly in animals and is debated in people.
+The practical result is that it is easy to take in more calories while feeling less satisfied. Willpower is only part of the explanation.
 
-**Result:** you can take in more calories while feeling less full. A can of soda does not fill you the way the same calories of food do. 🟡 This is why many experts say the problem is not just willpower.
+## Why drinks are the worst form
+- There is no fiber and no chewing, so the whole dose arrives at once.
+- The body compensates poorly for calories it drinks; people tend not to eat less afterward. 🟡
+- Sweet cocktails add alcohol, which the same organ has to process.
 
-## Liquid sugar is the worst form
+## Sugar in the evening
+The same sugar costs more at night. Insulin works less well in the evening, and melatonin reduces how much of it is released (Garaulet 2022). 🟢 Soda with a late dinner, or dessert before bed, combines the fastest form of sugar with the hours least suited to handle it.
 
-- No fiber, no chewing → the whole dose arrives at once.
-- The brain does not count drink calories well, so you do not eat less later. 🟡
-- Sugary cocktails add alcohol on top, both handled by the liver.
-- 🟡 In about 120,000 people, more than one can a day of regular **or diet** soda went with more liver disease (observational study, 2025).
+A short night adds the other half: people who sleep too little eat 250 to 400 more calories the next day (Zhu 2019; Al Khatib 2017). See [The Cost of Poor Sleep](../perfect-sleep/#en/00b).
 
-## The industry story
+## The industry's part
+In the 1960s the sugar industry paid scientists to direct blame toward fat and away from sugar (Kearns 2016). ✅ In the decades that followed, low-fat products were often made palatable with sugar and refined starch. Obesity and diabetes rose in the same years. The timing fits Lustig's case, though timing alone does not establish cause. 🔴
 
-✅ Documented: in the 1960s the sugar industry paid scientists to point the blame at fat instead of sugar (Kearns 2016, JAMA Internal Medicine). Low-fat advice in the 1980s and 90s then filled processed food with sugar and refined starch.
-
-🔴 Interpretation: obesity and metabolic disease rose in the same years. That timing fits Lustig's case but does not prove cause on its own.
-
-## Fiber: the antidote
-
-In whole foods (fruit, vegetables, beans), fiber:
-- slows sugar down, so less reaches the liver per minute,
-- feeds gut bacteria, which make butyrate, an anti-inflammatory fat,
-- lowers the calories you absorb,
-- raises GLP-1, a fullness hormone.
-
-**Lustig's rule:** whole food brings the sugar and its antidote together; processed food removes the fiber and keeps the sugar.
+## Why fiber matters
+In whole foods, fiber slows the arrival of sugar, feeds the intestinal bacteria that produce butyrate, and helps with satiety. 🟢 Lustig's summary is a useful rule: whole food brings the sugar together with what offsets it; processing removes the fiber and leaves the sugar.
 
 ## Practical targets
-
-- ✅ **WHO:** free sugars under 10% of daily calories, ideally under 5% (about 25 g, 6 teaspoons).
-- ✅ **American Heart Association:** under 36 g a day for men, under 25 g for women.
+- **World Health Organization:** free sugars under 10% of daily calories, ideally under 5%, about 25 g or 6 teaspoons (WHO 2015). ✅
+- **American Heart Association:** under 36 g a day for men and 25 g for women. ✅
 - **Lustig:** as close to zero *added* sugar as practical. Whole fruit is fine.
 
-**Cut first:** sweetened drinks (biggest, fastest dose, no fiber), daily desserts, sweetened yogurt, breakfast cereals, sauces with high-fructose corn syrup.
+**Cut first:** sweetened drinks, then daily desserts, sweetened yogurt, breakfast cereals, and sauces with high-fructose corn syrup. For substitutes, see [[Every Sugar and Sweetener]].
 
-## Sweeteners in brief
+## What holds up, and what does not
+- Large, fast doses of fructose add liver fat, raise triglycerides and uric acid, and contribute to insulin resistance. 🟢
+- Fructose and alcohol share a route through the liver, and both can cause fatty liver. 🟢
+- "The same as alcohol" overstates it. Alcohol is an established cause of cancer (IARC Group 1); sugar is not. 🔴
+- "Poison" is the language of a campaign. The dose and the speed do the harm. 🔴
 
-- ✅ **Allulose** and pure **monk fruit** do not raise blood sugar. Allulose is about 70% as sweet as sugar; the FDA lets it be left out of "Total" and "Added Sugars" and counts it at 0.4 kcal/g. Many monk fruit products add erythritol, so check labels.
-- 🟡 **Honey** is still glucose plus fructose; use sparingly.
-- 🔴 **Agave** is about 56–85% fructose, often more than high-fructose corn syrup (55%), despite its "natural" label.
-- The complete list is in [[Every Sugar and Sweetener]].
+**The point to remember: the body has no need for added sugar. Start with the sugar in drinks, and with whatever is eaten late at night.**
 
-## What holds up and what does not
-
-- 🟢 Large, fast doses of fructose make liver fat, raise triglycerides and uric acid, and feed insulin resistance.
-- 🟢 Fructose and alcohol share the same liver road and both cause fatty liver.
-- 🔴 "Identical to alcohol" overstates it: alcohol is a proven cause of cancer (IARC Group 1); sugar is not.
-- 🔴 "Poison" is advocacy. **The dose and the speed make the harm.**
-
-**Your body never needs added sugar; cut the sugar you drink first.**
-
-Related: [[Carbohydrates — Master Note]] · [[Glycemic Index — Good and Bad]]
+Related: [[Carbohydrates — Master Note]] · [[Glycemic Index — Good and Bad]] · [Insulin Resistance](../insulin-resistance/#en/insulin-resistance) · [The Cost of Poor Sleep](../perfect-sleep/#en/00b)
 
 ## References
 
@@ -137,3 +97,7 @@ Related: [[Carbohydrates — Master Note]] · [[Glycemic Index — Good and Bad]
 - WHO (2015). Guideline: sugars intake for adults and children.
 - FDA (2020). Guidance: the declaration of allulose on Nutrition and Supplement Facts labels.
 - IARC (2025). Alcohol: Evidence Summary Brief 6.
+- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity. J Clin Invest 119:1322–1334. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19381015/)
+- Garaulet M et al. (2022). Interplay of dinner timing and MTNR1B type 2 diabetes risk variant on glucose tolerance and insulin secretion. Diabetes Care 45:512–519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35015083/)
+- Zhu B et al. (2019). Effects of sleep restriction on metabolism-related parameters in healthy adults. Sleep Med Rev 45:18–30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30870662/)
+- Al Khatib HK et al. (2017). The effects of partial sleep deprivation on energy balance. Eur J Clin Nutr 71:614–624. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27804960/)

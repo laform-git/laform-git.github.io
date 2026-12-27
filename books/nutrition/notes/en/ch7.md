@@ -68,7 +68,7 @@ Lugavere says **93% of US adults have some kind of metabolic problem** (his figu
 ## The Tufts Study — Why a List at All
 A Tufts University study found that people who followed "everything in moderation" used it as an excuse to eat more unhealthy food: among people on the Standard American Diet, **more variety meant more sweets and sugary drinks**. The healthiest people bought a **narrower range of foods, again and again**. So: buy these again and again, keep spices, salt, pepper and garlic, and build around them. All are easy to find, at Costco or Walmart. 🟡 Evidence check: the study (Otto 2015, a Tufts-led analysis of the MESA group of US adults) found that more varied diets did not mean better diets, and the most "mixed" diets were linked to 120% more growth in waist size. The detail about sweets and soda is his own summary and is not in the published abstract.
 
-## Punchlines & Quotable Facts (Lecture 7)
+## Key points (Lecture 7)
 - **"93% of adults have some form of metabolic anomaly."** The opening alarm.
 - **After strength training, muscle "is like a sponge for sugar"**: it takes sugar from the blood without needing insulin.
 - **Whole nuts: about a third of their calories pass out of the body unused**: the food's natural structure at work. 🟡 About a quarter for almonds (Novotny 2012).
@@ -77,7 +77,7 @@ A Tufts University study found that people who followed "everything in moderatio
 - **A medium avocado has about twice the potassium of a banana.**
 - **The healthiest eaters buy a narrower range of foods, again and again** (Tufts).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "HDL is good cholesterol, so raise it." Drugs that raised HDL did not improve outcomes; treat it as a sign of health, not a target.
 - 🔴 "Eat everything in moderation." According to the Tufts study, this advice went along with eating more junk; a short list repeated worked better.
 - 🔴 "Sodium is the only villain for blood pressure." How much potassium you eat matters, and sensitivity to salt varies (estimates run from about a quarter of people without high blood pressure to about half of those with it).
@@ -85,10 +85,10 @@ A Tufts University study found that people who followed "everything in moderatio
 - 🔴 "Cholesterol in food (eggs) drives blood cholesterol." Mostly unfounded, according to this course.
 - 🔴 "Nuts are a free food." They are very high in calories; measure your portions.
 
-## Practical Takeaway
+## In practice
 Fill the cart from the groups above (berries each week, nuts in measured portions, cabbage-family vegetables and greens with olive oil, eggs, oily fish, grass-fed meat, avocado, dark chocolate), and put strength training first among types of exercise, with walking and everyday movement for heart and lung fitness. Track what the five components measure: fasting triglycerides, HDL, waist size, home blood pressure and fasting blood sugar.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A friend has a normal BMI but high fasting triglycerides and elevated blood pressure. What does Lugavere's framing suggest?**
 A. Metabolic problems only occur in people who are overweight
 B. Only a doctor's diagnosis of diabetes matters

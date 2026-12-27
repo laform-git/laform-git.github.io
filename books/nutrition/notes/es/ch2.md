@@ -62,7 +62,7 @@ Lo que más dice: no hay una dieta igual para todos; ninguna comida por sí sola
 
 ## Las guías son el piso, no la meta
 - Las cantidades recomendadas se ponen "para que la población no tenga faltas", **no para que las personas estén lo mejor posible**. Las vitaminas se descubrieron por las enfermedades que da su falta (raquitismo/vitamina D, escorbuto/vitamina C — una falla para fabricar colágeno). ✅
-- **La vitamina D** se describe como una hormona que ayuda a activar y apagar genes y que controla por lo menos el **5% de los genes humanos**; las vitaminas C y D tienen muchos trabajos que las cantidades recomendadas (IDR) no buscan mejorar, porque no se sabe cuánto es lo mejor. ✅ Revisión de la evidencia: lo que se suele calcular es que la vitamina D controla cerca del 3% de los genes, directo o indirecto (Bouillon 2008), así que "por lo menos el 5%" es una cifra alta.
+- **La vitamina D** se describe como una hormona que ayuda a activar y desactivar genes y que controla por lo menos el **5% de los genes humanos**; las vitaminas C y D tienen muchos trabajos que las cantidades recomendadas (IDR) no buscan mejorar, porque no se sabe cuánto es lo mejor. ✅ Revisión de la evidencia: lo que se suele calcular es que la vitamina D controla cerca del 3% de los genes, directo o indirecto (Bouillon 2008), así que "por lo menos el 5%" es una cifra alta.
 - Lo que se necesita cambia: tomar mucho café puede subir lo que se necesita de magnesio; las dietas para bajar grasa pueden subir lo que se necesita de riboflavina (vitamina B2); las mujeres que todavía reglan necesitan más hierro que los hombres (todo según el maestro). 🟡
 - **La proteína** sigue la misma lógica: la IDR evita la falta, que casi nadie en Occidente tiene — no quiere decir que se coma suficiente. ✅
 
@@ -73,7 +73,7 @@ Lo que más dice: no hay una dieta igual para todos; ninguna comida por sí sola
 | Superestrella | Por qué llena | Comidas de ejemplo del maestro |
 | --- | --- | --- |
 | **Proteína** | El macronutriente que más llena; **idea de la "palanca de la proteína"** — el hambre depende en parte de cuánta proteína necesitas (Simpson 2005) | Pechuga de pollo, pescado con poca grasa, pavo, yogur griego, huevos, carne seca, requesón (queso cottage), licuados de proteína |
-| **Fibra** | Hace más lento que el estómago se vacíe; absorbe agua y se hincha, **estirando el estómago** y apagando la **grelina** (la hormona del hambre) | Comida entera de plantas (pone el Metamucil como ejemplo) |
+| **Fibra** | Hace más lento que el estómago se vacíe; absorbe agua y se hincha, **estirando el estómago** y reduciendo la **grelina** (la hormona del hambre) | Comida entera de plantas (pone el Metamucil como ejemplo) |
 | **Agua** | Un vaso antes de comer ≈ **100–150 calorías menos** en esa comida; antes, el agua de la comida era como nos hidratábamos | Frutas, verduras, productos de animales |
 
 - **Lo que comemos de más:** mezclas de grasa con carbohidratos (donas, Doritos) — no los carbohidratos o la grasa por separado, y "no es que los carbohidratos sean malos". Lo procesado lo empeora. ✅
@@ -85,7 +85,7 @@ Lo que más dice: no hay una dieta igual para todos; ninguna comida por sí sola
 - **Atrapa el estrógeno y el colesterol** en el intestino, y ayuda a mantenerlos en equilibrio. ✅ (Es lo que dice el maestro, de pasada; deja lo del colesterol para después.) 🟢 En el caso del colesterol, las fibras espesas como el psyllium atrapan los ácidos de la bilis; un análisis de 28 estudios encontró que unos 10 g al día bajaron el colesterol LDL, el colesterol no HDL y la apoB (Jovanovski 2018).
 - **Súbela poco a poco:** no somos rumiantes; dependemos de las bacterias del intestino para fermentar la fibra y hacer cosas útiles como los ácidos grasos de cadena corta. ✅
 
-## Frases clave y datos para recordar (Clase 2)
+## Ideas clave (Clase 2)
 - **"Una caloría es una caloría... pero de dónde vienen esas calorías importa."**
 - **"La nutrición no es un sombrero"** — no es igual para todos.
 - **La forma de comer en general le gana a cualquier comida suelta.**
@@ -95,17 +95,17 @@ Lo que más dice: no hay una dieta igual para todos; ninguna comida por sí sola
 - **Las IDR evitan la falta; no son lo mejor** — la vitamina D controla por lo menos el 5% de los genes.
 - **La clorofila es al magnesio lo que la hemoglobina es al hierro.**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Una caloría no es una caloría" — según Lugavere la unidad es la misma; lo que cambia según *de dónde viene* es qué tanto llena, qué nutrientes trae y lo que le hace al cuerpo.
 - 🔴 "Solo come menos" — falla cuando solo se recorta la misma dieta que engorda, porque esa dieta ya se comía hasta llenarse; en vez de eso, mete comida con mucha proteína, fibra y agua.
 - 🔴 "Los carbohidratos son el diablo" — lo que más engorda son las mezclas ultraprocesadas de grasa con carbohidratos, no los carbohidratos solos.
 - 🔴 "Llegar a la IDR es lo mejor" — esas cantidades se ponen para evitar enfermedades por falta en la población.
 - 🔴 "Las vitaminas de plantas y de animales son lo mismo" — el cuerpo las aprovecha distinto (retinol contra betacaroteno), y una dieta variada cubre los dos lados.
 
-## Conclusión práctica
+## En la práctica
 Arma tus comidas alrededor de la proteína, las plantas con mucha fibra y la comida con mucha agua. Come poca comida ultraprocesada. Calcula cuántas calorías necesitas con un diario de comida mientras tu peso no cambia. Y toma las cantidades oficiales de nutrientes como el mínimo. Si subes la fibra, hazlo poco a poco y fíjate cuánto aguantas.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. A alguien que come una dieta ultraprocesada y con muchas calorías le dicen que "solo coma menos". ¿Por qué dice Lugavere que esto suele fallar?**
 A. Las calorías en realidad no importan para el peso
 B. La unidad de las calorías cambia según la comida, así que contarlas no sirve
@@ -125,7 +125,7 @@ C. Solo sirven para los suplementos, no para la comida
 *Por qué B: los ejemplos de la vitamina D (5% o más de los genes) y la vitamina C muestran trabajos que van más allá de evitar enfermedades por falta.*
 
 **4. ¿Cómo explica Lugavere que la fibra llene?**
-A. \* Hace más lento que el estómago se vacíe y se hincha con el agua, estirando el estómago y apagando la grelina
+A. \* Hace más lento que el estómago se vacíe y se hincha con el agua, estirando el estómago y reduciendo la grelina
 B. Se absorbe rápido y sube el azúcar en la sangre
 C. Da más calorías por gramo que cualquier otro macronutriente
 *Por qué A: es lo que dice; aparte, la fibra le baja el golpe de azúcar a la sangre porque hace más lento que el azúcar llegue al intestino delgado.*

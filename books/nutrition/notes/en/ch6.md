@@ -86,7 +86,7 @@ This is the "how to think" lecture of the series. Before judging any particular 
 - Genes play a part (in feeling full, and in seeking rewards) but are **not the main cause**; it is genes interacting with the environment, as with every long-term disease. ✅
 - Obesity is "highly responsive" to diet and lifestyle, which he contrasts with heart disease, harder to undo once set in. He says even people with genetic obesity can lose weight with the right plan. 🟡 "Lots of evidence" is claimed, not shown here. Evidence check: twin studies put the share of differences in BMI explained by genes at roughly 47–90%, about 75% on average (Elks 2012), so genes strongly shape who gains weight in a given environment. The fast rise in obesity over recent decades points to the environment (Loos 2022). "Not the main cause" understates the role of genes.
 
-## Punchlines & Quotable Facts (Lecture 6)
+## Key points (Lecture 6)
 - **"Whenever you hear the word risk, that implicitly implies correlation."**
 - **2,000% (smoking and lung cancer) versus ~30% (red meat and cancer):** the contrast he uses to show how much weaker nutrition links are.
 - **A 25% relative increase on a 4% absolute risk gives 5%.**
@@ -96,7 +96,7 @@ This is the "how to think" lecture of the series. Before judging any particular 
 - **Fiber has calories because gut bacteria turn it into short-chain fatty acids.**
 - **Plants are brilliant chemists:** a bitter taste is a plant's defence signal, and it gives us a helpful-stress (hormetic) effect.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Risk" in a headline is not proof: it means correlation, usually given as relative risk with no absolute number. Ask for both.
 - 🔴 Red meat is not the main source of saturated fat in the American diet (according to the USDA data he shows): mixed dishes, dairy and sweets lead.
 - 🔴 "Healthy" links seen across whole populations (for plants and for avoiding meat) are tangled up with healthy user bias and with income and education.
@@ -104,10 +104,10 @@ This is the "how to think" lecture of the series. Before judging any particular 
 - 🔴 Fiber is not "empty": it feeds the gut bacteria and gives usable energy from short-chain fatty acids.
 - 🔴 Obesity is not "just genes" and not "just willpower": it is genes interacting with the environment, and it responds strongly to lifestyle.
 
-## Practical Takeaway
+## In practice
 When you meet a nutrition claim, put it through four filters: (1) is it a correlation or a randomized trial, (2) is it relative or absolute risk, (3) what hidden factors (healthy user bias) could explain it, (4) is it one study or a pooled analysis of many. Then choose whole foods from both animal and plant sources rather than building your diet around a single nutrient. His specific views on foods (veganism, dairy fat) are his own conclusions in this lecture: treat them as ideas to test, not settled findings.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. A headline says a food "raises your risk of type 2 diabetes by 25%." What is the most useful next question, per this lecture?**
 A. Which celebrity eats it?
 B. Is the study a randomized trial of 25 volunteers?

@@ -97,7 +97,7 @@ Posner is clear that reps and doctors were not corrupt: no secret payments, mayb
 - **Disease-awareness campaigns** that make normal experience look like illness; "every Google search eventually leads to death."
 - Main argument: **demand is created, not met.** The peak comes in the mid-'60s with Librium and Valium (Ch.5). 🟡
 
-## Punchlines & Quotable Facts (Lecture 3)
+## Key points (Lecture 3)
 - **"Marketing could transform science. It doesn't make the science better; it makes the science sell better."**
 - **107 dead, most of them children,** from Elixir Sulfanilamide, and the only charge was the missing alcohol.
 - **"Medicine is for the people. It is not for the profits."** George Merck, 1950.
@@ -110,7 +110,7 @@ Posner is clear that reps and doctors were not corrupt: no secret payments, mayb
 - **False-ad cases needed "intentionally false."**
 - **"Demand is created, not met."**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Drugs were always tested for safety": not before 1938, and the 1938 law required safety, not proof that the drug works.
 - 🔴 "A new drug is a better drug": Terramycin differed from Aureomycin by a few atoms (Posner says one oxygen atom), and three-quarters of 1960 R&D went to me-too drugs.
 - 🔴 "Fewer side effects listed means safer": for a new drug, it often means the side effects have not been reported yet (Posner: come back in 10 years).
@@ -118,10 +118,10 @@ Posner is clear that reps and doctors were not corrupt: no secret payments, mayb
 - 🔴 "Anti-substitution laws were about patient safety": by Posner's account they protected sales of patented brands.
 - 🔴 "Antibiotic resistance is only about human prescriptions": farm animals, fish farms and crops were heavily dosed from the 1950s.
 
-## Practical Takeaway
+## In practice
 Posner gives these as his own views, clearly "not medical advice": (1) ask your doctor in plain English what evidence supports a new drug beyond the marketing; (2) ask whether an **older generic** would work as well, since it is usually cheaper and its side effects are known after 15–25 years on the market; (3) weigh a new drug's "lower side-effect profile" knowing it is partly just because the drug is new; (4) say you are not afraid of a generic, since doctors earn no commission and often prescribe the newest drug out of habit; (5) be wary of "new," "improved" and "breakthrough."
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given the Terramycin story, what does Posner say made it the top-selling antibiotic?**
 A. It was clinically superior to Aureomycin in head-to-head trials
 B. \* A patent on a one-atom difference plus Sackler's $10 million launch with reps and pre-launch press

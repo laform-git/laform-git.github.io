@@ -1,10 +1,10 @@
 # Carbohydrates — Master Note
 
-*What carbohydrates are, how chain length decides how fast they hit your blood, and why fructose — not glucose — is the sugar most tied to liver fat and ApoB.*
+*What carbohydrates are, how chain length decides how fast they reach the blood, and why fructose — not glucose — is the sugar most tied to liver fat and ApoB.*
 
 ## Why This Matters
 
-Refined carbs and liquid sugar are the main dietary drivers of insulin resistance and of a high-ApoB, low-HDL lipid pattern. Knowing the carb families lets you read a label or a plate and predict its metabolic effect, instead of memorizing "good" and "bad" foods.
+Refined carbs and liquid sugar are the main dietary drivers of insulin resistance and of a high-ApoB, low-HDL lipid pattern. Knowing the families makes it possible to read a label or a plate and predict its metabolic effect, instead of memorizing "good" and "bad" foods.
 
 ## 1 · What a Carbohydrate Is
 
@@ -45,10 +45,10 @@ Refined carbs and liquid sugar are the main dietary drivers of insulin resistanc
 
 ### Starch (hundreds to thousands of glucose units)
 
-- Plants' energy storage. Two forms: **amylose** (straight chain, digests slower) and **amylopectin** (branched, many ends for enzymes to attack → digests faster). ✅
-- **Resistant starch** escapes small-intestine digestion and feeds colon bacteria. Cooking then cooling potato, rice or pasta increases it (retrogradation). ✅ Mechanism solid; size of glucose benefit modest. 🟡
+- Plants' energy storage. Two forms: **amylose** (straight chain, digests slower) and **amylopectin** (branched, many ends where enzymes can act → digests faster). ✅
+- **Resistant starch** escapes small-intestine digestion and feeds colon bacteria. Cooking then cooling potato, rice or pasta increases it (retrogradation). ✅ The mechanism is well established; the benefit for glucose is modest. 🟡
 
-### Glycogen — your own stored carbs
+### Glycogen — the body's own store
 
 - Animals' version of starch, highly branched. Stored in **liver** (refills blood glucose between meals) and **muscle** (fuels muscle only). ✅
 - When glycogen is full, extra carbs are more likely to be turned into fat. ✅
@@ -75,22 +75,23 @@ Refined carbs and liquid sugar are the main dietary drivers of insulin resistanc
 - **Glucose:** raises blood sugar, triggers insulin, used everywhere, excess stored as glycogen. ✅
 - **Fructose:** cleared by the small-intestine wall at low doses; larger or faster doses spill to the **liver**, which converts the excess into fat (**de novo lipogenesis**, DNL). ✅
 - Liver fat → more **VLDL** particles exported → higher triglycerides and **ApoB**; over time, worse liver insulin sensitivity. ✅ Mechanism well supported; strongest in overfeeding studies. 🟡 for normal-intake effect size.
-- **Dose and speed matter.** Whole fruit = small, slow, fiber-wrapped dose. Soda, juice, sweetened coffee = large, fast dose that overwhelms the gut's buffer. ✅
+- **Dose and speed matter.** Whole fruit = small, slow, fiber-wrapped dose. Soda, juice, sweetened coffee = large, fast dose that exceeds what the intestine can handle. ✅
 
 ## 6 · Speed — Glycemic Index and Load
 
 - **Glycemic index (GI):** how fast a food raises blood glucose vs pure glucose (100). ✅
 - **Glycemic load (GL):** GI × grams of carb per serving — the real-world number. Watermelon: high GI, low GL. ✅
-- Lowers the spike: fiber, protein, fat, acid, eating carbs **last** in a meal, cooled starches, a walk after eating. ✅ / 🟡 (food-order and walk effects are consistent but modest)
+- Lowers the spike: fiber, protein, fat, acid, eating carbs **last** in a meal, cooled starches, and a walk after eating, above all after dinner, when insulin works less well. ✅ / 🟡 (food-order and walk effects are consistent but modest)
 - Fructose has a **low GI** precisely because it doesn't raise blood glucose — low GI does not mean metabolically harmless. ✅
 
 ## 7 · Insulin Resistance Link
 
 - Repeated large glucose loads → repeated insulin peaks → cells respond less over time. ✅
-- Fructose-driven liver fat adds **hepatic** insulin resistance: the liver keeps making glucose and fat even when insulin says stop. ✅
+- Fructose-driven liver fat adds **hepatic** insulin resistance: the liver keeps making glucose and fat even when insulin should stop it. ✅
+- Sitting for long hours, short sleep and late dinners push the same way; see [Insulin Resistance](../insulin-resistance/#en/insulin-resistance) and [The Cost of Poor Sleep](../perfect-sleep/#en/00b). 🟢
 - Result: higher fasting glucose/HbA1c, high triglycerides, low HDL, small dense LDL ✅
 
-## Key Corrections to Carry Forward
+## Common mistakes
 
 - 🔴 "Sugar is sugar" → glucose and fructose take different routes; fructose drives liver fat.
 - 🔴 "Low GI = healthy" → fructose and some processed foods are low GI and still harmful in quantity.
@@ -104,7 +105,7 @@ Refined carbs and liquid sugar are the main dietary drivers of insulin resistanc
 
 A. Juice contains a different kind of sugar
 
-B. \* Juice delivers fructose fast and without fiber, overwhelming the gut's buffer so more reaches the liver
+B. \* Juice delivers fructose fast and without fiber, exceeding what the intestine can handle, so more reaches the liver
 
 C. Whole fruit has no fructose
 
@@ -126,4 +127,4 @@ C. Cheese has no galactose bond
 
 ---
 
-*Date: 2026-11-05 | Source: standard biochemistry. Diagrams original.*
+*Source: standard biochemistry. Original diagrams.*

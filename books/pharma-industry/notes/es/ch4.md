@@ -127,7 +127,7 @@ Posner la llama una Resolución del Senado; era un proyecto de ley del Senado. �
 - La industria presiona para que la **revisión sea más rápida**; después la FDA dejó que las empresas pagaran cuotas para que las revisaran más rápido. Posner dice que "casi tres cuartas partes" del presupuesto de la FDA salen de estas cuotas, y luego dice "más de la mitad". 🟡 Las dos cifras se contradicen; de todos modos, él ve como "una mala señal" que la industria pague a quien la vigila. ✅ Revisión de la evidencia: en el año fiscal 2022, las cuotas fueron 46% del presupuesto total de la FDA y 66% del presupuesto de su programa de medicinas para personas (ASPE 2023), así que "más de la mitad" cuadra con la revisión de medicinas y "casi tres cuartas partes" exagera. (Las cuotas empezaron con la ley de cuotas para medicinas de receta de 1992.)
 - **Que esté aprobada no garantiza que sea segura.** Medicinas aprobadas después siguieron causando cánceres y coágulos; menciona los primeros tratamientos de reemplazo de hormonas y la primera pastilla anticonceptiva (1960, que según él tenía diez veces las hormonas necesarias y que llama "la primera medicina de estilo de vida"). La verdadera prueba es el público. ✅ / 🟡 (lo de "diez veces" es suyo)
 
-## Frases clave y datos para recordar (Clase 4)
+## Ideas clave (Clase 4)
 - **"Las mismas medicinas que pueden curar también pueden dañar, y muchas veces ese daño se ve solo cuando las ganancias ya están en el banco."**
 - **La última escuela de homeopatía de EE. UU. cerró en 1950**, de 20 que había en 1900.
 - **Welch: unos $287,000 de las revistas con un sueldo de $17,000 en la FDA.**
@@ -138,7 +138,7 @@ Posner la llama una Resolución del Senado; era un proyecto de ley del Senado. �
 - **"La aprobación es una foto de un momento."**
 - **El ciclo: tragedia, reforma, resistencia de la industria.**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Que la FDA apruebe una medicina siempre ha querido decir que funciona": hubo que probar que funcionaban solo a partir de 1962.
 - 🔴 "A los médicos no los engañan los anuncios": el folleto de los médicos inventados del Sigmamycin los engañó, y los anuncios para médicos no tuvieron reglas hasta 1962.
 - 🔴 "La ley de 1962 frenó los precios de las medicinas": no tocó las patentes ni los precios; por eso la industria la aceptó.
@@ -146,10 +146,10 @@ Posner la llama una Resolución del Senado; era un proyecto de ley del Senado. �
 - 🔴 "La talidomida dañó a los estadounidenses igual que a los europeos": EE. UU. se salvó en gran parte gracias a Frances Kelsey.
 - 🔴 "El escándalo de Welch demostró que la FDA era corrupta": la propia revisión de la FDA culpó solo a Welch (Posner lo duda, pero esa fue la conclusión oficial).
 
-## Conclusión práctica
+## En la práctica
 La lista del "paciente más inteligente" de Posner, como puntos para estudiar, no como consejo médico: (1) **pregunta si una medicina es nueva**, cuánto tiempo lleva a la venta y en cuánta gente se ha usado; las medicinas más antiguas y bien estudiadas tienen más historia de seguridad; (2) **no te creas así nomás las promesas de la publicidad**, incluidos los anuncios de televisión para el público (desde 1997), que salieron de la idea de Arthur Sackler en los años cincuenta de que la industria podía "crear demanda en los consumidores"; (3) **avísale a tu médico de cualquier efecto secundario raro**, porque lo que se sabe de la seguridad de una medicina se va armando después de aprobarla; (4) nunca des por hecho que las autoridades detectaron todo.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Según lo que Posner dice que las Enmiendas Kefauver-Harris de 1962 pidieron por primera vez, ¿qué frase es correcta?**
 A. Bajaron las patentes de medicinas de 17 años a 5
 B. \* Pidieron que las empresas demostraran, con evidencia sustancial sacada de estudios adecuados y bien controlados, que una medicina funciona para lo que se va a usar

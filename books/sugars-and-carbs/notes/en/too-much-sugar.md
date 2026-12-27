@@ -22,8 +22,8 @@
 
 ## 1 · Insulin resistance — the common root
 
-🟢 Repeated large sugar loads → repeated insulin peaks → cells answer insulin less. Big fast doses of fructose add liver fat, which makes the liver itself insulin resistant. Many of the conditions below grow from this root.
-→ See [[Insulin Resistance — Complete Study Notes]] and [[The Glucose Journey]].
+🟢 Repeated large sugar loads → repeated insulin peaks → cells answer insulin less. Large, fast doses of fructose add liver fat, which makes the liver itself insulin resistant. Many of the conditions below grow from this root.
+→ See [Insulin Resistance](../insulin-resistance/#en/insulin-resistance) and [The Glucose Journey](../insulin-resistance/#en/glucose-journey). Inactivity, short sleep and late dinners feed the same root: [The Cost of Poor Sleep](../perfect-sleep/#en/00b).
 
 ## 2 · Type 2 diabetes
 
@@ -32,9 +32,9 @@
 ## 3 · Fatty liver (MASLD)
 
 🟢 Added sugars are linked to fat building up in the liver and muscle (Huang 2023, moderate quality).
-- How: the small intestine handles small doses of fructose; big, fast doses spill over to the liver, which turns them into fat (Jang 2018, mice). ✅ mechanism
+- How: the small intestine handles small doses of fructose; large, fast doses reach the liver, which turns them into fat (Jang 2018, mice). ✅ mechanism
 - Fatty liver is now seen in children too. 🟢
-→ See [[Insulin Resistance — How It Develops]].
+→ See [How It Develops](../insulin-resistance/#en/how-it-develops).
 
 ## 4 · Heart disease and cholesterol
 
@@ -46,7 +46,7 @@
 
 🟢 People drinking the most sugary drinks had **12% more high blood pressure** (Jayalath 2015, 6 cohorts, 240,000 people). 🟡 The same link was **not** found for fruit or yogurt.
 - How: high insulin makes the kidneys keep salt and water; fructose raises uric acid. 🟡 for the uric-acid route.
-→ See [[Insulin Resistance — Complete Study Notes]] (section "Blood Pressure: Two Additive Levers").
+→ See [Insulin Resistance](../insulin-resistance/#en/insulin-resistance).
 
 ## 6 · Cancer
 
@@ -58,17 +58,17 @@ Three routes, three strengths of evidence:
 2. **Direct: sugar feeds the tumor.** 🟡 Promising, mostly animals. Mice prone to bowel tumors given high-fructose corn syrup daily grew larger, higher-grade tumors **without getting fat**; the tumors used the fructose to make fat for growth (Goncalves 2019). Not yet shown in people.
 3. **Human population studies.** 🟡 About 101,000 French adults followed 5 years: each extra 100 mL a day of sugary drink went with **18% more cancer** overall; 100% fruit juice also; diet drinks did not (Chazelas 2019). The authors ask for confirmation. Low-quality evidence also links each 25 g a day of fructose with 22% more pancreatic cancer (Huang 2023).
 
-🔴 **What it does not mean:** "sugar feeds cancer, so cancer patients must eat zero sugar" goes beyond the evidence. Every cell runs on glucose, and the body makes its own when you eat none. Treatment diets belong with the oncology team.
+🔴 **What it does not mean:** "sugar feeds cancer, so cancer patients must eat zero sugar" goes beyond the evidence. Every cell runs on glucose, and the body makes its own even when none is eaten. Treatment diets belong with the oncology team.
 
 ## 7 · Depression and the brain
 
-🟡 **Moderate evidence, cause not proven.**
+🟡 **Moderate evidence; whether sugar is the cause is still being studied.**
 - Men in the top third of sugar intake (above about 67 g a day from sweets and drinks) had **23% higher odds** of depression or anxiety 5 years later; low mood did not make people eat more sugar (Knüppel 2017, Whitehall II). No link was found in women.
 - Pooling 40 studies (1.2 million people): **21% higher risk** of depression (Xiong 2024). Risk rises clearly above about 2 cups of cola a day (Hu 2019).
 - 🟢 **The "sugar rush" is a myth:** 31 experiments found no mood lift at any time after sugar, and more tiredness and less alertness in the first hour (Mantantzis 2019).
 - How (🟡): inflammation, blood-sugar crashes, lower BDNF (a brain growth factor; shown in rats), dopamine reward habits, and weight stigma.
 - Memory: diabetes raises dementia risk about 1.6–1.7 times. 🟢
-→ See [[DEPRESSION — 03 Inflammation and Sickness Behaviour]], [[DEPRESSION — 04 Brain Energy Mitochondria and Insulin]], [[Insulin Resistance and Brain Decline]].
+→ See [[DEPRESSION — 03 Inflammation and Sickness Behaviour]], [[DEPRESSION — 04 Brain Energy Mitochondria and Insulin]], [Insulin Resistance and Brain Decline](../insulin-resistance/#en/brain-decline).
 
 ---
 
@@ -91,8 +91,8 @@ Three routes, three strengths of evidence:
 ## 9 · Hormones: insulin, leptin, ghrelin, uric acid
 
 - **Insulin:** see section 1. 🟢
-- **Leptin** (the "I'm full" signal): Lustig argues constant high insulin blocks leptin in the brain, so hunger persists. 🟡 Hypothesis with partial support. → [[Leptin]]
-- **Ghrelin** (hunger hormone): sugary drinks do not fill you up the way food does. 🟡
+- **Leptin** (the satiety hormone): Lustig argues constant high insulin blocks leptin in the brain, so hunger persists. 🟡 Hypothesis with partial support. → [[Leptin]]
+- **Ghrelin** (hunger hormone): sugary drinks satisfy hunger less than food does. 🟡
 - **Uric acid and gout:** men drinking 2 or more sugary sodas a day had **1.85 times** the gout risk; diet sodas showed no link (Choi 2008). 🟢 → [[Gout]]
 
 ## 10 · Children — the early years matter
@@ -110,11 +110,11 @@ Three routes, three strengths of evidence:
 
 ---
 
-## Box — Fructose and alcohol: same liver road, different strength
+## Box — Fructose and alcohol: a shared route in the liver, a different risk
 
 - 🟢 **What they share:** both are handled by the liver and turned into fat there; both cause fatty liver; both do most harm as drinks. Lustig built his case on this comparison.
-- ✅ **The difference:** alcohol is a proven cause of cancer — **Group 1 carcinogen** (the highest group, with tobacco and asbestos), linked to at least 7 cancers and about 4% of all new cancers worldwide; WHO says **no amount is safe** for cancer. Sugar has no such classification.
-- 🔴 "Sugar is exactly like alcohol" overstates it. "Same road, smaller dose of harm" is fair.
+- ✅ **The difference:** alcohol is an established cause of cancer — **Group 1 carcinogen** (the highest group, with tobacco and asbestos), linked to at least 7 cancers and about 4% of all new cancers worldwide; WHO says **no amount is safe** for cancer. Sugar has no such classification.
+- 🔴 "Sugar is exactly like alcohol" overstates it. A shared route with less harm is a fair description.
 → See [[Substances — 01 Alcohol, Risks and Dependence]].
 
 ## What this does NOT mean
@@ -123,7 +123,7 @@ Three routes, three strengths of evidence:
 - 🔴 One dessert does not cause disease — the risk tracks the daily habit, especially drinks.
 - 🔴 Calling sugar "poison" is advocacy. "The dose and the speed make the harm" is what the evidence supports.
 
-**Cut the sugar you drink first: it is the fastest, biggest dose, and it is tied to almost every condition on this page.**
+**The point to remember: sweetened drinks come first. They are the largest and fastest dose, and they are associated with almost every condition on this page.**
 
 Related: [[Carbohydrates — Master Note]] · [[Every Sugar and Sweetener]] · [[Glycemic Index — Good and Bad]] · [[Sugar — Fructose vs Glucose]]
 

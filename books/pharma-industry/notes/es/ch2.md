@@ -29,7 +29,7 @@ En esta clase llega la ciencia de verdad, y Posner lo presenta como "la ciencia 
 - Se juntaron muestras de moho en las embajadas de EE. UU. de todo el mundo; el moho más potente salió de un **melón mohoso de un mercado a un par de millas del laboratorio**. ✅
 - **El gran avance de Pfizer: fermentar en tanques profundos**, lo que hizo posible fabricar en grandes cantidades. La transcripción lo relaciona con el ácido cítrico ("este ácido cítrico, aprovechado") sin explicar cómo. ✅ Revisión de la evidencia: la relación es real. Pfizer fabricaba ácido cítrico fermentando moho en tanques profundos desde 1919 y usó ese conocimiento para la penicilina; su planta adaptada en Brooklyn abrió el 1 de marzo de 1944 (monumento histórico de la Sociedad Americana de Química, ACS, 2008).
 - **El gobierno construyó los tanques y las plantas con el dinero de los contribuyentes**, para Pfizer y las demás. La fabricación pasó de poca (1941 a 1942) a enorme (1943) y a cientos de millones de unidades para 1945. ✅ (Solo la planta de Pfizer en Brooklyn fabricó más en un mes de 1944 que en todo 1943: ACS 2008. Lo de "cientos de millones de unidades" es como él lo dijo; no lo pudimos verificar.) 🟡 Que el gobierno haya pagado la planta de cada compañía es como él lo dijo y no está verificado; los historiadores sí describen el programa como dirigido por el gobierno, con cooperación entre empresas y datos compartidos abiertamente (Quinn 2013).
-- La condición clave: **"Nadie puede patentar la penicilina"**. Con una docena de fabricantes del mismo producto, el precio bajó y siguió bajando. Las compañías vendían muchísimo pero ganaban poco, y no les gustaba nada. ✅ 🟢 Revisión de la evidencia: la medicina en sí no se patentó, pero sí se registraron **patentes de cómo fabricarla**, de Merck y del científico del Departamento de Agricultura de EE. UU. (USDA) Andrew Moyer (Gaynes 2017; ver Cap. 3).
+- La condición clave: **"Nadie puede patentar la penicilina"**. Con una docena de fabricantes del mismo producto, el precio bajó y siguió bajando. Las compañías vendían mucho pero ganaban poco, y no les gustaba nada. ✅ 🟢 Revisión de la evidencia: la medicina en sí no se patentó, pero sí se registraron **patentes de cómo fabricarla**, de Merck y del científico del Departamento de Agricultura de EE. UU. (USDA) Andrew Moyer (Gaynes 2017; ver Cap. 3).
 
 | Socio | Lo que puso en el Proyecto Penicilina |
 | --- | --- |
@@ -92,7 +92,7 @@ Posner las llama "cifras aproximadas", promediadas de las compañías que las da
 - Posner: la industria farmacéutica "compra la buena voluntad de los dos partidos". 🟡 Opinión.
 - Contexto de la industria: según Moody's, la industria no existía como categoría en 1909; para 1929 aparecía con prácticamente un solo producto, la insulina 🟡 (según lo dijo; sin verificar).
 
-## Frases clave y datos para recordar (Clase 2)
+## Ideas clave (Clase 2)
 - **"Nadie puede patentar la penicilina".** La regla de no patentar llevó los precios casi a cero.
 - **Un melón mohoso de un mercado de Peoria** dio el moho más potente.
 - **El policía vivió cinco días buenos y luego murió cuando se acabó la penicilina.** La prueba vino de que faltó.
@@ -104,7 +104,7 @@ Posner las llama "cifras aproximadas", promediadas de las compañías que las da
 - **Los antibióticos duran una semana; el Miltown es todos los días.** El cambio hacia las medicinas de por vida.
 - **Recetar para usos no aprobados: un hueco legal que todavía vale miles de millones** (Posner lo pone en 1938; existe porque la FDA no vigila lo que hacen los médicos).
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Las grandes farmacéuticas se hicieron solas": el gobierno de EE. UU. pagó el Proyecto Penicilina, su investigación y sus plantas de fermentación; la ventaja con la que arrancó la industria la pagaron los contribuyentes.
 - 🔴 "Una versión nueva con patente quiere decir una medicina mejor": las copias y las mezclas en dosis fijas se patentaron y vendieron sin pruebas de que funcionaran, y las mezclas casi nunca fueron mejores.
 - 🔴 "La mayor parte del gasto de las farmacéuticas es investigación": en la foto de Posner de finales de los cincuenta, la publicidad era cerca de la mitad y la investigación cerca de un tercio; él dice que la publicidad más la recompra de acciones todavía le ganan a la investigación.
@@ -112,7 +112,7 @@ Posner las llama "cifras aproximadas", promediadas de las compañías que las da
 - 🔴 "La resistencia fue una sorpresa": Fleming lo advirtió en 1945 y un estudio japonés de finales de los cuarenta la encontró; las dos cosas se ignoraron.
 - 🔴 "La penicilina fue un descubrimiento de un solo genio": hicieron falta la casualidad de 1928, un artículo de 1929, un equipo de Oxford de 1939 a 1941 y un programa del gobierno en plena guerra para convertirla en medicina.
 
-## Conclusión práctica
+## En la práctica
 Ideas para estudiar, no indicaciones médicas. Las preguntas del "paciente más inteligente" de Posner:
 
 1. **¿Quién pagó la investigación original?** (Ahora dice que esto importa menos de lo que antes pensaba.)
@@ -120,7 +120,7 @@ Ideas para estudiar, no indicaciones médicas. Las preguntas del "paciente más 
 3. **¿Esto trata una infección o es solo por comodidad?** Pregunta antes de tomar antibióticos para un resfriado.
 4. **¿Hay opciones sin medicinas que funcionen igual de bien?** Cambiar la forma de vivir "deja menos ganancia". Reconoce que las medicinas GLP-1 pueden cambiarle la vida a personas con obesidad grave, pero cuestiona usarlas para bajar 20 libras para una reunión de excompañeros.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Por cómo se manejó el Proyecto Penicilina, ¿por qué el precio de la penicilina siguió bajando después de la guerra?**
 A. Pfizer bajó los precios por su cuenta para caer bien
 B. \* El gobierno prohibió que alguien la patentara, así que una docena de fabricantes competían con el mismo producto

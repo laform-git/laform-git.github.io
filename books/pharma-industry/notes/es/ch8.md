@@ -109,7 +109,7 @@ El equilibrio que insiste en mantener: **la medicina moderna salva vidas**. Infe
 - **Médicos:** ProPublica (con *The New York Times*) armó una **base de datos donde se puede buscar** cuánto les paga la industria a los médicos. Posner buscó a su propio médico y encontró unos **$384** (un par de cenas); estaba listo para cambiar de médico si la cifra hubiera sido grande. La mayoría de los médicos reciben en promedio unos cientos de dólares; unos cuantos reciben millones, muchas veces anotados como investigación. ✅ (La fuente oficial es la base de datos del gobierno **Open Payments**, a la que los fabricantes de medicinas y aparatos médicos tienen que reportar y que cualquiera puede revisar en openpaymentsdata.cms.gov; la herramienta de ProPublica se hizo con datos de este tipo: CMS.)
 - Los titulares lo voltean: los "medios cercanos a la industria farmacéutica" resaltaron el promedio pequeño. Los médicos y la industria son aliados, pero no iguales: la industria necesita a los médicos; los médicos podrían trabajar sin el dinero de la industria. 🟡
 
-## Frases clave y datos para recordar (Clase 8)
+## Ideas clave (Clase 8)
 - **"Las compañías farmacéuticas ven el COVID-19 como una oportunidad de negocio única en la vida."** Dicho días después de que la OMS declaró la pandemia.
 - **La cláusula de no patente estaba en el primer borrador y no en el proyecto final.** El modelo de la penicilina, perdido en unos ocho días.
 - **NIH: unos $900,000 millones desde los años treinta** en investigación que las compañías usaron para patentes de marca.
@@ -119,7 +119,7 @@ El equilibrio que insiste en mantener: **la medicina moderna salva vidas**. Infe
 - **Unos $20 por dosis se veían baratos a propósito.** No se ha dicho cuánto cuesta de verdad cada dosis.
 - **"Ser un paciente más inteligente no quiere decir rechazar la atención."** Preguntar, no desconfiar de todo.
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Precio bajo quiere decir que no hubo ganancias abusivas": unos $20 por dosis por miles de millones de dosis dieron márgenes de más de 50%; el precio se puso con cálculo, no por generosidad.
 - 🔴 "Los contribuyentes lo pagan, así que los contribuyentes son los dueños": el dinero público cargó con el riesgo, pero las compañías se quedaron con la propiedad intelectual y el poder de poner precios.
 - 🔴 "Si bajan las ventas de vacunas, se acabaron las ganancias enormes": el conocimiento sobre ARNm pagado con dinero público ahora alimenta un mercado de tratamientos que se espera llegue a $45,000M.
@@ -127,10 +127,10 @@ El equilibrio que insiste en mantener: **la medicina moderna salva vidas**. Infe
 - 🔴 "Preguntar quiere decir rechazar el tratamiento": él lo rechaza claramente; haz preguntas y luego acepta la atención que hace falta.
 - 🔴 "No se puede saber cuánto le paga la industria a tu médico": la base de datos de ProPublica y la página del gobierno Open Payments te dejan buscarlo.
 
-## Conclusión práctica
+## En la práctica
 Usa las cinco reglas del paciente más inteligente: date cuenta del sistema, cuestiona la prisa, separa lo nuevo del precio, entiende hasta dónde llegan las reglas y ve la publicidad como una forma de vender. Y no rechaces la atención médica: ser un paciente más inteligente es preguntar, no dejar de atenderte.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Con lo que cuenta Posner del primer proyecto de ley de emergencia por el COVID, ¿cuál era el "modelo de la penicilina" que dice que se perdió?**
 A. Pedir que las vacunas funcionaran 70% antes de aprobarlas
 B. \* Que el dinero público pagara el desarrollo sin que ninguna compañía fuera dueña de la patente, para que los precios pudieran bajar casi hasta lo que cuesta fabricar

@@ -95,7 +95,7 @@ Posner calls these "rough numbers," averaged from companies that reported them. 
 - Posner: the drug industry "buys compliance on both sides of the aisle" (from both political parties). 🟡 Opinion.
 - Industry background: according to Moody's, the industry did not exist as a category in 1909; by 1929 it was listed with essentially one product, insulin 🟡 (as stated; unverified).
 
-## Punchlines & Quotable Facts (Lecture 2)
+## Key points (Lecture 2)
 - **"Nobody gets to patent penicillin."** The no-patent rule pushed prices toward zero.
 - **A moldy cantaloupe from a Peoria farmers' market** gave the strongest strain.
 - **The policeman lived five good days, then died when the penicillin ran out.** Proof by shortage.
@@ -107,7 +107,7 @@ Posner calls these "rough numbers," averaged from companies that reported them. 
 - **Antibiotics last a week; Miltown is every day.** The turn to chronic drugs.
 - **Off-label prescribing: a loophole still worth billions** (Posner dates it to 1938; it rests on the FDA not regulating medical practice).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Big Pharma built itself": the US government paid for the Penicillin Project, its research and its fermentation plants; the industry's head start was paid for by taxpayers.
 - 🔴 "A new patented version means a better drug": me-too variants and two-in-one combinations were patented and sold without proof that they worked, and the combinations were almost never better.
 - 🔴 "Most drug spending is R&D": in Posner's late-1950s snapshot, marketing was about half and R&D about a third; he argues that marketing plus buybacks still exceed R&D.
@@ -115,14 +115,14 @@ Posner calls these "rough numbers," averaged from companies that reported them. 
 - 🔴 "Resistance was a surprise": Fleming warned in 1945 and a late-1940s Japanese study saw it; both were brushed aside.
 - 🔴 "Penicillin was a lone eureka": it took a lucky find in 1928, a 1929 paper, an Oxford team from 1939 to 1941, and a wartime government program to turn it into a drug.
 
-## Practical Takeaway
+## In practice
 Study points, not medical instructions. Posner's "smarter patient" questions:
 1. **Who paid for the original research?** (He now says this matters less than he used to think.)
 2. **Why is this drug being prescribed to me?** Is it a fashionable drug (Miltown, Valium, GLP-1s) or chosen for my case? "There's no free lunch in pharmaceuticals."
 3. **Is this treating an infection or a convenience?** Ask before taking antibiotics for a cold.
 4. **Are there non-drug options that work as well?** Lifestyle change is "less profitable." He grants that GLP-1 drugs can change the lives of people with severe obesity, but questions using them to lose 20 pounds for a reunion.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given how the Penicillin Project was run, why did the price of penicillin keep falling after the war?**
 A. Pfizer cut prices voluntarily to win goodwill
 B. \* The government barred anyone from patenting it, so a dozen manufacturers competed on the same product

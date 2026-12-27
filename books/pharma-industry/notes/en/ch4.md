@@ -129,7 +129,7 @@ Posner calls it a Senate Resolution; it was a Senate bill. 🟡 Its main parts (
 - The industry pushes for **faster review**; the FDA later let companies pay fees to have drugs reviewed faster. Posner says "almost three quarters" of the FDA budget comes from these fees, then "over half." 🟡 The two figures conflict; either way he sees the industry paying its own regulator as "a bad sign." ✅ Evidence check: in fiscal 2022 user fees were 46% of the FDA's total budget and 66% of its human-drugs program budget (ASPE 2023), so "over half" fits drug review and "almost three quarters" overstates it. (User fees began with the 1992 Prescription Drug User Fee Act.)
 - **Approval does not guarantee safety.** Drugs approved later still caused cancers and blood clots. He cites early hormone replacement and the first birth-control pill (1960, which he says had ten times the hormones needed and calls "the first lifestyle drug"). The real trial is the public. ✅ / 🟡 (the "ten times" figure is his)
 
-## Punchlines & Quotable Facts (Lecture 4)
+## Key points (Lecture 4)
 - **"The same drugs that can heal can also harm, and too often that harm becomes visible only after the profits are banked."**
 - **The last US homeopathy school closed in 1950**, down from 20 in 1900.
 - **Welch: about $287,000 from journals on a $17,000 FDA salary.**
@@ -140,7 +140,7 @@ Posner calls it a Senate Resolution; it was a Senate bill. 🟡 Its main parts (
 - **"Approval is a snapshot in time."**
 - **The cycle: tragedy, reform, industry resistance.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "FDA approval has always meant a drug works": proof that a drug works was only required from 1962.
 - 🔴 "Doctors can't be fooled by ads": the Sigmamycin fake-doctor leaflet fooled them, and ads aimed at doctors were unregulated until 1962.
 - 🔴 "The 1962 law reined in drug prices": it did not touch patents or prices; that is why the industry accepted it.
@@ -148,10 +148,10 @@ Posner calls it a Senate Resolution; it was a Senate bill. 🟡 Its main parts (
 - 🔴 "Thalidomide hurt Americans as it did Europeans": the US mostly escaped it because of Frances Kelsey.
 - 🔴 "The Welch scandal showed a corrupt FDA": the FDA's own review blamed only Welch (Posner doubts it, but that was the official finding).
 
-## Practical Takeaway
+## In practice
 Posner's "smarter patient" list, as study points, not medical advice: (1) **ask whether a drug is new**, how long it has been on the market and how many kinds of people have used it; older, well-studied drugs have a longer safety record; (2) **be skeptical of marketing claims**, including TV drug ads aimed at the public (since 1997), which grew out of Arthur Sackler's 1950s idea that the industry could "create consumer demand"; (3) **report unusual side effects** to your doctor, since a drug's safety record is built after approval; (4) never assume regulators caught everything.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given what Posner says the 1962 Kefauver-Harris Amendments required for the first time, which statement is correct?**
 A. They cut drug patents from 17 years to 5
 B. \* They required companies to show, with substantial evidence from adequate and well-controlled studies, that a drug works for its intended use

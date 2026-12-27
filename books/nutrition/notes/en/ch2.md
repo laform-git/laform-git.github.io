@@ -86,7 +86,7 @@ His key claims: there is no one-size-fits-all diet; no single food decides your 
 - **It binds estrogen and cholesterol** in the gut, helping keep them in balance. ✅ (The lecturer's mechanism, stated briefly; he leaves cholesterol details for later.) 🟢 For cholesterol, thick, gel-forming fibers such as psyllium bind bile acids; a study pooling 28 trials found about 10 g a day lowered LDL ("bad") cholesterol, non-HDL cholesterol and apoB (a count of artery-clogging particles) (Jovanovski 2018).
 - **Increase it slowly:** we are not cud-chewing animals; we rely on gut bacteria to ferment fiber into useful products such as short-chain fatty acids. ✅
 
-## Punchlines & Quotable Facts (Lecture 2)
+## Key points (Lecture 2)
 - **"A calorie is a calorie... but where those calories come from matters."**
 - **"Nutrition isn't a hat"**: no one-size-fits-all.
 - **The overall pattern of eating beats any single food.**
@@ -96,17 +96,17 @@ His key claims: there is no one-size-fits-all diet; no single food decides your 
 - **RDAs prevent deficiency; they don't aim for the best health.** Vitamin D controls at least 5% of the genome.
 - **Chlorophyll is to magnesium what hemoglobin is to iron.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "A calorie isn't a calorie": according to Lugavere the unit stays the same; the *source* changes how filling it is, its nutrition and its effect on the body.
 - 🔴 "Just eat less": fails when you simply eat less of the same fattening diet, because that diet was already eaten until full; swap in protein, fiber and water-rich foods instead.
 - 🔴 "Carbs are the devil": the most fattening foods are ultra-processed fat-plus-carb mixtures, not carbs alone.
 - 🔴 "Meeting the RDA means the best health": the amounts are set to prevent deficiency disease in the population.
 - 🔴 "Plant and animal vitamins are interchangeable": how well the body can use them differs (retinol versus beta-carotene), and a varied diet covers both sides.
 
-## Practical Takeaway
+## In practice
 Build meals around protein, fiber-rich plants and water-rich foods; keep ultra-processed foods low; work out your calorie needs with a food diary while your weight is steady; and treat official nutrient amounts as minimums. If you raise fiber, do it slowly and watch how you tolerate it.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Someone eating a calorie-dense ultra-processed diet is told to "just eat less." Why does Lugavere say this tends to fail?**
 A. Calories do not actually matter for weight
 B. The unit of calories differs by food, so counting is meaningless

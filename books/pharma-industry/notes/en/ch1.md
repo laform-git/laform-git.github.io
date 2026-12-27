@@ -106,7 +106,7 @@ Posner's favorite example. Bayer's research team, with his dates:
 
 🟡 This list is Posner's own summary. He adds that lab scientists are dedicated "nerds of science" (Valium's inventors got a bonus of a few thousand dollars); the exaggeration happens in marketing and sales.
 
-## Punchlines & Quotable Facts (Lecture 1)
+## Key points (Lecture 1)
 - **"Before Big Pharma, there was big hype."** The industry started with marketing, not evidence.
 - **87% of US troop deaths in the Mexican-American War were from disease.** That gap created the American morphine makers.
 - **Pfizer, Squibb, Wyeth, Parke-Davis, Lilly and Burroughs Wellcome** all began on opium, morphine or war contracts.
@@ -118,7 +118,7 @@ Posner's favorite example. Bayer's research team, with his dates:
 - **Moody's did not list drugs as an industry until 1929.**
 - **Only the US and New Zealand allow drug ads aimed straight at the public** (US since 1997).
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "The drug industry began as science": according to Posner, it began on morphine, cocaine, heroin and barbiturates sold without prescription.
 - 🔴 "Patent medicines were patented": they were not; they were secret-formula remedies.
 - 🔴 "The 1906 Pure Food and Drug Act made drugs safe": it banned misleading labels and required dangerous ingredients to be declared, with no rules on safety, efficacy or prescriptions.
@@ -126,10 +126,10 @@ Posner's favorite example. Bayer's research team, with his dates:
 - 🔴 "Just telling people changes what they do": Vin Mariani listed cocaine and its sales held.
 - 🔴 "A new version means a safer drug": morphine to heroin to oxycodone shows that a replacement often repackages the same problem.
 
-## Practical Takeaway
+## In practice
 Posner's "smarter patient" checklist, as study points, not medical advice: (1) question the marketing story and the motive behind the promotion; (2) read labels, ingredients and warnings, knowing that package inserts were long sent to pharmacists rather than patients, and were later printed as four-foot fold-outs in tiny type; (3) ask what evidence supports a claimed benefit, especially for a brand-new drug; (4) ask whether a drug treats the cause or only the symptoms (relieving symptoms can be fine, but know which it is); (5) be wary of quick emotional fixes, since mental-health diagnosis is based on observation, and he believes drugs such as Ritalin are prescribed too often 🟡; (6) "don't become cynical": penicillin and other drugs truly changed history.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given how Posner describes the 1906 Pure Food and Drug Act, what did it actually require of drug sellers?**
 A. Proof of safety and effectiveness before sale
 B. \* Declaring certain dangerous ingredients (such as cocaine and opiates) on the label, while addictive products stayed on sale without prescription

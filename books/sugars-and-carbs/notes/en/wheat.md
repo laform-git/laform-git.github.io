@@ -1,79 +1,62 @@
 # Wheat and Gluten
 
-*Five separate problems people blame on wheat, and how strong the evidence is for each.*
+*Five separate problems attributed to wheat, and how strong the evidence is for each.*
 
-**In brief:** "wheat is bad" mixes up five different things. Celiac disease is a real immune disease in about 1 in 100 people. "Gluten sensitivity" is real for some people, but the trigger is often a wheat carbohydrate (fructans), not gluten. Modern bread, white or whole wheat, raises blood sugar fast. Wheat bran holds back some minerals. And links to brain conditions exist but are not proven causes. For most people the strongest reason to eat less refined wheat is blood sugar, not gluten.
+**In brief:** "wheat is bad" combines five different questions. Celiac disease is an immune disease that affects about 1 in 100 people. Sensitivity to wheat without celiac disease is real for some, but the trigger is often a carbohydrate (fructans) and not gluten. Modern bread, white or whole wheat, raises blood sugar quickly. Whole wheat reduces the absorption of some minerals. And in a small group of patients, gluten affects the nervous system. For most people, blood sugar is the strongest reason to eat less refined wheat.
+
+*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
 
 ## Five separate problems
-
-Modern wheat, especially finely ground flour, raises five different issues. They should not be lumped together:
-
 1. **Celiac disease:** an immune reaction to gluten.
-2. **Non-celiac gluten sensitivity:** symptoms without the immune markers of celiac disease.
-3. **High glycemic load:** fast blood-sugar rise, gluten or not.
-4. **Phytic acid:** a compound that holds back minerals.
-5. **Brain and nerve links:** associations between gluten reactions and some brain conditions.
+2. **Non-celiac sensitivity:** symptoms without the immune markers of celiac disease.
+3. **A high glycemic load:** a fast rise in blood sugar, with or without gluten.
+4. **Phytic acid:** a compound that binds minerals.
+5. **Neurological links:** gluten reactions associated with some brain conditions.
 
 ## 1 · Gluten and the immune system
-
 **Celiac disease** 🟢
-Affects about 1% of people. The immune system attacks gluten *and* the lining of the gut, because the two look alike to it (*molecular mimicry*). Untreated, it slowly damages the gut, blocks the absorption of nutrients and causes inflammation throughout the body.
+It affects about 1% of people, all of them genetically susceptible. Gluten triggers an immune response that damages the lining of the small intestine. Untreated, it impairs the absorption of nutrients and can affect the whole body.
 
-**Non-celiac gluten sensitivity** 🟡
-A real scientific debate. Some people without celiac disease feel unwell when they eat gluten. In a blinded trial of 59 people who believed they were gluten-sensitive, **fructans** (a fermentable carbohydrate in wheat), not gluten, caused the most bloating (Skodje 2018). For many "gluten-sensitive" people the trigger may be fructans rather than gluten.
+**Non-celiac sensitivity** 🟡
+Some people without celiac disease feel unwell after eating wheat. In a blinded trial of 59 people who considered themselves gluten-sensitive, fructans, a fermentable carbohydrate in wheat, caused more bloating than gluten did (Skodje 2018). For many of them the word "gluten" may point at the wrong component.
 
-**"Leaky gut"** 🟡
-Early evidence suggests gluten raises *zonulin*, a protein that briefly loosens the seals between gut cells, so partly digested particles can slip into the blood. This may drive inflammation in sensitive people. Whether it matters in people without celiac disease is contested.
+**Intestinal permeability ("leaky gut")** 🟡
+Early research suggests that gluten raises zonulin, a protein that loosens the junctions between intestinal cells for a time. How much this matters in people without celiac disease is debated.
 
-## 2 · Blood-sugar spikes
+## 2 · Blood sugar
+Whole wheat bread has a glycemic index of about 74, practically the same as white bread, at 71 to 75 (Atkinson 2008). 🟢 The fiber is still there, but fine milling reduces the grain to particles so small that they are digested almost as fast as white flour.
 
-🟢 Whole wheat bread has a **glycemic index (GI) of about 74**, practically the same as white bread (about 71–75; Atkinson 2008). The GI is a 0–100 scale of how fast a food raises blood sugar compared with pure glucose.
-
-Why "whole wheat" doesn't help much: when grain is milled into fine flour, the fiber is still there, but the particles are so small that the body digests them almost as fast as white flour.
-
-**Why a high GI matters** 🟢
-Eating high-GI foods day after day is linked to obesity, type 2 diabetes, heart disease and faster *glycation* (sugar sticking to proteins, which ages blood vessels and tissues).
+Diets high in fast carbohydrates are associated with obesity, type 2 diabetes and heart disease. 🟢 A large plate of pasta or bread late in the evening weighs more than the same plate at midday, because insulin works less well at night ([The Cost of Poor Sleep](../perfect-sleep/#en/00b)).
 
 ## 3 · Phytic acid and minerals
+Whole wheat contains phytic acid, which binds calcium, zinc, iron and magnesium in the intestine, so less of each is absorbed. 🟢 It matters most to people for whom wheat is the main source of calories, and little to those who eat it now and then.
 
-🟢 Wheat, especially whole wheat, contains **phytic acid**, which binds calcium, zinc, iron and magnesium in the gut so less is absorbed. Eating whole wheat bread with a zinc supplement or a mineral-rich meal lowers how much of those minerals you take in.
-
-*(Corrected 261127: an earlier version said wheat fiber speeds vitamin D loss by about 30%. It rests on one small 1980s study and was removed as unreliable.)*
-
-## 4 · Brain and nerve links
-
+## 4 · The nervous system
 **Gluten ataxia** 🟡
-A movement and balance disorder (a type of *cerebellar ataxia*) in which gluten triggers an immune attack on the cerebellum, the part of the brain that coordinates movement. Several studies show the link, and a controlled trial showed improvement on a gluten-free diet.
+A disorder of movement and balance in which gluten triggers an immune attack on the cerebellum. Several studies describe it, and patients in a controlled study improved on a gluten-free diet.
 
 **Schizophrenia** 🟡
-A link has been reported between gluten sensitivity, celiac disease and schizophrenia. Many patients carry antibodies against gliadin (part of gluten). Some improve on a gluten-free diet, but not all, which suggests gluten adds to the problem in a susceptible group rather than causing it in general.
+Antibodies to gliadin, a part of gluten, are more common among patients. Some improve without gluten and others do not, which suggests that it contributes in a susceptible group.
 
 **Autism and epilepsy** 🟡
-Links have been observed; cause is not established.
+Associations have been reported. What they mean is still unclear.
 
-## Key corrections
+## Common mistakes
+- **"Whole wheat bread is slow."** Only if the grain is intact or coarse.
+- **"If wheat makes me ill, it is the gluten."** Fructans are often responsible.
+- **"All bread is the same."** Sourdough fermentation lowers both phytic acid and the glycemic response. Anyone who eats wheat is better served by it. 🟢
 
-- Whole wheat bread is **not** low-GI: milling removes the protection of the intact grain.
-- Gluten sensitivity is real, but the exact trigger (gluten, fructans and other FODMAPs, or wheat germ agglutinin) is still debated.
-- Phytic acid matters mostly for people who rely on wheat as a main source of calories, not occasional eaters.
-- **Sourdough** fermentation lowers phytic acid and lowers the GI: if you eat wheat, sourdough is meaningfully better than ordinary bread.
+## A thirty-day trial
+**Test for celiac disease first.** The blood test only works while gluten is still in the diet.
 
-## The 30-day test
+With that ruled out, a practical trial is to stop wheat for thirty days, reintroduce it, and note any change in digestion, joint pain, concentration, mood and energy.
 
-The most practical test: stop all wheat and gluten for 30 days, then bring it back and watch for symptoms. Joint pain, brain fog, digestion, mood and energy are the signs to watch. Anyone who suspects celiac disease should be tested **before** stopping gluten, because the blood test needs gluten in the diet to work.
+## In practice
+For anyone concerned about blood sugar or insulin resistance, most modern wheat products are a major source of fast carbohydrate, whether or not gluten is a problem. Replacing them with oats, barley, beans, sweet potato or vegetables helps in either case. Why insulin resistance matters, and how it develops, is in [Insulin Resistance](../insulin-resistance/#en/insulin-resistance).
 
-## Practical takeaway
+**The point to remember: for most people the case against refined wheat is blood sugar, not gluten. Test for celiac disease before giving gluten up.**
 
-For anyone working on blood sugar or insulin resistance, high-GI foods, including most modern wheat products, are a major dietary driver. The blood-sugar case for eating less refined wheat stands whether or not you are gluten-sensitive. Swapping refined wheat for intact grains (oats, quinoa), beans, sweet potatoes or vegetables improves metabolic health either way.
-
-## Open questions
-
-- Whether fructan sensitivity (not gluten) explains why some "gluten-sensitive" people tolerate sourdough.
-- Whether wheat germ agglutinin (a lectin, a plant protein) interferes with insulin signaling.
-
-**Eat less refined wheat for your blood sugar; test for celiac disease before cutting gluten.**
-
-Related: [[Glycemic Index — Good and Bad]] · [[Carbohydrates — Master Note]]
+Related: [[Glycemic Index — Good and Bad]] · [[Carbohydrates — Master Note]] · [Insulin Resistance](../insulin-resistance/#en/insulin-resistance)
 
 ## References
 

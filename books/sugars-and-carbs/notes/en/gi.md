@@ -2,7 +2,7 @@
 
 *What the glycemic index and glycemic load mean, which everyday foods are high, medium and low, how to blunt a spike, and where the numbers mislead.*
 
-**In brief:** the glycemic index (GI) tells you how fast a food raises blood sugar compared with pure glucose. The glycemic load (GL) also counts how much carbohydrate is in a normal serving, so it is the more useful number. Low is usually better, but not always: some low-GI foods are junk, and some high-GI foods are fine in normal portions.
+**In brief:** the glycemic index (GI) shows how fast a food raises blood sugar compared with pure glucose. The glycemic load (GL) also counts how much carbohydrate is in a normal serving, so it is the more useful number. Low is usually better, but not always: some low-GI foods have little nutritional value, and some high-GI foods are fine in normal portions.
 
 ## 1 · The two numbers
 
@@ -112,15 +112,17 @@ Sugars for comparison: glucose 100 · sucrose ~63–65 · honey 58 · lactose ~4
 
 ## 5 · Why it matters
 
-🟢 Diets with a high GI or GL are associated with type 2 diabetes. Repeated big spikes mean repeated big insulin peaks, one of the routes to insulin resistance — see [[Insulin Resistance — Complete Study Notes]] and [[Too Much Sugar — What It Does to the Body]].
+🟢 Diets with a high GI or GL are associated with type 2 diabetes. Repeated big spikes mean repeated big insulin peaks, one of the routes to insulin resistance — see [Insulin Resistance](../insulin-resistance/#en/insulin-resistance) and [[Too Much Sugar — What It Does to the Body]].
 
-## Key Corrections
+## Common mistakes
 
 - 🔴 "Low GI = healthy" → judge by GL, fiber and how processed the food is.
 - 🔴 "Fruit is high sugar, avoid it" → most whole fruit is low GI and low GL.
 - 🔴 "Brown bread is low GI" → only if the grain is intact or coarse.
 
-**Look at portion and processing, not just the GI number: whole, fibrous foods in normal portions keep blood sugar steady.**
+The hour matters too: the same plate raises blood sugar more late in the evening, because insulin works less well; see [The Cost of Poor Sleep](../perfect-sleep/#en/00b). 🟢
+
+**The point to remember: portion and processing matter, not only the GI number. Whole, fibrous foods in normal portions keep blood sugar steady.**
 
 Related: [[Carbohydrates — Master Note]] · [[Every Sugar and Sweetener]] · [[Too Much Sugar — What It Does to the Body]]
 

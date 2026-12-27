@@ -111,7 +111,7 @@ The balance he insists on: **modern medicine saves lives**. Infections that kill
 - **Doctors:** ProPublica (with *The New York Times*) built a **searchable database** of payments from the industry to doctors. Posner searched his own doctor and found about **$384** (a couple of dinners); he was ready to switch if it had been large. Most doctors average a few hundred dollars; a handful take millions, often labelled research. ✅ (The official source is the federal **Open Payments** database, which drug and device makers must report to and which anyone can search at openpaymentsdata.cms.gov; ProPublica's tool was built on such data: CMS.)
 - Headlines spin it: "pharma-friendly outlets" led with the small average. Doctors and drug companies are allies, but not equal ones: the industry needs doctors; doctors could practise without drug-company money. 🟡
 
-## Punchlines & Quotable Facts (Lecture 8)
+## Key points (Lecture 8)
 - **"Pharmaceutical companies view COVID-19 as a once-in-a-lifetime business opportunity."** Said days after the WHO declaration.
 - **The no-patent clause was in the first draft and gone from the final bill.** The penicillin model, lost in about eight days.
 - **NIH: about $900 billion since the 1930s** in research that companies used for brand-name patents.
@@ -121,7 +121,7 @@ The balance he insists on: **modern medicine saves lives**. Infections that kill
 - **About $20 a dose looked cheap by design.** The real cost per dose is not disclosed.
 - **"Being a smarter patient does not mean rejecting care."** Questioning, not distrust.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "A low price means no profiteering": about $20 a dose across billions of doses produced margins over 50%; the price was set by calculation, not generosity.
 - 🔴 "Taxpayers fund it, so taxpayers own it": public money carried the risk, but companies kept the IP and the control of prices.
 - 🔴 "Falling vaccine sales mean the windfall is over": mRNA know-how paid for by the public now feeds an expected $45B market for treatments.
@@ -129,10 +129,10 @@ The balance he insists on: **modern medicine saves lives**. Infections that kill
 - 🔴 "Being questioning means refusing treatment": he clearly rejects that; ask questions, then accept care you need.
 - 🔴 "Your doctor's payments from the industry can't be known": the ProPublica database and the federal Open Payments site let you look them up.
 
-## Practical Takeaway
+## In practice
 Ask why a drug is urgent, who paid for it and who profits; look up your doctor's industry payments on Open Payments; and accept the care you genuinely need.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given Posner's account of the first COVID emergency bill, what was the "penicillin model" he says was lost?**
 A. Requiring vaccines to be 70% effective before approval
 B. \* Public funding of development with no company owning the resulting patent, so prices could fall to near cost

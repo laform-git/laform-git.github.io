@@ -4,7 +4,7 @@
 
 *Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Lección 8 (transcripción). Última lección de la serie de 8 partes; retoma temas de capítulos anteriores (los nitratos de las hojas verdes, la fibra, el ácido del estómago en suplemento, la vitamina D como hormona) en vez de traer una idea totalmente nueva.*
 
-**En resumen:** esta última clase trata de los microbios que viven en nosotros, sobre todo en la boca y en el intestino grueso. Las bacterias de la boca convierten el nitrato de las hojas verdes en algo que abre los vasos, y las del colon convierten la fibra en sustancias que bajan la inflamación. Explica los tipos de fibra, el truco de cocer y enfriar la papa, y por qué conviene comer con calma. Al final, Lugavere cuenta qué suplementos toma él; eso es su decisión personal, no una receta. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
+**En resumen:** esta última clase trata de los microbios que viven en nosotros, sobre todo en la boca y en el intestino grueso. Las bacterias de la boca convierten el nitrato de las hojas verdes en algo que abre los vasos, y las del colon convierten la fibra en sustancias que bajan la inflamación. Explica los tipos de fibra, el método de cocer y enfriar la papa, y por qué conviene comer con calma. Al final, Lugavere cuenta qué suplementos toma él; eso es su decisión personal, no una receta. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
@@ -59,7 +59,7 @@ Esta lección explica cómo la comida se vuelve trabajo del cuerpo. Las bacteria
 | Espesa (hace gel) | Otra forma de clasificarla; mejora el azúcar en la sangre y baja el LDL | Cáscara de psyllium, avena |
 
 - La comida tiene una mezcla de fibra soluble e insoluble, así que poner cada comida en un solo grupo "casi no importa". ✅
-- **El truco de cocer y enfriar:** cocer la papa suelta almidón que se digiere; enfriarla a temperatura ambiente o en el refrigerador crea **almidón resistente "vuelto a armar"**, que puede bajar el golpe de azúcar y alimentar a las bacterias del intestino. La papa blanca es la mejor fuente; en el camote el efecto es menor; también funciona con el arroz (no le preocupa el arroz del sushi) y la pasta. ✅ (cómo funciona según se describe; no se dice de cuánto es la bajada de azúcar)
+- **El método de cocer y enfriar:** cocer la papa libera almidón que se digiere; enfriarla a temperatura ambiente o en el refrigerador crea **almidón resistente "vuelto a armar"**, que puede bajar el golpe de azúcar y alimentar a las bacterias del intestino. La papa blanca es la mejor fuente; en el camote el efecto es menor; también funciona con el arroz (no le preocupa el arroz del sushi) y la pasta. ✅ (cómo funciona según se describe; no se dice de cuánto es la bajada de azúcar)
 - Demasiado almidón resistente demasiado rápido da distensión abdominal y gases ("un banquete de bacterias"), así que súbelo poco a poco. ✅
 
 ## La fibra espesa y el colesterol — lo de los ácidos de la bilis
@@ -87,7 +87,7 @@ Esta lección explica cómo la comida se vuelve trabajo del cuerpo. Las bacteria
 
 Repite que "no cree mucho en las soluciones que sirven para todos".
 
-## Frases clave y datos para recordar (Lección 8)
+## Ideas clave (Clase 8)
 - **"Lo que alimentas, lo crías."**
 - **El intestino grueso es "el Miami del tubo digestivo".**
 - **El microbioma del intestino = campo de entrenamiento para tus defensas.**
@@ -97,7 +97,7 @@ Repite que "no cree mucho en las soluciones que sirven para todos".
 - **Cerca del 20% del ácido sale antes de que la comida entre al estómago.**
 - **El sulforafano no existe en la planta hasta que la masticas.**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Las bacterias son malas": la reacción de "los gérmenes enferman" ya no sirve para el microbioma; muchos microbios son compañeros que nos ayudan.
 - 🔴 "La digestión empieza al masticar": empieza en la fase de la cabeza, cuando te sientas, ves y hueles la comida.
 - 🔴 "Si la fibra me hincha, la fibra es el problema": quiere decir que las bacterias no están acostumbradas; súbela poco a poco.
@@ -105,10 +105,10 @@ Repite que "no cree mucho en las soluciones que sirven para todos".
 - 🔴 "Cocer las papas solo sube el golpe de azúcar": enfriarlas después de cocerlas vuelve parte de nuevo almidón resistente.
 - 🔴 "Más enjuague bucal que mata bacterias es mejor limpieza": usarlo seguido se asocia con más riesgo de presión alta y diabetes (de observación, 🟡) y podría quitar lo bueno de los nitratos.
 
-## Conclusión práctica
+## En la práctica
 Según Lugavere: cambia entre muchas fibras de plantas distintas, come comida fermentada, sube la fibra poco a poco, usa almidones cocidos y enfriados, y da prioridad a la comida entera sobre los aditivos. Siéntate, respira y mastica despacio antes de comer. Ve el enjuague bucal, los antibióticos y los endulzantes como decisiones, no como algo de siempre. Los suplementos son opcionales y de cada quien; esta nota apunta lo que él escoge, no una receta.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Lugavere dice que los humanos no pueden convertir solos el nitrato de la comida en nitrito. Con eso, ¿qué es lo más probable si usas enjuague bucal que mata bacterias varias veces al día mientras comes hojas verdes y betabel con mucho nitrato?**
 A. El nitrato se absorbe más rápido porque hay menos bacterias compitiendo
 B. El ácido del estómago se encarga de convertirlo, así que nada cambia

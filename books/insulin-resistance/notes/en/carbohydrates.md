@@ -90,7 +90,7 @@ Refined carbs and liquid sugar are the main dietary drivers of insulin resistanc
 - Fructose-driven liver fat adds **hepatic** insulin resistance: the liver keeps making glucose and fat even when insulin says stop. ✅
 - Result: higher fasting glucose/HbA1c, high triglycerides, low HDL, small dense LDL ✅
 
-## Key Corrections to Carry Forward
+## Common mistakes
 
 - 🔴 "Sugar is sugar" → glucose and fructose take different routes; fructose drives liver fat.
 - 🔴 "Low GI = healthy" → fructose and some processed foods are low GI and still harmful in quantity.

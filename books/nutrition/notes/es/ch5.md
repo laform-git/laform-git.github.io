@@ -89,14 +89,14 @@ Esta es la clase en la que las recomendaciones de antes se vuelven un plan propi
 - **Recargas (refeeds):** lo bueno es "sobre todo de la mente". Uno o dos días libres, o una semana, no hacen daño después de un par de meses. Hay alguna idea, "quizá un poco de pruebas", de que un día con muchos carbohidratos sube hormonas que tienen que ver con la energía que se gasta y vuelve a llenar las reservas de azúcar del músculo (glucógeno). 🟡 se dice que hay pocas pruebas.
 
 ## Ideas falsas que desmiente
-- **El "metabolismo dañado" no existe.** El cuerpo se acomoda pero no es para siempre; se contrarresta quitando menos calorías, con más proteína y siguiendo con las pesas. ✅ (lo que él piensa) 🟡 Revisión de la evidencia: en los concursantes de "The Biggest Loser", el gasto de energía en reposo seguía unas 500 kcal al día más bajo de lo esperado seis años después (Fothergill 2016), así que después de bajar muchísimo de peso, el cuerpo puede seguir acomodado por años.
+- **El "metabolismo dañado" no existe.** El cuerpo se acomoda pero no es para siempre; se contrarresta quitando menos calorías, con más proteína y siguiendo con las pesas. ✅ (lo que él piensa) 🟡 Revisión de la evidencia: en los concursantes de "The Biggest Loser", el gasto de energía en reposo seguía unas 500 kcal al día más bajo de lo esperado seis años después (Fothergill 2016), así que después de bajar mucho de peso, el cuerpo puede seguir acomodado por años.
 - **El metabolismo no se hace mucho más lento con la edad.** Nos movemos menos (menos NEAT); lo que se hace más lento "no alcanza para usarlo de pretexto". ✅ según lo que dice. 🟢 Revisión de la evidencia: los datos con un tipo especial de agua marcada (agua doblemente marcada) muestran que la energía que se gasta, ajustada por el tamaño del cuerpo, se queda igual de los 20 a los 60 años y solo baja después de los 60 (Pontzer 2021).
 - **El ejercicio es una mala forma de quemar calorías,** menos caminar.
 - **No existen las "comidas que queman grasa".** Algunas comidas ayudan a bajar grasa (las que llenan, las que tienen mucha proteína, las que dan energía para entrenar).
 - **La idea de una sola "mejor dieta" es falsa.** La mejor quiere decir que se puede mantener, que nutre, que llena y que no daña tu relación con la comida; evita las dietas de moda y las que llevan a atracones.
 - **Las mujeres no se van a poner "muy musculosas".** Dice que el músculo cuesta ganarlo tanto a hombres como a mujeres.
 
-## Frases clave y datos para recordar (Clase 5)
+## Ideas clave (Clase 5)
 - **"La comida no es buena ni mala moralmente".**
 - **"Que no haya pruebas no es prueba de que no sirva".**
 - **"Las dietas sí funcionan. Solo tienes que seguirlas".**
@@ -106,7 +106,7 @@ Esta es la clase en la que las recomendaciones de antes se vuelven un plan propi
 - **"No puedes dañar tu metabolismo".**
 - **La keto es la única forma de comer que, según él, cambia de verdad la química del cerebro.**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 Pensar que una comida (o una comida "mala") decide la salud: lo decide la forma de comer completa a lo largo de los años.
 - 🔴 Pensar que la báscula es igual a bajar grasa: lo que se baja al principio con keto es casi todo agua; los carbohidratos solos cambian el agua guardada y engañan la lectura.
 - 🔴 Pensar que la dieta mediterránea tiene poca carne: el borrego y las carnes curadas son comunes; lo que la distingue es la calidad de la comida y el aceite de oliva.
@@ -115,10 +115,10 @@ Esta es la clase en la que las recomendaciones de antes se vuelven un plan propi
 - 🔴 Pensar que hacer dieta daña el metabolismo o que la edad sola explica que se suba de peso: el cuerpo se puede desacomodar y volver, y moverse menos explica casi todo lo de la edad.
 - 🔴 Buscar la "mejor dieta": gana la que puedes mantener.
 
-## Conclusión práctica
+## En la práctica
 Escoge una forma de comer de buena calidad que disfrutes. Quita calorías usando como punto de partida 15 x peso (menos si eres delgado). Mantén la proteína cerca de 0.7 a 0.8 g por libra y sigue haciendo pesas tan fuerte como siempre. Deja carbohidratos y grasas en niveles correctos y muévete más en el día en vez de hacer cardio fuerte. Ajusta según los resultados, no según el dogma. Bajar grasa no es la única meta: evita quedarte con poco músculo.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Una persona delgada y una persona con mucha grasa quieren bajar de peso. Según la clase, ¿por qué la persona delgada debería ir más despacio?**
 A. Las personas delgadas tienen la tiroides más lenta, así que queman calorías más despacio
 B. El músculo quema menos calorías que la grasa, así que las personas delgadas tienen que recortar más

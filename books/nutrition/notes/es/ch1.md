@@ -25,7 +25,7 @@ Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho
 - **Quién es, dicho sin rodeos:** periodista de formación, no investigador; su primer libro fue "Genius Foods" (2018); escribió con otros un capítulo de un libro de texto médico sobre cómo prevenir que la memoria y el pensamiento se deterioren. Lo mueve la demencia de su mamá. ✅
 - **Prevenir la demencia:** el grupo de expertos de la revista The Lancet en 2020 encontró doce riesgos que se pueden cambiar, lo que quiere decir que por lo menos el 40% de los casos de demencia en el mundo se podrían prevenir (él cree que la cifra real es más alta). ✅ (Livingston 2020) La actualización de 2024 del mismo grupo subió la cifra a catorce riesgos y cerca del 45% de los casos (Livingston 2024). Dice que más o menos el 90% de lo que sabemos del Alzheimer se descubrió en los últimos quince años, más o menos. 🟡 (su cálculo, sin fuente).
 
-## Frases clave y datos para recordar (Clase 1)
+## Ideas clave (Clase 1)
 - **"La nutrición no es un sombrero."** — no hay un plan igual para todos; es a la medida.
 - **Qué tan procesada está la comida va por grados:** manzana, luego manzana en rebanadas, luego jugo, luego puré de manzana, luego gomitas sabor manzana. Sin procesar → poco procesado → ultraprocesado.
 - **Cerca del 60% de las calorías del adulto promedio (y cerca del 70% de las de los niños) vienen de comida ultraprocesada que dura mucho en el anaquel.** 🟢 Revisión de la evidencia: las encuestas nacionales de EE. UU. dan cerca del 58% de las calorías para todas las edades en 2009–2010 (Martínez Steele 2016), 67% en niños y adolescentes en 2018 (Wang 2021), y 53% en adultos y 62% en jóvenes en 2021–2023 (Williams 2025); sus cifras se acercan, aunque hoy son un poco altas para los adultos.
@@ -77,21 +77,21 @@ Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho
 - **El whey** es su suplemento de proteína favorito y la proteína de mejor calidad; **los suplementos de proteína de plantas** están más procesados y suelen traer metales pesados, algo que podría preocupar sobre todo a los veganos que toman mucho. 🟡 sin datos en la clase. 🟢 Revisión de la evidencia: las pruebas de Consumer Reports de 2025 en 23 proteínas en polvo y licuados encontraron que los productos de plantas tenían en promedio unas nueve veces más plomo que los de leche (Consumer Reports 2025).
 
 ## Para cerrar — la comida como información y como medicina
-- La comida es información con "capacidad epigenética" (puede cambiar qué genes se activan y se apagan). ✅ lo dice, no lo explica.
+- La comida es información con "capacidad epigenética" (puede cambiar qué genes se activan y se desactivan). ✅ lo dice, no lo explica.
 - La comida es medicina, pero con límites: para **enfermedades que ya se tienen y no se quitan, puede poco; donde brilla es en prevenir y, en parte, en controlar.** 🟢
 - Temas que vienen y menciona: cómo está hecho el cuerpo (músculo contra grasa) y el rendimiento en el ejercicio.
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "La grasa saturada es una sola cosa y toda es mala": la clase la separa por ácido graso y por de qué comida viene.
 - 🔴 "Las proteínas de plantas son incompletas": todas las plantas tienen todos los aminoácidos; el problema es la cantidad y la variedad, y sobre todo en dietas que dejan cosas fuera.
 - 🔴 "Procesado o no procesado" como si fuera sí o no: va por grados, y no todo lo procesado hace daño.
 - 🔴 "Lo que no es indispensable es peor": los carbohidratos no son indispensables y aun así sirven; indispensable solo quiere decir que si falta da una enfermedad por falta.
 - 🔴 "La grasa engorda": comer de más de cualquier fuente de energía puede engordar; que se use la misma palabra, «grasa», confunde.
 
-## Conclusión práctica
+## En la práctica
 Usa la clase como una forma de ordenar: pon cualquier comida en su lugar según qué tan procesada está, fíjate qué macronutrientes y qué tipos de grasa tiene, y pregúntate si la calidad de la proteína importa en tu caso.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Lugavere dice que "no existe un carbohidrato indispensable". ¿Qué quiere decir "indispensable" en su forma de verlo?**
 A. Que el nutriente hace daño si se come de más
 B. \* Que sin él tendrías una enfermedad por falta; los nutrientes no indispensables aun así pueden ser buenos o lo mejor

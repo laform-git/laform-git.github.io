@@ -76,7 +76,7 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 
 - **Glucosa:** sube el azúcar en sangre, dispara la insulina, se usa en todo el cuerpo, y lo que sobra se guarda como glucógeno. ✅
 - **Fructosa:** en dosis pequeñas la limpia la pared del intestino delgado; en dosis grandes o rápidas se desborda hacia el **hígado**, que convierte lo que sobra en grasa nueva (los científicos lo llaman **lipogénesis de novo**). ✅
-- Grasa en el hígado → el hígado manda a la sangre más partículas de grasa (**VLDL**) → más triglicéridos y más **ApoB** (la proteína que llevan las partículas que tapan las arterias); con el tiempo, peor sensibilidad a la insulina en el hígado. ✅ El mecanismo está bien respaldado; es más fuerte en estudios de sobrealimentación. 🟡 para el tamaño del efecto con un consumo normal.
+- Grasa en el hígado → el hígado manda a la sangre más partículas de grasa (**VLDL**) → más triglicéridos y más **ApoB** (la proteína que llevan las partículas que obstruyen las arterias); con el tiempo, peor sensibilidad a la insulina en el hígado. ✅ El mecanismo está bien respaldado; es más fuerte en estudios de sobrealimentación. 🟡 para el tamaño del efecto con un consumo normal.
 - **La dosis y la velocidad importan.** La fruta entera = dosis pequeña, lenta y envuelta en fibra. Refresco, jugo, café endulzado = dosis grande y rápida que rebasa la capacidad del intestino. ✅
 
 ## 6 · Velocidad: índice y carga glucémica
@@ -92,7 +92,7 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 - La grasa en el hígado que causa la fructosa añade resistencia a la insulina **hepática**: el hígado sigue fabricando glucosa y grasa aunque la insulina le diga que pare. ✅
 - Resultado: glucosa en ayunas y HbA1c más altas, triglicéridos altos, HDL baja, LDL pequeño y denso. ✅
 
-## Correcciones clave para recordar
+## Errores comunes
 
 - 🔴 "El azúcar es azúcar" → la glucosa y la fructosa siguen caminos distintos; la fructosa es la que llena de grasa el hígado.
 - 🔴 "IG bajo = sano" → la fructosa y algunos alimentos procesados tienen IG bajo y aun así dañan en cantidad.

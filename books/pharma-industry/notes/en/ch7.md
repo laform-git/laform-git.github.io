@@ -122,7 +122,7 @@ Earlier lectures followed the mass-market model (sell a lot of a cheap drug). Th
 - 🟢 Evidence check: a 2024 FTC staff report found that the three largest PBMs handled nearly 80% of US prescriptions in 2023, that some drug-maker rebates were tied to keeping cheaper generics and biosimilars (near-copies of biologic drugs) off formularies, and that pharmacies linked to the big three took nearly 70% of revenue from specialty drugs (FTC 2024).
 - Posner: PBMs are an American invention that does not exist in France, Germany or England, and the industry will eventually "throw PBMs under the bus." 🟡
 
-## Punchlines & Quotable Facts (Lecture 7)
+## Key points (Lecture 7)
 - **"The profit here comes from scarcity, not volume."** The orphan-drug reversal in one line.
 - **Seven years of exclusivity = the "platinum mini-me patent."** No competing drug for that condition at all.
 - **About 70% of orphan R&D was in effect paid by the federal government** (50% credit plus deduction).
@@ -132,7 +132,7 @@ Earlier lectures followed the mass-market model (sell a lot of a cheap drug). Th
 - **Every one of the 10 most expensive drugs is an orphan drug** (his claim).
 - **PBMs profit from high list prices, and patients pay on the list price.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Orphan drugs are a small niche": according to Posner they became the fastest-growing, most profitable sector.
 - 🔴 "Orphan status ends when a disease becomes common": not under the Act; AZT kept its protection as HIV passed millions.
 - 🔴 "A new price means a new drug": Acthar and Daraprim show the same product re-priced by new owners.
@@ -141,10 +141,10 @@ Earlier lectures followed the mass-market model (sell a lot of a cheap drug). Th
 - 🔴 "The list price is what you pay": rebates and PBMs distort it; ask what you will actually pay.
 - 🔴 "Most expensive = most effective": Posner says none of these ultra-expensive therapies are cures; they treat symptoms or slow the disease.
 
-## Practical Takeaway
+## In practice
 Posner's "smarter patient" list, as study points (he stresses he is not a doctor and this is not medical advice): (1) ask whether a prescribed drug is an orphan drug; your doctor should know; (2) unless it is for a specific genetic illness, ask about non-orphan or generic alternatives; (3) understand that PBMs shape which drugs you are offered; (4) be wary of being sent to a specialty pharmacy without a clear reason (such as compounding, mixing a drug specially); (5) ask for what you will actually pay out of pocket, not the list price; (6) remember the most expensive therapy is not automatically the most effective.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given how the Orphan Drug Act's seven-year exclusivity works, why did companies prize it over a longer ordinary patent?**
 A. Because it lasted longer than a 17 to 20 year patent
 B. \* Because it blocked any competing drug for that condition, including me-too drugs, so rivals stopped researching it

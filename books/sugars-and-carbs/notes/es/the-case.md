@@ -1,131 +1,91 @@
 # El caso contra el azúcar añadida
 
-*El argumento de Robert Lustig contra el azúcar añadida, lo que se sostiene y dónde va demasiado lejos.*
+*El argumento del Dr. Robert Lustig contra el azúcar añadida: qué se sostiene y dónde va demasiado lejos.*
 
-**En resumen:** el cuerpo funciona con glucosa, pero puede fabricar toda la que necesita. El azúcar añadida es opcional. El azúcar de mesa es mitad glucosa y mitad fructosa. La glucosa la usan todas las células. La fructosa la maneja primero el intestino, y las dosis grandes y rápidas (refrescos, jugos) pasan al hígado, que las convierte en grasa. Ese es el centro del caso del Dr. Robert Lustig. Casi todo se sostiene; algunas de sus palabras más fuertes ("veneno", "igual que el alcohol", "como una droga") van más allá de la evidencia. Cada afirmación lleva su etiqueta de evidencia.
+**En resumen:** el cuerpo funciona con glucosa, pero puede fabricar toda la que necesita, así que el azúcar añadida es opcional. El azúcar de mesa es mitad glucosa y mitad fructosa. La glucosa la usan todas las células; la fructosa la procesa primero el intestino delgado, y las dosis grandes y rápidas, como los refrescos y los jugos, llegan al hígado, que las convierte en grasa. Ese es el centro del argumento de Lustig, y en su mayor parte se sostiene. Algunas de sus palabras más fuertes ("veneno", "igual que el alcohol", "como una droga") van más allá de la evidencia.
+
+*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
 
 ## El argumento
+Robert Lustig, endocrinólogo pediatra de la Universidad de California en San Francisco, sostiene desde hace dos décadas que el azúcar añadida, y sobre todo la fructosa, daña el cuerpo lentamente y en proporción a la dosis. Lo expone en *Fat Chance* (2012) y *Metabolical* (2021).
 
-El Dr. Robert Lustig, especialista en hormonas infantiles de la Universidad de California en San Francisco, lleva dos décadas sosteniendo que el azúcar añadida, y sobre todo la **fructosa**, daña el cuerpo lentamente y en proporción a la dosis. Sus libros *Fat Chance* (2012) y *Metabolical* (2021) exponen el caso.
+Su afirmación es concreta: el azúcar añadida, no la fruta ni los carbohidratos en general, es una causa principal de la obesidad, la diabetes tipo 2, el hígado graso, las enfermedades del corazón y la presión alta.
 
-**Su afirmación:** el azúcar añadida (no la fruta, no todos los carbohidratos) es un motor principal del aumento de obesidad, diabetes tipo 2, hígado graso, enfermedad del corazón y presión alta.
+## El cuerpo necesita glucosa, no azúcar
+- Todas las células pueden usar glucosa; solo el cerebro consume unos 120 g al día. ✅
+- El hígado fabrica glucosa a partir de proteína y grasa (*gluconeogénesis*), libera la que tiene guardada entre comidas y puede abastecer al cerebro con cetonas cuando la glucosa escasea. ✅
+- Los almidones, la fruta y las verduras ya aportan glucosa. No existe un requerimiento nutricional de azúcar añadida. ✅
 
-## Necesitas glucosa, no azúcar
-
-- ✅ Todas las células pueden quemar glucosa, y solo el cerebro usa unos 120 g al día.
-- ✅ El cuerpo fabrica su propia glucosa a partir de proteína y grasa (lo hace el hígado; se llama *gluconeogénesis*), libera glucosa guardada entre comidas, y puede pasar a un combustible hecho de grasa (*cetonas*) cuando falta glucosa.
-- ✅ Por eso **no hace falta** comer azúcar añadida. Los almidones, la fruta y las verduras ya dan glucosa.
-
-## Glucosa y fructosa: dos caminos distintos
-
+## La glucosa y la fructosa siguen rutas distintas
 | | Glucosa | Fructosa |
 |---|---|---|
-| Quién la usa | Todas las células del cuerpo | Primero el intestino delgado; las dosis grandes y rápidas llegan al hígado |
-| Insulina | Sube la insulina | Casi no sube la insulina, así que no hay "alarma" de azúcar en sangre |
-| En dosis altas y rápidas | Picos de azúcar e insulina | Grasa en el hígado, ácido úrico, resistencia a la insulina en el hígado |
+| Dónde se usa | En todas las células | Primero en el intestino delgado; las dosis grandes y rápidas llegan al hígado |
+| Efecto en la insulina | La eleva | La eleva muy poco |
+| En dosis grandes y rápidas | Azúcar e insulina altas | Grasa en el hígado, ácido úrico, resistencia a la insulina en el hígado |
 
 ![](media/carbs_3_glucose_vs_fructose.png)
 
-🟢 Las dosis pequeñas de fructosa las elimina el intestino delgado; las grandes y rápidas pasan al hígado (Jang 2018, en ratones). Notas anteriores decían que la fructosa va "solo" al hígado y que es "7 veces más dañina, 100 veces más estrés oxidativo": esas cifras no tenían fuente y se quitaron.
+En ratones, el intestino delgado procesa las dosis pequeñas de fructosa y el exceso pasa al hígado (Jang 2018). 🟢 El azúcar de mesa (sacarosa) entrega las dos cosas a la vez: su glucosa eleva la insulina mientras su fructosa carga el hígado.
 
-**El azúcar de mesa (sacarosa)** es 50% glucosa y 50% fructosa, así que hace las dos cosas a la vez: la mitad glucosa sube la insulina y la mitad fructosa carga el hígado.
+**La fruta no es el problema.** La fruta entera contiene una cantidad moderada de fructosa, unida a fibra y agua, y llega despacio. Los refrescos, los jugos y la comida procesada entregan una cantidad grande en minutos.
 
-**El peligro no es la fruta.** La fruta entera trae una dosis pequeña envuelta en fibra y agua, así que llega despacio. El problema son los refrescos, los jugos, el jarabe de maíz alto en fructosa y la comida procesada, donde una dosis grande llega rápido.
+## Qué hace una dosis grande en el hígado
+1. **Se convierte en grasa** (*lipogénesis de novo*). En un estudio controlado, las bebidas endulzadas con fructosa aumentaron la producción de grasa del hígado más que las endulzadas con glucosa, y redujeron la sensibilidad a la insulina (Stanhope 2009). 🟢
+2. **Consume la energía de la célula.** La enzima que procesa la fructosa no tiene un límite propio, así que baja el ATP y suben las señales de inflamación. Visto sobre todo en laboratorio y en animales. 🟡
+3. **Produce ácido úrico,** asociado con la gota (Choi 2008) 🟢 y posiblemente con la presión arterial. 🟡
+4. **Eleva los triglicéridos** y, con ellos, el riesgo cardiovascular. 🟢
+5. **Favorece el hígado graso** (hoy llamado MASLD), por una ruta que comparte con el alcohol. 🟢
+6. **Vuelve al hígado resistente a la insulina.** 🟢
 
-## Qué hace el hígado con una inundación de fructosa
+## Del azúcar a la enfermedad
+Demasiada azúcar añadida, sobre todo en bebidas → grasa en el hígado → el hígado responde mal a la insulina → resistencia a la insulina en todo el cuerpo, con insulina alta → triglicéridos altos, HDL bajo, presión alta y grasa abdominal → diabetes tipo 2, enfermedades del corazón y algunos cánceres.
 
-Cuando llegan dosis grandes y rápidas al hígado:
+El azúcar es una causa importante entre varias. El exceso de calorías, la inactividad, la genética, dormir poco y cenar tarde llevan al mismo lugar. El panorama completo está en [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance), y la evidencia de cada enfermedad, en [[Demasiada azúcar — lo que le hace al cuerpo]].
 
-1. **Fabrica grasa** (se llama *lipogénesis de novo*, "hacer grasa nueva"). ✅ En estudios controlados, las bebidas con fructosa aumentaron la fabricación de grasa en el hígado; las de glucosa no.
-2. **Gasta la energía de la célula.** La enzima que procesa la fructosa no tiene freno, así que consume la energía de la célula (ATP) y dispara señales de inflamación. 🟡 Visto sobre todo en laboratorio y en animales.
-3. **Produce ácido úrico.** Ligado a la gota 🟢 (Choi 2008) y quizá a la presión y al riesgo del corazón 🟡.
-4. **Sube los triglicéridos** (grasas en sangre) → riesgo del corazón. 🟢
-5. **Hígado graso** (hoy llamado MASLD) → el mismo camino que usa el alcohol. 🟢
-6. **Resistencia a la insulina en el hígado** → el hígado deja de responder a la insulina. 🟢
-
-## La cadena de enfermedad
-
-```
-DEMASIADA AZÚCAR AÑADIDA, SOBRE TODO EN BEBIDAS
-        ↓
-GRASA EN EL HÍGADO
-        ↓
-EL HÍGADO DEJA DE RESPONDER A LA INSULINA
-        ↓
-RESISTENCIA A LA INSULINA EN TODO EL CUERPO + INSULINA ALTA
-        ↓
-SÍNDROME METABÓLICO
-(triglicéridos altos · HDL bajo · LDL pequeño y denso · presión alta · grasa abdominal)
-        ↓
-DIABETES TIPO 2 · ENFERMEDAD DEL CORAZÓN · ALGUNOS CÁNCERES
-```
-
-🔴 Interpretación: la resistencia a la insulina tiene otras causas también (genes, poca actividad, demasiadas calorías en general). El azúcar es un motor grande, no el único. La evidencia de cada enfermedad está en [[Demasiada azúcar — lo que le hace al cuerpo]].
-
-## El azúcar recubre las proteínas (AGEs)
-
-Cuando la glucosa de más se queda en la sangre, se pega a proteínas y grasas y forma **AGEs** (productos finales de glicación avanzada), algo así como óxido por dentro. ✅ El análisis HbA1c mide justo esto: la parte de los glóbulos rojos recubierta de azúcar en unos 3 meses.
-
-Los AGEs se ligan a daño en vasos sanguíneos, riñones, ojos, nervios, piel y cerebro. 🟢
+## El azúcar y las proteínas
+La glucosa que permanece en la sangre se adhiere a proteínas y grasas y forma *productos finales de glicación avanzada* (AGE). ✅ La prueba HbA1c mide un caso de ello: la proporción de hemoglobina con glucosa adherida, a lo largo de unos tres meses. Los AGE se asocian con daño en vasos sanguíneos, riñones, ojos, nervios y piel. 🟢
 
 ## Por qué es más que calorías
+El punto de Lustig es que el azúcar actúa sobre las hormonas que regulan el hambre y el almacenamiento de grasa:
 
-El punto de Lustig es que el azúcar afecta las hormonas que controlan el hambre y el almacenamiento de grasa, no solo la cuenta de calorías:
+- **Leptina,** la hormona de la saciedad. Sostiene que la fructosa y la insulina constantemente alta atenúan su señal en el cerebro. Apoyo parcial. 🟡
+- **Insulina.** Mientras se mantiene alta, las células de grasa guardan grasa y no la sueltan. 🟢
+- **Dopamina.** El azúcar activa el sistema de recompensa del cerebro ✅ y refuerza el hábito. 🟡 "Tan adictiva como las drogas" se ha visto sobre todo en animales y se debate en personas.
 
-1. **Leptina** (la señal de "ya estoy lleno"): él sostiene que la fructosa y la insulina alta todo el tiempo bloquean la leptina en el cerebro, así que el hambre sigue. 🟡 Hipótesis con apoyo parcial.
-2. **Insulina:** la insulina alta todo el día deja a las células en modo de guardar y retiene la grasa. 🟢
-3. **Dopamina y hábito:** el azúcar sí activa el sistema de recompensa del cerebro ✅ y enseña a comer de nuevo. 🟡 "Adictiva como las drogas" se ha visto sobre todo en animales y se debate en personas.
+El resultado práctico es que resulta fácil consumir más calorías y sentirse menos satisfecho. La fuerza de voluntad es solo una parte de la explicación.
 
-**Resultado:** se pueden comer más calorías sintiéndose menos lleno. Una lata de refresco no llena como las mismas calorías en comida. 🟡 Por eso muchos expertos dicen que el problema no es solo fuerza de voluntad.
+## Por qué las bebidas son la peor forma
+- No hay fibra ni masticación, así que toda la dosis llega de una vez.
+- El cuerpo compensa mal las calorías que se beben; por lo general no se come menos después. 🟡
+- Los cócteles dulces añaden alcohol, que tiene que procesar el mismo órgano.
 
-## El azúcar líquida es la peor forma
+## El azúcar en la noche
+La misma azúcar cuesta más de noche. La insulina funciona peor a esas horas, y la melatonina reduce la cantidad que se libera (Garaulet 2022). 🟢 Un refresco con una cena tardía, o un postre antes de dormir, juntan la forma más rápida de azúcar con las horas menos aptas para manejarla.
 
-- Sin fibra y sin masticar → toda la dosis llega de golpe.
-- El cerebro no cuenta bien las calorías que se beben, así que no se come menos después. 🟡
-- Los cócteles dulces suman alcohol, y el hígado maneja los dos.
-- 🟡 En unas 120,000 personas, más de una lata al día de refresco normal **o de dieta** se asoció con más enfermedad del hígado (estudio observacional, 2025).
+La noche corta añade la otra mitad: quienes duermen poco comen de 250 a 400 calorías más al día siguiente (Zhu 2019; Al Khatib 2017). Ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b).
 
-## La historia de la industria
+## El papel de la industria
+En los años sesenta, la industria azucarera pagó a científicos para dirigir la culpa hacia la grasa y alejarla del azúcar (Kearns 2016). ✅ En las décadas siguientes, muchos productos bajos en grasa se hicieron agradables con azúcar y almidón refinado. La obesidad y la diabetes aumentaron en esos mismos años. La coincidencia encaja con el argumento de Lustig, aunque por sí sola no establece la causa. 🔴
 
-✅ Documentado: en los años 60 la industria del azúcar pagó a científicos para culpar a la grasa en lugar del azúcar (Kearns 2016, JAMA Internal Medicine). Los consejos bajos en grasa de los 80 y 90 llenaron después la comida procesada de azúcar y almidón refinado.
-
-🔴 Interpretación: la obesidad y la enfermedad metabólica subieron en esos mismos años. Esa coincidencia apoya el caso de Lustig pero por sí sola no prueba la causa.
-
-## La fibra: el antídoto
-
-En los alimentos enteros (fruta, verduras, frijoles), la fibra:
-- frena el azúcar, así que llega menos al hígado por minuto,
-- alimenta a las bacterias del intestino, que producen butirato, una grasa antiinflamatoria,
-- baja las calorías que se absorben,
-- sube el GLP-1, una hormona de saciedad.
-
-**La regla de Lustig:** el alimento entero trae el azúcar junto con su antídoto; la comida procesada quita la fibra y deja el azúcar.
+## Por qué importa la fibra
+En los alimentos enteros, la fibra retrasa la llegada del azúcar, alimenta a las bacterias intestinales que producen butirato y ayuda a la saciedad. 🟢 El resumen de Lustig es una regla útil: el alimento entero trae el azúcar junto con lo que la compensa; el procesado quita la fibra y deja el azúcar.
 
 ## Metas prácticas
-
-- ✅ **OMS:** azúcares libres por debajo del 10% de las calorías diarias, idealmente por debajo del 5% (unos 25 g, 6 cucharaditas).
-- ✅ **Asociación Americana del Corazón:** menos de 36 g al día para hombres, menos de 25 g para mujeres.
+- **Organización Mundial de la Salud:** azúcares libres por debajo de 10% de las calorías diarias, idealmente por debajo de 5%, unos 25 g o 6 cucharaditas (OMS 2015). ✅
+- **Asociación Americana del Corazón:** menos de 36 g al día para hombres y 25 g para mujeres. ✅
 - **Lustig:** lo más cerca posible de cero azúcar *añadida*. La fruta entera está bien.
 
-**Quitar primero:** bebidas endulzadas (la dosis más grande y rápida, sin fibra), postres diarios, yogur endulzado, cereales de desayuno, salsas con jarabe de maíz alto en fructosa.
+**Qué quitar primero:** las bebidas endulzadas; después, los postres diarios, el yogur endulzado, los cereales de caja y las salsas con jarabe de maíz alto en fructosa. Para los sustitutos, ver [[Cada azúcar y endulzante]].
 
-## Endulzantes en breve
+## Qué se sostiene y qué no
+- Las dosis grandes y rápidas de fructosa acumulan grasa en el hígado, elevan los triglicéridos y el ácido úrico, y contribuyen a la resistencia a la insulina. 🟢
+- La fructosa y el alcohol comparten una ruta en el hígado, y ambos pueden causar hígado graso. 🟢
+- "Igual que el alcohol" es una exageración. El alcohol es una causa establecida de cáncer (Grupo 1 de la IARC); el azúcar no. 🔴
+- "Veneno" es lenguaje de campaña. El daño lo hacen la dosis y la velocidad. 🔴
 
-- ✅ La **alulosa** y la **fruta del monje** pura no suben el azúcar en sangre. La alulosa endulza un 70% de lo que endulza el azúcar; la FDA permite dejarla fuera de "Azúcares totales" y "Azúcares añadidos" y la cuenta a 0.4 kcal/g. Muchos productos de fruta del monje añaden eritritol: revisar la etiqueta.
-- 🟡 La **miel** sigue siendo glucosa más fructosa; usar poco.
-- 🔴 El **agave** tiene un 56–85% de fructosa, a menudo más que el jarabe de maíz alto en fructosa (55%), aunque se venda como "natural".
-- La lista completa está en [[Cada azúcar y endulzante]].
+**La idea para recordar: el cuerpo no necesita azúcar añadida. Conviene empezar por la de las bebidas y por la que se come tarde en la noche.**
 
-## Lo que se sostiene y lo que no
-
-- 🟢 Las dosis grandes y rápidas de fructosa hacen grasa en el hígado, suben triglicéridos y ácido úrico, y alimentan la resistencia a la insulina.
-- 🟢 La fructosa y el alcohol comparten el camino del hígado y los dos causan hígado graso.
-- 🔴 "Igual que el alcohol" exagera: el alcohol es una causa comprobada de cáncer (Grupo 1 de la IARC); el azúcar no.
-- 🔴 "Veneno" es lenguaje de campaña. **La dosis y la velocidad hacen el daño.**
-
-**El cuerpo nunca necesita azúcar añadida; quita primero el azúcar que bebes.**
-
-Relacionado: [[Carbohidratos — Nota maestra]] · [[Índice glucémico — lo bueno y lo malo]]
+Relacionado: [[Carbohidratos — Nota maestra]] · [[Índice glucémico — lo bueno y lo malo]] · [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance) · [El Costo de Dormir Mal](../perfect-sleep/#es/00b)
 
 ## Referencias
 
@@ -137,3 +97,7 @@ Relacionado: [[Carbohidratos — Nota maestra]] · [[Índice glucémico — lo b
 - OMS (2015). Directriz: ingesta de azúcares para adultos y niños.
 - FDA (2020). Guidance: the declaration of allulose on Nutrition and Supplement Facts labels.
 - IARC (2025). Alcohol: Evidence Summary Brief 6.
+- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity. J Clin Invest 119:1322–1334. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19381015/)
+- Garaulet M et al. (2022). Interplay of dinner timing and MTNR1B type 2 diabetes risk variant on glucose tolerance and insulin secretion. Diabetes Care 45:512–519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35015083/)
+- Zhu B et al. (2019). Effects of sleep restriction on metabolism-related parameters in healthy adults. Sleep Med Rev 45:18–30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30870662/)
+- Al Khatib HK et al. (2017). The effects of partial sleep deprivation on energy balance. Eur J Clin Nutr 71:614–624. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27804960/)

@@ -109,7 +109,7 @@ Posner's Valium "life album" ad: an invented 35-year-old single woman labelled "
 - **Key opinion leaders** (respected doctors who speak for a drug): a 1980s pain-medicine movement (Dr. Portenoy named) argued that doctors feared opioids wrongly. A short letter to a journal (Posner says JAMA; "38,000" hospital patients, only two addicted) was quoted endlessly, though it was not peer-reviewed (checked by other experts) and followed no one after they left hospital. The saying was: if you take opioids truly for pain, you won't get addicted. Speakers' bureaus (paid speaking programs) sent doctors to conferences at resorts. ✅ Evidence check: the letter was Porter and Jick, *New England Journal of Medicine*, 1980, "Addiction rare in patients treated with narcotics." It reviewed the records of 39,946 hospital patients (close to Posner's 38,000), of whom 11,882 received an opioid, and found **4 cases of addiction** (not JAMA, and not 2). A 2017 analysis found 608 citations, 72% of them using it as evidence that addiction was rare (Porter 1980; Leung 2017; Retraction Watch 2017). The pain-medicine case series by Portenoy and Foley appeared in 1986.
 - The pendulum has swung: today opioids are so feared that Trisha got only Tylenol after breast-cancer surgery about five years ago. ✅
 
-## Punchlines & Quotable Facts (Lecture 5)
+## Key points (Lecture 5)
 - **"Mild tranquilizer"** was a category Carter asked the FDA to create, and the label alone made doctors think Miltown was safe.
 - **Miltown went from under 1% to 70% of the tranquilizer market in a year;** one-third of all 1957 prescriptions.
 - **"Thorazine light" / "emotional aspirin":** Sackler's goal of a feel-better pill for people who are not ill.
@@ -121,7 +121,7 @@ Posner's Valium "life album" ad: an invented 35-year-old single woman labelled "
 - **"The tranquilizer and opioid crises are linked by marketing, not just chemistry."**
 - **"If you control a society's definition of normal emotion, you can market the drug."**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Mild" on a drug label means mild: Miltown's "mild tranquilizer" category was a marketing request the FDA granted, not a measured safety finding.
 - 🔴 "Newer means safe": each wave (barbiturates, Thorazine, Miltown, benzos, OxyContin) only looked safer next to the one before; dependence came out later.
 - 🔴 "Approved means the regulator checked the claims": the FDA accepted the claim that OxyContin lasted 12 hours and was harder to abuse without studies, and (according to Posner) nearly made an amphetamine available without prescription.
@@ -129,10 +129,10 @@ Posner's Valium "life album" ad: an invented 35-year-old single woman labelled "
 - 🔴 "It's the other drugs in the blood test": a defence Purdue used to shift blame away from OxyContin.
 - 🔴 "A woman doctor is immune to the marketing": Posner says doctors of either sex are targets.
 
-## Practical Takeaway
+## In practice
 Posner's own "smarter patient" list, as study points rather than medical advice (he says "I'm not a doctor"): (1) be careful when a drug is offered for mood, anxiety, sleep, weight or menopause; (2) ask about options without drugs (his example: German doctors may prescribe black cohosh, an herbal remedy, for menopausal hot flashes, treated as alternative medicine in the US 🟡); (3) be wary of any drug sold as restoring "balance, calm, or energy"; (4) be aware of bias in prescribing, especially benzos to women; (5) ask whether a drug treats the condition or only hides the symptoms, and how long it is meant to be taken.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Given how Miltown was approved, why did doctors so readily see it as safe?**
 A. Large clinical trials had shown it was non-addictive
 B. \* The FDA, at Carter's request, created a new "mild tranquilizer" category, and the label itself signaled safety with nothing else on the market to compare

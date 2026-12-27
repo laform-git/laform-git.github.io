@@ -92,7 +92,7 @@ This lecture explains how food is turned into the body's working parts. Bacteria
 
 He says again that he is "not a big believer in one-size-fits-all."
 
-## Punchlines & Quotable Facts (Lecture 8)
+## Key points (Lecture 8)
 - **"What you feed, you breed."**
 - **The large intestine is "the Miami of the GI tract."**
 - **The gut microbiome = boot camp for your immune system.**
@@ -102,7 +102,7 @@ He says again that he is "not a big believer in one-size-fits-all."
 - **About 20% of stomach acid is released before the food reaches the stomach.**
 - **Sulforaphane doesn't exist in the plant until you chew it.**
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Bacteria are bad": the "germs cause disease" reflex is out of date for the microbiome; many microbes are partners that help us.
 - 🔴 "Digestion starts with chewing": it starts in the head phase, when you sit down, see and smell the food.
 - 🔴 "Bloating from fiber means fiber is the problem": it means the gut bacteria have not been built up yet; increase slowly.
@@ -110,10 +110,10 @@ He says again that he is "not a big believer in one-size-fits-all."
 - 🔴 "Cooking potatoes only makes them raise blood sugar more": cooling after cooking turns part of the starch back into resistant starch.
 - 🔴 "More antiseptic mouthwash is better hygiene": frequent use is linked to higher risk of high blood pressure and diabetes (observational, 🟡), and may weaken the benefits of nitrate.
 
-## Practical Takeaway
+## In practice
 According to Lugavere: rotate many different plant fibers, include fermented foods, add fiber slowly, use cooked-and-cooled starches, and choose whole foods over additives. Sit down, breathe, and chew slowly at meals. Treat mouthwash, antibiotics and sweeteners as decisions to think about, not habits. Supplements are optional and personal; this note records his choices, not a prescription.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Lugavere says humans can't convert dietary nitrate to nitrite on their own. Given that, what is the most likely consequence of using antiseptic mouthwash multiple times a day while eating nitrate-rich greens and beets?**
 A. Nitrate is absorbed faster because there is less bacterial competition
 B. Stomach acid takes over the conversion, so nothing changes

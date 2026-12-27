@@ -99,13 +99,13 @@ El caso favorito de Posner. Lo que hizo el equipo de investigación de Bayer, se
 1. Vender sustancias fuertes, muchas veces adictivas y que afectan la mente, como curas milagrosas.
 2. No decir qué tienen ni qué daños causan, siempre que se pueda.
 3. Aprovechar los huecos de las reglas: leer la ley nueva y luego darle la vuelta.
-4. Anunciarse muchísimo (periódicos, espectaculares; un escritor británico que visitó EE. UU. hacia 1900 se quedó impresionado por kilómetros de anuncios de "medicinas de patente").
+4. Anunciarse mucho (periódicos, espectaculares; un escritor británico que visitó EE. UU. hacia 1900 se quedó impresionado por kilómetros de anuncios de "medicinas de patente").
 5. Tratar los síntomas y la dependencia, no las causas.
 6. Cuando una medicina resulta dañina, vender una "mejor" que la reemplace en vez de buscar otra salida (después: del Valium al Xanax).
 
 🟡 Esta lista es el resumen de Posner. Agrega que los científicos del laboratorio son "nerds de la ciencia" muy dedicados (a los inventores del Valium les dieron un bono de unos cuantos miles de dólares); la exageración pasa en la publicidad y las ventas.
 
-## Frases clave y datos para recordar (Clase 1)
+## Ideas clave (Clase 1)
 - **"Antes de las grandes farmacéuticas, hubo mucho bombo".** La industria empezó con publicidad, no con pruebas.
 - **El 87% de las muertes de soldados estadounidenses en la guerra entre México y Estados Unidos fue por enfermedad.** El hueco que hizo nacer a los fabricantes de morfina en EE. UU.
 - **Pfizer, Squibb, Wyeth, Parke-Davis, Lilly y Burroughs Wellcome** empezaron todas con opio, morfina o contratos de guerra.
@@ -117,7 +117,7 @@ El caso favorito de Posner. Lo que hizo el equipo de investigación de Bayer, se
 - **Moody's no puso a la farmacéutica como industria hasta 1929.**
 - **Solo EE. UU. y Nueva Zelanda permiten anuncios de medicinas dirigidos directamente al público** (EE. UU. desde 1997).
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "La industria farmacéutica empezó como ciencia": según Posner, empezó con morfina, cocaína, heroína y barbitúricos vendidos sin receta.
 - 🔴 "Las 'medicinas de patente' tenían patente": no la tenían; eran remedios de fórmula secreta.
 - 🔴 "La Ley de Alimentos y Medicamentos Puros de 1906 hizo seguras las medicinas": prohibió las etiquetas engañosas y obligó a anotar los ingredientes peligrosos, pero no puso reglas de seguridad, de que funcionaran ni de receta.
@@ -125,10 +125,10 @@ El caso favorito de Posner. Lo que hizo el equipo de investigación de Bayer, se
 - 🔴 "Con solo decir lo que tiene un producto cambia lo que hace la gente": el Vin Mariani decía que tenía cocaína y las ventas no bajaron.
 - 🔴 "Una fórmula nueva quiere decir una medicina más segura": de la morfina a la heroína y a la oxicodona se ve que el reemplazo muchas veces vuelve a empacar el mismo problema.
 
-## Conclusión práctica
+## En la práctica
 La lista de Posner para ser un "paciente más inteligente", como puntos para estudiar, no como consejo médico: (1) preguntarse qué historia está contando la publicidad y qué interés hay detrás; (2) leer las etiquetas, los ingredientes y las advertencias, sabiendo que por mucho tiempo los instructivos se mandaban a los farmacéuticos y no a los pacientes, y después se imprimieron como hojas desplegables de más de un metro con letra diminuta; (3) preguntar qué pruebas hay de un beneficio que se promete, sobre todo en una medicina completamente nueva; (4) preguntar si una medicina trata la causa o solo controla los síntomas (quitar síntomas puede estar bien, pero hay que saber cuál de las dos es); (5) desconfiar de los arreglos rápidos para los problemas emocionales, porque el diagnóstico en salud mental se basa en observar, y él cree que medicinas como el Ritalin se recetan de más 🟡; (6) "no se vuelvan desconfiados de todo": la penicilina y otras medicinas de verdad cambiaron la historia.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Según cómo describe Posner la Ley de Alimentos y Medicamentos Puros de 1906, ¿qué les pedía de verdad a los que vendían medicinas?**
 A. Pruebas de que eran seguras y de que funcionaban antes de venderlas
 B. \* Anotar en la etiqueta ciertos ingredientes peligrosos (como la cocaína y los derivados del opio), mientras los productos adictivos seguían a la venta sin receta

@@ -42,7 +42,7 @@ Las clases anteriores siguieron el modelo de vender a millones. Esta clase muest
 | Descontar el resto | El otro 50% se descuenta como gasto del negocio; al final, cerca de **70% de la investigación lo paga el gobierno** (🟡 su cálculo, con el descuento de 50% de antes de 2018) |
 | Patrocinio compartido | Es más fácil patrocinar junto con universidades y los Institutos Nacionales de Salud (NIH) |
 | Sin cuotas | No se pagan las cuotas de trámite de la FDA |
-| Revisión rápida | Vía rápida sin pagar por ella; el largo camino de tres o más estudios rigurosos se "acorta muchísimo" |
+| Revisión rápida | Vía rápida sin pagar por ella; el largo camino de tres o más estudios rigurosos se "acorta mucho" |
 | Becas para estudios | Becas de la FDA, por concurso, para estudios en personas |
 | **7 años de exclusividad** | El gran premio: la "mini-patente de platino" |
 
@@ -121,7 +121,7 @@ Las clases anteriores siguieron el modelo de vender a millones. Esta clase muest
 - 🟢 Revisión de la evidencia: un informe de 2024 del personal de la FTC encontró que los tres PBM más grandes procesaron casi 80% de las recetas de EE. UU. en 2023, que algunos descuentos de los fabricantes dependían de dejar fuera de las listas a genéricos y biosimilares (copias de medicinas biológicas) más baratos, y que las farmacias de los tres grandes se quedaban con casi 70% de lo que se gana con las medicinas especializadas (FTC 2024).
 - Posner: los PBM son un invento de EE. UU. que no existe en Francia, Alemania ni Inglaterra, y tarde o temprano la industria "va a sacrificar a los PBM". 🟡
 
-## Frases clave y datos para recordar (Clase 7)
+## Ideas clave (Clase 7)
 - **"Aquí la ganancia viene de que haya pocos, no de vender mucho."** Lo de las medicinas huérfanas en una línea.
 - **Siete años de exclusividad = la "mini-patente de platino".** Ninguna medicina que compita para ese problema, ninguna.
 - **Cerca de 70% de la investigación de medicinas huérfanas la pagó en la práctica el gobierno** (50% menos de impuestos más el descuento).
@@ -131,7 +131,7 @@ Las clases anteriores siguieron el modelo de vender a millones. Esta clase muest
 - **Cada una de las 10 medicinas más caras es una medicina huérfana** (lo que él dice).
 - **A los PBM les convienen los precios de lista altos, y los pacientes pagan según el precio de lista.**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Las medicinas huérfanas son un negocio pequeño": según Posner se volvieron el sector que más rápido creció y el que más deja.
 - 🔴 "La etiqueta de huérfana se acaba cuando una enfermedad se vuelve común": no con esta Ley; el AZT siguió protegido cuando el VIH pasó de millones.
 - 🔴 "Un precio nuevo quiere decir una medicina nueva": el Acthar y el Daraprim muestran el mismo producto con un precio nuevo con dueños nuevos.
@@ -140,10 +140,10 @@ Las clases anteriores siguieron el modelo de vender a millones. Esta clase muest
 - 🔴 "El precio de lista es lo que pagas": los descuentos y los PBM lo cambian; pregunta cuánto vas a pagar tú.
 - 🔴 "Lo más caro = lo que mejor funciona": Posner dice que ninguno de estos tratamientos carísimos es una cura; tratan síntomas o frenan que la enfermedad avance.
 
-## Conclusión práctica
+## En la práctica
 La lista del "paciente más inteligente" de Posner, como puntos para estudiar (él insiste en que no es médico y que no es consejo médico): (1) pregunta si una medicina que te recetan es huérfana; tu médico debería saberlo; (2) a menos que sea una enfermedad genética concreta, pregunta si hay opciones que no sean huérfanas, o genéricos; (3) entiende que los PBM deciden qué medicinas te ofrecen; (4) desconfía si te mandan a una farmacia especializada sin una razón clara (como que haya que preparar la medicina a la medida); (5) pregunta cuánto vas a pagar tú de verdad, no el precio de lista; (6) recuerda que el tratamiento más caro no es por fuerza el que mejor funciona.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Con cómo funcionan los siete años de exclusividad de la Ley de Medicamentos Huérfanos, ¿por qué las compañías los valoraban más que una patente normal más larga?**
 A. Porque duraban más que una patente de 17 a 20 años
 B. \* Porque bloqueaban cualquier medicina que compitiera para ese problema, incluidas las copias, así que la competencia dejaba de investigarlo

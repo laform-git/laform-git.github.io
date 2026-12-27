@@ -25,7 +25,7 @@ This lecture gives the basic words for the whole eight-part nutrition course. Lu
 - **His background, stated plainly:** a journalist by training, not a researcher; his first book was "Genius Foods" (2018); he co-wrote a chapter in a textbook for clinicians on preventing mental decline. His reason for doing this work is his mother's dementia. ✅
 - **The dementia-prevention angle:** the 2020 Lancet commission (an expert panel) named twelve risk factors that can be changed, which means at least 40% of dementia cases worldwide could be prevented (he thinks the true figure is higher). ✅ (Livingston 2020) The commission's 2024 update raised this to fourteen risk factors and about 45% of cases (Livingston 2024). He says roughly 90% of what we know about Alzheimer's has been found in about the last fifteen years. 🟡 (his estimate, no source given).
 
-## Punchlines & Quotable Facts (Lecture 1)
+## Key points (Lecture 1)
 - **"Nutrition is not a hat."** No one-size-fits-all plan; it is made to measure.
 - **Food processing is a sliding scale:** apple, then sliced apple, then juice, then applesauce, then apple-flavored gummies. Unprocessed → minimally processed → ultra-processed (heavily factory-made).
 - **About 60% of the average adult's calories (and about 70% of children's) come from ultra-processed foods that keep on the shelf.** 🟢 Evidence check: US national survey data put it at about 58% of calories for all ages in 2009–2010 (Martínez Steele 2016), 67% for young people in 2018 (Wang 2021), and 53% for adults and 62% for young people in 2021–2023 (Williams 2025). So his figures are close, though a little high for adults today.
@@ -85,17 +85,17 @@ This lecture gives the basic words for the whole eight-part nutrition course. Lu
 - Food is medicine, but with limits: for **long-term disease that is already there, its power is limited; it shines in prevention and, to some degree, in managing disease.** 🟢
 - Topics he says are coming: body composition (the ratio of muscle to fat) and exercise performance.
 
-## Key Corrections to Carry Forward
+## Common mistakes
 - 🔴 "Saturated fat is one thing and always bad": the lecture splits it by fatty acid and by food source.
 - 🔴 "Plant proteins are incomplete": all plants contain all amino acids; the issue is amount and variety, mostly for restrictive diets.
 - 🔴 "Processed vs. unprocessed" as a simple either-or: it is a sliding scale, and not all processing is harmful.
 - 🔴 "Not essential means second-rate": carbohydrates are not essential yet are useful; essential only means a deficiency disease follows without it.
 - 🔴 "Fat makes you fat": eating too much of any energy source can; the shared word is misleading.
 
-## Practical Takeaway
+## In practice
 Use the lecture as a way to sort food: place any food on the processing scale, see which macronutrients and types of fat it contains, and ask whether protein quality matters in your situation.
 
-## Questions to Learn From (Socratic) — with Answer Options
+## Questions to learn from
 **1. Lugavere says there is "no such thing as an essential carbohydrate." What does "essential" mean in his framework?**
 A. The nutrient is harmful in excess
 B. \* You would develop a deficiency disease without it; non-essential nutrients can still be beneficial or optimal

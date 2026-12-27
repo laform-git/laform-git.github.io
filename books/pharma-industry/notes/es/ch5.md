@@ -100,7 +100,7 @@ El anuncio del "álbum de vida" del Valium que muestra Posner: una mujer soltera
 
 ## El puente a los opioides — Medicina nueva, método viejo
 - Arthur Sackler murió en 1987 (la industria de la publicidad lo homenajeó como pionero de la publicidad de medicinas); sus hermanos **Raymond y Mortimer** usaron el método con el **OxyContin** (aprobado en EE. UU. en diciembre de 1995; salió a la venta en 1996). ✅ (cronología de la FDA)
-- Lo que Purdue le dijo a la FDA: una capa especial suelta la oxicodona poco a poco durante **12 horas** (sus propias pruebas decían unas 8), y eso supuestamente bajaba el mal uso. Ningún estudio lo demostraba. (🟢 Cuando lo aprobó, la propia FDA creía que absorberse despacio quería decir menos riesgo de abuso, aunque la etiqueta advertía que molerlo e inyectarlo podía matar: cronología de la FDA.) Moler la pastilla anulaba todo el sistema; las pastillas llegaron hasta **160 mg**. El funcionario de la FDA que lo aceptó trabajó después para Purdue. ✅
+- Lo que Purdue le dijo a la FDA: una capa especial libera la oxicodona poco a poco durante **12 horas** (sus propias pruebas decían unas 8), y eso supuestamente bajaba el mal uso. Ningún estudio lo demostraba. (🟢 Cuando lo aprobó, la propia FDA creía que absorberse despacio quería decir menos riesgo de abuso, aunque la etiqueta advertía que molerlo e inyectarlo podía matar: cronología de la FDA.) Moler la pastilla anulaba todo el sistema; las pastillas llegaron hasta **160 mg**. El funcionario de la FDA que lo aceptó trabajó después para Purdue. ✅
 - 2001: reportes de que las pastillas se iban a la calle; pueblos de los Apalaches de 3,500 habitantes recibían 5 millones de pastillas (🟡 las cifras de los pueblos son como él las dijo, sin verificar). Los vendedores recibían los bonos más generosos de la industria, lo presentaban como menos adictivo y lo promovían para usos no aprobados (desgaste de las articulaciones, dolor de espalda común). ✅
 - **2007:** Purdue firmó un acuerdo con las autoridades y luego siguió igual. Posner relaciona la crisis con unos **100,000 muertos** (según lo dijo). 🟡 Revisión de la evidencia: en mayo de 2007 Purdue **se declaró culpable** de un delito grave por engañar a médicos y pacientes y pagó $600 millones, y tres directivos pagaron otros $34.5 millones (CNN Money 2007). Las muertes son muchas más que 100,000: unas **806,000** personas murieron por sobredosis de opioides en EE. UU. de 1999 a 2023, casi 80,000 solo en 2023 (CDC). Estas cifras incluyen todos los opioides, no solo el OxyContin.
 - La defensa de Purdue cuando los análisis de los muertos por sobredosis mostraban OxyContin: también había otras drogas (benzodiacepinas, alcohol), así que el OxyContin no era "la" causa. ✅
@@ -108,7 +108,7 @@ El anuncio del "álbum de vida" del Valium que muestra Posner: una mujer soltera
 - **"Líderes de opinión" (médicos famosos):** un movimiento de medicina del dolor de los años ochenta (se menciona al Dr. Portenoy) decía que se les tenía un miedo injusto a los opioides. Una carta corta en una revista (Posner dice JAMA, una revista médica de EE. UU.; "38,000" pacientes en el hospital, solo dos adictos) se citó sin parar, aunque no la habían revisado otros científicos y no siguió a nadie después de salir del hospital. La idea: si tomas opioides de verdad para el dolor, no te vas a volver adicto. Las oficinas de conferencistas mandaban médicos a congresos en lugares de vacaciones. ✅ Revisión de la evidencia: la carta fue de Porter y Jick, en el *New England Journal of Medicine*, 1980, "La adicción es rara en pacientes tratados con narcóticos"; revisó los expedientes de 39,946 pacientes en el hospital (cerca de los 38,000 de Posner), de los cuales 11,882 recibieron un opioide, y encontró **4 casos de adicción** (no era JAMA, ni fueron 2). Un análisis de 2017 encontró que se citó 608 veces, y 72% de esas veces se usó como prueba de que la adicción era rara (Porter 1980; Leung 2017; Retraction Watch 2017). Los casos de Portenoy y Foley sobre el dolor se publicaron en 1986.
 - El péndulo: hoy se les tiene tanto miedo a los opioides que a Trisha solo le dieron Tylenol después de una cirugía de cáncer de mama hace unos cinco años. ✅
 
-## Frases clave y datos para recordar (Clase 5)
+## Ideas clave (Clase 5)
 - **"Tranquilizante leve"** fue una categoría que Carter le pidió a la FDA que creara, y la etiqueta sola hizo que los médicos creyeran que el Miltown era seguro.
 - **El Miltown pasó de menos de 1% a 70% del mercado de tranquilizantes en un año;** un tercio de todas las recetas de 1957.
 - **"Thorazine ligero" / "aspirina para las emociones":** la meta de Sackler, una pastilla para sentirse mejor dirigida a personas que no están enfermas.
@@ -120,7 +120,7 @@ El anuncio del "álbum de vida" del Valium que muestra Posner: una mujer soltera
 - **"Las crisis de los tranquilizantes y de los opioides están unidas por la publicidad, no solo por la química."**
 - **"Si controlas lo que una sociedad entiende por emoción normal, puedes vender la medicina."**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "Leve" en la etiqueta de una medicina quiere decir que es leve: la categoría de "tranquilizante leve" del Miltown fue algo que pidió la publicidad y que la FDA aceptó, no algo que se midiera.
 - 🔴 "Más nueva quiere decir segura": cada ola (barbitúricos, Thorazine, Miltown, benzodiacepinas, OxyContin) parecía más segura solo al lado de la anterior; la dependencia apareció después.
 - 🔴 "Aprobada quiere decir que la autoridad revisó lo que promete": la FDA aceptó sin estudios que el OxyContin duraba 12 horas y se prestaba menos al abuso, y (según Posner) estuvo a punto de dejar vender sin receta una anfetamina.
@@ -128,10 +128,10 @@ El anuncio del "álbum de vida" del Valium que muestra Posner: una mujer soltera
 - 🔴 "Son las otras drogas del análisis": una defensa que usó Purdue para quitarle la atención al OxyContin.
 - 🔴 "Una médica no se deja llevar por la publicidad": Posner dice que a los médicos de cualquier sexo se les apunta.
 
-## Conclusión práctica
+## En la práctica
 La lista del "paciente más inteligente" del propio Posner, como puntos para estudiar y no como consejo médico (él dice "no soy médico"): (1) ten cuidado cuando te ofrezcan una medicina para el ánimo, la ansiedad, el sueño, el peso o la menopausia; (2) pregunta si hay opciones sin medicinas (su ejemplo: los médicos alemanes pueden recetar cimicífuga (black cohosh) para los bochornos de la menopausia, que en EE. UU. se ve como medicina alternativa 🟡); (3) desconfía de cualquier medicina que se venda para devolverte "el equilibrio, la calma o la energía"; (4) entiende que hay sesgos al recetar, sobre todo benzodiacepinas a mujeres; (5) pregunta si una medicina trata el problema o solo tapa los síntomas, y por cuánto tiempo se piensa tomar.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Por cómo se aprobó el Miltown, ¿por qué los médicos lo vieron tan fácilmente como seguro?**
 A. Grandes estudios en personas habían demostrado que no creaba adicción
 B. \* La FDA, a petición de Carter, creó una categoría nueva de "tranquilizante leve", y la etiqueta sola daba la idea de seguridad, sin nada más en el mercado con qué compararlo

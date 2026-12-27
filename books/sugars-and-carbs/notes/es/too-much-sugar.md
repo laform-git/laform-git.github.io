@@ -22,8 +22,8 @@
 
 ## 1 · Resistencia a la insulina: la raíz común
 
-🟢 Cargas grandes y repetidas de azúcar → picos repetidos de insulina → las células le hacen menos caso a la insulina. Las dosis grandes y rápidas de fructosa agregan grasa al hígado, y eso hace que el propio hígado se vuelva resistente a la insulina. Muchas de las enfermedades de abajo crecen de esta raíz.
-→ Ver [[Resistencia a la Insulina]] y [[El Viaje de la Glucosa]].
+🟢 Cargas grandes y repetidas de azúcar → picos repetidos de insulina → las células responden menos a la insulina. Las dosis grandes y rápidas de fructosa agregan grasa al hígado, y eso hace que el propio hígado se vuelva resistente a la insulina. Muchas de las enfermedades de abajo crecen de esta raíz.
+→ Ver [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance) y [El Viaje de la Glucosa](../insulin-resistance/#es/glucose-journey). La inactividad, dormir poco y cenar tarde alimentan la misma raíz: [El Costo de Dormir Mal](../perfect-sleep/#es/00b).
 
 ## 2 · Diabetes tipo 2
 
@@ -34,7 +34,7 @@
 🟢 Los azúcares añadidos se asocian con grasa acumulada en el hígado y los músculos (Huang 2023, calidad moderada).
 - Cómo: el intestino delgado maneja dosis pequeñas de fructosa; las dosis grandes y rápidas pasan al hígado, que las convierte en grasa (Jang 2018, en ratones). ✅ mecanismo
 - Ya se ve hígado graso también en niños. 🟢
-→ Ver [[Resistencia a la Insulina — Cómo se Desarrolla]].
+→ Ver [Cómo se Desarrolla](../insulin-resistance/#es/how-it-develops).
 
 ## 4 · Enfermedad del corazón y colesterol
 
@@ -46,7 +46,7 @@
 
 🟢 Quienes tomaban más bebidas azucaradas tuvieron **12% más presión alta** (Jayalath 2015, 6 cohortes, 240,000 personas). 🟡 El mismo vínculo **no** se encontró con la fruta ni el yogur.
 - Cómo: la insulina alta hace que los riñones retengan sal y agua; la fructosa sube el ácido úrico. 🟡 para el camino del ácido úrico.
-→ Ver [[Resistencia a la Insulina]] (sección "Presión arterial: dos palancas que se suman").
+→ Ver [Resistencia a la Insulina](../insulin-resistance/#es/insulin-resistance).
 
 ## 6 · Cáncer
 
@@ -58,17 +58,17 @@ Tres caminos, tres niveles de evidencia:
 2. **Directo: el azúcar alimenta al tumor.** 🟡 Prometedor, sobre todo en animales. Ratones propensos a tumores de intestino que recibieron jarabe de maíz alto en fructosa a diario tuvieron tumores más grandes y agresivos **sin engordar**; los tumores usaron la fructosa para fabricar grasa y crecer (Goncalves 2019). Todavía no se ha demostrado en personas.
 3. **Estudios en población.** 🟡 Unos 101,000 adultos franceses seguidos 5 años: cada 100 ml diarios extra de bebida azucarada se asociaron con **18% más cáncer** en general; el jugo 100% de fruta también; las bebidas de dieta no (Chazelas 2019). Los autores piden confirmarlo. Evidencia de baja calidad liga cada 25 g diarios de fructosa con 22% más cáncer de páncreas (Huang 2023).
 
-🔴 **Lo que NO significa:** "el azúcar alimenta el cáncer, así que el paciente con cáncer debe comer cero azúcar" va más allá de la evidencia. Todas las células usan glucosa, y el cuerpo fabrica la suya aunque no comas nada de azúcar. Las dietas durante el tratamiento se deciden con el equipo de oncología.
+🔴 **Lo que NO significa:** "el azúcar alimenta el cáncer, así que el paciente con cáncer debe comer cero azúcar" va más allá de la evidencia. Todas las células usan glucosa, y el cuerpo fabrica la suya aunque no se coma nada de azúcar. Las dietas durante el tratamiento se deciden con el equipo de oncología.
 
 ## 7 · Depresión y cerebro
 
-🟡 **Evidencia moderada; la causa no está probada.**
+🟡 **Evidencia moderada; todavía se estudia si el azúcar es la causa.**
 - Los hombres en el tercio con más azúcar (más de unos 67 g al día de dulces y bebidas) tuvieron **23% más probabilidad** de depresión o ansiedad 5 años después; el bajo ánimo no hizo que la gente comiera más azúcar (Knüppel 2017, Whitehall II). En las mujeres no se encontró el vínculo.
 - Juntando 40 estudios (1.2 millones de personas): **21% más riesgo** de depresión (Xiong 2024). El riesgo sube claramente arriba de unas 2 tazas de refresco de cola al día (Hu 2019).
 - 🟢 **El "subidón de azúcar" es un mito:** 31 experimentos no encontraron mejor ánimo en ningún momento después del azúcar, y sí más cansancio y menos alerta en la primera hora (Mantantzis 2019).
 - Cómo (🟡): inflamación, bajones de azúcar, menos BDNF (un factor de crecimiento del cerebro; visto en ratas), hábitos de recompensa con dopamina y el estigma por el peso.
 - Memoria: la diabetes sube el riesgo de demencia cerca de 1.6–1.7 veces. 🟢
-→ Ver [[DEPRESIÓN — 03 Inflamación y Conducta de Enfermedad]], [[DEPRESIÓN — 04 Energía Cerebral Mitocondrias e Insulina]], [[Resistencia a la Insulina y Deterioro Cerebral]].
+→ Ver [[DEPRESIÓN — 03 Inflamación y Conducta de Enfermedad]], [[DEPRESIÓN — 04 Energía Cerebral Mitocondrias e Insulina]], [Resistencia a la Insulina y Deterioro Cerebral](../insulin-resistance/#es/brain-decline).
 
 ---
 
@@ -80,7 +80,7 @@ Tres caminos, tres niveles de evidencia:
 
 **La conexión azúcar–insulina:** 🟢
 - **La resistencia a la insulina afecta hasta al 85% de las mujeres con PMOS, incluido el 75% de las delgadas** (IMC de 25 o menos). Por eso "metabólico" está en el nombre nuevo.
-- La insulina alta le dice a los ovarios que fabriquen más hormonas masculinas (andrógenos) y baja la SHBG, la proteína que las mantiene a raya → reglas irregulares, acné, vello de más, ovulación más difícil. ✅ mecanismo
+- La insulina alta le dice a los ovarios que fabriquen más hormonas masculinas (andrógenos) y baja la SHBG, la proteína que las mantiene inactivas → reglas irregulares, acné, vello de más, ovulación más difícil. ✅ mecanismo
 - Una dieta alta en azúcar y harinas refinadas mantiene la insulina alta y alimenta este círculo. 🟡 Hay pocos estudios que prueben solo el azúcar; la alimentación, la actividad física y bajar de peso son el primer tratamiento. 🟢
 - Los riesgos a largo plazo salen de la misma raíz: diabetes tipo 2, hígado graso, enfermedad del corazón, depresión y ansiedad. 🟢
 
@@ -91,7 +91,7 @@ Tres caminos, tres niveles de evidencia:
 ## 9 · Hormonas: insulina, leptina, grelina, ácido úrico
 
 - **Insulina:** ver la sección 1. 🟢
-- **Leptina** (la señal de "ya estoy lleno"): Lustig sostiene que la insulina alta constante bloquea la leptina en el cerebro, y el hambre sigue. 🟡 Hipótesis con apoyo parcial. → [[Leptin]]
+- **Leptina** (la hormona de la saciedad): Lustig sostiene que la insulina alta constante bloquea la leptina en el cerebro, y el hambre sigue. 🟡 Hipótesis con apoyo parcial. → [[Leptin]]
 - **Grelina** (hormona del hambre): las bebidas azucaradas no llenan como la comida. 🟡
 - **Ácido úrico y gota:** los hombres que tomaban 2 o más refrescos azucarados al día tuvieron **1.85 veces** el riesgo de gota; los refrescos de dieta no mostraron vínculo (Choi 2008). 🟢 → [[Gout]]
 
@@ -110,11 +110,11 @@ Tres caminos, tres niveles de evidencia:
 
 ---
 
-## Recuadro — Fructosa y alcohol: el mismo camino en el hígado, distinta fuerza
+## Recuadro — Fructosa y alcohol: una ruta común en el hígado, distinto riesgo
 
 - 🟢 **Lo que comparten:** los dos los procesa el hígado y los convierte en grasa; los dos causan hígado graso; los dos hacen más daño en bebida. Lustig construyó su argumento sobre esta comparación.
-- ✅ **La diferencia:** el alcohol es una causa comprobada de cáncer: **carcinógeno del Grupo 1** (el grupo más alto, junto con el tabaco y el asbesto), ligado al menos a 7 cánceres y a cerca del 4% de todos los cánceres nuevos en el mundo; la OMS dice que **ninguna cantidad es segura** para el cáncer. El azúcar no tiene esa clasificación.
-- 🔴 "El azúcar es exactamente igual al alcohol" exagera. "El mismo camino, con menos daño" es justo.
+- ✅ **La diferencia:** el alcohol es una causa establecida de cáncer: **carcinógeno del Grupo 1** (el grupo más alto, junto con el tabaco y el asbesto), ligado al menos a 7 cánceres y a cerca del 4% de todos los cánceres nuevos en el mundo; la OMS dice que **ninguna cantidad es segura** para el cáncer. El azúcar no tiene esa clasificación.
+- 🔴 "El azúcar es exactamente igual al alcohol" exagera. Una ruta común con menos daño es una descripción justa.
 → Ver [[Substances — 01 Alcohol, Risks and Dependence]].
 
 ## Lo que esto NO significa
@@ -123,7 +123,7 @@ Tres caminos, tres niveles de evidencia:
 - 🔴 Un postre no causa enfermedad: el riesgo sigue al hábito diario, sobre todo las bebidas.
 - 🔴 Llamar "veneno" al azúcar es activismo. "La dosis y la velocidad hacen el daño" es lo que respalda la evidencia.
 
-**Quita primero el azúcar que tomas: es la dosis más rápida y más grande, y está ligada a casi todas las enfermedades de esta página.**
+**La idea para recordar: primero, las bebidas endulzadas. Son la dosis más grande y más rápida, y se asocian con casi todas las enfermedades de esta página.**
 
 Relacionado: [[Carbohidratos — Nota maestra]] · [[Cada azúcar y endulzante]] · [[Índice glucémico — lo bueno y lo malo]]
 

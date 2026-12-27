@@ -47,7 +47,7 @@ Esta clase es el puente práctico entre "qué comer" (Cap. 1 a Cap. 3) y "cuánd
 - ✅ Con las mismas calorías, cenar más temprano se asocia con mejor control del azúcar y menos presión (la de arriba). (El estudio más conocido: en hombres con prediabetes, 5 semanas comiendo en un rato temprano de 6 horas, cenando antes de las 3 p. m. y con comida calculada para no cambiar de peso, mejoraron cómo funcionaba la insulina, la presión y el daño por oxidación; Sutton 2018.)
 - 🟢 Lo de Lugavere sobre lo justo: "cenar más temprano" es algo sencillo, que no depende del idioma, para personas que no tienen acceso a comida más sana.
 - ✅ **Peso y cómo está hecho el cuerpo: no le gana a controlar las calorías normal.** El AI no es un método mágico para bajar grasa y los estudios no apoyan venderlo así; lo que vale es que sirve como una barrera que controla las calorías con poco esfuerzo. (En un estudio al azar de 12 meses, comer menos calorías en un horario de 8 a. m. a 4 p. m. no hizo bajar de peso bastante más que comer las mismas pocas calorías sin horario; Liu 2022.)
-- ✅ Comer muy de noche: da más hambre al día siguiente y, poquito pero de forma clara, baja la energía que se gasta al día siguiente (un estudio "del año pasado"; no se nombra; lo más seguro es que sea Vujović 2022, un estudio muy controlado en el que las mismas personas probaron los dos horarios, en adultos con sobrepeso u obesidad, que encontró que cenar tarde dio más hambre y bajó la energía gastada estando despierto).
+- ✅ Comer muy de noche: da más hambre al día siguiente y, poco pero de forma clara, baja la energía que se gasta al día siguiente (un estudio "del año pasado"; no se nombra; lo más seguro es que sea Vujović 2022, un estudio muy controlado en el que las mismas personas probaron los dos horarios, en adultos con sobrepeso u obesidad, que encontró que cenar tarde dio más hambre y bajó la energía gastada estando despierto).
 - 🟢 La lógica de la barrera: las calorías de después de la cena (dulces frente a la tele) casi nunca son las más nutritivas, así que cerrar la cocina las quita.
 - 🟡 Algunas personas dicen que el hambre empieza hasta el primer bocado (como con la entrada o la canasta de pan); dice que no le pasa a todos.
 
@@ -93,7 +93,7 @@ Esta clase es el puente práctico entre "qué comer" (Cap. 1 a Cap. 3) y "cuánd
 - 🟢 La proteína antes de dormir (por ejemplo, un licuado) parece ayudar a recuperarse a los que compiten en fitness, pero para casi toda la gente él lo llama "buscarle tres pies al gato".
 - 🟡 **El calor de digerir la proteína:** cerca del 30 % de las calorías de la proteína se gastan en digerirla, y eso da calor, mientras el cuerpo quiere enfriarse para dormir. Es la idea de Satchin Panda; Lugavere dice que no ha visto pruebas que la apoyen.
 
-## Frases clave y datos para recordar (Clase 4)
+## Ideas clave (Clase 4)
 - **"No te conviene fijarte en lo que es de segundo lugar."**
 - **La persona promedio come a lo largo de unas 16 horas al día.**
 - **La ART temprana mejoró el azúcar y la presión de arriba con las calorías controladas, pero no le gana a controlar las calorías para bajar grasa.**
@@ -102,17 +102,17 @@ Esta clase es el puente práctico entre "qué comer" (Cap. 1 a Cap. 3) y "cuánd
 - **El límite de 30 g por comida es un mito.**
 - **Ventana anabólica = un frasco de piedras: primero las piedras grandes (proteína del día), después la arena (la hora).**
 
-## Correcciones clave para recordar
+## Errores comunes
 - 🔴 "El ayuno intermitente tiene algo especial para bajar grasa": la clase dice que no le gana a controlar las calorías; lo que vale es que sirve como barrera y quizá ayuda al azúcar y la insulina.
 - 🔴 "Tienes que tomar proteína en los 30 minutos después de entrenar": casi todo desmentido; lo que más importa es la proteína total del día. La excepción es entrenar en ayunas.
 - 🔴 "Tu cuerpo solo puede usar 30 g de proteína por comida": un mito.
 - 🔴 "Cuándo comes importa tanto como qué comes": gana la calidad de la comida; la hora es el 20 % de segundo lugar.
 - 🔴 "El ayuno no hace daño": es un estrés que fortalece en poca dosis; se suma al estrés total y puede costar músculo y (en un estudio citado) testosterona.
 
-## Conclusión práctica
+## En la práctica
 Escoge un horario para comer constante y cargado a temprano. Haz la primera comida más o menos una hora después de despertar y la última de 2 a 3 horas antes de dormir. Come proteína en cerca de 1.6 g/kg o más repartida en el día, y ve todo lo demás como un ajuste fino que se puede usar o no. Si un horario de ayuno te cuesta proteína, entrenamiento, sueño o cenas con otros, la misma lógica de la clase dice que lo dejes. Esta es la forma de ver del maestro, no una indicación médica.
 
-## Preguntas para aprender (socráticas) — con opciones de respuesta
+## Preguntas para aprender
 **1. Un amigo dice que el ayuno intermitente derrite la grasa de una forma que controlar las calorías no puede. Con lo de esta clase, ¿cuál es la mejor respuesta?**
 A. Tiene razón; el ayuno tiene una forma única de quemar grasa
 B. El ayuno solo funciona si el horario es de menos de 8 horas

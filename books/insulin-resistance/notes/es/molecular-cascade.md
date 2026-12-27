@@ -149,7 +149,7 @@ La insulina se pega → el receptor se activa solo → IRS-1 recibe su etiqueta 
 
 ---
 
-## Conclusión práctica
+## En la práctica
 
 Sacar la grasa fuera de lugar del músculo y del hígado, con ejercicio, comiendo menos calorías o bajando las harinas y azúcares refinados, es la forma más directa de resolver las dos interrupciones y devolver la sensibilidad a la insulina. 🟢 En personas con diabetes tipo 2, bajar unos 8 kg redujo la grasa del hígado cerca de 80% y normalizó tanto la resistencia del hígado a la insulina como el azúcar en ayunas (Petersen 2005). En el estudio DiRECT, un programa intensivo para bajar de peso logró que la diabetes tipo 2 reciente entrara en remisión en 46% de las personas a los 12 meses (Lean 2018). Comer menos calorías es lo que está comprobado; bajar las harinas refinadas ayuda sobre todo porque baja las calorías y la fabricación de grasa en el hígado 🟡.
 
