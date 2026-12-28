@@ -5,7 +5,12 @@
 
 **En resumen:** Bikman sostiene que la resistencia a la insulina tiene un papel importante en el Alzheimer, en el síndrome de ovario poliquístico (SOP), en la testosterona baja y en el crecimiento de los cánceres. Cuestiona la explicación del Alzheimer basada en el amiloide y recuerda que el cerebro también puede funcionar con cetonas, un combustible que se obtiene de la grasa. El vínculo con la insulina tiene buen respaldo en el SOP y en la disfunción eréctil, es prometedor en el Alzheimer y es una asociación en el cáncer. Varias de sus explicaciones siguen siendo minoritarias, y así se indica.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## Alzheimer: el debate sobre las placas
 La teoría principal dice que el amiloide, una proteína que se acumula en placas, pone en marcha la enfermedad. Bikman presenta tres objeciones:

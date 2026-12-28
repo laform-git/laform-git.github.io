@@ -5,7 +5,12 @@
 
 **En resumen:** esta es la clase práctica. Empieza con las pruebas, desde una cinta métrica hasta la insulina en ayunas, y después valora los medicamentos, el ejercicio, la cirugía y la alimentación según atiendan la resistencia a la insulina o solo el azúcar. Para Bikman, reducir los carbohidratos es el paso más eficaz en las personas con resistencia. Varios de sus juicios sobre los medicamentos son más severos de lo que permite la evidencia, y así se indica.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 *Esto es educación general. Las decisiones sobre pruebas y medicamentos corresponden a un médico, y ningún medicamento recetado debe suspenderse por estas notas.*
 

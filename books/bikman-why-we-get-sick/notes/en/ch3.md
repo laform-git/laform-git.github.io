@@ -5,7 +5,12 @@
 
 **In brief:** medicine measures blood sugar, yet insulin changes first, often by years. This lecture follows resistance as it reaches muscle, liver and pancreas, and explains three ways in which high insulin raises blood pressure. It also presents Bikman's challenge to the accepted view that LDL cholesterol causes heart disease. That challenge is a minority position, and the strongest evidence stands against it.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 ## Why it is missed
 Part of the reason is historical. *Diabetes* comes from a Greek word for passing through, after the excessive urine; *mellitus*, honey-sweet, was added by Thomas Willis in the seventeenth century (Karamanou 2016). The disease has always been defined by sugar.

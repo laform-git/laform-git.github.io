@@ -5,7 +5,12 @@
 
 **In brief:** each body can store a certain amount of fat safely. Below that limit it handles insulin well; beyond it, fat cells become too large, run short of oxygen and begin to cause insulin resistance. Genes and diet set the limit, which is why two people of equal weight can be in very different health. The lecture also covers abdominal and brown fat, the hormones that fat produces, light and food at night, and the times of life when insulin resistance is normal.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 ## The personal fat threshold
 The first lecture showed what goes wrong in an overfilled fat cell. This one asks when that point is reached. Bikman's answer is that it differs from person to person. What matters is storage capacity more than the amount stored: two people with equal body fat can fall on opposite sides of insulin resistance.

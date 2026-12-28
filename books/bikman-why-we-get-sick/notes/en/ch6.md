@@ -5,7 +5,12 @@
 
 **In brief:** Bikman's main rule concerns order. Lower insulin first, by choosing whole carbohydrates, eating enough protein and not avoiding natural fats. Only then, if it is still needed, eat less or fast. Beginning with hunger is a contest that hunger usually wins. The lecture also covers meal timing, heat and cold, his targets for blood tests, and a way in which people on low-carbohydrate diets can be misdiagnosed. His targets are stricter than standard ranges.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 *Anyone who takes medicine for diabetes or blood pressure should speak with a doctor before cutting carbohydrate or fasting. Doses may have to change, and low blood sugar can be dangerous.*
 

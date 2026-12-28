@@ -5,7 +5,12 @@
 
 **In brief:** when tissues respond poorly to insulin, the body compensates by producing more of it, often for years before blood sugar rises. Bikman argues that this begins in fat cells that have grown too large, run short of oxygen and release inflammatory signals, and that stress, inflammation and excess insulin are its three main causes. He connects it to type 2 diabetes, heart disease, fatty liver and more. Some of those links are firmly established and others are still being tested; each is marked.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 ## The claim behind the course
 Insulin resistance is usually presented as a stage on the way to diabetes. Bikman presents it as something broader: a shared origin of illnesses that medicine tends to treat separately.

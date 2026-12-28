@@ -5,7 +5,12 @@
 
 **En resumen:** cada cuerpo puede guardar sin peligro cierta cantidad de grasa. Por debajo de ese límite maneja bien la insulina; al rebasarlo, las células de grasa crecen demasiado, reciben poco oxígeno y empiezan a causar resistencia a la insulina. Los genes y la alimentación fijan el límite, y por eso dos personas del mismo peso pueden tener una salud muy distinta. La clase también trata la grasa abdominal y la grasa parda, las hormonas que produce la grasa, la luz y la comida en la noche, y las etapas de la vida en que la resistencia a la insulina es normal.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## El límite personal de grasa
 La primera clase mostró qué falla en una célula de grasa demasiado llena. Esta pregunta cuándo se llega a ese punto. La respuesta de Bikman es que varía de una persona a otra. Importa más la capacidad de almacenamiento que la cantidad guardada: dos personas con la misma grasa corporal pueden quedar en lados opuestos de la resistencia a la insulina.

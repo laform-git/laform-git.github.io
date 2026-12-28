@@ -4,7 +4,12 @@
 
 **In brief:** "wheat is bad" combines five different questions. Celiac disease is an immune disease that affects about 1 in 100 people. Sensitivity to wheat without celiac disease is real for some, but the trigger is often a carbohydrate (fructans) and not gluten. Modern bread, white or whole wheat, raises blood sugar quickly. Whole wheat reduces the absorption of some minerals. And in a small group of patients, gluten affects the nervous system. For most people, blood sugar is the strongest reason to eat less refined wheat.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 ## Five separate problems
 1. **Celiac disease:** an immune reaction to gluten.

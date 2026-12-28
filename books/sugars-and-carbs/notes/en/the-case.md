@@ -4,7 +4,12 @@
 
 **In brief:** the body runs on glucose, but it can make all the glucose it needs, so added sugar is optional. Table sugar is half glucose and half fructose. Glucose is used by every cell; fructose is handled first by the small intestine, and large, fast doses such as soda and juice reach the liver, which turns them into fat. That is the center of Lustig's case, and most of it stands. A few of his strongest words ("poison," "just like alcohol," "like a drug") go beyond the evidence.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 ## The argument
 Robert Lustig, a pediatric endocrinologist at the University of California, San Francisco, has argued for two decades that added sugar, and fructose above all, harms the body slowly and in proportion to the dose. He sets out the case in *Fat Chance* (2012) and *Metabolical* (2021).

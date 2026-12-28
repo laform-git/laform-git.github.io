@@ -5,7 +5,12 @@
 
 **En resumen:** cuando los tejidos responden mal a la insulina, el cuerpo lo compensa produciendo más, muchas veces durante años antes de que suba el azúcar. Bikman sostiene que esto empieza en células de grasa que han crecido demasiado, reciben poco oxígeno y emiten señales de inflamación, y que el estrés, la inflamación y el exceso de insulina son sus tres causas principales. Lo relaciona con la diabetes tipo 2, las enfermedades del corazón, el hígado graso y más. Algunos de esos vínculos están bien establecidos y otros se siguen estudiando; cada uno va marcado.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## La tesis del curso
 La resistencia a la insulina suele presentarse como una etapa en el camino hacia la diabetes. Bikman la presenta como algo más amplio: un origen común de enfermedades que la medicina tiende a tratar por separado.

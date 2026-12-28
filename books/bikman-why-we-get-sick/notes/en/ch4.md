@@ -5,7 +5,12 @@
 
 **In brief:** Bikman argues that insulin resistance has a large part in Alzheimer's disease, in polycystic ovary syndrome (PCOS), in low testosterone and in the growth of cancers. He questions the amyloid explanation of Alzheimer's and points out that the brain can also run on ketones, a fuel made from fat. The insulin link is well supported in PCOS and erectile dysfunction, promising in Alzheimer's, and associated with cancer. Several of his explanations remain minority views, and they are marked as such.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 ## Alzheimer's disease: the debate over plaques
 The leading theory holds that amyloid, a protein that accumulates in plaques, sets the disease in motion. Bikman offers three objections:

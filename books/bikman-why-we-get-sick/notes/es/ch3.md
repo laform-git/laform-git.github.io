@@ -5,7 +5,12 @@
 
 **En resumen:** la medicina mide el azúcar en la sangre, pero la insulina cambia primero, muchas veces por años. Esta clase sigue la resistencia a medida que alcanza el músculo, el hígado y el páncreas, y explica tres maneras en que la insulina alta eleva la presión. También presenta el cuestionamiento de Bikman a la idea aceptada de que el colesterol LDL causa enfermedad del corazón. Es una posición minoritaria, y la evidencia más sólida está en su contra.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## Por qué pasa inadvertida
 Una parte de la razón es histórica. *Diabetes* viene de una palabra griega que significa pasar a través, por la orina excesiva; *mellitus*, dulce como la miel, lo añadió Thomas Willis en el siglo XVII (Karamanou 2016). La enfermedad siempre se ha definido por el azúcar.

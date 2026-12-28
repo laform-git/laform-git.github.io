@@ -2,7 +2,12 @@
 
 *La resistencia a la insulina es la raíz común de la diabetes tipo 2, el hígado graso y buena parte de las enfermedades del corazón. Se desarrolla en silencio, durante años, y la moldean tres cosas de todos los días: lo que se come, cuánto se mueve el cuerpo y cómo se pasa la noche. Su compañera es [El Costo de Dormir Mal](../perfect-sleep/#es/00b), que trata la tercera.*
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## La versión corta
 - Las células responden menos a la insulina, así que el páncreas produce más. El azúcar se ve normal hasta que el páncreas ya no alcanza.

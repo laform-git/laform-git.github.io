@@ -5,7 +5,12 @@
 
 **En resumen:** la regla principal de Bikman tiene que ver con el orden. Primero bajar la insulina, eligiendo carbohidratos enteros, comiendo suficiente proteína y sin evitar las grasas naturales. Solo después, si todavía hace falta, comer menos o ayunar. Empezar por el hambre es una lucha que el hambre suele ganar. La clase también trata los horarios de comida, el calor y el frío, sus metas para los análisis y una manera en que se puede diagnosticar mal a quien come pocos carbohidratos. Sus metas son más estrictas que los rangos habituales.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 *Quien toma medicamentos para la diabetes o la presión debe hablar con un médico antes de reducir los carbohidratos o ayunar. Puede ser necesario ajustar las dosis, y una baja de azúcar puede ser peligrosa.*
 

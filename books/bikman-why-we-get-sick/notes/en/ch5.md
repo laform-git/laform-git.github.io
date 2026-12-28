@@ -5,7 +5,12 @@
 
 **In brief:** this is the practical lecture. It begins with the tests, from a tape measure to a fasting insulin level, and then weighs medicines, exercise, surgery and diet by whether they address insulin resistance or only blood sugar. Bikman considers lowering carbohydrate the most effective single step for people who are insulin resistant. Several of his judgments on medicines are stricter than the evidence supports, and those are marked.
 
-*Evidence marks: ✅ settled · 🟢 strong · 🟡 mixed or early · 🔴 opinion or inference.*
+**Evidence marks:**
+
+- ✅ settled
+- 🟢 strong
+- 🟡 mixed or early
+- 🔴 opinion or inference
 
 *This is general education. Decisions about tests and medicines belong with a doctor, and no prescribed drug should be stopped because of these notes.*
 

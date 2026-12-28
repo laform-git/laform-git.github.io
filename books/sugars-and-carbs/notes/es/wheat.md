@@ -4,7 +4,12 @@
 
 **En resumen:** "el trigo es malo" junta cinco preguntas diferentes. La celiaquía es una enfermedad inmunitaria que afecta a cerca de 1 de cada 100 personas. La sensibilidad al trigo sin celiaquía es real para algunas, pero muchas veces la causa es un carbohidrato (los fructanos) y no el gluten. El pan moderno, blanco o integral, eleva el azúcar con rapidez. El trigo integral reduce la absorción de algunos minerales. Y en un grupo pequeño de pacientes, el gluten afecta el sistema nervioso. Para la mayoría, la razón más fuerte para comer menos trigo refinado es el azúcar en la sangre.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## Cinco problemas distintos
 1. **Celiaquía:** una reacción inmunitaria al gluten.

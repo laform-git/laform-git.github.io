@@ -4,7 +4,12 @@
 
 **En resumen:** el cuerpo funciona con glucosa, pero puede fabricar toda la que necesita, así que el azúcar añadida es opcional. El azúcar de mesa es mitad glucosa y mitad fructosa. La glucosa la usan todas las células; la fructosa la procesa primero el intestino delgado, y las dosis grandes y rápidas, como los refrescos y los jugos, llegan al hígado, que las convierte en grasa. Ese es el centro del argumento de Lustig, y en su mayor parte se sostiene. Algunas de sus palabras más fuertes ("veneno", "igual que el alcohol", "como una droga") van más allá de la evidencia.
 
-*Marcas de evidencia: ✅ establecido · 🟢 evidencia sólida · 🟡 evidencia mixta o inicial · 🔴 opinión o inferencia.*
+**Marcas de evidencia:**
+
+- ✅ establecido
+- 🟢 evidencia sólida
+- 🟡 evidencia mixta o inicial
+- 🔴 opinión o inferencia
 
 ## El argumento
 Robert Lustig, endocrinólogo pediatra de la Universidad de California en San Francisco, sostiene desde hace dos décadas que el azúcar añadida, y sobre todo la fructosa, daña el cuerpo lentamente y en proporción a la dosis. Lo expone en *Fat Chance* (2012) y *Metabolical* (2021).

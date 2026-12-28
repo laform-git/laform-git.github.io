@@ -478,3 +478,10 @@ article.note { max-width: 74ch; width: 100%; }
   .vx-fig { overflow-x: auto; } .vx-fig svg { min-width: 520px; }
 }
 @media print { .vx-copy { display: none; } .vx-q > p { display: block; } }
+
+/* the key to the coloured labels: one label per line, no bullets (lib/legend.js) */
+.prose ul.labelkey { list-style: none; padding-left: 0; margin: .4em 0 1.4em; }
+.prose ul.labelkey > li { padding-left: 1.7em; text-indent: -1.7em; margin: .3em 0; }
+.prose ul.labelkey > li::before { content: none; }
+.labelbox { font-size: .88em; margin-top: 1.4em; }
+.labelbox p { margin: 0; }
