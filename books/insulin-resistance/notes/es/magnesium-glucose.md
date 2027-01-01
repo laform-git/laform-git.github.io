@@ -51,7 +51,7 @@ Romperlo por el lado de la dieta (menos picos de glucosa) y por el lado del magn
 | Malato | Buena | Suave para el estómago 🟡 |
 | Glicinato | Buena | Relajante |
 | L-treonato (Magtein) | Buena hacia el cerebro | Muy poco magnesio elemental por dosis: es una herramienta para el cerebro y el sueño, no para la glucosa 🟡 |
-| Óxido | Mala (~4%) | Sobre todo laxante ✅ |
+| Óxido | Mala | Sobre todo laxante ✅. El «4% de absorción» que tanto se cita viene de un solo estudio pequeño 🟡 |
 
 ## 5 · Análisis
 
@@ -120,3 +120,4 @@ C. No se absorbe nada
 
 **La idea para recordar: el magnesio ayuda a que la insulina funcione; cómelo en semillas, nueces y hojas verdes, y pregunta al médico antes de tomar suplementos si tienes problemas de riñón.**
 
+**En el libro de Suplementos:** [Magnesio](../supplements/#es/02)

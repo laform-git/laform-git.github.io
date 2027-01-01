@@ -202,6 +202,20 @@
     "icon": "<rect x=\"14\" y=\"26\" width=\"16\" height=\"16\" rx=\"2\"/><rect x=\"34\" y=\"22\" width=\"16\" height=\"16\" rx=\"2\"/><rect x=\"24\" y=\"40\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M44 8v8M40 12h8\"/>"
   },
   {
+    "name": "Supplements & Vitamins",
+    "section": "Health",
+    "path": "books/supplements/",
+    "blurb": "Vitamins, minerals, amino acids and popular supplements: what each one does, what the research shows, what lowers them, and how much is too much. 22 notes.",
+    "langs": "English · Español",
+    "status": "Live",
+    "name_es": "Suplementos y Vitaminas",
+    "blurb_es": "Vitaminas, minerales, aminoácidos y suplementos populares: qué hace cada uno, qué muestra la investigación, qué los reduce y cuánto es demasiado. 22 notas.",
+    "path_es": "books/supplements/#es/",
+    "sym": "Su",
+    "num": 37,
+    "icon": "<rect x=\"8\" y=\"24\" width=\"48\" height=\"18\" rx=\"9\" transform=\"rotate(-35 32 33)\"/><path d=\"M27 26l10 14\"/>"
+  },
+  {
     "name": "Perfect Sleep",
     "section": "Health",
     "path": "books/perfect-sleep/",

@@ -1,0 +1,454 @@
+{
+ "langs": [
+  "en",
+  "es"
+ ],
+ "title": {
+  "en": "Supplements & Vitamins",
+  "es": "Suplementos y Vitaminas"
+ },
+ "titleHtml": {
+  "en": "Supplements <span>&amp; Vitamins</span>",
+  "es": "Suplementos <span>y Vitaminas</span>"
+ },
+ "eyebrow": {
+  "en": "Study series · 22 notes",
+  "es": "Serie de estudio · 22 notas"
+ },
+ "lede": {
+  "en": "Vitamins, minerals, amino acids and popular supplements: what each one does, what the research really shows, what lowers them, and how much is too much.",
+  "es": "Vitaminas, minerales, aminoácidos y suplementos populares: qué hace cada uno, qué muestra de verdad la investigación, qué los reduce y cuánto es demasiado."
+ },
+ "sections": [
+  {
+   "title": {
+    "en": "The start",
+    "es": "Para empezar"
+   },
+   "notes": [
+    {
+     "id": "00",
+     "en": {
+      "file": "en/00.md",
+      "title": "How to Judge a Supplement",
+      "aka": [
+       "00 How to Judge a Supplement"
+      ]
+     },
+     "es": {
+      "file": "es/00.md",
+      "title": "Cómo evaluar un suplemento",
+      "aka": [
+       "00 Cómo evaluar un suplemento"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Minerals",
+    "es": "Minerales"
+   },
+   "notes": [
+    {
+     "id": "01",
+     "en": {
+      "file": "en/01.md",
+      "title": "Minerals: What They Are and What They Do",
+      "aka": [
+       "01 Minerals: What They Are and What They Do"
+      ]
+     },
+     "es": {
+      "file": "es/01.md",
+      "title": "Minerales: qué son y qué hacen",
+      "aka": [
+       "01 Minerales: qué son y qué hacen"
+      ]
+     }
+    },
+    {
+     "id": "02",
+     "en": {
+      "file": "en/02.md",
+      "title": "Magnesium",
+      "aka": [
+       "02 Magnesium"
+      ]
+     },
+     "es": {
+      "file": "es/02.md",
+      "title": "Magnesio",
+      "aka": [
+       "02 Magnesio"
+      ]
+     }
+    },
+    {
+     "id": "03",
+     "en": {
+      "file": "en/03.md",
+      "title": "Zinc, Calcium, Iron & Copper",
+      "aka": [
+       "03 Zinc, Calcium, Iron & Copper"
+      ]
+     },
+     "es": {
+      "file": "es/03.md",
+      "title": "Zinc, calcio, hierro y cobre",
+      "aka": [
+       "03 Zinc, calcio, hierro y cobre"
+      ]
+     }
+    },
+    {
+     "id": "04",
+     "en": {
+      "file": "en/04.md",
+      "title": "Potassium, Iodine & Selenium",
+      "aka": [
+       "04 Potassium, Iodine & Selenium"
+      ]
+     },
+     "es": {
+      "file": "es/04.md",
+      "title": "Potasio, yodo y selenio",
+      "aka": [
+       "04 Potasio, yodo y selenio"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Vitamins",
+    "es": "Vitaminas"
+   },
+   "notes": [
+    {
+     "id": "05",
+     "en": {
+      "file": "en/05.md",
+      "title": "Vitamins",
+      "aka": [
+       "05 Vitamins"
+      ]
+     },
+     "es": {
+      "file": "es/05.md",
+      "title": "Vitaminas",
+      "aka": [
+       "05 Vitaminas"
+      ]
+     }
+    },
+    {
+     "id": "06",
+     "en": {
+      "file": "en/06.md",
+      "title": "Vitamin D",
+      "aka": [
+       "06 Vitamin D"
+      ]
+     },
+     "es": {
+      "file": "es/06.md",
+      "title": "Vitamina D",
+      "aka": [
+       "06 Vitamina D"
+      ]
+     }
+    },
+    {
+     "id": "07",
+     "en": {
+      "file": "en/07.md",
+      "title": "Vitamins A, E & K",
+      "aka": [
+       "07 Vitamins A, E & K"
+      ]
+     },
+     "es": {
+      "file": "es/07.md",
+      "title": "Vitaminas A, E y K",
+      "aka": [
+       "07 Vitaminas A, E y K"
+      ]
+     }
+    },
+    {
+     "id": "08",
+     "en": {
+      "file": "en/08.md",
+      "title": "Vitamin C",
+      "aka": [
+       "08 Vitamin C"
+      ]
+     },
+     "es": {
+      "file": "es/08.md",
+      "title": "Vitamina C",
+      "aka": [
+       "08 Vitamina C"
+      ]
+     }
+    },
+    {
+     "id": "09",
+     "en": {
+      "file": "en/09.md",
+      "title": "The Eight B Vitamins",
+      "aka": [
+       "09 The Eight B Vitamins"
+      ]
+     },
+     "es": {
+      "file": "es/09.md",
+      "title": "Las ocho vitaminas B",
+      "aka": [
+       "09 Las ocho vitaminas B"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Amino acids",
+    "es": "Aminoácidos"
+   },
+   "notes": [
+    {
+     "id": "10",
+     "en": {
+      "file": "en/10.md",
+      "title": "Amino Acids",
+      "aka": [
+       "10 Amino Acids"
+      ]
+     },
+     "es": {
+      "file": "es/10.md",
+      "title": "Aminoácidos",
+      "aka": [
+       "10 Aminoácidos"
+      ]
+     }
+    },
+    {
+     "id": "11",
+     "en": {
+      "file": "en/11.md",
+      "title": "Amino Acid Supplements",
+      "aka": [
+       "11 Amino Acid Supplements"
+      ]
+     },
+     "es": {
+      "file": "es/11.md",
+      "title": "Suplementos de aminoácidos",
+      "aka": [
+       "11 Suplementos de aminoácidos"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Fats and gut",
+    "es": "Grasas e intestino"
+   },
+   "notes": [
+    {
+     "id": "12",
+     "en": {
+      "file": "en/12.md",
+      "title": "Omega-3 Fats",
+      "aka": [
+       "12 Omega-3 Fats"
+      ]
+     },
+     "es": {
+      "file": "es/12.md",
+      "title": "Grasas omega-3",
+      "aka": [
+       "12 Grasas omega-3"
+      ]
+     }
+    },
+    {
+     "id": "13",
+     "en": {
+      "file": "en/13.md",
+      "title": "Fiber & Probiotics",
+      "aka": [
+       "13 Fiber & Probiotics"
+      ]
+     },
+     "es": {
+      "file": "es/13.md",
+      "title": "Fibra y probióticos",
+      "aka": [
+       "13 Fibra y probióticos"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Popular supplements",
+    "es": "Suplementos populares"
+   },
+   "notes": [
+    {
+     "id": "14",
+     "en": {
+      "file": "en/14.md",
+      "title": "Stress, Mood & Sleep Supplements",
+      "aka": [
+       "14 Stress, Mood & Sleep Supplements"
+      ]
+     },
+     "es": {
+      "file": "es/14.md",
+      "title": "Estrés, ánimo y sueño",
+      "aka": [
+       "14 Estrés, ánimo y sueño"
+      ]
+     }
+    },
+    {
+     "id": "15",
+     "en": {
+      "file": "en/15.md",
+      "title": "Focus & Energy Supplements",
+      "aka": [
+       "15 Focus & Energy Supplements"
+      ]
+     },
+     "es": {
+      "file": "es/15.md",
+      "title": "Concentración y energía",
+      "aka": [
+       "15 Concentración y energía"
+      ]
+     }
+    },
+    {
+     "id": "16",
+     "en": {
+      "file": "en/16.md",
+      "title": "Colds & Immunity",
+      "aka": [
+       "16 Colds & Immunity"
+      ]
+     },
+     "es": {
+      "file": "es/16.md",
+      "title": "Resfriados e inmunidad",
+      "aka": [
+       "16 Resfriados e inmunidad"
+      ]
+     }
+    },
+    {
+     "id": "17",
+     "en": {
+      "file": "en/17.md",
+      "title": "Metabolism, Heart & Longevity",
+      "aka": [
+       "17 Metabolism, Heart & Longevity"
+      ]
+     },
+     "es": {
+      "file": "es/17.md",
+      "title": "Metabolismo, corazón y longevidad",
+      "aka": [
+       "17 Metabolismo, corazón y longevidad"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Putting it together",
+    "es": "Todo junto"
+   },
+   "notes": [
+    {
+     "id": "18",
+     "en": {
+      "file": "en/18.md",
+      "title": "How We Get Them and What Lowers Them",
+      "aka": [
+       "18 How We Get Them and What Lowers Them"
+      ]
+     },
+     "es": {
+      "file": "es/18.md",
+      "title": "Cómo los obtenemos y qué los reduce",
+      "aka": [
+       "18 Cómo los obtenemos y qué los reduce"
+      ]
+     }
+    },
+    {
+     "id": "19",
+     "en": {
+      "file": "en/19.md",
+      "title": "What a Shortage Does",
+      "aka": [
+       "19 What a Shortage Does"
+      ]
+     },
+     "es": {
+      "file": "es/19.md",
+      "title": "Lo que causa una carencia",
+      "aka": [
+       "19 Lo que causa una carencia"
+      ]
+     }
+    },
+    {
+     "id": "20",
+     "en": {
+      "file": "en/20.md",
+      "title": "When More Is Too Much",
+      "aka": [
+       "20 When More Is Too Much"
+      ]
+     },
+     "es": {
+      "file": "es/20.md",
+      "title": "Cuando más es demasiado",
+      "aka": [
+       "20 Cuando más es demasiado"
+      ]
+     }
+    },
+    {
+     "id": "21",
+     "en": {
+      "file": "en/21.md",
+      "title": "Where to Start",
+      "aka": [
+       "21 Where to Start"
+      ]
+     },
+     "es": {
+      "file": "es/21.md",
+      "title": "Por dónde empezar",
+      "aka": [
+       "21 Por dónde empezar"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

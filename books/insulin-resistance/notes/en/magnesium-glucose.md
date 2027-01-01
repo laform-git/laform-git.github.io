@@ -49,7 +49,7 @@ Breaking it from the diet side (fewer glucose spikes) and the magnesium side (ad
 | Malate | Good | Gentle on the gut 🟡 |
 | Glycinate | Good | Calming |
 | L-threonate (Magtein) | Good to brain | Very little elemental magnesium per dose — a brain/sleep tool, not a glucose tool 🟡 |
-| Oxide | Poor (~4%) | Mostly a laxative ✅ |
+| Oxide | Poor | Mostly a laxative ✅. The often-quoted "4% absorbed" comes from one small study 🟡 |
 
 ## 5 · Testing
 
@@ -115,3 +115,5 @@ C. It isn't absorbed at all
 ---
 
 *Date: 2026-11-05 | Expanded with evidence levels, forms, food sources and interactions.*
+
+**In the Supplements booklet:** [Magnesium](../supplements/#en/02)

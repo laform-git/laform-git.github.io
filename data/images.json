@@ -254,6 +254,19 @@
    "verified": "200 image/jpeg (thumb) · 200 image/jpeg (banner)"
   },
   {
+   "key": "book/supplements",
+   "source": "unsplash",
+   "url": "https://images.unsplash.com/photo-1707129785947-ddc627a8bab9",
+   "alt": {
+    "en": "Citrus slices, small yellow beads and brown capsules on a wooden surface",
+    "es": "Rodajas de cítricos, perlas amarillas y cápsulas cafés sobre una superficie de madera"
+   },
+   "credit": "Madara",
+   "creditUrl": "https://unsplash.com/@madara_p",
+   "license": "Unsplash License",
+   "sourcePage": "https://unsplash.com/photos/citrus-slices-with-supplement-beads-6IfOjsRKtCg"
+  },
+  {
    "key": "book/perfect-sleep",
    "source": "unsplash",
    "url": "https://images.unsplash.com/photo-1578571020914-1115acfd826e",
