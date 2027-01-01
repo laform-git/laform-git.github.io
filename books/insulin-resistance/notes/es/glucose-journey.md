@@ -1,6 +1,6 @@
 # 04 Viaje de la Glucosa
 
-> **Qué es esto:** Un recorrido por cómo se mueven la glucosa y la insulina en el cuerpo, y por lo que ocurre cuando ese proceso falla. No hace falta formación médica. Para el mecanismo técnico, consulta [Resistencia a la Insulina](#es/resistencia-a-la-insulina).
+> **Qué es esto:** Un recorrido por cómo se mueven la glucosa y la insulina en el cuerpo, y por lo que ocurre cuando ese proceso falla. No hace falta formación médica. Para el mecanismo técnico, consulta [Resistencia a la Insulina](#es/insulin-resistance).
 
 ---
 
@@ -24,7 +24,7 @@ Si sigue llegando más combustible del que tu cuerpo necesita —por demasiada c
 
 ## 5. El cuerpo esconde el problema — Durante años
 
-El páncreas compensa produciendo más insulina. Esto puede funcionar durante años, lo que significa que tu azúcar en la sangre puede verse completamente normal en un análisis estándar, mientras la insulina ya corre alta para mantenerla así. En el estudio Whitehall II, la sensibilidad a la insulina ya iba en descenso mientras la glucosa en ayunas subía apenas poco a poco; la glucosa se disparó solo en los ~3 años previos al diagnóstico de diabetes ([Tabák 2009](https://doi.org/10.1016/S0140-6736%2809%2960619-X)). Esta fase oculta es la razón por la que un número de glucosa normal puede ser engañoso. 🟢 Evidencia sólida. (Cronología completa en [Resistencia a la Insulina](#es/resistencia-a-la-insulina).)
+El páncreas compensa produciendo más insulina. Esto puede funcionar durante años, lo que significa que tu azúcar en la sangre puede verse completamente normal en un análisis estándar, mientras la insulina ya corre alta para mantenerla así. En el estudio Whitehall II, la sensibilidad a la insulina ya iba en descenso mientras la glucosa en ayunas subía apenas poco a poco; la glucosa se disparó solo en los ~3 años previos al diagnóstico de diabetes ([Tabák 2009](https://doi.org/10.1016/S0140-6736%2809%2960619-X)). Esta fase oculta es la razón por la que un número de glucosa normal puede ser engañoso. 🟢 Evidencia sólida. (Cronología completa en [Resistencia a la Insulina](#es/insulin-resistance).)
 
 ## 6. Primera parada del daño — El hígado
 
@@ -70,7 +70,7 @@ Un panel de laboratorio normal revisa cada parada de forma aislada —un número
 
 ## Para profundizar
 
-- [Resistencia a la Insulina](#es/resistencia-a-la-insulina) — el mecanismo completo detrás de las Paradas 4–5 (por qué las células dejan de responder y cómo lo mide el HOMA-IR)
+- [Resistencia a la Insulina](#es/insulin-resistance) — el mecanismo completo detrás de las Paradas 4–5 (por qué las células dejan de responder y cómo lo mide el HOMA-IR)
 
 - [Cascada molecular](#es/molecular-cascade) — lo que ocurre dentro de la célula
 
