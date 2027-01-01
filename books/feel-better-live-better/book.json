@@ -12,8 +12,8 @@
   "es": "Serie de estudio · 11 notas"
  },
  "lede": {
-  "en": "Simple daily habits for less stress, more happiness and closer relationships, in plain words, with the science behind each one and every source linked. Educational, not medical advice.",
-  "es": "Hábitos diarios sencillos para menos estrés, más felicidad y relaciones más cercanas, en palabras claras, con la ciencia detrás de cada uno y todas las fuentes enlazadas. Educativo, no es consejo médico."
+  "en": "Simple daily habits for less stress, steadier well-being and closer relationships, with the strength of the evidence marked and every source linked. Educational, not medical advice.",
+  "es": "Hábitos diarios sencillos para reducir el estrés, ganar bienestar y estrechar los vínculos, con la solidez de la evidencia indicada y todas las fuentes enlazadas. Material educativo; no sustituye el consejo médico."
  },
  "langs": [
   "en",
@@ -24,7 +24,7 @@
   {
    "title": {
     "en": "Start",
-    "es": "Empieza"
+    "es": "Por dónde empezar"
    },
    "summary": {
     "en": "How to use the booklet, and the evidence labels.",
@@ -38,13 +38,15 @@
       "h1": "Start Here",
       "file": "en/00.md",
       "aka": [],
-      "blurb": "The big idea, the ten notes and how sure each claim is."
+      "blurb": "The central idea, the ten notes and how sure each claim is."
      },
      "es": {
-      "title": "Empieza Aquí",
-      "h1": "Empieza Aquí",
+      "title": "Por dónde empezar",
+      "h1": "Por dónde empezar",
       "file": "es/00.md",
-      "aka": [],
+      "aka": [
+       "Empieza Aquí"
+      ],
       "blurb": "La idea central, las diez notas y qué tan segura es cada afirmación."
      }
     }
@@ -53,11 +55,11 @@
   {
    "title": {
     "en": "Calm the Stress",
-    "es": "Calma el estrés"
+    "es": "Calmar el estrés"
    },
    "summary": {
-    "en": "What stress does to body and brain, and how to turn it down.",
-    "es": "Qué le hace el estrés al cuerpo y al cerebro, y cómo bajarlo."
+    "en": "What stress does to the body and the brain, and how to bring it down.",
+    "es": "Qué hace el estrés en el cuerpo y en el cerebro, y cómo reducirlo."
    },
    "notes": [
     {
@@ -67,14 +69,16 @@
       "h1": "Cortisol, the Stress Hormone",
       "file": "en/01.md",
       "aka": [],
-      "blurb": "Useful in short bursts, harmful when it never stops."
+      "blurb": "Useful in short bursts, harmful when it never switches off."
      },
      "es": {
-      "title": "El Cortisol, la Hormona del Estrés",
-      "h1": "El Cortisol, la Hormona del Estrés",
+      "title": "El cortisol, la hormona del estrés",
+      "h1": "El cortisol, la hormona del estrés",
       "file": "es/01.md",
-      "aka": [],
-      "blurb": "Útil en ratos cortos, dañino cuando nunca se apaga."
+      "aka": [
+       "El Cortisol, la Hormona del Estrés"
+      ],
+      "blurb": "Útil en momentos breves, dañino cuando nunca se apaga."
      }
     },
     {
@@ -84,22 +88,24 @@
       "h1": "How Stress Changes the Brain",
       "file": "en/02.md",
       "aka": [],
-      "blurb": "Long stress weakens the brain's brake. Catch it early."
+      "blurb": "Prolonged stress weakens self-control. How to act early."
      },
      "es": {
-      "title": "Cómo el Estrés Cambia el Cerebro",
-      "h1": "Cómo el Estrés Cambia el Cerebro",
+      "title": "Cómo el estrés cambia el cerebro",
+      "h1": "Cómo el estrés cambia el cerebro",
       "file": "es/02.md",
-      "aka": [],
-      "blurb": "El estrés largo debilita el freno del cerebro. Atrápalo a tiempo."
+      "aka": [
+       "Cómo el Estrés Cambia el Cerebro"
+      ],
+      "blurb": "El estrés prolongado debilita el autocontrol. Cómo actuar a tiempo."
      }
     }
    ]
   },
   {
    "title": {
-    "en": "Build Happiness",
-    "es": "Construye felicidad"
+    "en": "Build Well-Being",
+    "es": "Cultivar el bienestar"
    },
    "summary": {
     "en": "Daily inputs, gratitude, writing and exercise.",
@@ -113,14 +119,16 @@
       "h1": "What Really Makes Us Happy",
       "file": "en/03.md",
       "aka": [],
-      "blurb": "Five daily inputs for steady happiness."
+      "blurb": "Company, touch, daylight, purpose and helping others."
      },
      "es": {
-      "title": "Lo Que de Verdad Nos Hace Felices",
-      "h1": "Lo Que de Verdad Nos Hace Felices",
+      "title": "Lo que de verdad nos hace felices",
+      "h1": "Lo que de verdad nos hace felices",
       "file": "es/03.md",
-      "aka": [],
-      "blurb": "Cinco ingredientes diarios para una felicidad estable."
+      "aka": [
+       "Lo Que de Verdad Nos Hace Felices"
+      ],
+      "blurb": "Compañía, contacto, luz del día, propósito y ayudar a otros."
      }
     },
     {
@@ -130,14 +138,16 @@
       "h1": "Gratitude",
       "file": "en/04.md",
       "aka": [],
-      "blurb": "Write it, say it, let it in, and sleep better."
+      "blurb": "A modest, real effect on mood, and three ways to practice it."
      },
      "es": {
-      "title": "La Gratitud",
-      "h1": "La Gratitud",
+      "title": "La gratitud",
+      "h1": "La gratitud",
       "file": "es/04.md",
-      "aka": [],
-      "blurb": "Escríbela, dila, déjala entrar, y duerme mejor."
+      "aka": [
+       "La Gratitud"
+      ],
+      "blurb": "Un efecto modesto pero real en el ánimo, y tres maneras de practicarla."
      }
     },
     {
@@ -147,14 +157,16 @@
       "h1": "Write It Down",
       "file": "en/05.md",
       "aka": [],
-      "blurb": "Writing about feelings lowers stress and can help healing."
+      "blurb": "What writing about hard experiences can and cannot do."
      },
      "es": {
-      "title": "Escríbelo",
-      "h1": "Escríbelo",
+      "title": "Escribir lo que se siente",
+      "h1": "Escribir lo que se siente",
       "file": "es/05.md",
-      "aka": [],
-      "blurb": "Escribir lo que sientes baja el estrés y puede ayudar a sanar."
+      "aka": [
+       "Escríbelo"
+      ],
+      "blurb": "Lo que puede y lo que no puede hacer la escritura sobre una experiencia difícil."
      }
     },
     {
@@ -164,14 +176,16 @@
       "h1": "Move Your Body, Build Your Confidence",
       "file": "en/06.md",
       "aka": [],
-      "blurb": "Confidence is built from proof, not phrases."
+      "blurb": "Confidence rests on things done, and exercise provides them."
      },
      "es": {
-      "title": "Mueve el Cuerpo, Construye tu Confianza",
-      "h1": "Mueve el Cuerpo, Construye tu Confianza",
+      "title": "Moverse para ganar confianza",
+      "h1": "Moverse para ganar confianza",
       "file": "es/06.md",
-      "aka": [],
-      "blurb": "La confianza se construye con pruebas, no con frases."
+      "aka": [
+       "Mueve el Cuerpo, Construye tu Confianza"
+      ],
+      "blurb": "La confianza descansa en lo hecho, y el ejercicio le da esa base."
      }
     }
    ]
@@ -179,11 +193,11 @@
   {
    "title": {
     "en": "Get Closer to People",
-    "es": "Acércate a la gente"
+    "es": "Acercarse a los demás"
    },
    "summary": {
     "en": "Why connection matters and how to build it.",
-    "es": "Por qué importa la conexión y cómo construirla."
+    "es": "Por qué importa el vínculo y cómo cultivarlo."
    },
    "notes": [
     {
@@ -193,14 +207,16 @@
       "h1": "We Are Built for People",
       "file": "en/07.md",
       "aka": [],
-      "blurb": "Connection is a basic need, like food and sleep."
+      "blurb": "Loneliness is a signal. How company protects health."
      },
      "es": {
-      "title": "Hechos para la Gente",
-      "h1": "Hechos para la Gente",
+      "title": "Hechos para vivir acompañados",
+      "h1": "Hechos para vivir acompañados",
       "file": "es/07.md",
-      "aka": [],
-      "blurb": "La conexión es una necesidad básica, como comer y dormir."
+      "aka": [
+       "Hechos para la Gente"
+      ],
+      "blurb": "La soledad es una señal. Cómo la compañía protege la salud."
      }
     },
     {
@@ -210,14 +226,16 @@
       "h1": "Oxytocin, the Connection Hormone",
       "file": "en/08.md",
       "aka": [],
-      "blurb": "What the connection hormone does, and what the hype gets wrong."
+      "blurb": "What oxytocin does, and what the publicity gets wrong."
      },
      "es": {
-      "title": "La Oxitocina, la Hormona de la Conexión",
-      "h1": "La Oxitocina, la Hormona de la Conexión",
+      "title": "La oxitocina, la hormona del vínculo",
+      "h1": "La oxitocina, la hormona del vínculo",
       "file": "es/08.md",
-      "aka": [],
-      "blurb": "Qué hace la hormona de la conexión, y qué exagera la moda."
+      "aka": [
+       "La Oxitocina, la Hormona de la Conexión"
+      ],
+      "blurb": "Qué hace la oxitocina y qué exagera la publicidad."
      }
     },
     {
@@ -227,14 +245,16 @@
       "h1": "Family Stories",
       "file": "en/09.md",
       "aka": [],
-      "blurb": "Children who know their family story cope better."
+      "blurb": "Why children benefit from knowing the family's history."
      },
      "es": {
-      "title": "Historias de Familia",
-      "h1": "Historias de Familia",
+      "title": "Historias de familia",
+      "h1": "Historias de familia",
       "file": "es/09.md",
-      "aka": [],
-      "blurb": "Los niños que conocen la historia de su familia afrontan mejor la vida."
+      "aka": [
+       "Historias de Familia"
+      ],
+      "blurb": "Por qué a los niños les conviene conocer la historia familiar."
      }
     },
     {
@@ -247,10 +267,12 @@
       "blurb": "A simple weekly plan."
      },
      "es": {
-      "title": "Cinco Maneras de Sentirse Más Cerca",
-      "h1": "Cinco Maneras de Sentirse Más Cerca",
+      "title": "Cinco maneras de estrechar los vínculos",
+      "h1": "Cinco maneras de estrechar los vínculos",
       "file": "es/10.md",
-      "aka": [],
+      "aka": [
+       "Cinco Maneras de Sentirse Más Cerca"
+      ],
       "blurb": "Un plan semanal sencillo."
      }
     }
