@@ -30,16 +30,16 @@ Su afirmación es concreta: el azúcar añadida, no la fruta ni los carbohidrato
 
 ![](media/carbs_3_glucose_vs_fructose.png)
 
-En ratones, el intestino delgado procesa las dosis pequeñas de fructosa y el exceso pasa al hígado (Jang 2018). 🟢 El azúcar de mesa (sacarosa) entrega las dos cosas a la vez: su glucosa eleva la insulina mientras su fructosa carga el hígado.
+En ratones, el intestino delgado procesa las dosis pequeñas de fructosa y el exceso pasa al hígado ([Jang 2018](https://doi.org/10.1016/j.cmet.2017.12.016)). 🟢 El azúcar de mesa (sacarosa) entrega las dos cosas a la vez: su glucosa eleva la insulina mientras su fructosa carga el hígado.
 
 **La fruta no es el problema.** La fruta entera contiene una cantidad moderada de fructosa, unida a fibra y agua, y llega despacio. Los refrescos, los jugos y la comida procesada entregan una cantidad grande en minutos.
 
 ## Qué hace una dosis grande en el hígado
-1. **Se convierte en grasa** (*lipogénesis de novo*). En un estudio controlado, las bebidas endulzadas con fructosa aumentaron la producción de grasa del hígado más que las endulzadas con glucosa, y redujeron la sensibilidad a la insulina (Stanhope 2009). 🟢
+1. **Se convierte en grasa** (*lipogénesis de novo*). En un estudio controlado, las bebidas endulzadas con fructosa aumentaron la producción de grasa del hígado más que las endulzadas con glucosa, y redujeron la sensibilidad a la insulina ([Stanhope 2009](https://doi.org/10.1172/JCI37385)). 🟢
 2. **Consume la energía de la célula.** La enzima que procesa la fructosa no tiene un límite propio, así que baja el ATP y suben las señales de inflamación. Visto sobre todo en laboratorio y en animales. 🟡
-3. **Produce ácido úrico,** asociado con la gota (Choi 2008) 🟢 y posiblemente con la presión arterial. 🟡
+3. **Produce ácido úrico,** asociado con la gota ([Choi 2008](https://doi.org/10.1136/bmj.39449.819271.BE)) 🟢 y posiblemente con la presión arterial. 🟡
 4. **Eleva los triglicéridos** y, con ellos, el riesgo cardiovascular. 🟢
-5. **Favorece el hígado graso** (hoy llamado MASLD), por una ruta que comparte con el alcohol. 🟢
+5. **Favorece el hígado graso** (hoy llamado MASLD), por una ruta que comparte con el alcohol. En ensayos controlados, el efecto fue más claro cuando las bebidas endulzadas añadían calorías de más ([Lee 2022](https://doi.org/10.3390/nu14142846)). 🟢
 6. **Vuelve al hígado resistente a la insulina.** 🟢
 
 ## Del azúcar a la enfermedad
@@ -61,23 +61,24 @@ El resultado práctico es que resulta fácil consumir más calorías y sentirse 
 
 ## Por qué las bebidas son la peor forma
 - No hay fibra ni masticación, así que toda la dosis llega de una vez.
-- El cuerpo compensa mal las calorías que se beben; por lo general no se come menos después. 🟡
+- El cuerpo compensa mal las calorías que se beben; por lo general no se come menos después. En ensayos, añadir bebidas endulzadas aumentó el peso y quitarlas lo redujo ([Nguyen 2023](https://doi.org/10.1016/j.ajcnut.2022.11.008)). 🟢
 - Los cócteles dulces añaden alcohol, que tiene que procesar el mismo órgano.
 
 ## El azúcar en la noche
-La misma azúcar cuesta más de noche. La insulina funciona peor a esas horas, y la melatonina reduce la cantidad que se libera (Garaulet 2022). 🟢 Un refresco con una cena tardía, o un postre antes de dormir, juntan la forma más rápida de azúcar con las horas menos aptas para manejarla.
+La misma azúcar cuesta más de noche. La insulina funciona peor a esas horas, y la melatonina reduce la cantidad que se libera ([Garaulet 2022](https://doi.org/10.2337/dc21-1314)). 🟢 Un refresco con una cena tardía, o un postre antes de dormir, juntan la forma más rápida de azúcar con las horas menos aptas para manejarla.
 
-La noche corta añade la otra mitad: quienes duermen poco comen de 250 a 400 calorías más al día siguiente (Zhu 2019; Al Khatib 2017). Ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b).
+La noche corta añade la otra mitad: quienes duermen poco comen de 250 a 400 calorías más al día siguiente ([Zhu 2019](https://doi.org/10.1016/j.smrv.2019.02.002); [Al Khatib 2017](https://doi.org/10.1038/ejcn.2016.201)). Ver [El Costo de Dormir Mal](../perfect-sleep/#es/00b).
 
 ## El papel de la industria
-En los años sesenta, la industria azucarera pagó a científicos para dirigir la culpa hacia la grasa y alejarla del azúcar (Kearns 2016). ✅ En las décadas siguientes, muchos productos bajos en grasa se hicieron agradables con azúcar y almidón refinado. La obesidad y la diabetes aumentaron en esos mismos años. La coincidencia encaja con el argumento de Lustig, aunque por sí sola no establece la causa. 🔴
+En los años sesenta, la industria azucarera pagó a científicos para dirigir la culpa hacia la grasa y alejarla del azúcar ([Kearns 2016](https://doi.org/10.1001/jamainternmed.2016.5394)). ✅ En las décadas siguientes, muchos productos bajos en grasa se hicieron agradables con azúcar y almidón refinado. La obesidad y la diabetes aumentaron en esos mismos años. La coincidencia encaja con el argumento de Lustig, aunque por sí sola no establece la causa. 🔴
 
 ## Por qué importa la fibra
 En los alimentos enteros, la fibra retrasa la llegada del azúcar, alimenta a las bacterias intestinales que producen butirato y ayuda a la saciedad. 🟢 El resumen de Lustig es una regla útil: el alimento entero trae el azúcar junto con lo que la compensa; el procesado quita la fibra y deja el azúcar.
 
 ## Metas prácticas
-- **Organización Mundial de la Salud:** azúcares libres por debajo de 10% de las calorías diarias, idealmente por debajo de 5%, unos 25 g o 6 cucharaditas (OMS 2015). ✅
-- **Asociación Americana del Corazón:** menos de 36 g al día para hombres y 25 g para mujeres. ✅
+- **Organización Mundial de la Salud:** azúcares libres por debajo de 10% de las calorías diarias, idealmente por debajo de 5%, unos 25 g o 6 cucharaditas ([OMS 2015](https://www.who.int/publications/i/item/9789241549028)). ✅
+- **Asociación Americana del Corazón:** menos de 36 g al día para hombres y 25 g para mujeres ([Johnson 2009](https://doi.org/10.1161/CIRCULATIONAHA.109.192627)). ✅
+- **Guías alimentarias de Estados Unidos 2025–2030:** no recomiendan ninguna cantidad; como máximo 10 g de azúcar añadida en una comida, y nada para los menores de 10 años ([Guías alimentarias de EE. UU. 2025–2030](https://www.dietaryguidelines.gov/)). ✅
 - **Lustig:** lo más cerca posible de cero azúcar *añadida*. La fruta entera está bien.
 
 **Qué quitar primero:** las bebidas endulzadas; después, los postres diarios, el yogur endulzado, los cereales de caja y las salsas con jarabe de maíz alto en fructosa. Para los sustitutos, ver [[Cada azúcar y endulzante]].
@@ -94,15 +95,25 @@ Relacionado: [[Carbohidratos — Nota maestra]] · [[Índice glucémico — lo b
 
 ## Referencias
 
-- Lustig RH. *Fat Chance* (2012); *Metabolical* (2021).
-- Jang C et al. (2018). The small intestine converts dietary fructose into glucose and organic acids. Cell Metab 27:351–361.
-- Choi HK, Curhan G (2008). Soft drinks, fructose consumption, and the risk of gout in men. BMJ 336:309–312.
-- Kearns CE, Schmidt LA, Glantz SA (2016). Sugar industry and coronary heart disease research. JAMA Intern Med 176:1680–1685.
-- Huang Y et al. (2023). Dietary sugar consumption and health: umbrella review. BMJ 381:e071609.
-- OMS (2015). Directriz: ingesta de azúcares para adultos y niños.
-- FDA (2020). Guidance: the declaration of allulose on Nutrition and Supplement Facts labels.
-- IARC (2025). Alcohol: Evidence Summary Brief 6.
-- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity. J Clin Invest 119:1322–1334. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19381015/)
-- Garaulet M et al. (2022). Interplay of dinner timing and MTNR1B type 2 diabetes risk variant on glucose tolerance and insulin secretion. Diabetes Care 45:512–519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35015083/)
-- Zhu B et al. (2019). Effects of sleep restriction on metabolism-related parameters in healthy adults. Sleep Med Rev 45:18–30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30870662/)
-- Al Khatib HK et al. (2017). The effects of partial sleep deprivation on energy balance. Eur J Clin Nutr 71:614–624. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27804960/)
+**Organismos oficiales y guías:**
+
+- Departamentos de Salud y de Agricultura de EE. UU. (2026). Guías alimentarias para los estadounidenses, 2025–2030 (en inglés). [Guías alimentarias de EE. UU. 2025–2030](https://www.dietaryguidelines.gov/)
+- Johnson RK et al. (2009). Dietary sugars intake and cardiovascular health: a scientific statement from the American Heart Association. *Circulation* 120:1011. [Johnson 2009](https://doi.org/10.1161/CIRCULATIONAHA.109.192627)
+- Organización Mundial de la Salud (2015). Directriz: ingesta de azúcares para adultos y niños. [OMS 2015](https://www.who.int/publications/i/item/9789241549028)
+
+**Revisiones de muchos estudios:**
+
+- Al Khatib HK et al. (2017). The effects of partial sleep deprivation on energy balance: a systematic review and meta-analysis. *Eur J Clin Nutr* 71:614. [Al Khatib 2017](https://doi.org/10.1038/ejcn.2016.201)
+- Lee D et al. (2022). Important Food Sources of Fructose-Containing Sugars and Non-Alcoholic Fatty Liver Disease: A Systematic Review and Meta-Analysis of Controlled Trials. *Nutrients* 14. [Lee 2022](https://doi.org/10.3390/nu14142846)
+- Nguyen M et al. (2023). Sugar-sweetened beverage consumption and weight gain in children and adults: a systematic review and meta-analysis of prospective cohort studies and randomized controlled trials. *Am J Clin Nutr* 117:160. [Nguyen 2023](https://doi.org/10.1016/j.ajcnut.2022.11.008)
+- Zhu B et al. (2019). Effects of sleep restriction on metabolism-related parameters in healthy adults: A comprehensive review and meta-analysis of randomized controlled trials. *Sleep Med Rev* 45:18. [Zhu 2019](https://doi.org/10.1016/j.smrv.2019.02.002)
+
+**Estudios individuales y contexto:**
+
+- Choi HK et al. (2008). Soft drinks, fructose consumption, and the risk of gout in men: prospective cohort study. *BMJ* 336:309. [Choi 2008](https://doi.org/10.1136/bmj.39449.819271.BE)
+- Garaulet M et al. (2022). Interplay of Dinner Timing and MTNR1B Type 2 Diabetes Risk Variant on Glucose Tolerance and Insulin Secretion: A Randomized Crossover Trial. *Diabetes Care* 45:512. [Garaulet 2022](https://doi.org/10.2337/dc21-1314)
+- Jang C et al. (2018). The Small Intestine Converts Dietary Fructose into Glucose and Organic Acids. *Cell Metab* 27:351. [Jang 2018](https://doi.org/10.1016/j.cmet.2017.12.016)
+- Kearns CE et al. (2016). Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents. *JAMA Intern Med* 176:1680. [Kearns 2016](https://doi.org/10.1001/jamainternmed.2016.5394)
+- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity in overweight/obese humans. *J Clin Invest* 119:1322. [Stanhope 2009](https://doi.org/10.1172/JCI37385)
+
+**Libros:** Robert Lustig, *Fat Chance* (2012) y *Metabolical* (2021).

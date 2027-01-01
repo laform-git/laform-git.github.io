@@ -30,16 +30,16 @@ His claim is specific: added sugar, not fruit and not carbohydrates in general, 
 
 ![](media/carbs_3_glucose_vs_fructose.png)
 
-In mice, the small intestine clears small doses of fructose and the excess passes to the liver (Jang 2018). 🟢 Table sugar (sucrose) delivers both at once: its glucose raises insulin while its fructose loads the liver.
+In mice, the small intestine clears small doses of fructose and the excess passes to the liver ([Jang 2018](https://doi.org/10.1016/j.cmet.2017.12.016)). 🟢 Table sugar (sucrose) delivers both at once: its glucose raises insulin while its fructose loads the liver.
 
 **Fruit is not the problem.** Whole fruit holds a modest amount of fructose bound up with fiber and water, and it arrives slowly. Soda, juice and processed food deliver a large amount in minutes.
 
 ## What a large dose does in the liver
-1. **It becomes fat** (*de novo lipogenesis*). In a controlled study, drinks sweetened with fructose raised the liver's production of fat more than drinks sweetened with glucose, and lowered insulin sensitivity (Stanhope 2009). 🟢
+1. **It becomes fat** (*de novo lipogenesis*). In a controlled study, drinks sweetened with fructose raised the liver's production of fat more than drinks sweetened with glucose, and lowered insulin sensitivity ([Stanhope 2009](https://doi.org/10.1172/JCI37385)). 🟢
 2. **It consumes the cell's energy.** The enzyme that processes fructose has no built-in limit, so ATP falls and inflammatory signals rise. Shown mostly in laboratory and animal studies. 🟡
-3. **It produces uric acid,** linked to gout (Choi 2008) 🟢 and possibly to blood pressure. 🟡
+3. **It produces uric acid,** linked to gout ([Choi 2008](https://doi.org/10.1136/bmj.39449.819271.BE)) 🟢 and possibly to blood pressure. 🟡
 4. **It raises triglycerides,** and with them cardiovascular risk. 🟢
-5. **It promotes fatty liver** (now called MASLD), by a route that alcohol shares. 🟢
+5. **It promotes fatty liver** (now called MASLD), by a route that alcohol shares. In controlled trials the effect was clearest when sweetened drinks added extra calories ([Lee 2022](https://doi.org/10.3390/nu14142846)). 🟢
 6. **It makes the liver resistant to insulin.** 🟢
 
 ## From sugar to disease
@@ -61,23 +61,24 @@ The practical result is that it is easy to take in more calories while feeling l
 
 ## Why drinks are the worst form
 - There is no fiber and no chewing, so the whole dose arrives at once.
-- The body compensates poorly for calories it drinks; people tend not to eat less afterward. 🟡
+- The body compensates poorly for calories it drinks; people tend not to eat less afterward. In trials, adding sweetened drinks raised body weight and removing them lowered it ([Nguyen 2023](https://doi.org/10.1016/j.ajcnut.2022.11.008)). 🟢
 - Sweet cocktails add alcohol, which the same organ has to process.
 
 ## Sugar in the evening
-The same sugar costs more at night. Insulin works less well in the evening, and melatonin reduces how much of it is released (Garaulet 2022). 🟢 Soda with a late dinner, or dessert before bed, combines the fastest form of sugar with the hours least suited to handle it.
+The same sugar costs more at night. Insulin works less well in the evening, and melatonin reduces how much of it is released ([Garaulet 2022](https://doi.org/10.2337/dc21-1314)). 🟢 Soda with a late dinner, or dessert before bed, combines the fastest form of sugar with the hours least suited to handle it.
 
-A short night adds the other half: people who sleep too little eat 250 to 400 more calories the next day (Zhu 2019; Al Khatib 2017). See [The Cost of Poor Sleep](../perfect-sleep/#en/00b).
+A short night adds the other half: people who sleep too little eat 250 to 400 more calories the next day ([Zhu 2019](https://doi.org/10.1016/j.smrv.2019.02.002); [Al Khatib 2017](https://doi.org/10.1038/ejcn.2016.201)). See [The Cost of Poor Sleep](../perfect-sleep/#en/00b).
 
 ## The industry's part
-In the 1960s the sugar industry paid scientists to direct blame toward fat and away from sugar (Kearns 2016). ✅ In the decades that followed, low-fat products were often made palatable with sugar and refined starch. Obesity and diabetes rose in the same years. The timing fits Lustig's case, though timing alone does not establish cause. 🔴
+In the 1960s the sugar industry paid scientists to direct blame toward fat and away from sugar ([Kearns 2016](https://doi.org/10.1001/jamainternmed.2016.5394)). ✅ In the decades that followed, low-fat products were often made palatable with sugar and refined starch. Obesity and diabetes rose in the same years. The timing fits Lustig's case, though timing alone does not establish cause. 🔴
 
 ## Why fiber matters
 In whole foods, fiber slows the arrival of sugar, feeds the intestinal bacteria that produce butyrate, and helps with satiety. 🟢 Lustig's summary is a useful rule: whole food brings the sugar together with what offsets it; processing removes the fiber and leaves the sugar.
 
 ## Practical targets
-- **World Health Organization:** free sugars under 10% of daily calories, ideally under 5%, about 25 g or 6 teaspoons (WHO 2015). ✅
-- **American Heart Association:** under 36 g a day for men and 25 g for women. ✅
+- **World Health Organization:** free sugars under 10% of daily calories, ideally under 5%, about 25 g or 6 teaspoons ([WHO 2015](https://www.who.int/publications/i/item/9789241549028)). ✅
+- **American Heart Association:** under 36 g a day for men and 25 g for women ([Johnson 2009](https://doi.org/10.1161/CIRCULATIONAHA.109.192627)). ✅
+- **U.S. Dietary Guidelines 2025–2030:** no amount is recommended; no more than 10 g of added sugar in any one meal, and none for children under 10 ([U.S. Dietary Guidelines 2025–2030](https://www.dietaryguidelines.gov/)). ✅
 - **Lustig:** as close to zero *added* sugar as practical. Whole fruit is fine.
 
 **Cut first:** sweetened drinks, then daily desserts, sweetened yogurt, breakfast cereals, and sauces with high-fructose corn syrup. For substitutes, see [[Every Sugar and Sweetener]].
@@ -94,15 +95,25 @@ Related: [[Carbohydrates — Master Note]] · [[Glycemic Index — Good and Bad]
 
 ## References
 
-- Lustig RH. *Fat Chance* (2012); *Metabolical* (2021).
-- Jang C et al. (2018). The small intestine converts dietary fructose into glucose and organic acids. Cell Metab 27:351–361.
-- Choi HK, Curhan G (2008). Soft drinks, fructose consumption, and the risk of gout in men. BMJ 336:309–312.
-- Kearns CE, Schmidt LA, Glantz SA (2016). Sugar industry and coronary heart disease research. JAMA Intern Med 176:1680–1685.
-- Huang Y et al. (2023). Dietary sugar consumption and health: umbrella review. BMJ 381:e071609.
-- WHO (2015). Guideline: sugars intake for adults and children.
-- FDA (2020). Guidance: the declaration of allulose on Nutrition and Supplement Facts labels.
-- IARC (2025). Alcohol: Evidence Summary Brief 6.
-- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity. J Clin Invest 119:1322–1334. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19381015/)
-- Garaulet M et al. (2022). Interplay of dinner timing and MTNR1B type 2 diabetes risk variant on glucose tolerance and insulin secretion. Diabetes Care 45:512–519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35015083/)
-- Zhu B et al. (2019). Effects of sleep restriction on metabolism-related parameters in healthy adults. Sleep Med Rev 45:18–30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30870662/)
-- Al Khatib HK et al. (2017). The effects of partial sleep deprivation on energy balance. Eur J Clin Nutr 71:614–624. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27804960/)
+**Official bodies and guidelines:**
+
+- Johnson RK et al. (2009). Dietary sugars intake and cardiovascular health: a scientific statement from the American Heart Association. *Circulation* 120:1011. [Johnson 2009](https://doi.org/10.1161/CIRCULATIONAHA.109.192627)
+- U.S. Departments of Health and Human Services and Agriculture (2026). Dietary Guidelines for Americans, 2025–2030. [U.S. Dietary Guidelines 2025–2030](https://www.dietaryguidelines.gov/)
+- World Health Organization (2015). Guideline: sugars intake for adults and children. [WHO 2015](https://www.who.int/publications/i/item/9789241549028)
+
+**Reviews of many studies:**
+
+- Al Khatib HK et al. (2017). The effects of partial sleep deprivation on energy balance: a systematic review and meta-analysis. *Eur J Clin Nutr* 71:614. [Al Khatib 2017](https://doi.org/10.1038/ejcn.2016.201)
+- Lee D et al. (2022). Important Food Sources of Fructose-Containing Sugars and Non-Alcoholic Fatty Liver Disease: A Systematic Review and Meta-Analysis of Controlled Trials. *Nutrients* 14. [Lee 2022](https://doi.org/10.3390/nu14142846)
+- Nguyen M et al. (2023). Sugar-sweetened beverage consumption and weight gain in children and adults: a systematic review and meta-analysis of prospective cohort studies and randomized controlled trials. *Am J Clin Nutr* 117:160. [Nguyen 2023](https://doi.org/10.1016/j.ajcnut.2022.11.008)
+- Zhu B et al. (2019). Effects of sleep restriction on metabolism-related parameters in healthy adults: A comprehensive review and meta-analysis of randomized controlled trials. *Sleep Med Rev* 45:18. [Zhu 2019](https://doi.org/10.1016/j.smrv.2019.02.002)
+
+**Single studies and background:**
+
+- Choi HK et al. (2008). Soft drinks, fructose consumption, and the risk of gout in men: prospective cohort study. *BMJ* 336:309. [Choi 2008](https://doi.org/10.1136/bmj.39449.819271.BE)
+- Garaulet M et al. (2022). Interplay of Dinner Timing and MTNR1B Type 2 Diabetes Risk Variant on Glucose Tolerance and Insulin Secretion: A Randomized Crossover Trial. *Diabetes Care* 45:512. [Garaulet 2022](https://doi.org/10.2337/dc21-1314)
+- Jang C et al. (2018). The Small Intestine Converts Dietary Fructose into Glucose and Organic Acids. *Cell Metab* 27:351. [Jang 2018](https://doi.org/10.1016/j.cmet.2017.12.016)
+- Kearns CE et al. (2016). Sugar Industry and Coronary Heart Disease Research: A Historical Analysis of Internal Industry Documents. *JAMA Intern Med* 176:1680. [Kearns 2016](https://doi.org/10.1001/jamainternmed.2016.5394)
+- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity in overweight/obese humans. *J Clin Invest* 119:1322. [Stanhope 2009](https://doi.org/10.1172/JCI37385)
+
+**Books:** Robert Lustig, *Fat Chance* (2012) and *Metabolical* (2021).

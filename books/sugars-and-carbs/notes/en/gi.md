@@ -12,7 +12,9 @@
   - Low: 10 or less · Medium: 11–19 · High: 20 or more
 - Example: watermelon has a high GI (76) but a low GL (8) because a cup is mostly water. ✅
 
-## 2 · Food table (Atkinson 2008, per typical serving)
+## 2 · Food table
+
+Values per typical serving, from the 2008 international tables ([Atkinson 2008](https://doi.org/10.2337/dc08-1239)) as listed by the ([Linus Pauling Institute](https://lpi.oregonstate.edu/mic/food-beverages/glycemic-index-glycemic-load)).
 
 ### High GI (70+)
 
@@ -63,7 +65,7 @@
 
 ### Top 10: highest glycemic response
 
-Averages of many studies from different labs (Atkinson 2008, Table 1, glucose = 100). These are the foods that raise blood sugar fastest.
+Averages of many studies from different labs ([Atkinson 2008](https://doi.org/10.2337/dc08-1239), Table 1, glucose = 100). These are the foods that raise blood sugar fastest.
 
 | # | Food | GI |
 |---|---|---|
@@ -85,7 +87,7 @@ Just below: whole wheat bread 74 and boiled white rice 73. ✅
 - **GI is not the whole story:** watermelon is in the top 10, but a cup has a low glycemic load (8) because it is mostly water. Portion decides the real hit. ✅
 - **Why numbers differ:** the food table above uses single typical servings (white rice 66, brown rice 50); this top 10 uses the average across many labs (white rice 73, brown rice 68). Variety, cooking time and the lab all change the result. 🟡
 
-Sugars for comparison: glucose 100 · sucrose ~63–65 · honey 58 · lactose ~46 · fructose ~25 · maltitol 35 · xylitol 13 · erythritol 0 (see [[Every Sugar and Sweetener]]).
+Sugars for comparison: glucose 100 · sucrose ~63–65 · honey 58 · lactose ~46 · fructose ~25 · maltitol 35 · xylitol 13 · erythritol 0 ([Livesey 2003](https://doi.org/10.1079/NRR200371); see [[Every Sugar and Sweetener]]).
 
 ## 3 · Good and bad: the real rule
 
@@ -94,7 +96,7 @@ Sugars for comparison: glucose 100 · sucrose ~63–65 · honey 58 · lactose ~4
 **Usually poor choices (high GL, fast, refined):** potatoes (baked or mashed), white rice in big portions, white bread, rice cakes, breakfast cereals, pancakes, sweets and sugary drinks. 🟢
 
 **Where the GI misleads:**
-- 🔴 **Low GI is not automatically healthy.** Harvard notes a Snickers bar has a GI of 43 and Coca-Cola 63 — both are little more than sugar. Fructose, agave and ice cream are low GI too.
+- 🔴 **Low GI is not automatically healthy.** A Snickers bar has a GI of 43 and Coca-Cola 63, and both are little more than sugar ([Harvard Health](https://www.health.harvard.edu/healthy-eating/choosing-good-carbs-with-the-glycemic-index)). Fructose, agave and ice cream are low GI too.
 - 🔴 **High GI is not automatically bad.** Watermelon and carrots have a low GL in normal portions.
 - 🔴 **"Whole wheat" bread is not low GI.** Finely milled whole-wheat flour (GI ~74) behaves almost like white flour (~75). Intact or coarse grains (pumpernickel 46, barley 28) are what make the difference.
 - 🟡 **Cooking changes the number.** White spaghetti boiled 20 minutes is 58; the average (more al dente) is 46.
@@ -103,16 +105,18 @@ Sugars for comparison: glucose 100 · sucrose ~63–65 · honey 58 · lactose ~4
 ## 4 · How to blunt a spike
 
 1. **Add fiber, protein or fat** to the meal — they slow emptying of the stomach. 🟢
-2. **Eat the carbohydrate last** in the meal. 🟡 Consistent but modest effect.
+2. **Eat the carbohydrate last** in the meal. In trials of people with type 2 diabetes, blood sugar after the meal was lower, with only a small change in HbA1c ([Saldarriaga-Callejas 2026](https://doi.org/10.1007/s00592-025-02586-0)). 🟢
 3. **Choose intact over milled**: steel-cut oats over instant, whole beans over flour. 🟢
 4. **Cook pasta al dente; cook and cool starches** (potato, rice, pasta) to form resistant starch. 🟢 mechanism · 🟡 size of benefit
-5. **Add acid** (vinegar, lemon). 🟡
-6. **Walk 10–15 minutes after eating.** 🟡 Consistent, modest.
+5. **Add acid.** Vinegar with a meal lowers both glucose and insulin afterward ([Shishehbor 2017](https://doi.org/10.1016/j.diabres.2017.01.021)). 🟡
+6. **Walk for 10 to 15 minutes, as soon as possible after eating.** It works better than walking before the meal or much later ([Engeroff 2023](https://doi.org/10.1007/s40279-022-01808-7)). 🟢
 7. **Keep sugar out of drinks.** 🟢 Liquid carbohydrate is the fastest dose.
 
 ## 5 · Why it matters
 
-🟢 Diets with a high GI or GL are associated with type 2 diabetes. Repeated big spikes mean repeated big insulin peaks, one of the routes to insulin resistance — see [Insulin Resistance](../insulin-resistance/#en/insulin-resistance) and [[Too Much Sugar — What It Does to the Body]].
+In a study of 137,851 people in 20 countries, those with the highest-GI diets had more cardiovascular disease and more deaths ([Jenkins 2021](https://doi.org/10.1056/NEJMoa2007123)). 🟢 The largest review on the subject, commissioned for the World Health Organization, adds a useful correction: **fiber and whole grains predict health better than the glycemic index does.** People who ate the most fiber had 15 to 30% fewer deaths and less heart disease, diabetes and colorectal cancer ([Reynolds 2019](https://doi.org/10.1016/S0140-6736%2818%2931809-9)). 🟢
+
+Repeated large spikes also mean repeated insulin peaks, one of the routes to insulin resistance. See [Insulin Resistance](../insulin-resistance/#en/insulin-resistance) and [[Too Much Sugar — What It Does to the Body]].
 
 ## Common mistakes
 
@@ -128,8 +132,17 @@ Related: [[Carbohydrates — Master Note]] · [[Every Sugar and Sweetener]] · [
 
 ## References
 
-- Atkinson FS, Foster-Powell K, Brand-Miller JC (2008). International tables of glycemic index and glycemic load values: 2008. Diabetes Care 31:2281–3. Values as listed by the Linus Pauling Institute, Oregon State University.
-- Foster-Powell K, Holt SH, Brand-Miller JC (2002). International table of glycemic index and glycemic load values: 2002. Am J Clin Nutr 76:5–56.
-- Harvard Health Publishing. Choosing good carbs with the glycemic index (Snickers 43, Coca-Cola 63).
-- University of Wisconsin Integrative Health. Glycemic index tool (white bread 75, wheat bread 74).
-- Livesey G (2003). Health potential of polyols as sugar replacers. Nutr Res Rev 16:163–191.
+**Reviews of many studies:**
+
+- Engeroff T et al. (2023). After Dinner Rest a While, After Supper Walk a Mile? A Systematic Review with Meta-analysis on the Acute Postprandial Glycemic Response to Exercise Before and After Meal Ingestion in Healthy Subjects and Patients with Impaired Glucose Tolerance. *Sports Med* 53:849. [Engeroff 2023](https://doi.org/10.1007/s40279-022-01808-7)
+- Reynolds A et al. (2019). Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. *Lancet* 393:434. [Reynolds 2019](https://doi.org/10.1016/S0140-6736%2818%2931809-9)
+- Saldarriaga-Callejas LM et al. (2026). Nutrient intake order on metabolic outcomes in type 2 diabetes: a systematic review and meta-analysis. *Acta Diabetol* 63:399. [Saldarriaga-Callejas 2026](https://doi.org/10.1007/s00592-025-02586-0)
+- Shishehbor F et al. (2017). Vinegar consumption can attenuate postprandial glucose and insulin responses; a systematic review and meta-analysis of clinical trials. *Diabetes Res Clin Pract* 127:1. [Shishehbor 2017](https://doi.org/10.1016/j.diabres.2017.01.021)
+
+**Single studies and background:**
+
+- Atkinson FS et al. (2008). International tables of glycemic index and glycemic load values: 2008. *Diabetes Care* 31:2281. [Atkinson 2008](https://doi.org/10.2337/dc08-1239)
+- Harvard Health Publishing. Choosing good carbs with the glycemic index. [Harvard Health](https://www.health.harvard.edu/healthy-eating/choosing-good-carbs-with-the-glycemic-index)
+- Jenkins DJA et al. (2021). Glycemic Index, Glycemic Load, and Cardiovascular Disease and Mortality. *N Engl J Med* 384:1312. [Jenkins 2021](https://doi.org/10.1056/NEJMoa2007123)
+- Linus Pauling Institute, Oregon State University. Glycemic index and glycemic load. [Linus Pauling Institute](https://lpi.oregonstate.edu/mic/food-beverages/glycemic-index-glycemic-load)
+- Livesey G (2003). Health potential of polyols as sugar replacers, with emphasis on low glycaemic properties. *Nutr Res Rev* 16:163. [Livesey 2003](https://doi.org/10.1079/NRR200371)

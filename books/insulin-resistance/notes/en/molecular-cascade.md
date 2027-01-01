@@ -64,7 +64,7 @@ In insulin resistance the receptor usually works. The fault lies in the chain of
 - Active receptor phosphorylates IRS-1 (and IRS-2, the main relay in liver)
 - Tyrosine-phosphate tags act as docking sites for the next proteins
 - Most critical relay point — if jammed here, the whole chain fails
-- 🟢 In muscle of people with obesity or type 2 diabetes, insulin's activation of IRS-1–PI3K is sharply reduced, and this tracks glucose disposal, meaning how much sugar the body clears from the blood (Cusi 2000)
+- 🟢 In muscle of people with obesity or type 2 diabetes, insulin's activation of IRS-1–PI3K is sharply reduced, and this tracks glucose disposal, meaning how much sugar the body clears from the blood ([Cusi 2000](https://doi.org/10.1172/JCI7535))
 
 ### Step 4 — PI3K produces PIP3
 
@@ -78,7 +78,7 @@ In insulin resistance the receptor usually works. The fault lies in the chain of
 - PDK1 tags Akt at Thr308; mTORC2 tags Akt at Ser473 (Thr308 and Ser473 are two exact spots on the Akt protein)
 - Both tags required = Akt fully ON
 - *In short:* Akt needs both tags at once; with only one it stays largely inactive.
-- ✅ Rock solid: dual phosphorylation is textbook (mTORC2 as the Ser473 kinase: Sarbassov 2005)
+- ✅ Rock solid: dual phosphorylation is textbook (mTORC2 as the Ser473 kinase: ([Sarbassov 2005](https://doi.org/10.1126/science.1106148)))
 
 ### Step 6 — Akt produces four effects at once
 
@@ -94,20 +94,20 @@ In insulin resistance the receptor usually works. The fault lies in the chain of
 **Payoff 3 — Liver shuts off glucose production**
 - Akt ejects FOXO1 from the nucleus (the cell's control center, where the genes are) → the genes PEPCK and G6Pase, which make sugar, go silent
 - ✅ Rock solid
-- In the whole body, much of insulin's fast suppression of liver glucose output is indirect — by curbing fat breakdown (lipolysis) in fat tissue and by curbing glucagon (the hormone that tells the liver to release sugar) — not only this direct liver signal 🟢 (Petersen & Shulman 2018)
+- In the whole body, much of insulin's fast suppression of liver glucose output is indirect — by curbing fat breakdown (lipolysis) in fat tissue and by curbing glucagon (the hormone that tells the liver to release sugar) — not only this direct liver signal 🟢 ([Petersen 2018](https://doi.org/10.1152/physrev.00063.2017))
 
 **Payoff 4 — Fat and protein synthesis**
 - Akt fires mTORC1 and SREBP-1c → storage and building mode
 - ✅ Rock solid: Akt → mTORC1 → SREBP-1c drives fat synthesis in normal physiology
-- This branch stays partially active even in insulin resistance — IR blocks glucose uptake AND keeps promoting fat storage simultaneously
-- 🟢 The phenomenon ("selective hepatic insulin resistance", hepatic meaning of the liver: high blood sugar plus high triglycerides, the main fat in the blood) is well documented (Brown & Goldstein 2008). 🟡 Its cause is contested: one view is a still-sensitive SREBP-1c branch; another is that excess substrate (glucose diverted from insulin-resistant muscle, plus fatty acids) drives liver fat production largely independent of insulin signaling (Petersen 2007; Petersen & Shulman 2018)
+- This branch stays partially active even in insulin resistance, which blocks glucose uptake and keeps promoting fat storage at the same time
+- 🟢 The phenomenon ("selective hepatic insulin resistance", hepatic meaning of the liver: high blood sugar plus high triglycerides, the main fat in the blood) is well documented ([Brown 2008](https://doi.org/10.1016/j.cmet.2007.12.009)). 🟡 Its cause is contested: one view is a still-sensitive SREBP-1c branch; another is that excess substrate (glucose diverted from insulin-resistant muscle, plus fatty acids) drives liver fat production largely independent of insulin signaling ([Petersen 2007](https://doi.org/10.1073/pnas.0705408104); [Petersen 2018](https://doi.org/10.1152/physrev.00063.2017))
 
 ### Step 7 — The growth branch (MAPK, parallel)
 
 - IRS-1 also feeds: Grb2 → Ras → Raf → MEK → ERK
 - Handles cell growth, not glucose — stays active even when metabolic branch fails
 - *In short:* insulin's signal also splits off into a second track that tells cells to grow. That track keeps working even when the sugar track is jammed.
-- 🟢 In muscle from people with type 2 diabetes, insulin's activation of the MAPK branch was normal while the PI3K branch was nearly absent (Cusi 2000)
+- 🟢 In muscle from people with type 2 diabetes, insulin's activation of the MAPK branch was normal while the PI3K branch was nearly absent ([Cusi 2000](https://doi.org/10.1172/JCI7535))
 
 ---
 
@@ -115,29 +115,29 @@ In insulin resistance the receptor usually works. The fault lies in the chain of
 
 ### Interruption 1 — DAG blocks Step 3 (IRS-1)
 
-- Ectopic fat (fat inside muscle or liver cells) produces DAG — specifically, DAG builds up when fat enters these cells faster than it can be burned or safely stored. Stored fat droplets themselves are fairly inert: endurance athletes carry high muscle fat yet are very insulin sensitive (Goodpaster 2001)
-- DAG activates PKCθ (muscle; shown in humans: Szendroedi 2014) or PKCε (liver)
-- In muscle, PKCθ slaps an inhibitory (blocking) phosphate tag on a serine of IRS-1 (Ser1101, an exact spot on the protein) — the wrong tag (Li 2004)
-- In liver, PKCε instead tags the insulin receptor itself (Thr1160), blocking its kinase activity (Petersen 2016)
+- Ectopic fat (fat inside muscle or liver cells) produces DAG — specifically, DAG builds up when fat enters these cells faster than it can be burned or safely stored. Stored fat droplets themselves are fairly inert: endurance athletes carry high muscle fat yet are very insulin sensitive ([Goodpaster 2001](https://doi.org/10.1210/jcem.86.12.8075))
+- DAG activates PKCθ (muscle; shown in humans: ([Szendroedi 2014](https://doi.org/10.1073/pnas.1409229111))) or PKCε (liver)
+- In muscle, PKCθ slaps an inhibitory (blocking) phosphate tag on a serine of IRS-1 (Ser1101, an exact spot on the protein) — the wrong tag ([Li 2004](https://doi.org/10.1074/jbc.C400186200))
+- In liver, PKCε instead tags the insulin receptor itself (Thr1160), blocking its kinase activity ([Petersen 2016](https://doi.org/10.1172/JCI86013))
 - The signal relays only weakly — the first relay barely responds
 - *In short:* fat that leaks into muscle and liver cells makes a by-product (DAG). DAG activates an enzyme that puts the wrong tag on the first relay, which then responds weakly.
 - 🟢 Strong evidence for DAG → PKC → insulin resistance in human muscle and liver
-- 🟡 The serine-tag step is less settled: IRS proteins have more than 50 serine/threonine sites with both positive and negative effects, and their exact role in living tissue is debated (Copps & White 2012)
+- 🟡 The serine-tag step is less settled: IRS proteins have more than 50 serine/threonine sites with both positive and negative effects, and their exact role in living tissue is debated ([Copps 2012](https://doi.org/10.1007/s00125-012-2644-8))
 
 ### Interruption 2 — Ceramide disables Step 5 (Akt)
 
 - Ectopic fat also produces ceramide
-- Ceramide activates PP2A, which strips activating phosphates OFF Akt (and PKCζ, which keeps Akt away from the membrane, the cell wall)
+- Ceramide activates PP2A, which strips activating phosphates OFF Akt (and PKCζ, which keeps Akt away from the cell's membrane)
 - Even if Steps 1–4 worked, the signal dies here
 - *In short:* a second fat by-product (ceramide) removes both tags from Akt, so it turns off again.
-- 🟢 Strong evidence in cell and animal studies (Chavez & Summers 2012)
-- 🟡 In humans the data are less consistent than for DAG (Petersen & Shulman 2018)
+- 🟢 Strong evidence in cell and animal studies ([Chavez 2012](https://doi.org/10.1016/j.cmet.2012.04.002))
+- 🟡 In humans the data are less consistent than for DAG ([Petersen 2018](https://doi.org/10.1152/physrev.00063.2017))
 
 ### The Paradox
 
-- Both come from fat in the wrong place (other contributors — inflammation, ER stress (strain on the cell's protein-making factory), and high insulin itself — are also proposed 🟡 Petersen & Shulman 2018)
+- Both come from fat in the wrong place (other contributors — inflammation, ER stress (strain on the cell's protein-making factory), and high insulin itself — are also proposed 🟡 ([Petersen 2018](https://doi.org/10.1152/physrev.00063.2017)))
 - Fat-storage branch (Payoff 4) keeps running while glucose handling is jammed
-- IR simultaneously blocks glucose uptake AND continues promoting fat storage
+- The result: glucose uptake is blocked while fat storage continues
 
 ---
 
@@ -151,10 +151,10 @@ Insulin binds → receptor self-activates → IRS-1 tagged → PI3K lights PIP3 
 
 ## Why Berberine, Exercise & Fasting All Work
 
-- All three activate AMPK (the cell's energy sensor, which switches on when energy runs low) — a parallel bypass that bypasses the interrupted cascade 🟡 (fully true only for exercise; see below)
+- All three activate AMPK (the cell's energy sensor, which switches on when energy runs low) — a parallel route around the interrupted cascade 🟡 (fully true only for exercise; see below)
 - AMPK drives GLUT4 to the surface independently of IRS-1 and Akt
-- **Exercise:** muscle contraction moves GLUT4 to the surface through signals separate from insulin, and this still works in insulin-resistant muscle ✅. AMPK is one of these signals, but not the only one — no single pathway fully explains it (Sylow 2017) 🟢
-- **Berberine:** activates AMPK and moves GLUT4 independently of PI3K in cell and animal studies (Lee 2006) 🟢; in humans it likely acts through several routes, and the AMPK bypass as the main explanation is 🟡
+- **Exercise:** muscle contraction moves GLUT4 to the surface through signals separate from insulin, and this still works in insulin-resistant muscle ✅. AMPK is one of these signals, but not the only one — no single pathway fully explains it ([Sylow 2017](https://doi.org/10.1038/nrendo.2016.162)) 🟢
+- **Berberine:** activates AMPK and moves GLUT4 independently of PI3K in cell and animal studies ([Lee 2006](https://doi.org/10.2337/db06-0006)) 🟢; in humans it likely acts through several routes, and the AMPK bypass as the main explanation is 🟡
 - **Fasting / calorie deficit:** works mainly by emptying liver fat and glycogen and lowering insulin, not through a direct AMPK–GLUT4 bypass; that framing is 🔴 interpretation
 - This is why they restore insulin sensitivity even when the top of the cascade is broken 🟡 — exercise and weight loss also repair the cascade itself by draining ectopic fat (see Practical Takeaway)
 
@@ -168,13 +168,11 @@ Insulin binds → receptor self-activates → IRS-1 tagged → PI3K lights PIP3 
 
 ## In practice
 
-Draining ectopic fat (fat stored where it does not belong) from muscle and liver — through exercise, caloric deficit, or reducing refined carbohydrate load — is the most direct way to clear both interruptions and restore insulin sensitivity. 🟢 In people with type 2 diabetes, losing about 8 kg cut liver fat by about 80% and normalized liver insulin resistance and fasting glucose (Petersen 2005); in the DiRECT trial, an intensive weight-loss program put 46% of people with recent type 2 diabetes into remission (blood sugar back below the diabetes line without diabetes drugs) at 12 months (Lean 2018). Calorie deficit is the proven driver; cutting refined carbohydrate helps mainly by lowering calories and liver fat production 🟡.
+Draining ectopic fat (fat stored where it does not belong) from muscle and liver — through exercise, caloric deficit, or reducing refined carbohydrate load — is the most direct way to clear both interruptions and restore insulin sensitivity. 🟢 In people with type 2 diabetes, losing about 8 kg cut liver fat by about 80% and normalized liver insulin resistance and fasting glucose ([Petersen 2005](https://doi.org/10.2337/diabetes.54.3.603)); in the DiRECT trial, an intensive weight-loss program put 46% of people with recent type 2 diabetes into remission (blood sugar back below the diabetes line without diabetes drugs) at 12 months ([Lean 2018](https://doi.org/10.1016/S0140-6736%2817%2933102-1)). Calorie deficit is the proven driver; cutting refined carbohydrate helps mainly by lowering calories and liver fat production 🟡.
 
 ---
 
----
-
-## Addendum (2026-07-31): Selective Insulin Resistance — Why Insulin Resistance Makes MORE Fat, Not Less
+## Selective Insulin Resistance — Why Insulin Resistance Makes MORE Fat, Not Less
 
 **The paradox**
 
@@ -184,8 +182,8 @@ If part of insulin's job is to build fat, shouldn't insulin resistance mean *les
 
 Back to Step 6 above: Akt produces 4 effects from a single signal. In insulin resistance, these two by-products (DAG at IRS-1, ceramide at Akt) do not switch off all 4 effects equally.
 
-- **Effect 1 (GLUT4/glucose uptake)**: becomes resistant early and severely. It is the pathway most sensitive to the DAG/ceramide jam. 🟢 (Cusi 2000; Petersen 2007)
-- **Effect 4 (mTORC1/SREBP-1c → fat and protein synthesis)**: in the liver, fat-making stays active and even increases. The literature calls this **"selective hepatic insulin resistance"** 🟢 (Brown & Goldstein 2008): the liver no longer obeys insulin's signal on glucose but keeps making fat. 🟡 Whether this is because the SREBP-1c branch stays "fully responsive" to insulin is debated; part of the extra fat may come from excess substrate (glucose and fatty acids) rather than from the insulin signal (Petersen 2007; Petersen & Shulman 2018).
+- **Effect 1 (GLUT4/glucose uptake)**: becomes resistant early and severely. It is the pathway most sensitive to the DAG/ceramide jam. 🟢 ([Cusi 2000](https://doi.org/10.1172/JCI7535); [Petersen 2007](https://doi.org/10.1073/pnas.0705408104))
+- **Effect 4 (mTORC1/SREBP-1c → fat and protein synthesis)**: in the liver, fat-making stays active and even increases. The literature calls this **"selective hepatic insulin resistance"** 🟢 ([Brown 2008](https://doi.org/10.1016/j.cmet.2007.12.009)): the liver no longer obeys insulin's signal on glucose but keeps making fat. 🟡 Whether this is because the SREBP-1c branch stays "fully responsive" to insulin is debated; part of the extra fat may come from excess substrate (glucose and fatty acids) rather than from the insulin signal ([Petersen 2007](https://doi.org/10.1073/pnas.0705408104); [Petersen 2018](https://doi.org/10.1152/physrev.00063.2017)).
 
 **Why this makes things worse, step by step**
 
@@ -202,20 +200,25 @@ One hormone governs two processes. When the glucose process stops responding, th
 
 **The point to remember: in insulin resistance the hormone still binds; its signal is lost inside the cell, interrupted by misplaced fat. Reducing that fat through exercise and weight loss is the most direct way to restore it.**
 
----
-**References:**
-1. Petersen MC, Shulman GI. Mechanisms of insulin action and insulin resistance. *Physiol Rev* 2018;98(4):2133-2223. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30067154/)
-2. Sarbassov DD, Guertin DA, Ali SM, et al. Phosphorylation and regulation of Akt/PKB by the rictor-mTOR complex. *Science* 2005;307(5712):1098-1101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15718470/)
-3. Cusi K, Maezono K, Osman A, et al. Insulin resistance differentially affects the PI 3-kinase- and MAP kinase-mediated signaling in human muscle. *J Clin Invest* 2000;105(3):311-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10675357/)
-4. Brown MS, Goldstein JL. Selective versus total insulin resistance: a pathogenic paradox. *Cell Metab* 2008;7(2):95-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18249166/)
-5. Petersen KF, Dufour S, Savage DB, et al. The role of skeletal muscle insulin resistance in the pathogenesis of the metabolic syndrome. *Proc Natl Acad Sci U S A* 2007;104(31):12587-12594. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17640906/)
-6. Goodpaster BH, He J, Watkins S, Kelley DE. Skeletal muscle lipid content and insulin resistance: evidence for a paradox in endurance-trained athletes. *J Clin Endocrinol Metab* 2001;86(12):5755-5761. [PubMed](https://pubmed.ncbi.nlm.nih.gov/11739435/)
-7. Szendroedi J, Yoshimura T, Phielix E, et al. Role of diacylglycerol activation of PKCθ in lipid-induced muscle insulin resistance in humans. *Proc Natl Acad Sci U S A* 2014;111(26):9597-9602. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24979806/)
-8. Li Y, Soos TJ, Li X, et al. Protein kinase C Theta inhibits insulin signaling by phosphorylating IRS1 at Ser(1101). *J Biol Chem* 2004;279(44):45304-45307. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15364919/)
-9. Petersen MC, Madiraju AK, Gassaway BM, et al. Insulin receptor Thr1160 phosphorylation mediates lipid-induced hepatic insulin resistance. *J Clin Invest* 2016;126(11):4361-4371. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27760050/)
-10. Copps KD, White MF. Regulation of insulin sensitivity by serine/threonine phosphorylation of insulin receptor substrate proteins IRS1 and IRS2. *Diabetologia* 2012;55(10):2565-2582. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22869320/)
-11. Chavez JA, Summers SA. A ceramide-centric view of insulin resistance. *Cell Metab* 2012;15(5):585-594. [PubMed](https://pubmed.ncbi.nlm.nih.gov/22560211/)
-12. Sylow L, Kleinert M, Richter EA, Jensen TE. Exercise-stimulated glucose uptake - regulation and implications for glycaemic control. *Nat Rev Endocrinol* 2017;13(3):133-148. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27739515/)
-13. Lee YS, Kim WS, Kim KH, et al. Berberine, a natural plant product, activates AMP-activated protein kinase with beneficial metabolic effects in diabetic and insulin-resistant states. *Diabetes* 2006;55(8):2256-2264. [PubMed](https://pubmed.ncbi.nlm.nih.gov/16873688/)
-14. Petersen KF, Dufour S, Befroy D, et al. Reversal of nonalcoholic hepatic steatosis, hepatic insulin resistance, and hyperglycemia by moderate weight reduction in patients with type 2 diabetes. *Diabetes* 2005;54(3):603-608. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15734833/)
-15. Lean MEJ, Leslie WS, Barnes AC, et al. Primary care-led weight management for remission of type 2 diabetes (DiRECT): an open-label, cluster-randomised trial. *Lancet* 2018;391(10120):541-551. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29221645/)
+## References
+
+**Reviews of many studies:**
+
+- Brown MS et al. (2008). Selective versus total insulin resistance: a pathogenic paradox. *Cell Metab* 7:95. [Brown 2008](https://doi.org/10.1016/j.cmet.2007.12.009)
+- Copps KD et al. (2012). Regulation of insulin sensitivity by serine/threonine phosphorylation of insulin receptor substrate proteins IRS1 and IRS2. *Diabetologia* 55:2565. [Copps 2012](https://doi.org/10.1007/s00125-012-2644-8)
+- Petersen MC et al. (2018). Mechanisms of Insulin Action and Insulin Resistance. *Physiol Rev* 98:2133. [Petersen 2018](https://doi.org/10.1152/physrev.00063.2017)
+- Sylow L et al. (2017). Exercise-stimulated glucose uptake - regulation and implications for glycaemic control. *Nat Rev Endocrinol* 13:133. [Sylow 2017](https://doi.org/10.1038/nrendo.2016.162)
+
+**Single studies and background:**
+
+- Chavez JA et al. (2012). A ceramide-centric view of insulin resistance. *Cell Metab* 15:585. [Chavez 2012](https://doi.org/10.1016/j.cmet.2012.04.002)
+- Cusi K et al. (2000). Insulin resistance differentially affects the PI 3-kinase- and MAP kinase-mediated signaling in human muscle. *J Clin Invest* 105:311. [Cusi 2000](https://doi.org/10.1172/JCI7535)
+- Goodpaster BH et al. (2001). Skeletal muscle lipid content and insulin resistance: evidence for a paradox in endurance-trained athletes. *J Clin Endocrinol Metab* 86:5755. [Goodpaster 2001](https://doi.org/10.1210/jcem.86.12.8075)
+- Lean ME et al. (2018). Primary care-led weight management for remission of type 2 diabetes (DiRECT): an open-label, cluster-randomised trial. *Lancet* 391:541. [Lean 2018](https://doi.org/10.1016/S0140-6736%2817%2933102-1)
+- Lee YS et al. (2006). Berberine, a natural plant product, activates AMP-activated protein kinase with beneficial metabolic effects in diabetic and insulin-resistant states. *Diabetes* 55:2256. [Lee 2006](https://doi.org/10.2337/db06-0006)
+- Li Y et al. (2004). Protein kinase C Theta inhibits insulin signaling by phosphorylating IRS1 at Ser(1101). *J Biol Chem* 279:45304. [Li 2004](https://doi.org/10.1074/jbc.C400186200)
+- Petersen KF et al. (2005). Reversal of nonalcoholic hepatic steatosis, hepatic insulin resistance, and hyperglycemia by moderate weight reduction in patients with type 2 diabetes. *Diabetes* 54:603. [Petersen 2005](https://doi.org/10.2337/diabetes.54.3.603)
+- Petersen KF et al. (2007). The role of skeletal muscle insulin resistance in the pathogenesis of the metabolic syndrome. *Proc Natl Acad Sci U S A* 104:12587. [Petersen 2007](https://doi.org/10.1073/pnas.0705408104)
+- Petersen MC et al. (2016). Insulin receptor Thr1160 phosphorylation mediates lipid-induced hepatic insulin resistance. *J Clin Invest* 126:4361. [Petersen 2016](https://doi.org/10.1172/JCI86013)
+- Sarbassov DD et al. (2005). Phosphorylation and regulation of Akt/PKB by the rictor-mTOR complex. *Science* 307:1098. [Sarbassov 2005](https://doi.org/10.1126/science.1106148)
+- Szendroedi J et al. (2014). Role of diacylglycerol activation of PKCθ in lipid-induced muscle insulin resistance in humans. *Proc Natl Acad Sci U S A* 111:9597. [Szendroedi 2014](https://doi.org/10.1073/pnas.1409229111)

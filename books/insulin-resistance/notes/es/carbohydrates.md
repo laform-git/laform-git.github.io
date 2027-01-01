@@ -48,7 +48,7 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 ### Almidón (cientos a miles de unidades de glucosa)
 
 - Es la reserva de energía de las plantas. Viene en dos formas: **amilosa** (una cadena recta, que se digiere más despacio) y **amilopectina** (una cadena con muchas ramas, y cada punta es un lugar donde las enzimas pueden cortar → se digiere más rápido). ✅
-- El **almidón resistente** escapa a la digestión del intestino delgado y alimenta a las bacterias del colon. Cocer y luego enfriar la papa, el arroz o la pasta lo aumenta (a esto se le llama retrogradación). ✅ La evidencia del mecanismo es sólida; el beneficio sobre la glucosa es modesto. 🟡
+- El **almidón resistente** escapa a la digestión del intestino delgado y alimenta a las bacterias del colon. Cocer y luego enfriar la papa, el arroz o la pasta lo aumenta. ✅ El beneficio sobre el azúcar en sangre es modesto. 🟡
 
 ### Glucógeno: los carbohidratos que guardamos
 
@@ -56,6 +56,8 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 - Cuando las reservas de glucógeno están llenas, es más probable que los carbohidratos de sobra se conviertan en grasa. ✅
 
 ### Fibra: cadenas que no podemos cortar
+
+La fibra es la parte de los carbohidratos con mejor evidencia. En una revisión de 185 estudios a largo plazo y 58 ensayos, quienes comían más fibra tuvieron entre un 15 y un 30% menos de muertes, y menos enfermedad del corazón, diabetes tipo 2 y cáncer colorrectal. El beneficio fue mayor con 25 a 29 g al día ([Reynolds 2019](https://doi.org/10.1016/S0140-6736%2818%2931809-9)). 🟢
 
 | Tipo | Qué hace | Fuentes |
 | --- | --- | --- |
@@ -75,15 +77,15 @@ Los carbohidratos refinados y el azúcar líquida son los principales motores de
 ![](media/carbs_3_glucose_vs_fructose.png)
 
 - **Glucosa:** sube el azúcar en sangre, dispara la insulina, se usa en todo el cuerpo, y lo que sobra se guarda como glucógeno. ✅
-- **Fructosa:** en dosis pequeñas la limpia la pared del intestino delgado; en dosis grandes o rápidas se desborda hacia el **hígado**, que convierte lo que sobra en grasa nueva (los científicos lo llaman **lipogénesis de novo**). ✅
-- Grasa en el hígado → el hígado manda a la sangre más partículas de grasa (**VLDL**) → más triglicéridos y más **ApoB** (la proteína de las partículas que obstruyen las arterias); con el tiempo, peor sensibilidad a la insulina en el hígado. ✅ El mecanismo está bien respaldado; es más fuerte en estudios de sobrealimentación. 🟡 para el tamaño del efecto con un consumo normal.
+- **Fructosa:** en dosis pequeñas la limpia la pared del intestino delgado; en dosis grandes o rápidas se desborda hacia el **hígado**, que convierte lo que sobra en grasa nueva (**lipogénesis de novo**) ([Jang 2018](https://doi.org/10.1016/j.cmet.2017.12.016)). ✅
+- Grasa en el hígado → el hígado manda a la sangre más partículas de grasa (**VLDL**) → más triglicéridos y más **ApoB** (la proteína de las partículas que obstruyen las arterias); con el tiempo, peor sensibilidad a la insulina en el hígado. ✅ Se demostró en un ensayo controlado con bebidas endulzadas ([Stanhope 2009](https://doi.org/10.1172/JCI37385)) y es más claro cuando el azúcar añade calorías de más ([Lee 2022](https://doi.org/10.3390/nu14142846)). 🟡 con un consumo normal.
 - **La dosis y la velocidad importan.** La fruta entera = dosis pequeña, lenta y envuelta en fibra. Refresco, jugo, café endulzado = dosis grande y rápida que rebasa la capacidad del intestino. ✅
 
 ## 6 · Velocidad: índice y carga glucémica
 
 - **Índice glucémico (IG):** qué tan rápido un alimento sube la glucosa en sangre comparado con la glucosa pura (100). ✅
 - **Carga glucémica (CG):** IG × gramos de carbohidrato por porción; el número que cuenta en la vida real. La sandía: IG alto, CG baja. ✅
-- Lo que baja el pico: fibra, proteína, grasa, algo ácido, comer los carbohidratos **al final** de la comida, almidones enfriados y caminar después de comer, sobre todo después de cenar, cuando la insulina funciona peor. ✅ / 🟡 (el orden de los alimentos y la caminata tienen efectos constantes pero modestos)
+- Lo que baja el pico: fibra, proteína, grasa, algo ácido, comer los carbohidratos **al final** de la comida, almidones enfriados y caminar después de comer, sobre todo después de cenar, cuando la insulina funciona peor. Los efectos son constantes y modestos ([Saldarriaga-Callejas 2026](https://doi.org/10.1007/s00592-025-02586-0); [Engeroff 2023](https://doi.org/10.1007/s40279-022-01808-7); [Shishehbor 2017](https://doi.org/10.1016/j.diabres.2017.01.021)). 🟡
 - La fructosa tiene un **IG bajo** justamente porque no sube la glucosa en sangre; IG bajo no significa inofensivo para el metabolismo. ✅
 
 ## 7 · La relación con la resistencia a la insulina
@@ -127,9 +129,21 @@ B. \* Casi toda la lactosa se va con el suero o se fermenta al hacer el queso
 
 C. El queso no tiene el enlace de la galactosa
 
----
+**La idea para recordar: la fibra frena la subida del azúcar, y el exceso de fructosa llega al hígado.**
 
-*Fuente: bioquímica estándar. Diagramas originales (en inglés).*
+*La química básica y la digestión siguen la bioquímica estándar. Diagramas originales (en inglés).*
 
-**La idea para recordar: no todos los azúcares son iguales; la fibra frena la subida del azúcar y el exceso de fructosa llega al hígado.**
+## Referencias
 
+**Revisiones de muchos estudios:**
+
+- Engeroff T et al. (2023). After Dinner Rest a While, After Supper Walk a Mile? A Systematic Review with Meta-analysis on the Acute Postprandial Glycemic Response to Exercise Before and After Meal Ingestion in Healthy Subjects and Patients with Impaired Glucose Tolerance. *Sports Med* 53:849. [Engeroff 2023](https://doi.org/10.1007/s40279-022-01808-7)
+- Lee D et al. (2022). Important Food Sources of Fructose-Containing Sugars and Non-Alcoholic Fatty Liver Disease: A Systematic Review and Meta-Analysis of Controlled Trials. *Nutrients* 14. [Lee 2022](https://doi.org/10.3390/nu14142846)
+- Reynolds A et al. (2019). Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. *Lancet* 393:434. [Reynolds 2019](https://doi.org/10.1016/S0140-6736%2818%2931809-9)
+- Saldarriaga-Callejas LM et al. (2026). Nutrient intake order on metabolic outcomes in type 2 diabetes: a systematic review and meta-analysis. *Acta Diabetol* 63:399. [Saldarriaga-Callejas 2026](https://doi.org/10.1007/s00592-025-02586-0)
+- Shishehbor F et al. (2017). Vinegar consumption can attenuate postprandial glucose and insulin responses; a systematic review and meta-analysis of clinical trials. *Diabetes Res Clin Pract* 127:1. [Shishehbor 2017](https://doi.org/10.1016/j.diabres.2017.01.021)
+
+**Estudios individuales y contexto:**
+
+- Jang C et al. (2018). The Small Intestine Converts Dietary Fructose into Glucose and Organic Acids. *Cell Metab* 27:351. [Jang 2018](https://doi.org/10.1016/j.cmet.2017.12.016)
+- Stanhope KL et al. (2009). Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity in overweight/obese humans. *J Clin Invest* 119:1322. [Stanhope 2009](https://doi.org/10.1172/JCI37385)
