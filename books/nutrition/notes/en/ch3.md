@@ -8,7 +8,6 @@
 
 **Words in this note:**
 - **NOVA**: a system that sorts foods by how processed they are
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **UPF**: ultra-processed food
 - **RBD**: REM sleep behavior disorder, acting out dreams in sleep
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier

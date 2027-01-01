@@ -2,21 +2,15 @@
 
 *Aplica a la tiroides el esquema de los tres niveles (terciario, secundario, primario), y explica cómo se fabrica la hormona con la ayuda de la enzima TPO, cómo la T4 se convierte en T3 y en qué se diferencian la enfermedad de Graves y la de Hashimoto.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology" (Esenciales de Endocrinología), Clase 3 (transcripción). Es la primera clase dedicada a una sola glándula; aplica directamente a la tiroides el esquema de los tres niveles del Cap. 2 y la clasificación de hormonas del Cap. 1.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Essentials of Endocrinology" (Esenciales de Endocrinología), Clase 3. Es la primera clase dedicada a una sola glándula; aplica directamente a la tiroides el esquema de los tres niveles del Cap. 2 y la clasificación de hormonas del Cap. 1.*
 
 **En resumen:** esta clase explica la tiroides, la glándula del cuello cuya hormona llega a todas las células y marca qué tan rápido trabajan. La tiroides necesita yodo de la comida para fabricar su hormona. Fabrica sobre todo T4, que los tejidos convierten en T3, la forma activa. Con la TSH y la hormona de tiroides se puede saber si la glándula va acelerada o lenta, y dónde está la falla. También explica Graves, Hashimoto y el bocio. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **TPO**: tiroperoxidasa, una enzima que la tiroides usa para fabricar su hormona
 - **TSH**: hormona estimulante de la tiroides, la señal del cerebro a la tiroides
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **TRH**: hormona liberadora de tirotropina, la señal del cerebro que pone en marcha la TSH
-- **ACTH**: hormona adrenocorticotrópica, la señal del cerebro a las suprarrenales para producir cortisol
-- **CRH**: hormona liberadora de corticotropina, la primera señal de estrés del cerebro
-- **LH**: hormona luteinizante, señal del cerebro para que testículos u ovarios produzcan hormonas sexuales
-- **HPG**: eje hipotálamo-hipófisis-gónadas, el sistema que controla las hormonas sexuales
 
 ## Por qué importa
 La hormona de la tiroides marca qué tan rápido trabaja cada célula del cuerpo y es indispensable para que se forme el cerebro del bebé; entenderla ayuda a leer cualquier análisis de tiroides.

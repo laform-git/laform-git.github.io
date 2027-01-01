@@ -2,7 +2,7 @@
 # Bikman — Basics of Biology, Ch.3: Biomolecules as Building Blocks
 *The four organic molecules every cell is built from (carbohydrates, lipids, proteins, nucleic acids), how a protein folds into a working machine, and how enzymes make the cell's hundreds of thousands of reactions possible, with glucokinase as the worked example.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 3 (transcript). Third chapter of a six-lecture foundations course; follows Ch.1 (The Cell) and Ch.2 (Crossing the Cell Wall). Separate course from the "Why We Get Sick" and "Essentials of Endocrinology" series by the same lecturer, but it supplies the molecular vocabulary both rely on.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 3. Third chapter of a six-lecture foundations course; follows Ch.1 (The Cell) and Ch.2 (Crossing the Cell Wall). Separate course from the "Why We Get Sick" and "Essentials of Endocrinology" series by the same lecturer, but it supplies the molecular vocabulary both rely on.*
 
 **In brief:** the body is built from four kinds of molecules: carbohydrates (sugars and starches), lipids (fats), proteins, and nucleic acids (DNA and RNA). This lecture shows what each one is made of and what it does. It also introduces enzymes, the proteins that make chemical reactions in the body happen fast enough to keep us alive.
 
@@ -15,9 +15,6 @@
 - **GLUT5**: the gut's transporter for fructose
 - **FDA**: U.S. Food and Drug Administration
 - **ATPase**: an enzyme that uses ATP for energy
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
 Every later topic in this course (how genes make proteins, how cells divide, how cells get energy) and in the other Bikman series is built from these four families of molecules and from enzymes. Once you can sort any molecule into carbohydrate, lipid, protein or nucleic acid, and you know that enzymes (whose names end in -ase) are what actually do the work, words like triglyceride, peptide hormone, glycolysis or mRNA stop being jargon and start making sense. It also explains some everyday facts: why insulin and most GLP-1 drugs (the popular weight-loss injections) have to be injected, why sugar and starch must be "snipped" into pieces before the gut can absorb them, and why cholesterol is more than a number on a blood test.

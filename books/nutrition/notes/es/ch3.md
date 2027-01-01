@@ -7,7 +7,6 @@
 
 **Términos de esta nota:**
 - **NOVA**: un sistema que clasifica los alimentos según su grado de procesamiento
-- **RBD** (en inglés): aceite refinado, blanqueado y desodorizado
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol «malo»
 
 ## Por qué importa

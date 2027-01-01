@@ -1,26 +1,21 @@
 
 # Bikman — Essentials of Endocrinology, Ch.2: The Axis of Control
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 2 (transcript). Builds directly on Ch.1's hormone classification.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 2. Builds directly on Ch.1's hormone classification.*
 
 **In brief:** a small area at the base of the brain (the hypothalamus) directs the system, giving orders to the pituitary gland just below it, which in turn gives orders to the thyroid, the adrenal glands and the sex glands. By checking whether the "order" hormone from the pituitary is high or low, doctors can tell where in this chain a problem starts. The back part of the pituitary works differently and releases two hormones of its own, one of which controls how much water the kidneys keep.
 
 **Words in this note:**
 - **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
 - **FSH**: follicle-stimulating hormone, a brain hormone that drives sperm and egg development
-- **TRT**: testosterone replacement therapy
 - **AVP**: arginine vasopressin, the same hormone as ADH
 - **GnRH**: gonadotropin-releasing hormone, the brain's signal that starts LH and FSH
 - **TRH**: thyrotropin-releasing hormone, the brain's signal that starts TSH
 - **CRH**: corticotropin-releasing hormone, the brain's first stress signal
 - **TSH**: thyroid-stimulating hormone, the brain's signal to the thyroid
 - **ACTH**: adrenocorticotropic hormone, the brain's signal to the adrenal glands to make cortisol
-- **HPG**: the hypothalamus-pituitary-gonad axis, the system that controls sex hormones
 - **ADH**: antidiuretic hormone, which makes the kidneys hold water
 - **GPCR**: a receptor on the cell surface that passes signals inside
-- **TG**: triglycerides, the main fat in the blood
-- **HDL**: high-density lipoprotein, the "good" cholesterol carrier
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 
 ## Why This Matters
 This chapter gives the reasoning doctors actually use to work out *where* in the chain a hormone problem starts: the gland itself, the pituitary, or the brain. Just as important, it explains why low LH and FSH (the pituitary's signals to the testes) in someone taking testosterone from outside the body (exogenous testosterone) are an expected response, not a sign of a separate pituitary problem.

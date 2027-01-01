@@ -9,7 +9,6 @@
 **Words in this note:**
 - **IGF-1**: insulin-like growth factor 1, the hormone growth hormone works through
 - **BDNF**: brain-derived neurotrophic factor, a protein that helps brain cells grow and connect
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
 This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "when to eat it." It gives you a way to decide rather than a rule. Timing is the 20% in an 80/20 split (the Pareto principle); the amount of protein is the big rock; and fasting is an optional tool with real trade-offs (muscle, social life, stress on the body).

@@ -2,16 +2,13 @@
 # Bikman — Fundamentals of Physiology, Ch.2: Nervous System Physiology
 *Maps the peripheral nervous system (afferent in, efferent out), how pain signals are amplified and silenced, and how the sympathetic and parasympathetic branches use different ganglia, receptors, and transmitters to run every organ except skeletal muscle.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 2 (transcript). Builds directly on Lecture 1 (cell physiology, including the action potential and synapse). Same lecturer as the Endocrinology and Why We Get Sick series; this is the first systems-level lecture of the course.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 2. Builds directly on Lecture 1 (cell physiology, including the action potential and synapse). Same lecturer as the Endocrinology and Why We Get Sick series; this is the first systems-level lecture of the course.*
 
 **In brief:** the nerves outside the brain carry messages in two directions: from the body up to the brain (what you feel) and from the brain out to the body (what you do). An automatic part of this system runs the heart, lungs, gut and fat without you thinking about it. It has two branches: one that revs the body up ("fight or flight") and one that calms it down ("rest and digest"). This lecture also explains how pain is turned up and turned down, and how stress signals tell fat cells to release stored fat.
 
 **Words in this note:**
 - **GABA**: the brain's main calming chemical messenger
 - **GABA-A**: the receptor for GABA that sleeping pills and alcohol act on
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **TRT**: testosterone replacement therapy
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
 This lecture moves from the single cell to the first organ system. It gives the wiring diagram that every later lecture in the course (muscle, heart and lungs, gut, hormones, fat) plugs into. Two ideas matter most going forward. First, the automatic (autonomic) nervous system runs everything except the muscles that move the skeleton, through two opposite but cooperating branches. Second, the same signal can be turned up or turned down at the junction between nerves (the synapse). That is why pain can be made worse by prostaglandins and eased by endorphins. Bikman also ends on fat tissue, the part closest to his metabolic focus: the "fight or flight" (sympathetic) signal is what tells fat cells to break down stored fat.

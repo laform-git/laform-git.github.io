@@ -6,7 +6,7 @@
 **En resumen:** antes de creer un titular sobre comida conviene preguntar si el estudio muestra una causa o solo una asociación, si el riesgo es relativo o absoluto y si otros hábitos podrían explicarlo. La carne roja es una fuente menor de grasa saturada en la dieta estadounidense; los postres y los platos mixtos aportan más. La comida es más que una lista de nutrientes, y tanto los alimentos animales como los vegetales aportan algo que al otro le falta. Las opiniones de Lugavere sobre el veganismo y los lácteos son suyas y aquí se contrastan.
 
 **Términos de esta nota:**
-- **Ensayo controlado aleatorizado**: el tipo de estudio más sólido para probar un tratamiento
+- **Ensayo aleatorizado**: estudio que reparte a las personas al azar entre dos opciones; el más sólido para probar un tratamiento
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol «malo»
 - **BDNF**: factor neurotrófico derivado del cerebro, una proteína que ayuda a las neuronas
 - **IMC**: índice de masa corporal, el peso en relación con la estatura

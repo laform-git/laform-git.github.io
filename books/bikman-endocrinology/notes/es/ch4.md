@@ -6,7 +6,6 @@
 **En resumen:** esta clase explica las glándulas suprarrenales, que están encima de los riñones. Cada una son en realidad dos glándulas: la capa de afuera hace hormonas de colesterol (una que guarda sal, el cortisol que sube el azúcar, y hormonas sexuales), y el centro hace adrenalina. El cortisol y la adrenalina suben el azúcar en la sangre, y por eso trabajan en contra de la insulina. También repasa las enfermedades de estas glándulas y aclara que la "fatiga suprarrenal" no está comprobada. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
-- **HPA**: eje hipotálamo-hipófisis-suprarrenal, el sistema del estrés
 - **ADH**: hormona antidiurética, que hace que los riñones retengan agua
 - **ACTH**: hormona adrenocorticotrópica, la señal del cerebro a las suprarrenales para producir cortisol
 - **MSH**: hormona estimulante de los melanocitos, que influye en el color de la piel y el apetito
@@ -14,16 +13,10 @@
 - **DHEA-S**: la forma almacenada de la DHEA que se mide en sangre
 - **StAR**: proteína que lleva el colesterol a la maquinaria hormonal de la célula
 - **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
-- **AVP**: arginina vasopresina, la misma hormona que la ADH
 - **CRH**: hormona liberadora de corticotropina, la primera señal de estrés del cerebro
 - **POMC**: proteína madre que el cerebro corta para obtener la ACTH y otras hormonas
 - **SHBG**: globulina fijadora de hormonas sexuales, una proteína que retiene las hormonas sexuales en la sangre
 - **GnRH**: hormona liberadora de gonadotropinas, la señal del cerebro que pone en marcha la LH y la FSH
-- **TRT**: terapia de reemplazo de testosterona
-- **TG**: triglicéridos, la grasa principal de la sangre
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **HPG**: eje hipotálamo-hipófisis-gónadas, el sistema que controla las hormonas sexuales
-- **AMP**: monofosfato de adenosina, señal de que a la célula le falta energía
 
 ## Por qué importa
 Las suprarrenales manejan la sal, el azúcar y la respuesta al estrés; entenderlas explica cómo el estrés que dura mucho termina en resistencia a la insulina.

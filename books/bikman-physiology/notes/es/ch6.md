@@ -1,7 +1,7 @@
 # Bikman — Fundamentos de Fisiología, Cap. 6: Fisiología endocrina
 *Los tipos de hormonas, la cadena de mando cerebro-hipófisis (hormona del crecimiento, tiroides, suprarrenales) y el páncreas — y al final, cómo la resistencia a la insulina se vuelve diabetes tipo 2.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 6 (transcripción). El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology" — esta es la versión corta, a nivel de fisiología, de las hormonas, usando las enfermedades como ejemplos para aprender.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 6. El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology" — esta es la versión corta, a nivel de fisiología, de las hormonas, usando las enfermedades como ejemplos para aprender.*
 
 **En resumen:** esta clase explica las hormonas, los mensajes químicos que un órgano le envía a otro por la sangre. Hay tres tipos, según de qué están hechas, y eso decide cómo viajan y cómo dan su mensaje. El cerebro manda una cadena de órdenes a la hipófisis y de ahí a la tiroides o las suprarrenales, y casi todo se frena solo cuando ya hay suficiente. Luego repasa enfermedades de cada glándula y termina con cómo la resistencia a la insulina se vuelve diabetes tipo 2. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
@@ -13,9 +13,6 @@
 - **OMS**: Organización Mundial de la Salud
 - **NHANES**: gran encuesta de salud y nutrición del gobierno de EE. UU.
 - **HOMA-IR**: puntaje calculado con el azúcar y la insulina en ayunas para estimar la resistencia a la insulina
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 
 ## Por qué importa
 Es la única lección del curso que no trata de un solo órgano. Trata de mensajes que viajan de un órgano a otro. Sus dos ideas que más sirven en otros temas son estas. (1) **el freno automático (retroalimentación negativa) permite predecir si una hormona va a subir o bajar**. (2) **de qué está hecha una hormona (proteína, aminoácido o colesterol) decide cómo viaja y cómo da su mensaje**. Además termina con la explicación corta más clara de cómo la resistencia a la insulina crece hasta volverse diabetes tipo 2.

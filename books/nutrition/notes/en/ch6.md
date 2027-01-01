@@ -7,7 +7,6 @@
 **In brief:** before believing a food headline, ask whether the study shows cause or only a link, whether the risk is relative or absolute, and whether other habits could explain it. Red meat is a small source of saturated fat in the American diet; desserts and mixed dishes are bigger ones. Food is more than a list of nutrients, and both animal and plant foods bring things the other lacks. Lugavere's views on veganism and dairy are his own and are checked against the evidence below.
 
 **Words in this note:**
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **WHO**: World Health Organization
 - **RCT**: randomized controlled trial, the strongest kind of study for testing a treatment
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier

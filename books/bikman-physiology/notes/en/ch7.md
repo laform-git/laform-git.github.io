@@ -2,7 +2,7 @@
 # Bikman — Fundamentals of Physiology, Ch.7: Adipose Physiology
 *Frames fat as a regulated, hormone-secreting organ: how fat cells grow (hyperplasia vs. hypertrophy), why insulin is the signal that tells them to grow, and why fat-cell size, not total fat mass, drives metabolic risk.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 7 (transcript). The capstone of the course's organ-system tour, which Bikman deliberately gives its own chapter because physiology textbooks rarely do. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series; this lecture is where his fat-cell research specialty shows up most directly.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 7. The capstone of the course's organ-system tour, which Bikman deliberately gives its own chapter because physiology textbooks rarely do. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series; this lecture is where his fat-cell research specialty shows up most directly.*
 
 **In brief:** body fat is not just stored energy; it is a living organ that sends out hormones. After the teenage years most people keep the same number of fat cells for life, so adults gain fat mainly by making each fat cell bigger. Bikman argues that fat cells only grow when two things are present, extra energy and a high insulin signal, and that the harm comes when individual fat cells get too big, not simply from how much fat a person carries. Several of these claims are debated, and the evidence checks below say where.
 
@@ -10,8 +10,6 @@
 - **ATP**: adenosine triphosphate, the cell's energy currency
 - **LPL**: lipoprotein lipase, the enzyme that unloads fat from the blood into tissues
 - **BMI**: body mass index, weight compared with height
-- **TRT**: testosterone replacement therapy
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
 This is the lecture that explains *why* fat grows, not just *that* it grows. Bikman's central claim is that fat gain needs two things, energy and an insulin signal, and that the metabolic damage of extra fat comes from how big each fat cell gets rather than how much fat the body carries in total. It ties together the whole "Why We Get Sick" series (insulin as a growth signal, inflammation as a cause of insulin resistance) and sets up the "Functions of Fat" chapter of the Endocrinology course.

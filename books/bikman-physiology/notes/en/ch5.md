@@ -2,7 +2,7 @@
 # Bikman — Fundamentals of Physiology, Ch.5: Gastrointestinal Physiology
 *A mouth-to-anus tour of the GI tract (plus liver and pancreas) through four recurring themes — motility, secretion, digestion, absorption — ending with how gut hormones (GLP-1) explain gastric bypass and weight-loss drugs.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 5 (transcript). Follows Cardiopulmonary Physiology (Ch.4); the pancreas and glucagon are explicitly handed off to the Endocrine lecture (Ch.6).*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 5. Follows Cardiopulmonary Physiology (Ch.4); the pancreas and glucagon are explicitly handed off to the Endocrine lecture (Ch.6).*
 
 **In brief:** the gut is a long tube that moves food along, adds juices, breaks food into tiny pieces, and lets those pieces into the body. Most of that work happens in the small intestine, with help from the pancreas and the liver. Each type of food takes a different road in: sugar and protein go into the blood and straight to the liver, while most fat takes a side road through the lymph. This lecture also explains why gastric bypass surgery and the new weight-loss drugs affect diabetes and digestion.
 
@@ -14,8 +14,6 @@
 - **GLUT5**: the gut's transporter for fructose
 - **SGLT2**: a pump in the kidney that takes sugar back into the blood; also a class of diabetes drugs that block it
 - **FDA**: U.S. Food and Drug Administration
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 
 ## Why This Matters
 This is the "how does food actually become fuel" lecture. Each of the three main food types (macronutrients) takes a different route into the body. Carbohydrates and protein go straight into the blood. Long-chain fat (most dietary fat) takes a detour through the lymph, the body's second drainage system. Short- and medium-chain fats go straight to the liver. That routing is the groundwork for later topics: insulin and glucagon (Ch.6), fat tissue (Ch.7), ketones, and the gut-hormone drugs now in the news. It also explains why digesting fat, bile and protein are linked, which goes against a lot of low-fat folk wisdom.

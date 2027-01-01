@@ -1,7 +1,7 @@
 # Bikman — Fundamentos de Fisiología, Cap. 7: Fisiología del tejido adiposo
 *Ve la grasa del cuerpo como un órgano controlado que libera hormonas: cómo crecen las células de grasa (más células contra células más grandes), por qué la insulina es la orden que les dice que crezcan, y por qué el tamaño de cada célula de grasa, no el total de grasa, es lo que sube el riesgo para la salud.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 7 (transcripción). El cierre del recorrido del curso por los órganos, al que Bikman a propósito le da su propio capítulo porque los libros de fisiología casi nunca lo hacen. El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology"; en esta lección es donde más se nota que la célula de grasa es lo que él investiga.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 7. El cierre del recorrido del curso por los órganos, al que Bikman a propósito le da su propio capítulo porque los libros de fisiología casi nunca lo hacen. El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology"; en esta lección es donde más se nota que la célula de grasa es lo que él investiga.*
 
 **En resumen:** esta clase explica la grasa del cuerpo. De adultos casi nunca hacemos células de grasa nuevas; las que tenemos se hacen más grandes. Hay grasa parda, que hace calor, y grasa blanca, que guarda energía debajo de la piel o alrededor de los órganos. Cuando una célula de grasa se hace demasiado grande, se queda sin oxígeno, causa inflamación y deja de hacerle caso a la insulina. Bikman dice que para que la grasa crezca hace falta energía de sobra y también insulina alta; esto último se discute. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
@@ -9,8 +9,6 @@
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **LPL**: lipoproteína lipasa, la enzima que descarga la grasa de la sangre en los tejidos
 - **IMC**: índice de masa corporal, el peso comparado con la estatura
-- **TRT**: terapia de reemplazo de testosterona
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta es la lección que explica *por qué* crece la grasa, no solo *que* crece. La idea central de Bikman es que para subir de grasa hacen falta dos cosas: energía y una orden de la insulina. También dice que el daño de tener grasa de más viene de qué tan grande se hace cada célula de grasa más que de cuánta grasa tiene el cuerpo en total. Junta todo lo de la serie "Why We Get Sick" (la insulina como orden de crecer, la inflamación como causa de la resistencia a la insulina). Y prepara el capítulo "Funciones de la grasa" del curso de Endocrinología.

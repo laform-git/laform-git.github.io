@@ -7,11 +7,9 @@
 **In brief:** this first lecture sets up the basic words of nutrition. Food runs from whole (an apple) to heavily factory-made (apple gummies), and most of what people eat today is at the factory end. Of the three main nutrients, protein and some fats are essential (the body cannot do without them), while carbohydrate is useful but not essential. Saturated fat is not one single thing, plant proteins are not "incomplete," and the evidence for each claim is marked below.
 
 **Words in this note:**
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **UPF**: ultra-processed food
 - **WHO**: World Health Organization
 - **FDA**: U.S. Food and Drug Administration
-- **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
 
 ## Why This Matters
 This lecture gives the basic words for the whole eight-part nutrition course. Lugavere sets the way of looking at things he uses everywhere after it. Nutrition is made to measure, not one-size-fits-all. Whole foods come packed by nature with protective partners (antioxidants, which protect cells from damage; fiber; and a food matrix, meaning the natural structure of the food). And processing is a sliding scale, not a yes-or-no.

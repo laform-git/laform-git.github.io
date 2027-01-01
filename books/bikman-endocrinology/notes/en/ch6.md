@@ -7,7 +7,6 @@
 **In brief:** this lecture follows the hormones of reproduction through a woman's life: the monthly cycle, pregnancy, childbirth, breastfeeding and menopause, plus the much simpler male system. Bikman's main argument is that body fat and insulin shape these hormones a great deal. Extra fat turns testosterone into estrogen, and high insulin is, in his view, behind the hormone pattern of PCOS (polycystic ovary syndrome). Several of his specific claims are debated, and the evidence checks below say where.
 
 **Words in this note:**
-- **TRT**: testosterone replacement therapy
 - **PCOS**: polycystic ovary syndrome, a hormone condition in women
 - **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
 - **SHBG**: sex hormone binding globulin, a protein that holds sex hormones in the blood
@@ -17,8 +16,6 @@
 - **GPCR**: a receptor on the cell surface that passes signals inside
 - **LPL**: lipoprotein lipase, the enzyme that unloads fat from the blood into tissues
 - **AMH**: anti-Müllerian hormone, which reflects egg supply in women
-- **TG**: triglycerides, the main fat in the blood
-- **HDL**: high-density lipoprotein, the "good" cholesterol carrier
 
 ## Why This Matters
 This chapter gives Bikman's full explanation of how PCOS works (insulin blocking aromatase, the enzyme that turns testosterone into estradiol), with a cited low-carb study, and his argument about why "low testosterone" in the average man is often a body-fat problem.

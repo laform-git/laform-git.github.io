@@ -9,8 +9,6 @@
 **Words in this note:**
 - **HPG**: the hypothalamus-pituitary-gonad axis, the system that controls sex hormones
 - **DHT**: dihydrotestosterone, a stronger form of testosterone
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
 - **GnRH**: gonadotropin-releasing hormone, the brain's signal that starts LH and FSH
 - **GH**: growth hormone
@@ -21,7 +19,6 @@
 - **StAR**: a protein that carries cholesterol into the cell's hormone-producing machinery
 - **IGF-1**: insulin-like growth factor 1, the hormone growth hormone works through
 - **LPL**: lipoprotein lipase, the enzyme that unloads fat from the blood into tissues
-- **GPCR**: a receptor on the cell surface that passes signals inside
 
 ## Why This Matters
 This chapter gives the actual cell-level mechanism behind testosterone production (Leydig cells in the testes responding to LH, a pituitary hormone), what happens to testosterone after it is made (it can be turned into DHT or estradiol), and a specific, cited study on how dietary fat directly affects testosterone levels.

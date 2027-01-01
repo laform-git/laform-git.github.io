@@ -1,24 +1,18 @@
 
 # Bikman — Essentials of Endocrinology, Ch.1: The Science of Signaling
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 1 (transcript). Same lecturer as the "Why We Get Sick" series (six chapters, Metabolic Science folder) but this is a separate, distinct course — foundational hormone biology rather than insulin resistance specifically. New series, new note thread.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 1. Same lecturer as the "Why We Get Sick" series (six chapters, Metabolic Science folder) but this is a separate, distinct course — foundational hormone biology rather than insulin resistance specifically. New series, new note thread.*
 
 **In brief:** hormones are chemical messages that cells send to other cells. Today scientists know that almost every tissue sends them, not just a few glands. This lecture sorts hormones into three types (built from protein pieces, from single amino acids, or from cholesterol), explains how each one travels in the blood and delivers its message, and shows why a lab test should often look at the "free" hormone, not just the total.
 
 **Words in this note:**
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **TRT**: testosterone replacement therapy
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
 - **HDL**: high-density lipoprotein, the "good" cholesterol carrier
 - **StAR**: a protein that carries cholesterol into the cell's hormone-producing machinery
-- **IRS-1**: insulin receptor substrate 1, the first relay in insulin's signal inside the cell
-- **PI3K**: an enzyme that passes insulin's signal along inside the cell
 - **AMP**: adenosine monophosphate, a sign the cell is low on energy
 - **GPCR**: a receptor on the cell surface that passes signals inside
 - **DNA**: the genetic code inside each cell
 - **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
-- **SHBG**: sex hormone binding globulin, a protein that holds sex hormones in the blood
 - **ACTH**: adrenocorticotropic hormone, the brain's signal to the adrenal glands to make cortisol
 
 ## Why This Matters

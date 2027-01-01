@@ -2,7 +2,7 @@
 
 *Explica cómo las moléculas y el agua atraviesan la membrana celular — difusión, ósmosis, tonicidad, canales, transportadores (SGLT y GLUT) y transporte en vesículas —, o sea, lo que hay detrás de cómo funciona la insulina, de las medicinas que bloquean el SGLT2 y de cómo entra el LDL.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 2 (transcripción, unas 9,400 palabras). El mismo profesor de las series "Why We Get Sick" y "Essentials of Endocrinology". Sigue directo del Cap. 1 (la célula y su membrana); el siguiente capítulo es "Del ADN a la proteína" (el Dogma Central).*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 2. El mismo profesor de las series "Why We Get Sick" y "Essentials of Endocrinology". Sigue directo del Cap. 1 (la célula y su membrana); el siguiente capítulo es "Del ADN a la proteína" (el Dogma Central).*
 
 **En resumen:** esta clase explica cómo entran y salen cosas de una célula. Lo disuelto se mueve solo de donde hay más a donde hay menos (difusión), y el agua va hacia donde hay más cosas disueltas (ósmosis). Para todo lo demás, la célula usa transportadores en su membrana y vesículas que meten o sacan cosas. Con esas pocas reglas se entiende por qué unas medicinas para la diabetes hacen orinar mucho, por qué tomar demasiada agua puede matar y por qué el músculo y la grasa necesitan insulina para tomar azúcar.
 
@@ -13,12 +13,8 @@
 - **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **GLUT5**: el transportador intestinal de la fructosa
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **TRT**: terapia de reemplazo de testosterona
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **ADN**: el código genético dentro de cada célula
-- **ARN**: una copia de trabajo del código genético
 
 ## Por qué importa
 Esta clase es el manual de plomería. Explica por qué el azúcar entra al hígado sin insulina pero necesita insulina en el músculo y la grasa, por qué las medicinas para la diabetes que bloquean el SGLT2 (un transportador del riñón que regresa el azúcar a la sangre) hacen orinar mucho y causan infecciones, por qué tomar demasiada agua sola puede matar, y cómo entra de verdad el LDL (la partícula que lleva el colesterol LDL ("malo")) en una célula.

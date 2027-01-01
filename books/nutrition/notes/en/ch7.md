@@ -14,7 +14,6 @@
 - **RCT**: randomized controlled trial, the strongest kind of study for testing a treatment
 - **FDA**: U.S. Food and Drug Administration
 - **APOE4**: a gene variant that raises Alzheimer's risk
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **BMI**: body mass index, weight compared with height
 
 ## Why This Matters

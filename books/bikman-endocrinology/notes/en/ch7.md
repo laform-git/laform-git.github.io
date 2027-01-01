@@ -12,9 +12,6 @@
 - **GLUT2**: a two-way glucose transporter in the liver, gut and pancreas
 - **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **GLP-1**: a gut hormone that lowers appetite and blood sugar; also a class of drugs (such as semaglutide)
-- **HbA1c**: a blood test showing average blood sugar over about three months
-- **GPCR**: a receptor on the cell surface that passes signals inside
-- **AMP**: adenosine monophosphate, a sign the cell is low on energy
 
 ## Why This Matters
 The most practically important new material here is **MODY** (maturity-onset diabetes of the young). It is a genetic form of diabetes that looks like type 1 but is often misdiagnosed, and it can often be treated with a single pill or a low-carb diet rather than lifelong insulin. It is worth knowing about if "type 1" diabetes shows up across several generations of a family, which should not happen with true type 1, since that is an autoimmune disease, not one passed down in a dominant pattern.

@@ -2,7 +2,7 @@
 # Bikman — Basics of Biology, Ch.1: The Cell — Life's Basic Unit
 *Defines what "alive" means, lays out cell theory and the prokaryote/eukaryote split, tours the organelles, and explains why the phospholipid-and-cholesterol membrane is what lets a cell function.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 1 (transcript). Same lecturer as the "Essentials of Endocrinology" and "Why We Get Sick" series; this is the ground-floor course that the others build on. New series, new note thread (six chapters: cell, membrane transport, biomolecules, central dogma, cell cycle, metabolism).*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 1. Same lecturer as the "Essentials of Endocrinology" and "Why We Get Sick" series; this is the ground-floor course that the others build on. New series, new note thread (six chapters: cell, membrane transport, biomolecules, central dogma, cell cycle, metabolism).*
 
 **In brief:** every living thing is made of cells, the tiny units of life. This lecture explains how biologists decide what counts as alive, the two big families of cells, the small working parts inside a cell, and the thin skin around each cell (the membrane). That skin decides what gets in and what stays out, and cholesterol is one of its key building materials.
 
@@ -12,8 +12,6 @@
 - **RNA**: a working copy of genetic code
 - **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 
 ## Why This Matters
 This lecture gives the basic words that everything else Bikman teaches is built on: what a cell is, what its parts do, and why its outer skin is a filter rather than a solid wall. It is background knowledge, not personal advice.

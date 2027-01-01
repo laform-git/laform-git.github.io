@@ -2,7 +2,7 @@
 
 *Explica qué quiere decir estar "vivo", presenta la teoría de la célula y la diferencia entre células sin núcleo (procariotas) y con núcleo (eucariotas), recorre las partes de la célula (organelos) y explica por qué su membrana de lípidos (fosfolípidos) y colesterol es lo que le permite funcionar.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 1 (transcripción). Es el mismo profesor de las series "Essentials of Endocrinology" y "Why We Get Sick"; este es el curso básico en el que se apoyan los demás. Serie nueva, notas nuevas (seis capítulos: la célula, cómo entran y salen cosas de la célula, las moléculas de la vida, del ADN a la proteína, cómo se dividen las células, cómo sacan energía).*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 1. Es el mismo profesor de las series "Essentials of Endocrinology" y "Why We Get Sick"; este es el curso básico en el que se apoyan los demás. Serie nueva, notas nuevas (seis capítulos: la célula, cómo entran y salen cosas de la célula, las moléculas de la vida, del ADN a la proteína, cómo se dividen las células, cómo sacan energía).*
 
 **En resumen:** esta primera clase explica qué quiere decir estar vivo y cómo es una célula por dentro. Todo ser vivo está hecho de células. Cada célula tiene partes con trabajos distintos, con funciones distintas, y una membrana de lípidos que escoge qué entra y qué sale. El colesterol es una pieza necesaria de esa membrana. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
@@ -12,8 +12,6 @@
 - **ARN**: una copia de trabajo del código genético
 - **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol LDL ("malo")
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 
 ## Por qué importa
 Esta clase da las palabras básicas sobre las que se apoya todo lo que enseña Bikman: qué es una célula, qué hacen sus partes y por qué su membrana es una barrera selectiva y no una pared cerrada. Es una clase de bases más que de cosas para aplicar en la vida diaria.

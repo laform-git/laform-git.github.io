@@ -2,7 +2,7 @@
 
 *Las cuatro familias de moléculas con las que se arma toda célula (carbohidratos, grasas o lípidos, proteínas, ácidos nucleicos), cómo una proteína se dobla hasta volverse una máquina que funciona y cómo las enzimas hacen posibles los cientos de miles de reacciones de la célula, con la glucocinasa como ejemplo práctico.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 3 (transcripción). Tercer capítulo de un curso básico de seis clases; sigue del Cap. 1 (La célula) y el Cap. 2 (Atravesar la pared celular). Es un curso distinto de las series "Why We Get Sick" y "Essentials of Endocrinology" del mismo profesor, pero da las palabras de química en las que se apoyan las dos.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology", Clase 3. Tercer capítulo de un curso básico de seis clases; sigue del Cap. 1 (La célula) y el Cap. 2 (Atravesar la pared celular). Es un curso distinto de las series "Why We Get Sick" y "Essentials of Endocrinology" del mismo profesor, pero da las palabras de química en las que se apoyan las dos.*
 
 **En resumen:** todo ser vivo está hecho de cuatro familias de moléculas: carbohidratos (azúcares y almidones), grasas, proteínas y ácidos nucleicos (el ADN y el ARN). Todas tienen carbono. Las enzimas son proteínas que hacen el trabajo de la célula, y su nombre casi siempre termina en "-asa". Con estas ideas se entiende por qué la insulina se tiene que inyectar, por qué el azúcar y el almidón se tienen que "cortar" antes de absorberse y por qué el colesterol es la base de muchas hormonas.
 
@@ -15,9 +15,6 @@
 - **GLUT5**: el transportador intestinal de la fructosa
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
 - **ATPasa**: enzima que usa ATP como energía
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Todo lo que viene en este curso (del ADN a la proteína, cómo se dividen las células, el metabolismo) y en las otras series de Bikman sale de estas cuatro familias de moléculas y de las enzimas. En cuanto sepas acomodar cualquier molécula como carbohidrato, grasa, proteína o ácido nucleico, y sepas que las enzimas (cuyo nombre siempre termina en -asa) son las que de verdad hacen el trabajo, muchas palabras raras se vuelven fáciles. Por ejemplo: triglicérido, hormona peptídica, glucólisis (la forma en que la célula quema azúcar) o ARNm. También explica cosas prácticas de todos los días: por qué la insulina y la mayoría de las medicinas GLP-1 se tienen que inyectar, por qué el azúcar y el almidón se tienen que "cortar" antes de absorberse, y por qué el colesterol es más que un número en los análisis de grasas en la sangre.

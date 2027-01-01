@@ -2,7 +2,7 @@
 # Bikman — Fundamentals of Physiology, Ch.6: Endocrine Physiology
 *Hormone classes, the hypothalamic-pituitary axis (growth hormone, thyroid, adrenal), and the pancreas — ending on how insulin resistance becomes type 2 diabetes.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 6 (transcript). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series — this is the compact, physiology-level version of the endocrine system, with disorders as the teaching device.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 6. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series — this is the compact, physiology-level version of the endocrine system, with disorders as the teaching device.*
 
 **In brief:** hormones are chemical messages that one part of the body sends through the blood to another part. Most of them work like a thermostat: when there is enough, the body turns production down. This lecture explains the main types of hormone, the control center in the brain, and what goes wrong with growth hormone, the thyroid, the adrenal glands and the pancreas. It ends with how insulin resistance slowly turns into type 2 diabetes, often years before blood sugar looks abnormal.
 
@@ -13,9 +13,6 @@
 - **WHO**: World Health Organization
 - **NHANES**: a large U.S. government health and nutrition survey
 - **HOMA-IR**: a score calculated from fasting sugar and fasting insulin to estimate insulin resistance
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **ACTH**: adrenocorticotropic hormone, the brain's signal to the adrenal glands to make cortisol
 
 ## Why This Matters

@@ -2,7 +2,7 @@
 # Bikman — Fundamentals of Physiology, Ch.1: Cells in Balance
 *Foundation lecture: homeostasis and feedback, how molecules cross the cell membrane, and how ions create the electrical signals that run the nervous system.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 1 (transcript). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series, but a separate course — whole-body function built up from the cell. New series, new note thread.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 1. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series, but a separate course — whole-body function built up from the cell. New series, new note thread.*
 
 **In brief:** the body is always correcting itself to stay within safe limits, like a thermostat keeping a room warm. Cells also keep different amounts of salts inside and outside, and they spend energy to keep it that way. When those salts rush in and out, they create the tiny electrical signals that run nerves, muscles and the heart. This lecture teaches those three ideas, which the rest of the course builds on.
 
@@ -12,9 +12,6 @@
 - **AHA**: American Heart Association
 - **ATPase**: an enzyme that uses ATP for energy
 - **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
 This lecture gives the basic words for the whole physiology course. The nervous system, muscle, heart and lungs, gut, hormones and fat all reuse the three ideas introduced here: feedback loops that bring the body back to a set point, differences in concentration (gradients) that need ATP, the cell's energy molecule, to keep up, and electrical signals made of moving ions (charged salts).

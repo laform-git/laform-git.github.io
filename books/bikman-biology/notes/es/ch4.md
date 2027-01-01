@@ -2,7 +2,7 @@
 
 *Cómo pasa la información de los genes del ADN al ARN y a la proteína: copiar el ADN (replicación), hacer la copia de trabajo en ARN (transcripción, con recorte), fabricar la proteína (traducción) y doblarla después, más una sesión de preguntas sobre la oxidación de los aceites de semillas, los intrones y la epigenética.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 4 (transcripción). Cuarto de seis capítulos de un curso básico sobre la célula; se apoya en lo visto de las moléculas de la vida (Cap. 3) y las enzimas, y prepara el tema de cómo se dividen las células (Cap. 5).*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 4. Cuarto de seis capítulos de un curso básico sobre la célula; se apoya en lo visto de las moléculas de la vida (Cap. 3) y las enzimas, y prepara el tema de cómo se dividen las células (Cap. 5).*
 
 **En resumen:** esta clase cuenta cómo los genes se convierten en el cuerpo. Primero la célula copia su ADN antes de dividirse. Luego hace una copia de trabajo de un gen (el ARN mensajero), le recorta los fragmentos que no sirven y la envía fuera del núcleo. Ahí, una pequeña máquina (el ribosoma) la lee de tres en tres letras y arma la proteína, que después se dobla para poder trabajar. Al final, Bikman da su opinión sobre los aceites de semillas y explica la epigenética: marcas sobre los genes que cambian cómo se usan sin cambiar el ADN.
 
@@ -10,15 +10,12 @@
 - **ADN**: el código genético dentro de cada célula
 - **ARN**: una copia de trabajo del código genético
 - **ARNm**: ARN mensajero, la copia de un gen que la célula lee para fabricar una proteína
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **TRT**: terapia de reemplazo de testosterona
 
 ## Por qué importa
 En esta clase las piezas de antes (ácidos nucleicos, enzimas, partes de la célula, vesículas) se juntan en una sola historia: **los genes deciden cómo es el cuerpo porque el ADN se convierte en ARN, y el ARN se convierte en las proteínas que de verdad hacen el trabajo.** Son palabras básicas más que algo que puedas usar directamente; la sesión de preguntas del final es donde el tema se conecta con la comida y la salud a largo plazo.
 
 ## El dogma central — La idea general
-- **Qué es:** el camino de la información de los genes: **ADN → ARN (transcripción) → proteína (traducción)**. En palabras sencillas: cómo nuestros genes deciden cómo es nuestro cuerpo. ✅
+- **Qué es:** el camino de la información de los genes: **ADN → ARN → proteína (traducción)**. En palabras sencillas: cómo nuestros genes deciden cómo es nuestro cuerpo. ✅
 - **De dónde viene:** lo propuso **Francis Crick (Reino Unido) en 1958**, el mismo científico que descubrió, junto con James Watson, la forma del ADN (Crick 1958). ✅
 - **Por qué la proteína es el final:** estamos hechos de células, pero lo que *hace* cada célula lo deciden las proteínas que fabrica. La estatura, el tamaño y la forma del cuerpo, y el color de la piel, el pelo y los ojos dependen de las proteínas que se fabrican. Bikman dice que el ambiente influye "muy poco" en esto. 🟡 Revisión de la evidencia: los genes explican buena parte de la diferencia de estatura entre personas, pero el ambiente no es poca cosa: durante el siglo XX, la estatura promedio de los adultos subió unos 20 cm en las mujeres de Corea del Sur y 16.5 cm en los hombres de Irán, sobre todo por comer mejor y tener mejor salud (NCD-RisC 2016).
 - **Genotipo y fenotipo:** el genotipo es el plano de una casa; el fenotipo es la casa ya construida. En biología: el código de los genes = el plano, la proteína = la construcción. ✅
@@ -47,7 +44,7 @@ En esta clase las piezas de antes (ácidos nucleicos, enzimas, partes de la cél
 - **Regla de dirección de la polimerasa:** lee el molde de **3' a 5'** y, por eso, arma la cadena nueva de **5' a 3'**. ✅
 - **Cadena adelantada:** la cadena molde cuyo extremo 3' da hacia la abertura, así que la polimerasa puede avanzar **sin parar y de corrido** mientras la helicasa sigue abriendo. ✅
 - **Cadena atrasada:** la del otro lado. La polimerasa solo puede trabajar en una dirección, pero la hélice se sigue abriendo hacia el lado contrario, así que se une una y otra vez, avanza hasta toparse con el fragmento anterior y luego **brinca hacia adelante**. Así se forman fragmentos cortos, llamados **fragmentos de Okazaki**, que después une la **ligasa**. ✅
-- 🟡 Lo que explica Bikman en voz sobre de qué extremo "arranca" la polimerasa en cada cadena es difícil de seguir en la transcripción (lo estaba haciendo con los brazos). Lo que sí queda claro es la regla (arma de 5' a 3'), el resultado (de corrido contra en fragmentos) y la lista de enzimas.
+- 🟡 Lo que explica Bikman en voz sobre de qué extremo "arranca" la polimerasa en cada cadena es difícil de seguir en la clase (lo estaba haciendo con los brazos). Lo que sí queda claro es la regla (arma de 5' a 3'), el resultado (de corrido contra en fragmentos) y la lista de enzimas.
 
 **Tres formas de no equivocarse** ✅
 1. **Puentes de hidrógeno:** las parejas correctas (A-T, G-C) se unen más fuerte y forman una espiral más apretada; una pareja equivocada se une débil, deforma la hélice y se detecta y se corrige.

@@ -2,18 +2,15 @@
 # Bikman — Fundamentals of Physiology, Ch.4: Cardiopulmonary Physiology
 *Why the heart and lungs are one system: a self-starting pump, a two-circuit loop, the pressure physics of breathing, and how blood hands off oxygen and CO₂ where it is needed.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 4 (transcript). Same lecturer and same course thread as Ch.1 to Ch.3; this lecture builds on the ion/calcium and skeletal-muscle machinery from earlier chapters and hands off to the endocrine lecture next.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 4. Same lecturer and same course thread as Ch.1 to Ch.3; this lecture builds on the ion/calcium and skeletal-muscle machinery from earlier chapters and hands off to the endocrine lecture next.*
 
 **In brief:** the heart is a pump with two sides: the right side sends blood to the lungs to pick up oxygen, and the left side sends that fresh blood to the whole body. The lungs work like bellows, pulling air in by changing pressure, and the blood carries oxygen out and carbon dioxide back. This lecture explains heart sounds, blood pressure numbers, what makes us breathe faster, and how a breathing test (spirometry) tells two kinds of lung problems apart.
 
 **Words in this note:**
 - **SERCA**: a pump that pulls calcium back so a muscle can relax
-- **ATPase**: an enzyme that uses ATP for energy
 - **ATP**: adenosine triphosphate, the cell's energy currency
 - **FEV1**: how much air you can blow out in one second
 - **VEGF**: a signal that makes new blood vessels grow
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
-- **CAC**: coronary artery calcium score, a heart scan for hardened plaque
 
 ## Why This Matters
 The heart's only job is to move blood, and the blood is only worth moving because of what the lungs just did to it. Bikman's view: you cannot understand one without the other. This chapter explains the mechanics behind blood pressure numbers, heart sounds, heart murmurs, breathing rate and a breathing-test report. It also shows a theme that runs through the course: the body controls itself through chemistry (carbon dioxide, hydrogen ions, stretch, pressure), not through any central awareness.
@@ -70,7 +67,7 @@ How much the heart pumps depends on **how strongly the ventricles squeeze** and 
 - The outside air is at about 760 mmHg. The thin space between the lungs and the chest wall (the intrapleural space) is at about 756 mmHg. This slightly negative **intrapleural pressure** (about −4 mmHg compared with the outside air) creates a positive **transpulmonary pressure** (the pressure in the alveoli minus the intrapleural pressure, about +4 mmHg) that keeps the lungs pulled open against the chest wall. Bikman's picture: a fist pushed into a balloon. ✅
 - **Breathing in:** the diaphragm pulls down and the muscles between the ribs (intercostals) widen the rib cage → lung volume goes up → pressure falls below the outside air → air flows in. **Breathing out:** volume goes down → pressure rises above the outside air → air flows out. Gravity and body position do not matter to this basic pressure mechanism. ✅ (Body position does change lung volumes and where air goes in the lungs; Guyton & Hall.)
 
-**Resistance (how wide the airways are):** the fight-or-flight system **widens the airways (bronchodilation)**, giving more airflow when you need to run. The rest-and-digest system narrows them slightly (bronchoconstriction), since less is needed. 🟡 In the transcript Bikman says bronchodilation is "reducing the radius"; that is a slip. Dilation widens the airway, and the end of his own sentence (improved airflow) confirms it.
+**Resistance (how wide the airways are):** the fight-or-flight system **widens the airways (bronchodilation)**, giving more airflow when you need to run. The rest-and-digest system narrows them slightly (bronchoconstriction), since less is needed. 🟡 In the lecture Bikman says bronchodilation is "reducing the radius"; that is a slip. Dilation widens the airway, and the end of his own sentence (improved airflow) confirms it.
 
 ## Stretch, Spring-Back and Surfactant
 - **Compliance** = how easily the lung stretches. **Elasticity** = how well it springs back. The lung needs both: elastin (springy connective tissue) plus **surfactant**. ✅

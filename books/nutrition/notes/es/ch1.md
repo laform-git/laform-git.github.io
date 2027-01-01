@@ -6,8 +6,6 @@
 **En resumen:** esta primera clase fija el vocabulario básico de la nutrición. Los alimentos van de enteros (una manzana) a muy industriales (gomitas de sabor a manzana), y casi todo lo que hoy se come está en el extremo industrial. De los tres grandes nutrientes, la proteína y algunas grasas son esenciales, es decir, el cuerpo no puede prescindir de ellas; los carbohidratos son útiles, pero no esenciales. La grasa saturada no es una sola cosa, y las proteínas vegetales no son «incompletas». La solidez de la evidencia de cada afirmación se indica abajo.
 
 **Términos de esta nota:**
-- **ApoB**: apolipoproteína B; cuenta las partículas de colesterol que pueden obstruir las arterias
-- **LDL**: lipoproteína de baja densidad, el transportador del colesterol «malo»
 - **HDL**: lipoproteína de alta densidad, el transportador del colesterol «bueno»
 - **OMS**: Organización Mundial de la Salud
 - **FDA**: la agencia de alimentos y medicamentos de Estados Unidos

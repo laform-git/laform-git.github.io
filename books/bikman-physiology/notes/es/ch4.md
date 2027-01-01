@@ -2,18 +2,15 @@
 
 *Por qué el corazón y los pulmones son un solo sistema: una bomba que arranca sola, un camino doble, cómo la presión hace que respiremos y cómo la sangre lleva oxígeno y CO₂ a donde hacen falta.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 4 (transcripción). El mismo maestro y la misma línea del curso que los Cap. 1 a 3; esta clase se apoya en lo de las partículas con carga, el calcio y el músculo del esqueleto de los capítulos anteriores y abre paso a la clase de hormonas que sigue.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 4. El mismo maestro y la misma línea del curso que los Cap. 1 a 3; esta clase se apoya en lo de las partículas con carga, el calcio y el músculo del esqueleto de los capítulos anteriores y abre paso a la clase de hormonas que sigue.*
 
 **En resumen:** esta clase explica el corazón y los pulmones como un solo equipo. El corazón es una bomba de cuatro cámaras que envía la sangre a los pulmones y luego a todo el cuerpo; el "lub-dub" son sus válvulas al cerrarse. El corazón marca su propio ritmo y se contrae más fuerte entre más se llena. Los pulmones meten y sacan aire con cambios de presión, y lo que nos hace respirar es sobre todo el CO₂ de la sangre. Al final explica la preeclampsia, un problema del embarazo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **SERCA**: bomba que regresa el calcio para que el músculo se relaje
-- **ATPasa**: enzima que usa ATP como energía
 - **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **VEF1**: cuánto aire puedes sacar en un segundo
 - **VEGF**: señal que hace crecer vasos sanguíneos nuevos
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
-- **CAC**: puntaje de calcio coronario, un estudio del corazón que busca placa endurecida
 
 ## Por qué importa
 El único trabajo del corazón es mover la sangre, y la sangre solo vale la pena moverla por lo que los pulmones le acaban de hacer. La forma de verlo de Bikman: no se puede entender uno sin el otro. Este capítulo da cómo funciona lo que hay detrás de los números de la presión, los ruidos del corazón, los soplos, cuántas veces respiramos y un estudio de soplar (espirometría). También muestra, otra vez, algo que se repite en el curso: el cuerpo se maneja solo con la química (CO₂, iones de hidrógeno, estiramiento, presión) y no con un centro que lo piense.
@@ -70,7 +67,7 @@ La sangre por minuto depende de **qué tan fuerte se contrae el ventrículo** y 
 - El aire de afuera está a unos 760 mmHg (milímetros de mercurio, la unidad de la presión). El espacio entre el pulmón y la pared del pecho (intrapleural) está a unos 756 mmHg. Esa **presión de ese espacio** es un poco negativa (unos −4 mmHg comparada con afuera), y da una **presión a través del pulmón** positiva (la del alvéolo menos la de ese espacio, unos +4 mmHg) que mantiene los pulmones abiertos contra la pared del pecho. La imagen de Bikman: un puño empujando un globo. ✅
 - **Meter aire:** el diafragma baja, los músculos entre las costillas abren la caja del pecho → sube el espacio → la presión baja más que la de afuera → entra el aire. **Sacar aire:** baja el espacio → la presión sube más que la de afuera → sale el aire. La gravedad y la posición del cuerpo no importan para esto básico de la presión. ✅ (La posición del cuerpo sí cambia cuánto aire cabe en los pulmones y a dónde va; Guyton & Hall.)
 
-**El lado del estorbo (qué tan anchas están las vías del aire):** el lado simpático **abre las vías del aire** (más aire al huir); el parasimpático las cierra un poco (cuando se necesita menos). 🟡 En la transcripción Bikman dice que abrirlas es "hacerlas más pequeñas"; es un error al hablar. Abrirlas las hace más anchas, y la misma frase lo confirma al final (pasa mejor el aire).
+**El lado del estorbo (qué tan anchas están las vías del aire):** el lado simpático **abre las vías del aire** (más aire al huir); el parasimpático las cierra un poco (cuando se necesita menos). 🟡 En la clase Bikman dice que abrirlas es "hacerlas más pequeñas"; es un error al hablar. Abrirlas las hace más anchas, y la misma frase lo confirma al final (pasa mejor el aire).
 
 ## Qué tan fácil se estira, qué tan bien regresa, y el surfactante
 - **Qué tan fácil se estira (distensibilidad)** = qué tan fácil se estira el pulmón. **Qué tan bien regresa (elasticidad)** = qué tan bien vuelve a su forma. El pulmón necesita las dos: la elastina (un tejido que se estira) más el **surfactante**. ✅

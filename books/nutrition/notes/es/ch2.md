@@ -6,7 +6,6 @@
 **En resumen:** la gente ya come hasta sentirse satisfecha, así que «comer menos» rara vez funciona. El mejor plan es llenar el plato con alimentos que sacian con menos calorías: proteína, fibra y alimentos ricos en agua. Las calorías cuentan, pero su procedencia cambia cuánto sacian y qué hacen en el cuerpo. Las cantidades oficiales de nutrientes se fijan para evitar enfermedades, no para lograr la mejor salud posible.
 
 **Términos de esta nota:**
-- **ATP**: trifosfato de adenosina, la moneda de energía de la célula
 - **PDCAAS** y **DIAAS**: dos puntuaciones de la calidad de la proteína, la antigua y la nueva
 - **LDL**: lipoproteína de baja densidad, el transportador del colesterol «malo»
 - **ApoB**: apolipoproteína B; cuenta las partículas de colesterol que pueden obstruir las arterias

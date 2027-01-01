@@ -12,8 +12,6 @@
 - **GLUT2**: transportador de glucosa de doble sentido en hígado, intestino y páncreas
 - **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
 - **GLP-1**: hormona del intestino que baja el apetito y el azúcar; también un tipo de medicamento (como la semaglutida)
-- **HbA1c**: análisis que muestra el promedio de azúcar en sangre de unos tres meses
-- **AMP**: monofosfato de adenosina, señal de que a la célula le falta energía
 
 ## Por qué importa
 Lo más útil y nuevo de este capítulo es la **MODY** (diabetes de tipo adulto que aparece en jóvenes). Es un tipo de diabetes que se hereda, que se parece a la tipo 1 pero muchas veces se diagnostica mal, y que se puede tratar con una sola pastilla o con una dieta baja en carbohidratos en vez de insulina de por vida. Vale la pena conocerla si en una familia hay diabetes "tipo 1" en varias generaciones (algo que no debería pasar con una tipo 1 verdadera, que es autoinmune y no se hereda de forma directa de padres a hijos).

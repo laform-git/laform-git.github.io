@@ -1,7 +1,7 @@
 # Bikman — Fundamentos de Fisiología, Cap. 5: Fisiología gastrointestinal
 *Un recorrido de la boca al ano por el tubo digestivo (más el hígado y el páncreas) con cuatro preguntas que se repiten — cómo se mueve, qué libera, cómo deshace la comida, qué absorbe — que termina explicando cómo las hormonas del intestino (GLP-1) explican la cirugía de bypass gástrico y las medicinas para bajar de peso.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 5 (transcripción). Sigue a Fisiología del corazón y los pulmones (Cap. 4); el páncreas y el glucagón se dejan claramente para la lección de Hormonas (Cap. 6).*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology", Lección 5. Sigue a Fisiología del corazón y los pulmones (Cap. 4); el páncreas y el glucagón se dejan claramente para la lección de Hormonas (Cap. 6).*
 
 **En resumen:** esta clase sigue la comida desde la boca hasta el final del intestino. En cada parte pregunta cuatro cosas: cómo se mueve la comida, qué se libera, cómo se deshace y qué se absorbe. Casi todo el trabajo pasa en el intestino delgado, con ayuda del páncreas y la bilis del hígado. El azúcar y la proteína entran a la sangre y van primero al hígado; la grasa de cadena larga toma otro camino. También explica las hormonas del intestino que imitan las medicinas para bajar de peso. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
@@ -13,8 +13,6 @@
 - **GLUT5**: el transportador intestinal de la fructosa
 - **SGLT2**: bomba del riñón que regresa el azúcar a la sangre; también un tipo de medicamento para la diabetes que la bloquea
 - **FDA**: la agencia de alimentos y medicamentos de EE. UU.
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 
 ## Por qué importa
 Esta es la lección de "cómo la comida se vuelve de verdad combustible". Cada macronutriente (carbohidrato, proteína o grasa) toma un camino distinto para entrar al cuerpo. Los carbohidratos y la proteína van directo a la sangre, la grasa de cadena larga se desvía por la linfa (otro sistema de tubos del cuerpo), y las grasas de cadena corta y mediana van directo al hígado. Esos caminos distintos son la base de temas que vienen después. Son la insulina y glucagón (Cap. 6), la grasa del cuerpo (Cap. 7), las cetonas y las medicinas basadas en hormonas del intestino que hoy salen en las noticias. También explica por qué la digestión de la grasa, la bilis y la proteína están unidas. Eso contradice mucho de lo que se dice sobre comer con poca grasa.

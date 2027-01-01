@@ -2,7 +2,7 @@
 # Bikman — Fundamentals of Physiology, Ch.3: Skeletal Muscle Physiology
 *From the nerve signal at the neuromuscular junction to calcium release, the cross-bridge cycle, relaxation, fiber types, hypertrophy, fatigue, and the lactate myth.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 3 (transcript). Third lecture of a seven-lecture systems course; it builds directly on the electrophysiology (Ch.1) and peripheral nervous system (Ch.2) lectures. Ends with a short student Q&A on brain fuel, lactate, and ketones.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Fundamentals of Physiology," Lecture 3. Third lecture of a seven-lecture systems course; it builds directly on the electrophysiology (Ch.1) and peripheral nervous system (Ch.2) lectures. Ends with a short student Q&A on brain fuel, lactate, and ketones.*
 
 **In brief:** muscles move because tiny protein threads inside each muscle cell grab onto each other and pull. A nerve signal releases calcium inside the muscle, the calcium lets the threads grab, and ATP, the cell's energy molecule, lets them let go again. This lecture walks through those steps, explains the different types of muscle fiber, and corrects two common myths: that "lactic acid" causes the burn, and that muscles grow by adding new cells.
 
@@ -11,9 +11,6 @@
 - **ATPase**: an enzyme that uses ATP for energy
 - **ADP**: adenosine diphosphate, "spent" ATP
 - **SERCA**: a pump that pulls calcium back so a muscle can relax
-- **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 
 ## Why This Matters
 By weight, muscle is the largest single tissue in most people (about 38% of body weight in men and 31% in women; Janssen 2000), and it is one of the most active tissues in the body when it comes to using fuel. Bikman's view: muscle is the one cell type that physically changes size in milliseconds, and every idea from the earlier lectures (nerve signals, channels opened by chemicals, ATP, active and passive transport, nicotinic receptors) is used here. The only new things are the parts specific to muscle. The lecture also corrects two common beliefs: that "lactic acid" causes the burn, and that bigger muscles come from more muscle cells.

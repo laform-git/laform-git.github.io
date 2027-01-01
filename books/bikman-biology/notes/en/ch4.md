@@ -2,7 +2,7 @@
 # Bikman — Basics of Biology, Ch.4: The Central Dogma
 *How genetic information flows from DNA to RNA to protein: replication, transcription (with splicing), translation and post-translational folding, plus Q&A on seed-oil peroxidation, introns and epigenetics.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 4 (transcript). Fourth of six chapters in a foundational cell-biology course; builds on the biomolecule (Ch.3) and enzyme material and sets up the cell cycle (Ch.5).*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 4. Fourth of six chapters in a foundational cell-biology course; builds on the biomolecule (Ch.3) and enzyme material and sets up the cell cycle (Ch.5).*
 
 **In brief:** your genes are written in DNA, but DNA does not do the work itself. The cell first copies a gene into a working copy called RNA, then reads that RNA to build a protein, and the proteins do the actual work. This chain, DNA to RNA to protein, is called the central dogma. This lecture walks through each step: copying DNA before a cell divides, making the RNA copy, trimming it, and building and folding the protein.
 
@@ -10,9 +10,6 @@
 - **DNA**: the genetic code inside each cell
 - **RNA**: a working copy of genetic code
 - **mRNA**: messenger RNA, the copy of a gene the cell reads to build a protein
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **TRT**: testosterone replacement therapy
 
 ## Why This Matters
 This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's inner rooms, vesicles) snap into one story: **genes shape the body because DNA is turned into RNA, and RNA is turned into the proteins that actually do the work.** It is background knowledge rather than something you act on directly. The question-and-answer session at the end is where it touches diet and long-term health.
@@ -47,7 +44,7 @@ This is the lecture where the earlier pieces (nucleic acids, enzymes, the cell's
 - **The polymerase direction rule:** it reads the original (template) strand **3'→5'**, so it builds the new strand **5'→3'**. ✅
 - **Leading strand:** the template strand whose 3' end faces the opening. Here the polymerase can run **smoothly without stopping** as the helicase keeps unzipping. ✅
 - **Lagging strand:** the other strand. The polymerase can only work in its one direction, but the helix keeps opening the other way. So it attaches, runs until it bumps into the previous piece, then **skips ahead** and starts again. This makes short pieces called **Okazaki fragments**, which **ligase** then joins together. ✅
-- 🟡 Bikman's spoken description of which end the polymerase "starts" from on each strand is hard to follow in the transcript (he was acting it out with his arms). The solid points are the rule (builds 5'→3'), the result (smooth on one strand, in pieces on the other) and the list of enzymes.
+- 🟡 Bikman's spoken description of which end the polymerase "starts" from on each strand is hard to follow in the lecture (he was acting it out with his arms). The solid points are the rule (builds 5'→3'), the result (smooth on one strand, in pieces on the other) and the list of enzymes.
 
 **Three ways the copy stays accurate** ✅
 1. **Hydrogen bonding:** correct pairs (A-T, G-C) hold together more strongly and form a tighter coil. A wrong pair holds weakly, bends the helix out of shape, and gets noticed and fixed.

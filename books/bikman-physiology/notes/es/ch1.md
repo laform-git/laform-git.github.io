@@ -2,7 +2,7 @@
 
 *Clase de base: cómo el cuerpo se mantiene parejo (homeostasis) y se corrige solo (retroalimentación), cómo pasan las moléculas por la pared de la célula (membrana) y cómo las partículas con carga (iones) crean las señales eléctricas que hacen funcionar los nervios.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 1 (transcripción). El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology", pero es otro curso: cómo funciona todo el cuerpo, armado a partir de la célula. Serie nueva, notas nuevas.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 1. El mismo maestro de las series "Why We Get Sick" y "Essentials of Endocrinology", pero es otro curso: cómo funciona todo el cuerpo, armado a partir de la célula. Serie nueva, notas nuevas.*
 
 **En resumen:** esta primera clase explica cómo una célula se mantiene viva. El cuerpo siempre trata de regresar a lo normal, como un termostato que enciende y apaga la calefacción. La célula también gasta energía para que adentro y afuera sean distintos: más sodio afuera, más potasio adentro. Cuando esas partículas con carga se mueven, nacen las señales eléctricas de los nervios. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
@@ -12,9 +12,6 @@
 - **AHA**: Asociación Americana del Corazón
 - **ATPasa**: enzima que usa ATP como energía
 - **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta clase pone las palabras básicas de todo el curso de fisiología (cómo funciona el cuerpo). Los nervios, el músculo, el corazón y los pulmones, el intestino, las hormonas y la grasa usan otra vez las tres ideas que se ven aquí. Son los círculos que se corrigen solos y regresan a un punto fijo, las diferencias entre adentro y afuera que necesitan energía (ATP) para mantenerse, y las señales eléctricas que salen de partículas con carga que se mueven.

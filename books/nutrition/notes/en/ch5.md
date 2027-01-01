@@ -9,7 +9,6 @@
 **Words in this note:**
 - **DASH**: a diet designed to lower blood pressure
 - **NEAT**: non-exercise activity thermogenesis, the calories burned by everyday movement
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
 This is the lecture where the earlier advice is turned into a personal plan. Lugavere's main claim is that no single food and no named diet is the lever; the pattern you can keep up for most of your life is. He also gives a concrete method you can check (the calories that keep your weight steady, how big a shortfall to aim for, a minimum amount of protein, and the calories left over) and corrects several common myths about losing fat.

@@ -6,13 +6,9 @@
 **En resumen:** esta clase explica las hormonas sexuales. Primero, cómo un bebé se forma como niño o como niña: el camino de niño necesita señales extra; si no llegan, se forma niña. Luego, cómo el cerebro manda a los testículos y a los ovarios fabricar testosterona y estrógeno, y por qué la pubertad la arranca un ritmo de pulsos, no una cantidad. También muestra que comer muy poca grasa puede bajar la testosterona, que la hormona del crecimiento sola no hace músculo, y repasa algunas condiciones raras del desarrollo. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
-- **HPG**: eje hipotálamo-hipófisis-gónadas, el sistema que controla las hormonas sexuales
 - **DHT**: dihidrotestosterona, una forma más potente de testosterona
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 - **LH**: hormona luteinizante, señal del cerebro para que testículos u ovarios produzcan hormonas sexuales
 - **GnRH**: hormona liberadora de gonadotropinas, la señal del cerebro que pone en marcha la LH y la FSH
-- **GH**: hormona del crecimiento
 - **SRY**: el gen del cromosoma Y que inicia el desarrollo masculino
 - **AMH**: hormona antimülleriana, que refleja la reserva de óvulos
 - **FSH**: hormona foliculoestimulante, señal del cerebro para producir espermatozoides y óvulos

@@ -2,7 +2,7 @@
 # Bikman — Basics of Biology, Ch.2: Crossing the Cell Wall
 *Explains how molecules and water cross the cell membrane — diffusion, osmosis, tonicity, channels, transporters (SGLT and GLUT), and vesicle transport — the mechanics sitting underneath insulin action, SGLT2-inhibitor drugs, and LDL uptake.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 2 (transcript, ~9,400 words). Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series. Builds directly on Ch.1 (the cell and its membrane); the next chapter is the Central Dogma.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 2. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series. Builds directly on Ch.1 (the cell and its membrane); the next chapter is the Central Dogma.*
 
 **In brief:** molecules are always moving, and they spread from high to low concentration on their own. Water follows dissolved substances like salt and sugar. With those two rules, plus the transporters and pumps in the cell membrane, this lecture explains why some diabetes drugs make people urinate a lot, why drinking far too much water can kill, and how sugar and cholesterol carriers get into cells.
 
@@ -12,12 +12,7 @@
 - **SGLT2**: a pump in the kidney that takes sugar back into the blood; also a class of diabetes drugs that block it
 - **GLUT4**: the glucose transporter that insulin moves to the surface of muscle and fat cells
 - **GLUT5**: the gut's transporter for fructose
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **TRT**: testosterone replacement therapy
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **ATP**: adenosine triphosphate, the cell's energy currency
-- **DNA**: the genetic code inside each cell
-- **RNA**: a working copy of genetic code
 
 ## Why This Matters
 This lecture is the plumbing manual. It explains why glucose (blood sugar) enters the liver without insulin but needs insulin to enter muscle and fat. It explains why SGLT2 inhibitors, a family of diabetes drugs, cause heavy urination and urinary tract infections (UTIs). It explains why drinking too much plain water can kill, and how LDL, the main cholesterol carrier in the blood, actually gets into a cell.

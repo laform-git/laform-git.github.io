@@ -2,18 +2,15 @@
 
 *Recorre el ciclo de la célula (IPMAT, G1/S/G2), la diferencia entre mitosis y meiosis, cómo puede fallar la división (número equivocado de cromosomas, cromosomas reacomodados) y cómo el gen SRY y la proteína TDF hacen que el cuerpo se desarrolle como hombre o como mujer.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 5 (transcripción). Es el mismo curso de los Cap. 1-4 y el Cap. 6 ("del ADN a la proteína", del Cap. 4, es lo que viene justo antes): biología básica de la célula, no una clase de tratamientos médicos.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Basics of Biology" (Fundamentos de Biología), Clase 5. Es el mismo curso de los Cap. 1-4 y el Cap. 6 ("del ADN a la proteína", del Cap. 4, es lo que viene justo antes): biología básica de la célula, no una clase de tratamientos médicos.*
 
 **En resumen:** esta clase explica cómo se dividen las células. Casi todas las células del cuerpo se copian a sí mismas en dos células iguales (mitosis), y así crecemos y reparamos los tejidos. Solo las células que darán óvulos o espermatozoides hacen otra división (meiosis), que deja la mitad de los cromosomas y mezcla los genes, por eso los hermanos son distintos. La clase también muestra qué pasa cuando la división falla (por ejemplo, el síndrome de Down) y cómo se decide el sexo del bebé.
 
 **Palabras de esta nota:**
 - **SRY**: el gen del cromosoma Y que inicia el desarrollo masculino
 - **ADN**: el código genético dentro de cada célula
-- **TRT**: terapia de reemplazo de testosterona
 - **AMH**: hormona antimülleriana, que refleja la reserva de óvulos
 - **DHT**: dihidrotestosterona, una forma más potente de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta clase toma la maquinaria para copiar el ADN y usar los genes de la clase anterior y muestra cómo la usa la célula en la práctica para dividirse. Es la base de cómo crecemos, cómo se reparan los tejidos, cómo nos reproducimos y — en el último tercio — de cómo se decide el sexo y cómo el desarrollo puede no coincidir con los genes.

@@ -2,19 +2,16 @@
 # Bikman — Basics of Biology, Ch.6: Metabolic Mechanisms
 *The cell's full energy-extraction pipeline — glycolysis, beta-oxidation, the citrate cycle, the electron transport system and ATP synthase — with insulin as the master switch deciding whether acetyl-CoA is burned, stored as fat, or turned into ketones.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 6 (transcript) — the final lecture of the course, followed by a Q&A on statins and cancer metabolism. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series; this lecture is the energy-chemistry foundation underneath both.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Basics of Biology," Lecture 6 — the final lecture of the course, followed by a Q&A on statins and cancer metabolism. Same lecturer as the "Why We Get Sick" and "Essentials of Endocrinology" series; this lecture is the energy-chemistry foundation underneath both.*
 
 **In brief:** your cells burn fuel (sugar, fat, ketones) much like a campfire burns wood, but instead of mostly heat they capture the energy in a small molecule called ATP, the cell's spending money. This happens in three stages: breaking fuel down, a recycling loop called the citrate cycle, and a final energy chain that uses oxygen. Whether a cell burns fuel or stores it as fat is largely decided by one hormone: insulin.
 
 **Words in this note:**
 - **ATP**: adenosine triphosphate, the cell's energy currency
 - **CoQ10**: coenzyme Q10, a helper in the mitochondria's energy chain
-- **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 - **NADH**: a molecule that carries energy from food to the mitochondria
 - **ADP**: adenosine diphosphate, "spent" ATP
 - **LDL**: low-density lipoprotein, the "bad" cholesterol carrier
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
-- **TRT**: testosterone replacement therapy
 
 ## Why This Matters
 Every hormone, receptor and transporter in the other Bikman series comes down, in the end, to a question about energy: is the cell breaking fuel down to make ATP, or building something and storing it? This lecture lays out the machinery behind that choice and names the one signal that largely decides it: **insulin**.

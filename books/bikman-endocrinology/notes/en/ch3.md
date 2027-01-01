@@ -2,21 +2,14 @@
 # Bikman — Essentials of Endocrinology, Ch.3: The Thyroid Axis
 *Applies the tertiary/secondary/primary diagnostic framework to the thyroid, covering TPO-mediated hormone synthesis, T4-to-T3 conversion, and the Graves/Hashimoto's distinction.*
 
-*Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 3 (transcript). First specific gland lecture, directly applying Ch.2's tertiary/secondary/primary framework and Ch.1's hormone classification system to the thyroid.*
+*Source: Dr. Benjamin Bikman, Peterson Academy course "Essentials of Endocrinology," Lecture 3. First specific gland lecture, directly applying Ch.2's tertiary/secondary/primary framework and Ch.1's hormone classification system to the thyroid.*
 
 **In brief:** the thyroid, a gland in the front of the neck, uses iodine from food to make thyroid hormone, which sets the "idle speed" of every cell in the body. It mostly makes a storage form (T4) that tissues turn into the active form (T3) when needed. This lecture explains how the hormone is made, how a TSH blood test and a thyroid hormone test together show where a problem lies, and the main disorders: an overactive thyroid (often Graves disease), an underactive one (often Hashimoto's), and an enlarged gland (goiter).
 
 **Words in this note:**
 - **TSH**: thyroid-stimulating hormone, the brain's signal to the thyroid
 - **TPO**: thyroid peroxidase, an enzyme the thyroid uses to make hormone
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **TRH**: thyrotropin-releasing hormone, the brain's signal that starts TSH
-- **ACTH**: adrenocorticotropic hormone, the brain's signal to the adrenal glands to make cortisol
-- **CRH**: corticotropin-releasing hormone, the brain's first stress signal
-- **LH**: luteinizing hormone, a brain hormone that tells the testes or ovaries to make sex hormones
-- **HPG**: the hypothalamus-pituitary-gonad axis, the system that controls sex hormones
-- **GPCR**: a receptor on the cell surface that passes signals inside
 
 ## Why This Matters
 Thyroid hormone sets the pace for every cell, so problems with it show up everywhere in the body, and a missed problem in a newborn can cause lasting harm.

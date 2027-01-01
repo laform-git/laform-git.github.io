@@ -8,7 +8,6 @@
 **Términos de esta nota:**
 - **DASH**: una dieta diseñada para bajar la presión arterial
 - **MIND**: una combinación de la mediterránea y la DASH pensada para el cerebro
-- **NEAT**: las calorías que se gastan con el movimiento cotidiano, fuera del ejercicio
 
 ## Por qué importa
 Aquí los consejos anteriores se convierten en un plan personal. La tesis es que ningún alimento ni dieta es la palanca: lo es el patrón que puede sostenerse. La clase da además un método que puede comprobarse y corrige varios mitos sobre la pérdida de grasa.

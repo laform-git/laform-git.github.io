@@ -6,7 +6,6 @@
 **En resumen:** esta clase compara la reproducción del hombre, que es sencilla, con la de la mujer, que es mucho más compleja. Explica el ciclo menstrual, el embarazo, el parto, la lactancia y la menopausia. También explica cómo la grasa del cuerpo, por medio de la leptina y de una enzima llamada aromatasa, adelanta la pubertad y puede bajar la testosterona en el hombre. Al final, Bikman da su explicación del SOP (un problema hormonal frecuente en mujeres) ligada a la insulina; en ese punto las revisiones serias no coinciden con él. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
-- **TRT**: terapia de reemplazo de testosterona
 - **SOP**: síndrome de ovario poliquístico, un trastorno hormonal en mujeres
 - **LH**: hormona luteinizante, señal del cerebro para que testículos u ovarios produzcan hormonas sexuales
 - **SHBG**: globulina fijadora de hormonas sexuales, una proteína que retiene las hormonas sexuales en la sangre
@@ -15,8 +14,6 @@
 - **CRH**: hormona liberadora de corticotropina, la primera señal de estrés del cerebro
 - **LPL**: lipoproteína lipasa, la enzima que descarga la grasa de la sangre en los tejidos
 - **AMH**: hormona antimülleriana, que refleja la reserva de óvulos
-- **TG**: triglicéridos, la grasa principal de la sangre
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
 
 ## Por qué importa
 Este capítulo da la explicación completa de cómo funciona el SOP (síndrome de ovario poliquístico), según Bikman (la insulina bloqueando la aromatasa), con un estudio de una dieta baja en carbohidratos. También explica el ciclo menstrual, el embarazo, la menopausia y la testosterona baja en el hombre.

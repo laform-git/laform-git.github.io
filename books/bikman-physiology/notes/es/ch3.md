@@ -2,7 +2,7 @@
 
 *Desde la señal del nervio en el punto donde toca al músculo hasta la salida del calcio, el ciclo en que las piezas del músculo se agarran y atraen, la relajación, los tipos de fibra, el crecimiento del músculo, el cansancio y el mito del lactato.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 3 (transcripción). Tercera clase de un curso de siete clases sobre los sistemas del cuerpo; se apoya directo en las clases de señales eléctricas (Cap. 1) y de los nervios fuera del cerebro (Cap. 2). Termina con una ronda corta de preguntas de estudiantes sobre el combustible del cerebro, el lactato y las cetonas.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 3. Tercera clase de un curso de siete clases sobre los sistemas del cuerpo; se apoya directo en las clases de señales eléctricas (Cap. 1) y de los nervios fuera del cerebro (Cap. 2). Termina con una ronda corta de preguntas de estudiantes sobre el combustible del cerebro, el lactato y las cetonas.*
 
 **En resumen:** esta clase explica cómo se contrae un músculo. El nervio libera un mensajero, la señal entra muy adentro de la célula del músculo y libera calcio. Con el calcio, dos proteínas se agarran y atraen una de otra, y el músculo se acorta. Para separarse y relajarse hace falta energía (ATP). También explica los tipos de fibra, por qué el músculo crece y por qué el "ácido láctico" no es lo que causa el ardor. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
@@ -11,9 +11,6 @@
 - **ATPasa**: enzima que usa ATP como energía
 - **ADP**: difosfato de adenosina, el ATP ya "gastado"
 - **SERCA**: bomba que regresa el calcio para que el músculo se relaje
-- **GLUT4**: el transportador de glucosa que la insulina lleva a la superficie del músculo y la grasa
-- **TRT**: terapia de reemplazo de testosterona
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
 
 ## Por qué importa
 El músculo es, por peso, el tejido más grande en casi todas las personas (cerca del 38% del peso del cuerpo en hombres y del 31% en mujeres; Janssen 2000), y es de los tejidos que más energía mueven en el cuerpo. La forma de verlo de Bikman: el músculo es el único tipo de célula que cambia de tamaño en milésimas de segundo, y cada idea de las clases anteriores (señales completas, canales que se abren con sustancias químicas, ATP, bombear contra pasar solo, receptores nicotínicos) se usa aquí. No agrega nada nuevo más que las piezas propias del músculo. La clase también corrige dos creencias comunes: que el "ácido láctico" causa el ardor y que los músculos más grandes vienen de tener más células de músculo.

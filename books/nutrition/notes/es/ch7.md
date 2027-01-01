@@ -7,7 +7,6 @@
 
 **Términos de esta nota:**
 - **HDL**: lipoproteína de alta densidad, el transportador del colesterol «bueno»
-- **BDNF**: factor neurotrófico derivado del cerebro, una proteína que ayuda a las neuronas
 - **APOE4**: una variante genética que eleva el riesgo de Alzheimer
 - **FDA**: la agencia de alimentos y medicamentos de Estados Unidos
 

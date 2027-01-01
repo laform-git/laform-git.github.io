@@ -2,16 +2,13 @@
 
 *Hace el mapa de los nervios fuera del cerebro (los que traen señales hacia adentro y los que las llevan hacia afuera), cómo se suben y se desactivan las señales de dolor, y cómo las dos ramas del sistema automático (simpática y parasimpática) usan distintas estaciones, receptores y mensajeros para controlar todos los órganos menos el músculo del esqueleto.*
 
-*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 2 (transcripción). Se apoya directo en la Clase 1 (la célula, incluidas la señal completa del nervio y el paso de la señal entre células). El mismo maestro de las series de Endocrinología y Why We Get Sick; esta es la primera clase del curso que ve sistemas completos.*
+*Fuente: Dr. Benjamin Bikman, curso de Peterson Academy "Fundamentals of Physiology" (Fundamentos de Fisiología), Clase 2. Se apoya directo en la Clase 1 (la célula, incluidas la señal completa del nervio y el paso de la señal entre células). El mismo maestro de las series de Endocrinología y Why We Get Sick; esta es la primera clase del curso que ve sistemas completos.*
 
 **En resumen:** esta clase sale de la célula y explica los nervios que van del cerebro al resto del cuerpo. Unos nervios traen al cerebro lo que sentimos y otros llevan la respuesta. Una parte del sistema funciona sola, sin que pensemos: tiene un lado de "pelear o huir" y otro de "descansar y digerir". También explica cómo el cuerpo sube o baja el dolor, y cómo la señal de "pelear o huir" le pide a la grasa que se libere. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
 
 **Palabras de esta nota:**
 - **GABA**: el principal mensajero químico calmante del cerebro
 - **GABA-A**: el receptor del GABA sobre el que actúan las pastillas para dormir y el alcohol
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **TRT**: terapia de reemplazo de testosterona
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden obstruir las arterias
 
 ## Por qué importa
 Esta clase pasa de la célula al primer sistema de órganos y da el mapa de conexiones en el que se va a apoyar cada clase que sigue del curso (músculo del esqueleto, corazón y pulmones, aparato digestivo, hormonas, grasa). Dos ideas son las que más pesan para después. (1) el sistema nervioso automático controla todo menos el músculo del esqueleto por medio de dos ramas contrarias pero que trabajan juntas. (2) la misma señal se puede subir o bajar en el punto donde pasa de una célula a otra (sinapsis), por eso el dolor lo pueden subir las prostaglandinas (sustancias de la inflamación) y bajar las endorfinas (calmantes que fabrica el propio cuerpo). Bikman también termina con la grasa, la parte que más tiene que ver con su enfoque del azúcar y la energía. La señal del lado simpático es lo que les dice a las células de grasa que deshagan la grasa guardada.

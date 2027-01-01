@@ -18,12 +18,6 @@
 - **POMC**: a parent protein the brain cuts into ACTH and other hormones
 - **SHBG**: sex hormone binding globulin, a protein that holds sex hormones in the blood
 - **GnRH**: gonadotropin-releasing hormone, the brain's signal that starts LH and FSH
-- **TRT**: testosterone replacement therapy
-- **TG**: triglycerides, the main fat in the blood
-- **HDL**: high-density lipoprotein, the "good" cholesterol carrier
-- **HPG**: the hypothalamus-pituitary-gonad axis, the system that controls sex hormones
-- **GPCR**: a receptor on the cell surface that passes signals inside
-- **AMP**: adenosine monophosphate, a sign the cell is low on energy
 
 ## Why This Matters
 Cortisol and adrenaline both raise blood sugar and work against insulin, so understanding the adrenal glands explains how stress feeds into insulin resistance, and helps make sense of common disorders and wellness claims.
