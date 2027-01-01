@@ -2,16 +2,13 @@
 # Lugavere — Introduction to Nutrition, Ch.4: Nutrient Timing
 *Frames meal timing as a secondary lever (what you eat still matters more): light and the gut set the body clock, early time-restricted eating shows metabolic benefits but no fat-loss edge, and total daily protein beats any "anabolic window."*
 
-*Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," Lecture 4 (transcript). Series note: Ch.1 to Ch.8 of the same course; Lugavere shifts here from nutrients to extrinsic variables around eating.*
+*Source: Max Lugavere, Peterson Academy course "Introduction to Nutrition," lecture 4. Summary in our own words, checked against published evidence.*
 
 **In brief:** what you eat matters far more than when you eat: about 80% of the effort should go to food quality and 20% to timing. Eating mostly in the earlier part of the day and stopping two to three hours before bed seems to help blood sugar and blood pressure, but fasting is not a magic fat-loss trick and has costs. For muscle, the total protein you eat each day matters most, not exact timing, and the "only 30 grams per meal" rule is a myth.
 
 **Words in this note:**
 - **IGF-1**: insulin-like growth factor 1, the hormone growth hormone works through
-- **NIH**: U.S. National Institutes of Health
 - **BDNF**: brain-derived neurotrophic factor, a protein that helps brain cells grow and connect
-- **TRT**: testosterone replacement therapy
-- **DHEA**: a hormone made by the adrenal glands that the body turns into sex hormones
 - **ApoB**: apolipoprotein B; counts all the cholesterol particles that can clog arteries
 
 ## Why This Matters
@@ -44,14 +41,14 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 
 (16:8 means fasting for 16 hours and eating within 8.)
 
-- ✅ The average person eats across about 16 hours a day, and digestion goes on for 1 to 2 hours after the last bite, so food eaten right before bed is still being processed during sleep. 🟢 In a study where people logged meals on their phones, half of adults spread their eating over more than 14.75 hours a day (Gill 2015), so "about 15 to 16 hours" is fair.
+- ✅ The average person eats across about 16 hours a day, and digestion goes on for 1 to 2 hours after the last bite, so food eaten right before bed is still being processed during sleep. 🟢 In a study where people logged meals on their phones, half of adults spread their eating over more than 14.75 hours a day ([Gill 2015](https://doi.org/10.1016/j.cmet.2015.09.005)), so "about 15 to 16 hours" is fair.
 - ✅ Studies compared windows such as 2 PM to 10 PM with earlier windows; early TRE seems to give the most benefit.
 
 ## What Early TRE Appears to Do (and Not Do)
-- ✅ With calories kept the same, earlier dinners go with better blood-sugar control and lower top blood-pressure numbers (systolic). (Best-known trial: in men with prediabetes, 5 weeks of a 6-hour early window, with dinner before 3 p.m. and food set to keep weight steady, improved the body's response to insulin, blood pressure and oxidative stress, a kind of cell damage; Sutton 2018.)
+- ✅ With calories kept the same, earlier dinners go with better blood-sugar control and lower top blood-pressure numbers (systolic). (Best-known trial: in men with prediabetes, 5 weeks of a 6-hour early window, with dinner before 3 p.m. and food set to keep weight steady, improved the body's response to insulin, blood pressure and oxidative stress, a kind of cell damage; [Sutton 2018](https://doi.org/10.1016/j.cmet.2018.04.010).)
 - 🟢 Lugavere's fairness point: "eat an earlier dinner" is a simple step anyone can take, whatever language they speak, even without access to healthier foods.
-- ✅ **For weight and body shape: no better than ordinary calorie control.** IF is not a magic fat-loss method, and research does not support selling it as one; its value is as a guardrail that controls calories with little effort. (In a 12-month randomized trial, calorie cutting plus an 8 a.m.–4 p.m. eating window did not lead to clearly more weight loss than the same calorie cutting alone; Liu 2022.)
-- ✅ Late-night eating raises hunger the next day and, by a small but real amount, lowers the calories burned the next day (one study from "last year," not named; most likely Vujović 2022, a tightly controlled trial in adults with overweight or obesity, each trying both schedules, which found late eating raised hunger and lowered energy use while awake).
+- ✅ **For weight and body shape: no better than ordinary calorie control.** IF is not a magic fat-loss method, and research does not support selling it as one; its value is as a guardrail that controls calories with little effort. (In a 12-month randomized trial, calorie cutting plus an 8 a.m.–4 p.m. eating window did not lead to clearly more weight loss than the same calorie cutting alone; [Liu 2022](https://doi.org/10.1056/NEJMoa2114833).)
+- ✅ Late-night eating raises hunger the next day and, by a small but real amount, lowers the calories burned the next day (one study from "last year," not named; most likely ([Vujović 2022](https://doi.org/10.1016/j.cmet.2022.09.007)), a tightly controlled trial in adults with overweight or obesity, each trying both schedules, which found late eating raised hunger and lowered energy use while awake).
 - 🟢 The guardrail logic: calories after dinner (sweets in front of the TV) are rarely the most nutritious ones, so closing the kitchen removes them.
 - 🟡 Some people say hunger only starts with the first bite (the appetizer or bread-basket comparison); he notes it is not true for everyone.
 
@@ -61,7 +58,7 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 | --- | --- |
 | **Social cost** | Dinner is the most social meal; social isolation is a risk factor for depression, dementia and all-cause mortality |
 | **Muscle** | IF may not be ideal for lean mass maintenance and accrual; cutting off at 6 PM can forfeit a later protein feeding |
-| **Testosterone** | One study (he "believes in men") linked IF to reduced testosterone; 🟡 not named in the lecture; most likely Moro 2016: in 34 resistance-trained men, 8 weeks of 16:8 eating lowered testosterone and IGF-1 while fat mass fell and strength held |
+| **Testosterone** | One study (he "believes in men") linked IF to reduced testosterone; 🟡 not named in the lecture; most likely ([Moro 2016](https://doi.org/10.1186/s12967-016-1044-0)): in 34 resistance-trained men, 8 weeks of 16:8 eating lowered testosterone and IGF-1 while fat mass fell and strength held |
 | **Athletes/bodybuilders** | May do better with protein spread evenly all day rather than early TRE |
 
 (Lean mass means muscle and other tissue that is not fat. IGF-1 is a growth hormone signal.)
@@ -71,12 +68,14 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 ## Fasting as a Hormetic Stressor
 - ✅ **Hormesis**: a stress that is harmful in a big dose but makes you stronger in a small one. His examples: exercise, sauna heat, and the defence chemicals plants make, found in fresh produce ("what doesn't kill you makes you stronger").
 - ✅ Fasting is presented as this kind of helpful stress: it switches on genes and pathways linked to eating fewer calories and to a longer life.
-- 🟡 The claims about the brain rest on NIH researcher "Mark Matson" (spelled as in the transcript; this is Mark Mattson, long-time head of a neuroscience lab at the US National Institute on Aging; see de Cabo & Mattson 2019): in animals, fasting raises BDNF (a protein that helps brain cells grow) and other proteins that help new brain cells form and connections change (neurogenesis and neuroplasticity). Lugavere stresses that much of this is animal research.
+- 🟡 Much of what is said about the brain rests on the work of Mark Mattson, long-time head of a neuroscience lab at the U.S. National Institute on Aging ([de Cabo 2019](https://doi.org/10.1056/NEJMra1905136)): in animals, fasting raises BDNF (a protein that helps brain cells grow) and other proteins that help new brain cells form and connections change (neurogenesis and neuroplasticity). Lugavere stresses that much of this is animal research.
 - 🟢 A caution: the body can only handle so much stress in total (long-term stress, lots of coffee, short sleep, regular exercise). Add fasting with care, and set priorities if your goal is fat loss or muscle.
+
+**Who should not fast without a doctor:** people with diabetes who use insulin or other glucose-lowering drugs, anyone pregnant or breastfeeding, and anyone who has had an eating disorder.
 
 ## The Anabolic Window — Largely Debunked
 - ✅ The old belief: eat protein right after training or "lose your gains." He suggests protein-powder marketing helped spread it by tying a product to a ritual.
-- ✅ The window is much wider than people thought. (In a study pooling many studies, protein timing had no clear effect on strength or muscle size once total protein was taken into account; Schoenfeld 2013.) **Big rocks first**: total daily protein is the big rocks in the jar; timing is the sand.
+- ✅ The window is much wider than people thought. (In a study pooling many studies, protein timing had no clear effect on strength or muscle size once total protein was taken into account; [Schoenfeld 2013](https://doi.org/10.1186/1550-2783-10-53).) **Big rocks first**: total daily protein is the big rocks in the jar; timing is the sand.
 - ✅ **The exception: training on an empty stomach.** With no amino acids in the blood, you want protein soon after the workout. Exercise raises both muscle building (muscle protein synthesis, MPS) and muscle breakdown (muscle protein breakdown, MPB). Protein "pumps the brakes" on breakdown and gives building blocks for muscle building. If you have eaten, there is no need to rush for protein.
 
 ## Protein Numbers
@@ -84,8 +83,8 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 | Reference | Amount | Note |
 | --- | --- | --- |
 | **RDA** | 0.8 g/kg/day | Not calibrated for optimal health |
-| **No training** | about 1.2 g/kg | Seems effective; the Dietary Guidelines 2025–2030 now advise 1.2–1.6 g/kg for adults |
-| **Lugavere's target (resistance training)** | at least 1.6 g/kg | "Double the RDA"; meta-analysis shows lean-mass gains plateau around 1.6 g/kg (Morton 2018) |
+| **No training** | about 1.2 g/kg | Seems effective; the U.S. guidelines for 2025–2030 now advise 1.2–1.6 g/kg for adults ([U.S. Dietary Guidelines 2025–2030](https://www.dietaryguidelines.gov/); [Harvard Nutrition Source 2026](https://nutritionsource.hsph.harvard.edu/2026/01/09/dietary-guidelines-for-americans-2025-2030/)) |
+| **Lugavere's target (resistance training)** | at least 1.6 g/kg | "Double the RDA"; meta-analysis shows lean-mass gains plateau around 1.6 g/kg ([Morton 2018](https://doi.org/10.1136/bjsports-2017-097608)) |
 | **Bodybuilders** | up to about 2.2 g/kg |  |
 | **Rough conversion** | 0.7 g x body weight in lb | Kg = lb x 0.45 |
 
@@ -93,8 +92,8 @@ This lecture is the practical bridge between "what to eat" (Ch.1 to Ch.3) and "w
 
 - ✅ **Leucine** is the key amino acid ("necessary but not sufficient"); animal proteins have the most of it.
 - ✅ Carbohydrates spare protein, so the leaner you diet toward, the more protein you should eat, not less.
-- ✅ **Myth: the body can only use 30 g of protein per meal.** The body uses whatever you give it; spreading it evenly is ideal, but 2 or 3 meals both work. 🟢 In a controlled study, 100 g of protein after exercise gave a bigger and longer-lasting muscle-building response than 25 g (Trommelen 2023).
-- 🟢 Protein is filling and hard to eat enough of, so shakes are a fair tool.
+- ✅ **Myth: the body can only use 30 g of protein per meal.** The body uses whatever you give it; spreading it evenly is ideal, but 2 or 3 meals both work. 🟢 In a controlled study, 100 g of protein after exercise gave a bigger and longer-lasting muscle-building response than 25 g ([Trommelen 2023](https://doi.org/10.1016/j.xcrm.2023.101324)).
+- 🟢 Protein is filling and hard to eat enough of, so shakes are a fair tool. People with kidney disease should ask their doctor before raising protein.
 
 ## Timing and Sleep
 - ✅ Do not eat too close to bedtime; it can disturb sleep. Diets that are low in inflammation-causing foods and minimally processed go with better sleep quality.
@@ -147,15 +146,24 @@ C. \* The 30 g limit is a myth; total daily protein (at least about 1.6 g/kg for
 
 **The point to remember: get the food right and eat enough protein first; an earlier, steady eating window is a helpful extra, not a magic trick.**
 
----
-**References:**
-1. Gill S, Panda S. A smartphone app reveals erratic diurnal eating patterns in humans that can be modulated for health benefits. *Cell Metab* 2015;22:789-98. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26411343/)
-2. Sutton EF, Beyl R, Early KS, et al. Early time-restricted feeding improves insulin sensitivity, blood pressure, and oxidative stress even without weight loss in men with prediabetes. *Cell Metab* 2018;27:1212-21.e3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29754952/)
-3. Liu D, Huang Y, Huang C, et al. Calorie restriction with or without time-restricted eating in weight loss. *N Engl J Med* 2022;386:1495-504. [PubMed](https://pubmed.ncbi.nlm.nih.gov/35443107/)
-4. Vujović N, Piron MJ, Qian J, et al. Late isocaloric eating increases hunger, decreases energy expenditure, and modifies metabolic pathways in adults with overweight and obesity. *Cell Metab* 2022;34:1486-98.e7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/36198293/)
-5. Moro T, Tinsley G, Bianco A, et al. Effects of eight weeks of time-restricted feeding (16/8) on basal metabolism, maximal strength, body composition, inflammation, and cardiovascular risk factors in resistance-trained males. *J Transl Med* 2016;14:290. [PubMed](https://pubmed.ncbi.nlm.nih.gov/27737674/)
-6. de Cabo R, Mattson MP. Effects of intermittent fasting on health, aging, and disease. *N Engl J Med* 2019;381:2541-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31881139/)
-7. Schoenfeld BJ, Aragon AA, Krieger JW. The effect of protein timing on muscle strength and hypertrophy: a meta-analysis. *J Int Soc Sports Nutr* 2013;10:53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24299050/)
-8. Morton RW, Murphy KT, McKellar SR, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. *Br J Sports Med* 2018;52:376-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/28698222/)
-9. Trommelen J, van Lieshout GAA, Nyakayiru J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. *Cell Rep Med* 2023;4:101324. [PubMed](https://pubmed.ncbi.nlm.nih.gov/38118410/)
-10. U.S. Department of Health and Human Services, U.S. Department of Agriculture. Dietary Guidelines for Americans, 2025–2030. January 2026. [Link](https://cdn.realfood.gov/DGA.pdf)
+## References
+
+**Official bodies and guidelines:**
+
+- U.S. Departments of Health and Human Services and Agriculture (2026). Dietary Guidelines for Americans, 2025–2030. [U.S. Dietary Guidelines 2025–2030](https://www.dietaryguidelines.gov/)
+
+**Reviews of many studies:**
+
+- de Cabo R et al. (2019). Effects of Intermittent Fasting on Health, Aging, and Disease. *N Engl J Med* 381:2541. [de Cabo 2019](https://doi.org/10.1056/NEJMra1905136)
+- Morton RW et al. (2018). A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. *Br J Sports Med* 52:376. [Morton 2018](https://doi.org/10.1136/bjsports-2017-097608)
+- Schoenfeld BJ et al. (2013). The effect of protein timing on muscle strength and hypertrophy: a meta-analysis. *J Int Soc Sports Nutr* 10:53. [Schoenfeld 2013](https://doi.org/10.1186/1550-2783-10-53)
+
+**Single studies and background:**
+
+- Gill S et al. (2015). A Smartphone App Reveals Erratic Diurnal Eating Patterns in Humans that Can Be Modulated for Health Benefits. *Cell Metab* 22:789. [Gill 2015](https://doi.org/10.1016/j.cmet.2015.09.005)
+- Harvard T.H. Chan School of Public Health (2026). Dietary Guidelines for Americans 2025–2030: progress on added sugar, protein hype, saturated fat contradictions. [Harvard Nutrition Source 2026](https://nutritionsource.hsph.harvard.edu/2026/01/09/dietary-guidelines-for-americans-2025-2030/)
+- Liu D et al. (2022). Calorie Restriction with or without Time-Restricted Eating in Weight Loss. *N Engl J Med* 386:1495. [Liu 2022](https://doi.org/10.1056/NEJMoa2114833)
+- Moro T et al. (2016). Effects of eight weeks of time-restricted feeding (16/8) on basal metabolism, maximal strength, body composition, inflammation, and cardiovascular risk factors in resistance-trained males. *J Transl Med* 14:290. [Moro 2016](https://doi.org/10.1186/s12967-016-1044-0)
+- Sutton EF et al. (2018). Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes. *Cell Metab* 27:1212. [Sutton 2018](https://doi.org/10.1016/j.cmet.2018.04.010)
+- Trommelen J et al. (2023). The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. *Cell Rep Med* 4:101324. [Trommelen 2023](https://doi.org/10.1016/j.xcrm.2023.101324)
+- Vujović N et al. (2022). Late isocaloric eating increases hunger, decreases energy expenditure, and modifies metabolic pathways in adults with overweight and obesity. *Cell Metab* 34:1486. [Vujović 2022](https://doi.org/10.1016/j.cmet.2022.09.007)

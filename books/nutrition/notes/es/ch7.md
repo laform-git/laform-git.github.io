@@ -1,145 +1,109 @@
-# Lugavere — Introducción a la nutrición, Cap. 7: Alimentos geniales
+# Lugavere — Introducción a la nutrición, Cap. 7: Los «alimentos geniales»
+*La salud metabólica y sus cinco componentes, por qué el ejercicio de fuerza los mejora todos y una lista corta de alimentos para comprar una y otra vez.*
 
-*Explica la salud del azúcar, las grasas y la presión (salud metabólica) por las cinco partes del síndrome metabólico, dice que el ejercicio (sobre todo las pesas) corrige las cinco y luego da la lista de tipos de "alimentos geniales" que conviene comprar una y otra vez.*
+*Fuente: Max Lugavere, curso «Introduction to Nutrition» de Peterson Academy, clase 7. Resumen en palabras propias, contrastado con la evidencia publicada.*
 
-*Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Lección 7 (transcripción, subtítulo "Achieving Antifragility"). Se apoya en lo de la dieta MIND, el estrés bueno, la matriz del alimento y el colesterol de lecciones anteriores de este curso.*
+**En resumen:** tener salud metabólica significa que el cuerpo maneja bien la energía, y la mayoría de los adultos de Estados Unidos no la tiene del todo, aun con un peso normal. Los médicos revisan cinco cosas: las grasas de la sangre, el colesterol «bueno», la cintura, la presión arterial y la glucosa en ayunas. El ejercicio, sobre todo el de fuerza, ayuda en las cinco. La segunda parte ofrece una lista corta de alimentos para repetir, en lugar de comer «de todo con moderación».
 
-**En resumen:** esta clase tiene dos partes. Primero explica la salud metabólica con cinco señales que se pueden medir: triglicéridos, colesterol HDL, cintura, presión y azúcar en ayunas. El ejercicio, sobre todo las pesas, mejora las cinco. Después da una lista corta de "alimentos geniales" para comprar una y otra vez: moras, nueces, verduras de la familia de la col, hojas verdes, carne de res o borrego, huevos, chocolate oscuro, aceite de oliva, pescado graso y aguacate. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
-
-**Palabras de esta nota:**
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **BDNF**: factor neurotrófico derivado del cerebro, proteína que ayuda a las neuronas a crecer y conectarse
-- **NEAT**: calorías que se gastan con el movimiento cotidiano (no ejercicio)
-- **DASH**: dieta diseñada para bajar la presión arterial
-- **USDA**: Departamento de Agricultura de EE. UU.
-- **ECA**: ensayo clínico aleatorizado, el tipo de estudio más sólido para probar un tratamiento
-- **FDA**: la agencia de alimentos y medicamentos de EE. UU.
-- **APOE4**: variante de un gen que aumenta el riesgo de alzhéimer
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **TRT**: terapia de reemplazo de testosterona
-- **IMC**: índice de masa corporal, el peso comparado con la estatura
+**Términos de esta nota:**
+- **HDL**: lipoproteína de alta densidad, el transportador del colesterol «bueno»
+- **BDNF**: factor neurotrófico derivado del cerebro, una proteína que ayuda a las neuronas
+- **APOE4**: una variante genética que eleva el riesgo de Alzheimer
+- **FDA**: la agencia de alimentos y medicamentos de Estados Unidos
 
 ## Por qué importa
-Esta es la lección de "qué pongo de verdad en el carrito". Primero presenta la salud metabólica (qué tan bien el cuerpo maneja la energía) como aguante, no solo peso. Luego da una lista corta que se puede repetir de tipos de comida, con la razón por la que cada una se gana su lugar. Lo práctico es sencillo: menos comidas, compradas una y otra vez, en vez de "de todo con medida".
+Es la clase de «qué poner en el carrito». Primero presenta la salud metabólica como capacidad de resistencia, no solo como peso. Después da una lista breve de grupos de alimentos y la razón por la que cada uno merece su lugar.
 
-## Parte 1 — La salud metabólica y sus cinco partes
-Lugavere dice que **el 93% de los adultos de EE. UU. tiene algún problema metabólico** (su cifra, sin fuente en la lección; 🟢 tiene apoyo: solo el 6.8% de los adultos de EE. UU. tenía la mejor salud del corazón y del azúcar en 2017–2018, O'Hearn 2022), mientras que cerca de dos tercios tienen sobrepeso u obesidad. Esa diferencia quiere decir que personas con peso normal pueden estar enfermas por dentro. El síndrome metabólico se diagnostica cuando hay **tres de cinco** de estas cosas (Alberti 2009), y sube el riesgo de diabetes tipo 2, enfermedad del corazón, demencia y morir antes de tiempo. Él define la salud metabólica como "aguante, fuerza, resistencia".
+## Parte 1: la salud metabólica y sus cinco componentes
+Lugavere dice que **el 93% de los adultos de Estados Unidos tiene alguna alteración metabólica**. 🟢 Tiene respaldo: solo el 6.8% mostraba una salud cardiometabólica óptima en 2017–2018 ([O'Hearn 2022](https://doi.org/10.1016/j.jacc.2022.04.046)). Como el exceso de peso afecta a menos personas, también quien tiene un peso normal puede estar mal. El síndrome metabólico se diagnostica con **tres de cinco** rasgos ([Alberti 2009](https://doi.org/10.1161/CIRCULATIONAHA.109.192644)) y eleva el riesgo de diabetes tipo 2, enfermedad cardiovascular y muerte temprana.
 
-| Parte | Lo que dice Lugavere | Lo que hace el ejercicio |
+| Componente | Lo que conviene saber | Qué hace el ejercicio |
 | --- | --- | --- |
-| **Triglicéridos altos** | Grasa en la sangre. Los médicos quieren el valor *en ayunas*, no la subida normal después de comer (la sangre parece "crema rosita" después de una comida con mucha grasa). | El ejercicio suave quema sobre todo grasa como combustible y baja los triglicéridos en la sangre |
-| **HDL bajo** | No es de verdad "el colesterol bueno". Las medicinas que subieron el HDL no mejoraron los resultados, así que hoy el HDL se ve como un *reflejo* de buena salud, no como algo que mover. La grasa saturada y el ejercicio lo suben; el alcohol de más lo baja. | El ejercicio sube el HDL (él cree que sobre todo las pesas, "si no me equivoco" 🟡; las pruebas de los análisis de muchos estudios son sobre todo para el ejercicio aeróbico, que sube el HDL un poco, unos 2.5 mg/dL; Kodama 2007) |
-| **Obesidad abdominal** | La grasa interna del abdomen (visceral) es activa: libera sustancias inflamatorias y sus células responden mucho al cortisol, por eso la forma de "manzana" con el estrés que no se quita. Algo de grasa de adentro protege; estar muy flaco no debería ser la meta. | Ayuda a sacar el estrés, que suma a la grasa de la cintura |
-| **Presión alta** | Causas: estrés que no se quita, azúcar de más y (en más o menos el 15% de las personas, "creo") ser sensible a la sal (🟡 los cálculos son más altos: cerca del 51% de las personas con presión alta y el 26% sin ella; Armando 2015). El potasio y otros minerales también importan. | Análisis de muchos estudios: funciona igual que las medicinas para bajar la presión alta (análisis de 391 estudios; Naci 2019) |
-| **Azúcar en ayunas alto** | Buscar menos de 99 mg/dL, mejor menos. Arriba de eso está la prediabetes y luego la diabetes tipo 2. | Las pesas hacen que el músculo tome azúcar sin necesitar insulina: los músculos funcionan "como una esponja" para el azúcar de la sangre después de una sesión |
+| **Triglicéridos altos** | La principal grasa de la sangre; se mide en ayunas | El ejercicio suave quema grasa y los reduce |
+| **HDL bajo** | Los fármacos que lo elevaron no mejoraron la salud; hoy se ve como un *reflejo* de ella | El aeróbico lo eleva un poco, unos 2.5 mg/dL ([Kodama 2007](https://doi.org/10.1001/archinte.167.10.999)) |
+| **Grasa abdominal** | La que rodea los órganos libera sustancias inflamatorias y responde al cortisol, la hormona del estrés | Ayuda a reducirla y a aliviar el estrés |
+| **Presión alta** | Influyen el estrés, el exceso de azúcar y de sal y la falta de potasio. Cerca del 51% de las personas hipertensas y el 26% de las demás son sensibles a la sal ([Armando 2015](https://pubmed.ncbi.nlm.nih.gov/26028245/)) | En quienes tienen hipertensión, redujo la presión sistólica tanto como los fármacos en una comparación de 391 ensayos ([Naci 2019](https://doi.org/10.1136/bjsports-2018-099921)) |
+| **Glucosa en ayunas alta** | Lo normal es menos de 100 mg/dL; por encima están la prediabetes y la diabetes | Tras entrenar, el músculo absorbe glucosa como una esponja, aun sin insulina |
 
-✅ La idea que lo une todo: **el músculo y el ejercicio arreglan las cinco partes.** "Si hubiera una medicina que hiciera lo que hace el ejercicio, valdría miles de millones."
+🟡 La comparación entre ejercicio y fármacos es indirecta. Nadie debe suspender un medicamento para la presión sin su médico.
 
 ## El ejercicio, más allá de los cinco marcadores
-- **Salud mental** (aparte de la salud del cerebro): muchos datos buenos para la depresión y la ansiedad; sube la serotonina y fortalece las redes de neuronas (BDNF, visto antes). ✅
-- **La presión y el cerebro:** la demencia por los vasos sanguíneos es la segunda demencia más común en EE. UU., causada por fallas de los vasos diminutos que llevan sangre al cerebro. ✅
-- **Aparato para medir la presión en casa:** recomienda tener uno, porque los nervios del consultorio (efecto de bata blanca) suben las lecturas y las de casa muestran mejor la presión de verdad en reposo. ✅
-- **Cómo funciona la pared de los vasos (función endotelial):** el endotelio es una capa de una sola célula de grueso por dentro de los vasos, que tiene que abrirse y cerrarse según lo que haga falta; el ejercicio la entrena. La buena condición del corazón y los pulmones destaca en los pueblos que viven mucho. ✅
-- **Hormonas:** el ejercicio es "de las mejores formas" de que la insulina vuelva a funcionar bien. ✅
-- **Músculo para envejecer:** dice que cerca del 50% de los adultos mayores que se rompen la cadera no viven un año; dice "no me acuerdo cuál es", así que toma la cifra como 🟡 sin revisar. Revisión de la evidencia: las muertes a un año después de romperse la cadera son de cerca de 22–29% en estudios de cuatro décadas (Haleem 2008), así que 50% es demasiado alto.
-- **Si solo puedes escoger uno:** pesas ("el Santo Grial de la energía de todo el cuerpo"), y la condición del corazón y los pulmones de caminar y moverse en el día (NEAT). A los que les encanta el cardio les conviene hacer más pesas; los que hacen pesas podrían agregar algo de cardio. 🟢
+- **Salud mental:** hay buena evidencia en depresión y ansiedad. ✅
+- **Presión y cerebro:** la demencia vascular, por daño de los vasos pequeños, es la segunda más común. ✅
+- **Medir la presión en casa:** los nervios del consultorio la elevan; las lecturas en casa reflejan mejor la real. ✅
+- **Los vasos sanguíneos:** el ejercicio entrena su revestimiento para abrirse y cerrarse. ✅
+- **La vejez:** Lugavere dice que la mitad de quienes se fracturan la cadera muere en un año. 🟡 La cifra es menor, entre 22 y 29% ([Haleem 2008](https://doi.org/10.1016/j.injury.2008.03.022)), pero sigue siendo muy alta.
+- **Si solo puede elegirse uno:** el ejercicio de fuerza, con caminatas y movimiento diario para el corazón. 🟢 Las guías de salud aconsejan hacer ambos.
 
-## Parte 2 — Los alimentos geniales
-"Alimentos geniales" **no es una palabra científica**, igual que "superalimentos". Es una regla práctica para comprar, armada con comidas que salían una y otra vez en la dieta MIND, la dieta DASH y los pueblos que viven mucho. Son **tipos de comida**, no productos únicos: si no hay arándanos, usa fresas; si no hay almendras, usa macadamias.
+## Parte 2: la lista
+«Alimentos geniales» **no es un término científico**, como tampoco lo es «superalimentos». Es una guía para la compra, hecha de **grupos**: si no hay arándanos, fresas; si no hay almendras, macadamias.
 
-| Comida | Por qué está en la lista (según Lugavere) | Aviso / qué tantas pruebas hay |
+| Alimento | Por qué está en la lista | Matices |
 | --- | --- | --- |
-| **Moras (bayas)** | Poco azúcar y pocas calorías; sustancias de las plantas que dan estrés bueno. Los arándanos y las fresas se asocian con un cerebro hasta 2.5 años más joven (él cree que en el Nurses' Health Study, un gran estudio de enfermeras). La única fruta que nombra la dieta MIND. Cuánto: 1 a 2 porciones a la semana. | 🟡 Es correlación; los que comen moras seguramente son más sanos y tienen más dinero. Estudios de cómo funciona en animales diminutos lo apoyan. Fuente confirmada: Nurses' Health Study (Devore 2012). |
-| **Nueces y semillas** | Grasas sanas más antioxidantes que se disuelven en grasa (vitamina E, unas ocho formas) que protegen un cerebro hecho de grasa poliinsaturada. Almendras: cerca del 20% del magnesio del día por puño. Pistaches: la única nuez con buena cantidad de luteína y zeaxantina. Fibra que alimenta a las bacterias del intestino. | Tienen muchas calorías (1,000 kcal de una sentada es fácil, sobre todo peladas y saladas). Estudio del USDA: cerca de un tercio de las calorías de las nueces enteras masticadas sale en el excremento (la matriz del alimento; 🟡 en las almendras, el estudio del USDA midió 129 kcal por porción de 28 g contra 168–170 según los métodos de la etiqueta, cerca de 23% menos, Novotny 2012); no pasa así con la crema de nueces ni con comida procesada. Él no tomaría vitamina E en pastilla, porque las pastillas traen una sola forma. |
-| **Verduras de la familia de la col (crucíferas)** | Sustancias de estrés bueno, fibra, vitamina C; se asocian con menos riesgo de algunos cánceres (ayudan a limpiar y atrapan algunas hormonas en el intestino). Dan azufre para el glutatión (un antioxidante del cuerpo). | El azufre también está en huevos, carne de res y suero de leche. A veces toma glutatión liposomal "para quedarse tranquilo", sin decir que haya pruebas. 🟡 |
-| **Hojas verdes oscuras** | Nitratos (la arúgula va en primer lugar) que las bacterias de la boca vuelven nitrito y luego óxido nítrico, que abre los vasos. La principal fuente de luteína y zeaxantina (kale). Morris (Universidad Rush, creadora de la dieta MIND): un plato al día, cerca de 1 y 1/3 tazas, se asocia con cerebros que funcionan hasta 11 años más jóvenes. | 🟡 Lo de 11 años es correlación y lo dice de memoria ("si no me acuerdo mal"). Fuente confirmada: la quinta parte que más comía (en medio, 1.3 porciones al día) tuvo un deterioro como de 11 años más joven (Morris 2018). La espinaca tiene muchos oxalatos (riesgo de piedras en el riñón). Cómelas con grasa (aceite de oliva extra virgen) para las sustancias que se disuelven en grasa. |
-| **Carne de rumiantes** (res, borrego) | Res alimentada y terminada con pasto: proteína, nutrientes que se aprovechan bien, creatina (una sustancia que da energía rápida al músculo y al cerebro; los vegetarianos que toman creatina piensan mejor) y taurina (un aminoácido) (datos de estudios al azar para bajar la presión) (Rae 2003; Sun 2016). Poca contaminación. | Nutrientes "indispensables según el caso": cuando se necesita más o el cuerpo no alcanza a fabricar lo suficiente. |
-| **Huevos** | Proteína, colina (para el cerebro), sustancias para el corazón y los ojos. El colesterol de la comida en general no sube el colesterol de la sangre. "Uno de los multivitamínicos de la naturaleza." | Es más común que caiga mal la clara que la yema. Cocina bien las claras; él dice que las yemas crudas están bien. 🟡 (no se habló de lo seguro del huevo crudo; la FDA recomienda cocinar los huevos hasta que la yema esté firme, o usar huevo pasteurizado, por el riesgo de Salmonella) |
-| **Chocolate oscuro** | Flavanoles (se asocian con mejor memoria), magnesio, cobre, nitratos. | Las pruebas que cita son un estudio al azar de comida con muchos flavanoles de la lección anterior más relaciones con comerlo seguido. |
-| **Aceite de oliva** | Grasa monoinsaturada, estable, sirve para cocinar. Los análisis de muchos estudios muestran que baja la inflamación; podría actuar parecido a los antiinflamatorios como el ibuprofeno, aunque mucho menos (el oleocantal, una sustancia parecida al ibuprofeno en el aceite de oliva extra virgen; Beauchamp 2005). Ayuda a absorber lo que se disuelve en grasa de las hojas verdes. | Pruebas de todos los tipos: análisis de muchos estudios, de observación, en animales, estudios al azar. Como aceite sin sabor para fuego alto menciona el de aguacate o el de macadamia. |
-| **Pescado graso de mar** | Omega-3 (salmón, sardinas, macarela, arenque), selenio, astaxantina. 1 a 2 porciones a la semana se asocian con menos riesgo de demencia incluso en personas con genes de riesgo. | 🟡 Reconoce el sesgo de la gente que se cuida. El salmón de granja puede traer PCB (químicos industriales contaminantes) y microplásticos, pero aun así piensa que lo bueno pesa más que el riesgo. Ejemplo: comer pescado o mariscos por lo menos una vez a la semana se asoció con menos daño de Alzheimer en el cerebro, pero solo en quienes tienen el gen APOE4 (Morris 2016). |
-| **Aguacates** | La mayor cantidad de antioxidantes que se disuelven en grasa de cualquier fruta o verdura (luteína, zeaxantina, todas las formas de vitamina E), grasa monoinsaturada, fibra, llenan; un aguacate mediano tiene más o menos el doble de potasio que un plátano. | El potasio y el sodio actúan juntos sobre la presión; comer poco potasio es parte del problema, así que "la sal es la mala" no es todo el cuadro. |
+| **Frutos rojos** | Poca azúcar y compuestos vegetales útiles. En el Estudio de Salud de las Enfermeras, quienes más comían tenían un envejecimiento cognitivo hasta 2.5 años menor ([Devore 2012](https://doi.org/10.1002/ana.23594)) | 🟡 Es una asociación; quienes los comen suelen tener mejores hábitos |
+| **Frutos secos** | Grasas saludables, vitamina E, magnesio y fibra | Muy calóricos: conviene medir la porción. Las almendras enteras aportan cerca de una cuarta parte menos calorías de lo que dice la etiqueta ([Novotny 2012](https://doi.org/10.3945/ajcn.112.035782)) |
+| **Crucíferas** (brócoli, col, coliflor) | Fibra, vitamina C y compuestos protectores; se asocian con menos riesgo de algunos cánceres | 🟡 Asociación |
+| **Hojas verdes oscuras** | Nitratos, que ayudan a abrir los vasos, y luteína. Quienes más comían (cerca de 1.3 porciones diarias) tuvieron un deterioro equivalente a ser 11 años más jóvenes ([Morris 2018](https://doi.org/10.1212/WNL.0000000000004815)) | 🟡 Asociación. Comerlas con grasa mejora la absorción. La espinaca tiene muchos oxalatos, un riesgo para quien forma cálculos. Quien toma warfarina debe mantener un consumo constante |
+| **Carne de res de pasto** | Proteína, hierro, creatina y taurina. La creatina mejoró la memoria en vegetarianos ([Rae 2003](https://doi.org/10.1098/rspb.2003.2492)); la taurina bajó la presión en un ensayo ([Sun 2016](https://doi.org/10.1161/HYPERTENSIONAHA.115.06624)) | 🟡 Esos ensayos usaron suplementos, no carne. El consumo alto de carne roja se asocia con más cáncer de colon (capítulo 6) |
+| **Huevos** | Proteína y colina, útil para el cerebro | 🟡 Lugavere acepta la yema cruda; la FDA aconseja cocer el huevo hasta que la yema esté firme, o usarlo pasteurizado, por el riesgo de salmonela ([FDA, egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety)) |
+| **Chocolate oscuro** | Flavanoles, magnesio y cobre | 🟡 La evidencia es de cacao rico en flavanoles, no de cualquier chocolate |
+| **Aceite de oliva** | Grasa monoinsaturada estable, apta para cocinar. El virgen extra contiene oleocantal, con una acción parecida a la del ibuprofeno ([Beauchamp 2005](https://doi.org/10.1038/437045a)) | En cantidades mucho menores que las de un fármaco |
+| **Pescado azul** (salmón, sardina, caballa) | Omega-3 y selenio. Una comida de mar por semana se asoció con menos lesiones de Alzheimer, solo en portadores de APOE4 ([Morris 2016](https://doi.org/10.1001/jama.2015.19451)) | 🟡 El salmón de granja puede contener contaminantes; aun así, el balance parece favorable |
+| **Aguacate** | Grasa monoinsaturada, fibra, luteína y cerca del doble de potasio que un plátano | Las personas con enfermedad renal pueden tener que limitar el potasio |
 
-## El estudio de Tufts — por qué una lista
-Un estudio de la Universidad Tufts encontró que los que seguían el "de todo con medida" lo usaban de pretexto para comer más comida poco sana: entre los que comían la dieta típica de EE. UU., **más variedad quería decir más dulces y refrescos**. Las personas más sanas compraban **menos tipos de comida, siempre los mismos**. Así que: compra estas una y otra vez, ten a mano especias, sal, pimienta y ajo, y adorna alrededor de ellas. Todas son fáciles de conseguir en Costco o Walmart. 🟡 Revisión de la evidencia: el estudio (Otto 2015, un análisis dirigido por Tufts del grupo MESA de adultos de EE. UU.) encontró que una dieta más variada no quiso decir mejor calidad, y que las dietas más "disparejas" fueron junto con 120% más aumento de la cintura. Lo de los dulces y los refrescos es como él lo dice y no aparece en el resumen publicado.
-
-## Ideas clave (Clase 7)
-- **"El 93% de los adultos tiene algún problema metabólico."** — la alarma del principio.
-- **El músculo "es como una esponja para el azúcar" después de las pesas** — toma azúcar sin necesitar insulina.
-- **Nueces enteras: cerca de un tercio de sus calorías sale en el excremento** — la matriz del alimento trabajando. 🟡 Cerca de una cuarta parte en las almendras (Novotny 2012).
-- **"Superalimentos no quiere decir nada científico"** — y tampoco "alimentos geniales"; las dos son reglas prácticas.
-- **Una yema de huevo "tiene todo lo que la naturaleza vio importante para formar un cerebro."**
-- **Un aguacate mediano tiene más o menos el doble de potasio que un plátano.**
-- **Los que comen más sano compran menos tipos de comida, siempre los mismos** (Tufts).
+## Por qué una lista
+Un estudio dirigido desde la Universidad Tufts con adultos de Estados Unidos encontró que una dieta más variada no era una dieta mejor, y que las más heterogéneas se asociaron con un aumento de la cintura 120% mayor ([Otto 2015](https://doi.org/10.1371/journal.pone.0141341)) 🟡. Lugavere añade que los más sanos compraban una gama menor de alimentos, una y otra vez.
 
 ## Errores comunes
-- 🔴 "El HDL es el colesterol bueno, súbelo." Las medicinas que subieron el HDL no mejoraron los resultados; tómalo como señal de salud, no como meta.
-- 🔴 "Come de todo con medida." Según el estudio de Tufts, este consejo se asoció con comer más comida chatarra; una lista corta y repetida funcionó mejor.
-- 🔴 "La sal es la única mala de la presión." Cuánto potasio se come importa, y qué tan sensible a la sal es uno cambia (los cálculos van de cerca de una cuarta parte de los que no tienen presión alta a cerca de la mitad de los que sí).
-- 🔴 "El aceite de oliva no sirve para cocinar." Es estable y se usa para cocinar en todo el Mediterráneo.
-- 🔴 "El colesterol de la comida (los huevos) decide el colesterol de la sangre." Casi sin base según este curso.
-- 🔴 "Las nueces se pueden comer sin límite." Tienen muchas calorías; mide las porciones.
+- 🔴 «El HDL es colesterol bueno, hay que subirlo»: es una señal de salud, no una meta.
+- 🔴 «Hay que comer de todo con moderación»: la variedad sin criterio suele incluir más comida chatarra.
+- 🔴 «El sodio es el único culpable de la presión alta»: también cuenta el potasio, y la sensibilidad varía.
+- 🔴 «El aceite de oliva no sirve para cocinar»: es estable.
+- 🔴 «Los frutos secos son comida libre»: son muy calóricos.
 
 ## En la práctica
-Llena el carrito con los tipos de arriba (moras cada semana, nueces medidas, verduras de la familia de la col y hojas verdes con aceite de oliva, huevos, pescado graso, carne de res o borrego, aguacate, chocolate oscuro). Pon las pesas en primer lugar entre los tipos de ejercicio, con caminatas y movimiento en el día para la condición del corazón y los pulmones. Mide lo que miden las cinco partes: triglicéridos en ayunas, HDL, cintura, presión en casa, azúcar en ayunas.
+Llenar el carrito con los grupos de la tabla, dar prioridad al ejercicio de fuerza y añadir caminatas. Seguir los cinco marcadores: triglicéridos en ayunas, HDL, cintura, presión en casa y glucosa en ayunas.
 
 ## Preguntas para aprender
-**1. Un amigo tiene un IMC normal pero triglicéridos en ayunas altos y presión alta. ¿Qué sugiere la forma de ver de Lugavere?**
-A. Los problemas metabólicos solo les pasan a personas con sobrepeso
-B. Solo importa que el médico diagnostique diabetes
-C. \* Puede haber enfermedad metabólica sin obesidad; para diagnosticar el síndrome hacen falta tres de cinco partes, y la cifra de 93% contra cerca de dos tercios con sobrepeso muestra la diferencia
-*Por qué C: él señala claramente que no cuadran las cifras de problemas metabólicos y de sobrepeso.*
+**1. Una persona de peso normal tiene triglicéridos y presión altos. ¿Qué sugiere la clase?**
+A. Los problemas metabólicos solo aparecen con sobrepeso
+B. Solo importa el diagnóstico de diabetes
+C. \* Puede haber enfermedad metabólica sin obesidad; el síndrome se diagnostica con tres de cinco componentes
 
-**2. ¿Por qué Lugavere insiste en los antioxidantes que se disuelven en grasa como la vitamina E para el cerebro, y por qué preferir nueces enteras a una pastilla de vitamina E?**
-A. \* El cerebro está hecho en buena parte de grasa poliinsaturada, que se deteriora fácil con el oxígeno; la vitamina E viene en unas ocho formas en la comida, mientras que las pastillas suelen traer solo una
-B. La vitamina E se disuelve en agua y se pierde, así que la comida es más segura
-C. Las nueces no tienen vitamina E, así que hacen falta suplementos
-*Por qué A: es lo que dice a favor de las almendras y en contra de tomar vitamina E en pastilla.*
+**2. ¿Por qué preferir los frutos secos a una pastilla de vitamina E?**
+A. \* El alimento contiene varias formas de la vitamina junto con otros compuestos; la pastilla suele tener una sola
+B. La vitamina E se disuelve en agua
+C. Los frutos secos no contienen vitamina E
 
-**3. ¿Cómo ayudan las hojas verdes oscuras a la presión y qué las hace funcionar mejor?**
-A. Tienen sal que equilibra el potasio
-B. \* Las bacterias de la boca vuelven sus nitratos nitrito y luego óxido nítrico, que abre los vasos; comerlas con grasa ayuda a absorber sus sustancias que se disuelven en grasa
-C. Quitan la necesidad de hacer cualquier ejercicio
-*Por qué B: nitrato a nitrito a óxido nítrico es como dice que funciona, con el aviso de la grasa para la luteína y parecidas.*
+**3. ¿Cómo ayudan las hojas verdes a la presión?**
+A. Aportan sodio
+B. \* Sus nitratos se transforman, gracias a las bacterias de la boca, en óxido nítrico, que abre los vasos
+C. Sustituyen el ejercicio
 
-**4. ¿Qué sugirió el estudio de Tufts sobre "de todo con medida" y qué hizo Lugavere con eso?**
-A. La medida dio las dietas más sanas, así que la dejó
-B. Más variedad siempre quiso decir más verduras
-C. \* En gente con la dieta típica de EE. UU., más variedad quiso decir más dulces y refrescos, mientras que las personas más sanas compraban pocas comidas una y otra vez; él armó la lista de alimentos geniales como un carrito que se repite
-*Por qué C: así explica por qué hace la lista.*
+**La idea para recordar: entrenar la fuerza, moverse mucho y llenar el carrito, semana tras semana, con la misma lista corta de alimentos enteros.**
 
-**La idea para recordar: compra pocas comidas buenas una y otra vez, y haz pesas; así mejoran las cinco señales de la salud metabólica.**
+## Referencias
 
----
-**Referencias:**
-1. O'Hearn M, Lauren BN, Wong JB, et al. Tendencias y disparidades en la salud cardiometabólica de los adultos de EE. UU., 1999-2018 [*título original: Trends and disparities in cardiometabolic health among U.S. adults, 1999-2018*]. *J Am Coll Cardiol* 2022;80:138-51. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/35798448/)
-   - Respalda la cifra del 93%: solo el 6.8% de los adultos tenía una salud cardiometabólica óptima.
-2. Alberti KG, Eckel RH, Grundy SM, et al. Armonización del síndrome metabólico: declaración provisional conjunta [*título original: Harmonizing the metabolic syndrome: a joint interim statement*]. *Circulation* 2009;120:1640-5. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/19805654/)
-   - Es la definición oficial del síndrome metabólico: tres de cinco criterios.
-3. Kodama S, Tanaka S, Saito K, et al. Efecto del entrenamiento aeróbico sobre el colesterol HDL en suero: metaanálisis [*título original: Effect of aerobic exercise training on serum levels of high-density lipoprotein cholesterol: a meta-analysis*]. *Arch Intern Med* 2007;167:999-1008. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/17533202/)
-   - Muestra que el ejercicio aeróbico eleva el HDL un poco; corrige la idea de que es sobre todo el de fuerza.
-4. Armando I, Villar VA, Jose PA. Genómica y farmacogenómica de la hipertensión sensible a la sal [*título original: Genomics and pharmacogenomics of salt-sensitive hypertension*]. *Curr Hypertens Rev* 2015;11:49-56. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/26028245/)
-   - Da la frecuencia de la sensibilidad a la sal: cerca de la mitad de las personas con hipertensión, no 15%.
-5. Naci H, Salcher-Konrad M, Dias S, et al. ¿Cómo se compara el ejercicio con los medicamentos para la presión? Metaanálisis en red de 391 ensayos aleatorizados sobre la presión arterial sistólica [*título original: How does exercise treatment compare with antihypertensive medications? A network meta-analysis of 391 randomised controlled trials assessing exercise and medication effects on systolic blood pressure*]. *Br J Sports Med* 2019;53:859-69. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/30563873/)
-   - Respalda que el ejercicio baja la presión tanto como los medicamentos en personas con hipertensión.
-6. Haleem S, Lutchman L, Mayahi R, et al. Mortalidad después de una fractura de cadera: tendencias y variaciones geográficas en los últimos 40 años [*título original: Mortality following hip fracture: trends and geographical variations over the last 40 years*]. *Injury* 2008;39:1157-63. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/18653186/)
-   - Corrige la cifra de la clase: la mortalidad a un año es de 22–29%, no 50%.
-7. Devore EE, Kang JH, Breteler MM, Grodstein F. Consumo de bayas y flavonoides en relación con el deterioro cognitivo [*título original: Dietary intakes of berries and flavonoids in relation to cognitive decline*]. *Ann Neurol* 2012;72:135-43. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/22535616/)
-   - Es el estudio del Nurses' Health Study que vinculó las bayas con hasta 2.5 años menos de envejecimiento cognitivo.
-8. Novotny JA, Gebauer SK, Baer DJ. Diferencia entre la energía de las almendras calculada con los factores de Atwater y la medida en la dieta humana [*título original: Discrepancy between the Atwater factor predicted and empirically measured energy values of almonds in human diets*]. *Am J Clin Nutr* 2012;96:296-301. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/22760558/)
-   - Es el estudio del USDA: las almendras aportan cerca de una cuarta parte menos calorías de lo que dice la etiqueta.
-9. Morris MC, Wang Y, Barnes LL, et al. Nutrientes y compuestos bioactivos de las verduras de hoja verde y deterioro cognitivo: estudio prospectivo [*título original: Nutrients and bioactives in green leafy vegetables and cognitive decline: prospective study*]. *Neurology* 2018;90:e214-22. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/29263222/)
-   - Es la fuente de la cifra de "11 años más joven" con verduras de hoja verde diarias.
-10. Rae C, Digney AL, McEwan SR, Bates TC. La creatina monohidratada oral mejora el rendimiento cerebral: ensayo cruzado, doble ciego y controlado con placebo [*título original: Oral creatine monohydrate supplementation improves brain performance: a double-blind, placebo-controlled, cross-over trial*]. *Proc Biol Sci* 2003;270:2147-50. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/14561278/)
-   - Respalda las mejoras cognitivas con creatina en vegetarianos.
-11. Sun Q, Wang B, Li Y, et al. La taurina baja la presión arterial y mejora la función vascular en prehipertensión: estudio aleatorizado, doble ciego y controlado con placebo [*título original: Taurine supplementation lowers blood pressure and improves vascular function in prehypertension: randomized, double-blind, placebo-controlled study*]. *Hypertension* 2016;67:541-9. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/26781281/)
-   - Es el ensayo de taurina y presión arterial que menciona la clase.
-12. Beauchamp GK, Keast RS, Morel D, et al. Fitoquímica: actividad parecida a la del ibuprofeno en el aceite de oliva extra virgen [*título original: Phytochemistry: ibuprofen-like activity in extra-virgin olive oil*]. *Nature* 2005;437:45-6. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/16136122/)
-   - Explica el parecido con los antiinflamatorios: el oleocantal del aceite de oliva.
-13. Morris MC, Brockman J, Schneider JA, et al. Relación del consumo de pescados y mariscos, el mercurio en el cerebro y el estado APOE ε4 con las lesiones cerebrales en adultos mayores [*título original: Association of seafood consumption, brain mercury level, and APOE ε4 status with brain neuropathology in older adults*]. *JAMA* 2016;315:489-97. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/26836731/)
-   - Respalda el beneficio del pescado incluso en personas con predisposición genética (portadores de APOE4).
-14. Otto MC, Padhye NS, Bertoni AG, et al. De todo con moderación: diversidad y calidad de la dieta, obesidad abdominal y riesgo de diabetes [*título original: Everything in moderation—dietary diversity and quality, central obesity and risk of diabetes*]. *PLoS One* 2015;10:e0141341. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/26517708/)
-   - Es el estudio de Tufts: una dieta más variada no fue más saludable y se asoció con más cintura.
-15. Administración de Alimentos y Medicamentos de EE. UU. (FDA). Lo que debe saber sobre la seguridad del huevo [*título original: What you need to know about egg safety*]. [Enlace (en inglés)](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety)
-   - Recomienda cocinar el huevo hasta que la yema esté firme, por el riesgo de Salmonella.
+**Organismos oficiales y guías:**
+
+- Alberti KG et al. (2009). Harmonizing the metabolic syndrome: a joint interim statement of the International Diabetes Federation Task Force on Epidemiology and Prevention; National Heart, Lung, and Blood Institute; American Heart Association; World Heart Federation; International Atherosclerosis Society; and International Association for the Study of Obesity. *Circulation* 120:1640. [Alberti 2009](https://doi.org/10.1161/CIRCULATIONAHA.109.192644)
+- FDA. Lo que hay que saber sobre la seguridad de los huevos (en inglés). [FDA, egg safety](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety)
+
+**Revisiones de muchos estudios:**
+
+- Armando I et al. (2015). Genomics and Pharmacogenomics of Salt-sensitive Hypertension. *Curr Hypertens Rev* 11:49. [Armando 2015](https://pubmed.ncbi.nlm.nih.gov/26028245/)
+- Haleem S et al. (2008). Mortality following hip fracture: trends and geographical variations over the last 40 years. *Injury* 39:1157. [Haleem 2008](https://doi.org/10.1016/j.injury.2008.03.022)
+- Kodama S et al. (2007). Effect of aerobic exercise training on serum levels of high-density lipoprotein cholesterol: a meta-analysis. *Arch Intern Med* 167:999. [Kodama 2007](https://doi.org/10.1001/archinte.167.10.999)
+- Naci H et al. (2019). How does exercise treatment compare with antihypertensive medications? A network meta-analysis of 391 randomised controlled trials assessing exercise and medication effects on systolic blood pressure. *Br J Sports Med* 53:859. [Naci 2019](https://doi.org/10.1136/bjsports-2018-099921)
+
+**Estudios individuales y contexto:**
+
+- Beauchamp GK et al. (2005). Phytochemistry: ibuprofen-like activity in extra-virgin olive oil. *Nature* 437:45. [Beauchamp 2005](https://doi.org/10.1038/437045a)
+- Devore EE et al. (2012). Dietary intakes of berries and flavonoids in relation to cognitive decline. *Ann Neurol* 72:135. [Devore 2012](https://doi.org/10.1002/ana.23594)
+- Morris MC et al. (2016). Association of Seafood Consumption, Brain Mercury Level, and APOE ε4 Status With Brain Neuropathology in Older Adults. *JAMA* 315:489. [Morris 2016](https://doi.org/10.1001/jama.2015.19451)
+- Morris MC et al. (2018). Nutrients and bioactives in green leafy vegetables and cognitive decline: Prospective study. *Neurology* 90:e214. [Morris 2018](https://doi.org/10.1212/WNL.0000000000004815)
+- Novotny JA et al. (2012). Discrepancy between the Atwater factor predicted and empirically measured energy values of almonds in human diets. *Am J Clin Nutr* 96:296. [Novotny 2012](https://doi.org/10.3945/ajcn.112.035782)
+- O'Hearn M et al. (2022). Trends and Disparities in Cardiometabolic Health Among U.S. Adults, 1999-2018. *J Am Coll Cardiol* 80:138. [O'Hearn 2022](https://doi.org/10.1016/j.jacc.2022.04.046)
+- Otto MC et al. (2015). Everything in Moderation--Dietary Diversity and Quality, Central Obesity and Risk of Diabetes. *PLoS One* 10:e0141341. [Otto 2015](https://doi.org/10.1371/journal.pone.0141341)
+- Rae C et al. (2003). Oral creatine monohydrate supplementation improves brain performance: a double-blind, placebo-controlled, cross-over trial. *Proc Biol Sci* 270:2147. [Rae 2003](https://doi.org/10.1098/rspb.2003.2492)
+- Sun Q et al. (2016). Taurine Supplementation Lowers Blood Pressure and Improves Vascular Function in Prehypertension: Randomized, Double-Blind, Placebo-Controlled Study. *Hypertension* 67:541. [Sun 2016](https://doi.org/10.1161/HYPERTENSIONAHA.115.06624)

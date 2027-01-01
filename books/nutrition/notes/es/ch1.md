@@ -1,152 +1,137 @@
 # Lugavere — Introducción a la nutrición, Cap. 1: Fundamentos nutricionales
+*Los grados de procesamiento de los alimentos, los tres macronutrientes, la diferencia entre lo esencial y lo óptimo, y la calidad de las grasas y las proteínas, con un enfoque práctico.*
 
-*Clase de base sobre qué tan procesada está la comida, los tres grandes nutrientes (macronutrientes), qué nutrientes son indispensables y cuáles solo ayudan, y la calidad de las grasas y las proteínas, con un enfoque práctico más que de laboratorio.*
+*Fuente: Max Lugavere, curso «Introduction to Nutrition» de Peterson Academy, clase 1. Resumen en palabras propias, contrastado con la evidencia publicada.*
 
-*Fuente: Max Lugavere, curso de Peterson Academy "Introduction to Nutrition", Clase 1 (transcripción). Una forma práctica, no de doctorado, de ver la nutrición: qué tan procesada está la comida, los tres macronutrientes y la diferencia entre lo indispensable y lo mejor. Serie nueva, notas nuevas.*
+**En resumen:** esta primera clase fija el vocabulario básico de la nutrición. Los alimentos van de enteros (una manzana) a muy industriales (gomitas de sabor a manzana), y casi todo lo que hoy se come está en el extremo industrial. De los tres grandes nutrientes, la proteína y algunas grasas son esenciales, es decir, el cuerpo no puede prescindir de ellas; los carbohidratos son útiles, pero no esenciales. La grasa saturada no es una sola cosa, y las proteínas vegetales no son «incompletas». La solidez de la evidencia de cada afirmación se indica abajo.
 
-**En resumen:** esta primera clase da las palabras básicas del curso. La comida va de natural a muy procesada por grados, no en dos cajas. Hay tres grandes nutrientes: la proteína es indispensable, algunas grasas también, y los carbohidratos no, aunque ayudan. Las grasas saturadas no son todas iguales, y la proteína animal es la de mejor calidad. Lugavere es periodista y lo mueve la demencia de su mamá; algunas de sus frases fuertes se corrigen en la revisión. Lo comprobado va marcado ✅ y lo que se discute 🟡; una revisión de fuentes corrige algunos puntos de la clase.
-
-**Palabras de esta nota:**
-- **ApoB**: apolipoproteína B; cuenta todas las partículas de colesterol que pueden tapar las arterias
+**Términos de esta nota:**
+- **ApoB**: apolipoproteína B; cuenta las partículas de colesterol que pueden obstruir las arterias
+- **LDL**: lipoproteína de baja densidad, el transportador del colesterol «malo»
+- **HDL**: lipoproteína de alta densidad, el transportador del colesterol «bueno»
 - **OMS**: Organización Mundial de la Salud
-- **HDL**: lipoproteína de alta densidad, el transportador del colesterol "bueno"
-- **FDA**: la agencia de alimentos y medicamentos de EE. UU.
-- **LDL**: lipoproteína de baja densidad, el transportador del colesterol "malo"
-- **DHEA**: hormona de las glándulas suprarrenales que el cuerpo convierte en hormonas sexuales
-- **TRT**: terapia de reemplazo de testosterona
+- **FDA**: la agencia de alimentos y medicamentos de Estados Unidos
 
 ## Por qué importa
-Esta es la clase de las palabras básicas de todo el curso de nutrición de ocho partes. Lugavere pone el enfoque que usa en todo lo que sigue. La nutrición es a la medida, no igual para todos. La comida natural viene "empacada" por la naturaleza con cosas que la protegen (antioxidantes, fibra, la estructura del alimento, que él llama matriz). Y qué tan procesado está algo va por grados, no es sí o no.
+La clase da el vocabulario de las ocho lecciones del curso. Lugavere presenta aquí la mirada que aplicará después: la nutrición se ajusta a cada persona y no hay una talla única; los alimentos enteros vienen acompañados por la naturaleza de elementos protectores (antioxidantes, fibra y la *matriz* del alimento, es decir, su estructura natural); y el procesamiento es una escala, no un sí o un no.
 
-## Lo que deja claro desde el principio — nutrición práctica, no de laboratorio
-- **La nutrición es práctica y de cada quien.** Lugavere deja fuera a propósito los "detalles finos" de la ciencia de la nutrición para quedarse con lo que se puede usar. ✅ Su frase que repite: "La nutrición no es un sombrero" — es a la medida y cambia con la edad, el sexo y lo que uno busca.
-- **La nutrición es difícil de estudiar.** Dice que es mucho más difícil de estudiar que las medicinas y que le dan mucho menos dinero, y por eso muchos la ven como una "ciencia blanda"; para algunas preguntas, dice, hay que agregar lógica, sentido común y razonamiento. 🟡 Es su forma de verlo, y es una invitación a usar el criterio, no un permiso para ignorar las pruebas.
-- **La nutrición no es lo mismo que la comida.** La nutrición es sentirse bien y poner la base de la salud; la comida también es fiesta, unión, costumbre y consuelo cuando hay estrés. ✅
-- **Quién es, dicho sin rodeos:** periodista de formación, no investigador; su primer libro fue "Genius Foods" (2018); escribió con otros un capítulo de un libro de texto médico sobre cómo prevenir que la memoria y el pensamiento se deterioren. Lo mueve la demencia de su mamá. ✅
-- **Prevenir la demencia:** el grupo de expertos de la revista The Lancet en 2020 encontró doce riesgos que se pueden cambiar, lo que quiere decir que por lo menos el 40% de los casos de demencia en el mundo se podrían prevenir (él cree que la cifra real es más alta). ✅ (Livingston 2020) La actualización de 2024 del mismo grupo subió la cifra a catorce riesgos y cerca del 45% de los casos (Livingston 2024). Dice que más o menos el 90% de lo que sabemos del Alzheimer se descubrió en los últimos quince años, más o menos. 🟡 (su cálculo, sin fuente).
+## El alcance: nutrición práctica, no de laboratorio
+- **La nutrición es práctica y personal.** Lugavere deja de lado los detalles finos para centrarse en lo utilizable. ✅ Su frase recurrente es que la nutrición no es un sombrero: se ajusta a la medida y cambia con la edad, el sexo y los objetivos.
+- **Es difícil de estudiar.** Sostiene que es mucho más difícil que la investigación de fármacos y que recibe mucho menos dinero, por lo que algunos la consideran una ciencia «blanda». En ciertas preguntas, dice, hay que añadir lógica y sentido común. 🟡 Es una invitación a usar el criterio, no a ignorar la evidencia.
+- **Nutrición y comida no son lo mismo.** La comida es también celebración, vínculo, rito y consuelo. ✅
+- **Su formación, sin rodeos:** es periodista, no investigador. Su primer libro fue *Genius Foods* (2018), y es coautor de un capítulo de un texto para clínicos sobre la prevención del deterioro cognitivo. Lo mueve la demencia de su madre. ✅
+- **La prevención de la demencia:** la comisión de expertos de *The Lancet* identificó en 2020 doce factores de riesgo modificables, lo que implica que al menos el 40% de los casos podría prevenirse ([Livingston 2020](https://doi.org/10.1016/S0140-6736%2820%2930367-6)) ✅. La actualización de 2024 los elevó a catorce y a cerca del 45% ([Livingston 2024](https://doi.org/10.1016/S0140-6736%2824%2901296-0)).
 
-## Ideas clave (Clase 1)
-- **"La nutrición no es un sombrero."** — no hay un plan igual para todos; es a la medida.
-- **Qué tan procesada está la comida va por grados:** manzana, luego manzana en rebanadas, luego jugo, luego puré de manzana, luego gomitas sabor manzana. Sin procesar → poco procesado → ultraprocesado.
-- **Cerca del 60% de las calorías del adulto promedio (y cerca del 70% de las de los niños) vienen de comida ultraprocesada que dura mucho en el anaquel.** 🟢 Revisión de la evidencia: las encuestas nacionales de EE. UU. dan cerca del 58% de las calorías para todas las edades en 2009–2010 (Martínez Steele 2016), 67% en niños y adolescentes en 2018 (Wang 2021), y 53% en adultos y 62% en jóvenes en 2021–2023 (Williams 2025); sus cifras se acercan, aunque hoy son un poco altas para los adultos.
-- **Por cada 10% más de comida ultraprocesada, cerca de 25% más de riesgo de demencia** — de un estudio que llama reciente (relación de observación). 🟡 Fuente encontrada: un grupo del UK Biobank (un gran banco de datos de salud) con 72,083 adultos de 55 años o más, seguidos en promedio 10 años; cada 10% más de ultraprocesados se asoció con 25% más riesgo de demencia (HR 1.25, o sea 25% más riesgo; IC 95% 1.14–1.37, el rango probable), y cambiar 10% de los ultraprocesados por comida sin procesar o poco procesada, con 19% menos riesgo (Li 2022). Es de observación: muestra que van juntos, no que uno cause el otro.
-- **No existe un carbohidrato indispensable.** La proteína es indispensable; algunas grasas son indispensables.
-- **"Lo que no es indispensable no es por eso peor."**
-- **"Si alguna vez oyes a alguien decir que las grasas saturadas son malas, malas sin duda, seguramente no sabe de lo que habla."** — sus palabras; vea la corrección abajo. 🟡 Revisión de la evidencia: un análisis Cochrane de estudios con grupos al azar encontró que bajar la grasa saturada bajó cerca de 17% los problemas del corazón y las arterias en total, con poco o ningún efecto en las muertes en general (Hooper 2020); la OMS (2023) y las Guías Alimentarias 2025–2030 de EE. UU. siguen limitando la grasa saturada al 10% de las calorías. Decir que "no es una sola cosa" es justo; decir que "quien la llama mala no sabe de lo que habla" exagera las pruebas.
-- **"Somos carne y no somos rumiantes"** (no somos animales que comen pasto, como las vacas) — su argumento de por qué la proteína animal es la de mejor calidad para nosotros.
-- **El colágeno es la proteína que más hay en el cuerpo, y cerca de un tercio es glicina.**
+## Ideas clave
+- **El procesamiento es una escala:** manzana, manzana rebanada, jugo, puré, gomitas de sabor a manzana.
+- **Según Lugavere, cerca del 60% de las calorías de los adultos y del 70% de las de los niños proviene de ultraprocesados.** 🟢 La evidencia: las encuestas nacionales de Estados Unidos dan cerca del 58% para todas las edades en 2009–2010 ([Martínez Steele 2016](https://doi.org/10.1136/bmjopen-2015-009892)), 67% en jóvenes en 2018 ([Wang 2021](https://doi.org/10.1001/jama.2021.10238)), y 53% en adultos y 62% en jóvenes en 2021–2023 ([CDC 2025](https://www.cdc.gov/nchs/products/databriefs/db536.htm)). Sus cifras se acercan, aunque son algo altas para los adultos de hoy.
+- **Por cada 10% más de ultraprocesados, cerca de 25% más riesgo de demencia.** 🟡 Proviene de un estudio del UK Biobank con 72,083 adultos de 55 años o más, seguidos unos 10 años. Sustituir un 10% de ultraprocesados por alimentos sin procesar o poco procesados se asoció con 19% menos riesgo ([Li 2022](https://doi.org/10.1212/WNL.0000000000200871)). Es un estudio observacional: muestra una asociación, no una causa.
+- **No existe un carbohidrato esencial.** La proteína es esencial; ciertas grasas también.
+- **Que algo no sea esencial no lo hace inferior.**
+- **Sobre la grasa saturada,** Lugavere afirma que quien la llama mala sin matices no sabe de qué habla. 🟡 La evidencia: una revisión Cochrane de ensayos aleatorizados encontró que reducirla disminuyó cerca de 17% los problemas cardiovasculares, con poco o ningún efecto en la mortalidad general ([Hooper 2020](https://doi.org/10.1002/14651858.CD011737.pub3)). La OMS ([OMS 2023](https://www.who.int/publications/i/item/9789240073630)) y las guías alimentarias de Estados Unidos para 2025–2030 ([Guías alimentarias de EE. UU. 2025–2030](https://www.dietaryguidelines.gov/)) mantienen el límite del 10% de las calorías. Decir que «no es una sola cosa» es justo; lo demás va más allá de la evidencia.
+- **El colágeno es la proteína más abundante del cuerpo,** y cerca de un tercio es glicina (un aminoácido).
 
-## Los tres macronutrientes — indispensable contra lo mejor
+## Los tres macronutrientes: lo esencial y lo óptimo
 
-| Macro | ¿Indispensable? | Para qué sirve | Qué tan fácil se guarda como grasa del cuerpo |
+| Macronutriente | ¿Esencial? | Función | Facilidad para almacenarse como grasa |
 | --- | --- | --- | --- |
-| **Carbohidrato** (simple, complejo, fibra) | **No hay carbohidrato indispensable** — que falte no causa una enfermedad por falta, aunque los carbohidratos ayudan a que el cuerpo funcione mejor | Energía (menos la fibra) | Fácil (segundo lugar) |
-| **Grasa** (saturada, insaturada, trans) | **Algunas grasas son indispensables** (omega-3, omega-6) en cantidades pequeñas cada día | Energía | La más fácil |
-| **Proteína** (aminoácidos, sus piezas) | **Totalmente indispensable** — 9 aminoácidos indispensables | Pieza para construir el cuerpo, normalmente no se usa como energía | La más difícil |
+| **Carbohidrato** (simple, complejo, fibra) | **No.** Su ausencia no causa una enfermedad carencial, aunque ayuda a funcionar mejor | Energía (excepto la fibra) | Alta (segundo lugar) |
+| **Grasa** (saturada, insaturada, trans) | **Algunas sí** (omega-3 y omega-6), en pequeñas cantidades diarias | Energía | La más alta |
+| **Proteína** (aminoácidos) | **Sí, por completo:** 9 aminoácidos esenciales | Material de construcción; en general no es fuente de energía | La más baja |
 
-✅ Diferencia clave: la grasa que comes no es simplemente la grasa de tu cuerpo, y "la grasa engorda" es una idea equivocada (puede engordar si se come de más). También dice que las dietas con más grasa se asocian con mejores niveles de hormonas. 🟡 lo dice sin fuente en esta clase.
+✅ La idea central: la grasa que se come no es sin más la grasa del cuerpo. «La grasa engorda» es un mito, aunque en exceso sí puede engordar. También afirma que las dietas con más grasa se asocian con mejores niveles hormonales. 🟡 En la clase lo dice sin fuente.
 
-## Qué tan procesada está la comida — por qué "procesado o no procesado" se queda corto
-- **Sin procesar:** la comida entera como se encuentra (una manzana). **Poco procesada:** justo arriba (en rebanadas). **Ultraprocesada:** comida empacada que dura mucho en el anaquel, casi para siempre, la de los pasillos de en medio del súper. ✅
-- Dice que la comida hecha por la industria es "una de las razones de fondo" por las que mucha gente no está bien, y que la dieta típica de EE. UU. hoy se describe mejor como la dieta occidental, porque se llevó a otros países. ✅
-- **No todo lo procesado es malo:** la proteína de suero de leche (whey) es su ejemplo de algo procesado, hasta ultraprocesado, que aun así puede ser sano. 🟡 Dice que el whey es "poco procesado" (sale de hacer queso), y eso no cuadra bien con cuando él mismo lo llama "ultraprocesado"; aquí nunca dice dónde está la línea.
+## La escala del procesamiento
+- **Sin procesar:** el alimento entero tal como se encuentra. **Mínimamente procesado:** un paso más (rebanado). **Ultraprocesado:** productos envasados que duran casi indefinidamente. ✅
+- Lugavere considera la alimentación industrial una de las razones de fondo de la mala salud de muchas personas, y dice que la «dieta estadounidense» es hoy la dieta occidental, porque se ha extendido por el mundo.
+- **No todo lo procesado es malo.** Su ejemplo es la proteína de suero de leche, un producto procesado que puede ser saludable. 🟡 La llama a veces «mínimamente procesada» y a veces «ultraprocesada», sin decir dónde traza la línea.
 
-## Carbohidratos — simples, complejos y fibra
-- **Los carbohidratos simples** (azúcares) saben dulces; **los complejos** (almidones de frutas y verduras) no, hasta que se deshacen. ✅
-- La diferencia en el cuerpo entre ellos **no es tan de blanco y negro como uno malo y otro bueno** — los complejos se pueden deshacer casi tan rápido como los simples, así que la diferencia no importa en una comida con varias cosas. 🟢 El azúcar agregado, en particular, "de seguro no es sano".
-- **Fibra:** un carbohidrato que no podemos deshacer; no da energía, pero llena, alimenta a las bacterias del intestino y se asocia con vivir más y con menos inflamación. Dice que cuánto se aguanta cambia según la persona. ✅ Los análisis de muchos estudios unen comer más fibra con menos muertes en general y menos enfermedad del corazón, diabetes tipo 2 y cáncer de colon (Reynolds 2019). (Las bacterias del intestino se ven más adelante en esta serie.)
+## Carbohidratos: simples, complejos y fibra
+- **Los simples** (azúcares) saben dulces; **los complejos** (almidones) no, hasta que se descomponen. ✅
+- La diferencia entre ellos en el cuerpo **no es tan tajante como «uno malo, otro bueno».** Los complejos pueden descomponerse casi tan rápido, así que en una comida mixta la diferencia apenas cuenta 🟢. El azúcar añadida, en cambio, no es saludable.
+- **La fibra** no se digiere ni aporta apenas energía, pero sacia, alimenta a las bacterias del intestino y se asocia con una vida más larga. Cada persona la tolera de manera distinta. ✅ Los análisis que reúnen muchos estudios la vinculan con menos mortalidad, menos enfermedad cardíaca, menos diabetes tipo 2 y menos cáncer de colon ([Reynolds 2019](https://doi.org/10.1016/S0140-6736%2818%2931809-9)).
 
-## Grasas — un poco de su química
+## Grasas: un poco de química
 
-| Tipo | Dobles enlaces (uniones dobles en la molécula) | Qué tan estable es | Cómo suele estar | Dónde está |
+| Tipo | Dobles enlaces | Estabilidad | Estado habitual | Dónde se encuentra |
 | --- | --- | --- | --- | --- |
-| **Saturada** | Ninguno | La más estable (no se deteriora con el oxígeno) | Sólida a temperatura ambiente (una "grasa") | Productos de animales, lácteos, coco |
-| **Monoinsaturada** | Uno | En medio | Casi siempre líquida | Grasas de plantas |
-| **Poliinsaturada** | Más de uno | La menos estable | Líquida (un "aceite") | Aceites vegetales, nueces |
-| **Trans (de fábrica)** | Se le agrega hidrógeno de forma artificial | Se porta como saturada | Sólida | Aceites parcialmente hidrogenados |
+| **Saturada** | Ninguno | La más estable | Sólida a temperatura ambiente | Productos animales, lácteos, coco |
+| **Monoinsaturada** | Uno | Intermedia | Por lo general líquida | Aceite de oliva, aguacate, frutos secos |
+| **Poliinsaturada** | Más de uno | La menos estable | Líquida | Aceites vegetales, nueces |
+| **Trans (industrial)** | Modificados por hidrogenación | Se comporta como saturada | Sólida | Aceites parcialmente hidrogenados |
 
-- **Las grasas saturadas no son una sola cosa.** El ácido palmítico, el mirístico y el esteárico actúan distinto; **el ácido esteárico casi no mueve los marcadores del corazón**, según Lugavere. 🟢 Revisión de la evidencia: un análisis de 60 estudios en los que se controló lo que se comía confirma que cada ácido graso es distinto: el esteárico bajó un poco la proporción entre colesterol total y colesterol "bueno" (HDL), mientras que el láurico subió el colesterol total (Mensink 2003).
-- **Lo raro de los lácteos:** los lácteos tienen la mayor parte de grasa saturada de cualquier tipo de comida (más que la carne de res o de puerco), pero los datos de observación muestran que quienes comen lácteos enteros suelen tener mejor salud del corazón, el azúcar y el peso, y él se lo atribuye a la **matriz del alimento** (cómo está armado). 🟡 solo de observación; cómo funciona es su explicación. Revisión de la evidencia: la grasa de la leche está entre las grasas animales más saturadas, pero los aceites de coco y de palmiste lo son todavía más, así que "la mayor de cualquier tipo de comida" no es exacto. Una revisión de análisis de grupos encontró que comer lácteos tiene una relación neutra o buena con los problemas del corazón, incluidos los lácteos enteros para derrame cerebral y presión alta (Drouin-Chartier 2016).
-- **Las grasas poliinsaturadas son frágiles en su química, pero la naturaleza las empaca con protección.** Las nueces tienen mucha grasa poliinsaturada y vitamina E. El problema es la grasa poliinsaturada sacada de la matriz del alimento en la comida procesada, sin esa protección antioxidante. ✅
-- **Grasas trans:** las grasas trans de fábrica venían de aceites vegetales parcialmente hidrogenados (baratos, se portaban como grasa saturada y dejaban que los fabricantes pusieran en la etiqueta que la comida tenía poca grasa saturada). Dice que la FDA las prohibió hace más o menos 10 a 15 años, pero que todavía están en la comida, y las llama veneno para el corazón y el cerebro. ✅ Revisión de fechas: la FDA decidió en 2015 que los aceites parcialmente hidrogenados ya no son "reconocidos en general como seguros", con obligación de cumplir desde junio de 2018 y plazo final en enero de 2021 (FDA); o sea que la decisión tiene unos 10 años y la prohibición entró del todo apenas entre 2018 y 2021. **Las grasas trans naturales** (el CLA, ácido linoleico conjugado, de la grasa de vaca, borrego, etc., y de los lácteos) "se consideran buenas", aunque acepta que los datos no son firmes y que las pruebas para bajar grasa son flojas. 🟡
+(Los dobles enlaces son puntos débiles de la molécula: cuantos más tiene, con más facilidad la daña el oxígeno. «Hidrogenada» significa endurecida químicamente en la fábrica.)
 
-## Proteína — calidad, plantas, colágeno, suplementos
-- **La proteína animal** tiene todos los aminoácidos indispensables en las cantidades correctas ("lista para usar") y es la de mejor calidad. **Las proteínas de plantas** tienen todos los aminoácidos, pero en cantidades que cambian; decir que son "incompletas" es una idea equivocada. ✅
-- **La calidad de la proteína importa sobre todo para** veganos, personas que comen poca proteína, adultos mayores que suelen comer poca proteína y personas a las que el médico les limita la proteína (aclara que esto no es consejo médico). En una dieta que come de todo y con suficiente proteína, "se compensa sola". ✅
-- **Colágeno:** la proteína que más hay en el cuerpo; no es indispensable porque la fabricamos, pero cita cada vez más pruebas de que ayuda a las articulaciones y a que sanen las heridas (se lo dio a su papá después de un reemplazo de rodilla). No tiene triptófano, pero aun así cuenta para la proteína del día en una dieta variada. ✅ Dice que la glicina (un tercio del colágeno) podría ayudar al azúcar y al peso y al sueño, con base en pocos estudios. 🟡 Revisión de la evidencia: un análisis de estudios al azar en artrosis (desgaste de las articulaciones) encontró que el colágeno mejoró el puntaje total WOMAC (un cuestionario de dolor y movimiento de rodilla y cadera) y la rigidez, pero no el dolor ni lo que se podía hacer por separado (García-Coronado 2019).
-- **El whey** es su suplemento de proteína favorito y la proteína de mejor calidad; **los suplementos de proteína de plantas** están más procesados y suelen traer metales pesados, algo que podría preocupar sobre todo a los veganos que toman mucho. 🟡 sin datos en la clase. 🟢 Revisión de la evidencia: las pruebas de Consumer Reports de 2025 en 23 proteínas en polvo y licuados encontraron que los productos de plantas tenían en promedio unas nueve veces más plomo que los de leche (Consumer Reports 2025).
+- **Las grasas saturadas no son iguales entre sí.** Según Lugavere, el ácido esteárico apenas modifica los marcadores cardiovasculares. 🟢 Un análisis de 60 ensayos de alimentación controlada confirma que difieren: el esteárico redujo ligeramente la relación entre colesterol total y HDL, mientras que el láurico elevó el colesterol total ([Mensink 2003](https://doi.org/10.1093/ajcn/77.5.1146)).
+- **La paradoja de los lácteos.** Dice que tienen la mayor proporción de grasa saturada de todos los alimentos y que, aun así, quienes comen lácteos enteros suelen tener mejor salud cardíaca y metabólica, lo que atribuye a la matriz del alimento. 🟡 Los aceites de coco y de palmiste son más saturados, así que lo primero no es exacto. Una revisión de estudios de población encontró que los lácteos son neutros o favorables para el corazón, incluidos los enteros en relación con el derrame cerebral y la hipertensión ([Drouin-Chartier 2016](https://doi.org/10.3945/an.115.011403)). Es evidencia observacional.
+- **Las poliinsaturadas son químicamente frágiles, pero la naturaleza las protege.** Las nueces contienen mucha y, además, vitamina E, un antioxidante. El problema surge al extraerlas del alimento y añadirlas a productos industriales sin esa protección. ✅
+- **Las grasas trans** industriales eran baratas y permitían anunciar un producto como bajo en grasa saturada. ✅ La FDA determinó en 2015 que los aceites parcialmente hidrogenados ya no se consideran seguros, con plazos de cumplimiento entre junio de 2018 y enero de 2021 ([FDA, trans fat](https://www.fda.gov/food/food-additives-petitions/trans-fat)). Las trans *naturales* (el CLA de la leche y la grasa de los rumiantes) suelen considerarse benignas, aunque los datos no son sólidos 🟡.
 
-## Para cerrar — la comida como información y como medicina
-- La comida es información con "capacidad epigenética" (puede cambiar qué genes se activan y se desactivan). ✅ lo dice, no lo explica.
-- La comida es medicina, pero con límites: para **enfermedades que ya se tienen y no se quitan, puede poco; donde brilla es en prevenir y, en parte, en controlar.** 🟢
-- Temas que vienen y menciona: cómo está hecho el cuerpo (músculo contra grasa) y el rendimiento en el ejercicio.
+## Proteína: calidad, plantas, colágeno y suplementos
+- **La proteína animal** contiene todos los aminoácidos esenciales en las proporciones adecuadas y es la de mayor calidad. **Las vegetales** también los contienen todos, pero en cantidades variables; llamarlas «incompletas» es un mito. ✅
+- **La calidad importa sobre todo** a los veganos, a quienes comen poca proteína, a los adultos mayores y a quienes la tienen restringida por indicación médica. En una dieta variada con suficiente proteína, se compensa sola. ✅
+- **El colágeno** no es esencial, porque el cuerpo lo fabrica, y carece de triptófano. Lugavere señala evidencia creciente para las articulaciones y la cicatrización. 🟡 Un análisis de ensayos en artrosis encontró mejoras en la puntuación total y en la rigidez, pero no en el dolor ni en la función por separado ([García-Coronado 2019](https://doi.org/10.1007/s00264-018-4211-5)).
+- **El suero de leche** es su suplemento preferido. **Los suplementos de proteína vegetal** están más procesados y suelen contener metales pesados. 🟢 En las pruebas de 2025 de Consumer Reports con 23 productos, los vegetales tuvieron en promedio unas nueve veces el plomo de los lácteos ([Consumer Reports 2025](https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/)).
+
+## La comida como información y como medicina
+- La comida es información que puede influir en la actividad de los genes. ✅ Lo enuncia sin explicarlo.
+- Es medicina, con límites: **frente a una enfermedad crónica ya establecida su poder es limitado; brilla en la prevención** y, hasta cierto punto, en el control. 🟢
 
 ## Errores comunes
-- 🔴 "La grasa saturada es una sola cosa y toda es mala": la clase la separa por ácido graso y por de qué comida viene.
-- 🔴 "Las proteínas de plantas son incompletas": todas las plantas tienen todos los aminoácidos; el problema es la cantidad y la variedad, y sobre todo en dietas que dejan cosas fuera.
-- 🔴 "Procesado o no procesado" como si fuera sí o no: va por grados, y no todo lo procesado hace daño.
-- 🔴 "Lo que no es indispensable es peor": los carbohidratos no son indispensables y aun así sirven; indispensable solo quiere decir que si falta da una enfermedad por falta.
-- 🔴 "La grasa engorda": comer de más de cualquier fuente de energía puede engordar; que se use la misma palabra, «grasa», confunde.
+- 🔴 «La grasa saturada es una sola cosa y siempre es mala»: depende del ácido graso y del alimento.
+- 🔴 «Las proteínas vegetales son incompletas»: lo que cuenta es la cantidad y la variedad, sobre todo en dietas restrictivas.
+- 🔴 «Procesado o no procesado»: es una escala, y no todo procesamiento hace daño.
+- 🔴 «No esencial significa de segunda»: esencial solo quiere decir que su falta causa una enfermedad.
+- 🔴 «La grasa engorda»: engorda el exceso de cualquier fuente de energía.
 
 ## En la práctica
-Usa la clase como una forma de ordenar: pon cualquier comida en su lugar según qué tan procesada está, fíjate qué macronutrientes y qué tipos de grasa tiene, y pregúntate si la calidad de la proteína importa en tu caso.
+La clase sirve para clasificar los alimentos: situarlos en la escala del procesamiento, ver qué macronutrientes y qué tipos de grasa contienen y preguntarse si la calidad de la proteína es relevante en cada caso.
 
 ## Preguntas para aprender
-**1. Lugavere dice que "no existe un carbohidrato indispensable". ¿Qué quiere decir "indispensable" en su forma de verlo?**
-A. Que el nutriente hace daño si se come de más
-B. \* Que sin él tendrías una enfermedad por falta; los nutrientes no indispensables aun así pueden ser buenos o lo mejor
-C. Que el nutriente debe ser la mayor parte de las calorías
-*Por qué B: separa "indispensable" (necesario para no tener una enfermedad por falta) de "lo mejor", y dice que los carbohidratos son muy buenos pero no indispensables.*
+**1. ¿Qué significa «esencial» en esta clase?**
+A. Que el nutriente es dañino en exceso
+B. \* Que su falta causa una enfermedad carencial; lo no esencial puede ser beneficioso
+C. Que debe aportar la mayor parte de las calorías
 
-**2. ¿Por qué dice Lugavere que la comida entera con mucha grasa poliinsaturada, como las nueces, no preocupa, mientras que la grasa poliinsaturada de la comida procesada sí puede preocupar?**
-A. La comida entera no tiene grasa poliinsaturada
-B. La grasa poliinsaturada es estable, así que solo se deteriora al cocinarla
-C. \* La naturaleza acompaña estas grasas frágiles con antioxidantes como la vitamina E; el procesamiento saca la grasa de esa matriz del alimento que la protege
-*Por qué C: más dobles enlaces quieren decir menos estabilidad, pero en la comida entera la protección antioxidante viene junto con la grasa.*
+**2. ¿Por qué las nueces, ricas en grasa poliinsaturada, no preocupan, y esa grasa en un ultraprocesado sí puede hacerlo?**
+A. Los alimentos enteros no contienen grasa poliinsaturada
+B. Esa grasa es químicamente estable
+C. \* En el alimento entero viene acompañada de antioxidantes como la vitamina E; al extraerla pierde esa protección
 
-**3. ¿Qué frase va mejor con la clase sobre proteína de plantas contra proteína animal?**
-A. \* Las proteínas de plantas tienen todos los aminoácidos en cantidades que cambian; la calidad importa sobre todo en dietas que dejan cosas fuera, dietas con poca proteína y adultos mayores, mientras que la proteína animal es la de mejor calidad
-B. Las proteínas de plantas no tienen varios aminoácidos indispensables y nunca alcanzan
-C. La calidad de la proteína importa igual para todos y la proteína animal no importa
-*Por qué A: dice que "proteína vegetal incompleta" es una idea equivocada; la variedad y el total hacen que la diferencia no importe para casi todos los que comen de todo.*
+**3. ¿Qué afirmación resume mejor la comparación entre proteína vegetal y animal?**
+A. \* Las vegetales contienen todos los aminoácidos en cantidades variables; la calidad importa sobre todo en dietas restrictivas o con poca proteína y en adultos mayores
+B. Las vegetales carecen de varios aminoácidos esenciales
+C. La calidad importa por igual a todos
 
-**4. Los lácteos tienen la mayor parte de grasa saturada de cualquier tipo de comida, pero quienes comen lácteos enteros suelen tener mejor salud del corazón, el azúcar y el peso. ¿Cómo lo explica Lugavere?**
+**4. ¿Cómo explica Lugavere que los lácteos enteros se asocien con buena salud cardíaca?**
 A. La grasa saturada siempre protege
-B. Los lácteos ya no tienen grasa saturada después de procesarlos
-C. \* Las grasas de los lácteos vienen empacadas en una matriz del alimento, y no todas las grasas saturadas actúan igual, aunque las pruebas son de observación
-*Por qué C: su explicación es la matriz del alimento más las diferencias entre ácidos grasos; como los datos son de observación, tómalo como una idea, no como algo comprobado.*
+B. Los lácteos no tienen grasa saturada
+C. \* Por la matriz del alimento y porque las grasas saturadas difieren entre sí, aunque la evidencia es observacional
 
-**La idea para recordar: come sobre todo comida natural o poco procesada, y fíjate en la calidad de la proteína y de las grasas.**
+**La idea para recordar: comer sobre todo alimentos enteros o poco procesados, obtener suficiente proteína de calidad y juzgar cada grasa por su origen, no por una sola etiqueta.**
 
----
-**Referencias:**
-1. Livingston G, Huntley J, Sommerlad A, et al. Prevención, intervención y atención de la demencia: informe 2020 de la Comisión de The Lancet [*título original: Dementia prevention, intervention, and care: 2020 report of the Lancet Commission*]. *Lancet* 2020;396:413-46. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/32738937/)
-   - Es la comisión que identificó doce factores de riesgo modificables y estimó que cerca del 40% de los casos de demencia podrían prevenirse.
-2. Livingston G, Huntley J, Liu KY, et al. Prevención, intervención y atención de la demencia: informe 2024 de la Comisión permanente de The Lancet [*título original: Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission*]. *Lancet* 2024;404:572-628. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/39096926/)
-   - La actualización que amplió la lista a catorce factores de riesgo y a cerca del 45% de los casos.
-3. Martínez Steele E, Baraldi LG, Louzada ML, et al. Alimentos ultraprocesados y azúcares añadidos en la dieta de EE. UU.: evidencia de un estudio transversal representativo a nivel nacional [*título original: Ultra-processed foods and added sugars in the US diet: evidence from a nationally representative cross-sectional study*]. *BMJ Open* 2016;6:e009892. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/26962035/)
-   - Encontró que cerca del 58% de las calorías en EE. UU. venía de ultraprocesados en 2009–2010.
-4. Wang L, Martínez Steele E, Du M, et al. Tendencias en el consumo de alimentos ultraprocesados en jóvenes estadounidenses de 2 a 19 años, 1999-2018 [*título original: Trends in consumption of ultraprocessed foods among US youths aged 2-19 years, 1999-2018*]. *JAMA* 2021;326:519-30. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/34374722/)
-   - Mostró que los ultraprocesados llegaron a cerca del 67% de las calorías de niños y adolescentes en 2018.
-5. Williams AM, Couch CA, Emmerich SD, Ogburn DF. Consumo de alimentos ultraprocesados en jóvenes y adultos: Estados Unidos, agosto de 2021 a agosto de 2023 [*título original: Ultra-processed food consumption in youth and adults: United States, August 2021–August 2023*]. NCHS Data Brief n.º 536. Centro Nacional de Estadísticas de Salud (CDC), 2025. [Enlace (en inglés)](https://www.cdc.gov/nchs/products/databriefs/db536.htm)
-   - Los datos más recientes: 53% de las calorías en adultos y 62% en jóvenes.
-6. Li H, Li S, Yang H, et al. Asociación del consumo de alimentos ultraprocesados con el riesgo de demencia: estudio prospectivo de cohorte [*título original: Association of ultraprocessed food consumption with risk of dementia: a prospective cohort study*]. *Neurology* 2022;99:e1056-66. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/36219796/)
-   - Es el estudio que Lugavere no nombra: cada 10% más de ultraprocesados se asoció con 25% más riesgo de demencia.
-7. Hooper L, Martin N, Jimoh OF, et al. Reducción del consumo de grasa saturada para la enfermedad cardiovascular [*título original: Reduction in saturated fat intake for cardiovascular disease*]. *Cochrane Database Syst Rev* 2020;8:CD011737. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/32827219/)
-   - Los ensayos muestran que comer menos grasa saturada reduce cerca de 17% los eventos cardiovasculares, sin cambio claro en la mortalidad total.
-8. Organización Mundial de la Salud. Consumo de ácidos grasos saturados y ácidos grasos trans en adultos y niños: directriz de la OMS [*título original: Saturated fatty acid and trans-fatty acid intake for adults and children: WHO guideline*]. 2023. [Enlace (en inglés)](https://www.who.int/publications/i/item/9789240073630)
-   - La OMS recomienda que la grasa saturada no pase del 10% de la energía y las grasas trans del 1%.
-9. Departamento de Salud y Servicios Humanos y Departamento de Agricultura de EE. UU. Guías Alimentarias para los Estadounidenses 2025–2030 [*título original: Dietary Guidelines for Americans, 2025–2030*]. Enero de 2026. [Enlace (en inglés)](https://cdn.realfood.gov/DGA.pdf)
-   - Las guías vigentes de EE. UU. mantienen el límite de grasa saturada en 10% de las calorías y aceptan los lácteos enteros.
-10. Mensink RP, Zock PL, Kester AD, Katan MB. Efectos de los ácidos grasos y los carbohidratos de la dieta sobre la relación colesterol total/HDL y sobre los lípidos y apolipoproteínas séricos: metaanálisis de 60 estudios controlados [*título original: Effects of dietary fatty acids and carbohydrates on the ratio of serum total to HDL cholesterol and on serum lipids and apolipoproteins: a meta-analysis of 60 controlled trials*]. *Am J Clin Nutr* 2003;77:1146-55. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/12716665/)
-   - Se cita porque muestra que los distintos ácidos grasos saturados no actúan igual; el esteárico es el más neutral.
-11. Drouin-Chartier JP, Brassard D, Tessier-Grenier M, et al. Revisión sistemática de la asociación entre el consumo de lácteos y el riesgo de desenlaces clínicos cardiovasculares [*título original: Systematic review of the association between dairy product consumption and risk of cardiovascular-related clinical outcomes*]. *Adv Nutr* 2016;7:1026-40. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/28140321/)
-   - Respalda la "paradoja de los lácteos": en estudios observacionales, los lácteos se asocian de forma neutral o favorable con la salud cardiovascular.
-12. Administración de Alimentos y Medicamentos de EE. UU. (FDA). Grasas trans (determinación final sobre los aceites parcialmente hidrogenados y fechas de cumplimiento) [*título original: Trans fat*]. [Enlace (en inglés)](https://www.fda.gov/food/food-additives-petitions/trans-fat)
-   - Da las fechas reales de la prohibición: decisión en 2015 y cumplimiento entre 2018 y 2021.
-13. García-Coronado JM, Martínez-Olvera L, Elizondo-Omaña RE, et al. Efecto de la suplementación con colágeno sobre los síntomas de la osteoartritis: metaanálisis de ensayos aleatorizados controlados con placebo [*título original: Effect of collagen supplementation on osteoarthritis symptoms: a meta-analysis of randomized placebo-controlled trials*]. *Int Orthop* 2019;43:531-8. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/30368550/)
-   - Se cita para el beneficio articular del colágeno: mejoró la rigidez, no el dolor por sí solo.
-14. Consumer Reports. Las proteínas en polvo y los batidos contienen niveles altos de plomo [*título original: Protein powders and shakes contain high levels of lead*]. Octubre de 2025. [Enlace (en inglés)](https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/)
-   - Respalda la advertencia sobre metales pesados en proteínas vegetales en polvo.
-15. Reynolds A, Mann J, Cummings J, et al. Calidad de los carbohidratos y salud humana: serie de revisiones sistemáticas y metaanálisis [*título original: Carbohydrate quality and human health: a series of systematic reviews and meta-analyses*]. *Lancet* 2019;393:434-45. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/30638909/)
-   - Se cita para la relación entre más fibra, mayor longevidad y menos enfermedades crónicas.
+## Referencias
+
+**Organismos oficiales y guías:**
+
+- CDC, Centro Nacional de Estadísticas de Salud. Consumo de ultraprocesados en Estados Unidos, 2021–2023 (informe 536, en inglés). [CDC 2025](https://www.cdc.gov/nchs/products/databriefs/db536.htm)
+- FDA. Grasas trans: decisión final sobre los aceites parcialmente hidrogenados y plazos (en inglés). [FDA, trans fat](https://www.fda.gov/food/food-additives-petitions/trans-fat)
+- Departamentos de Salud y de Agricultura de EE. UU. (2026). Guías alimentarias para los estadounidenses, 2025–2030 (en inglés). [Guías alimentarias de EE. UU. 2025–2030](https://www.dietaryguidelines.gov/)
+- Organización Mundial de la Salud. Directriz sobre el consumo de ácidos grasos saturados y trans (en inglés). [OMS 2023](https://www.who.int/publications/i/item/9789240073630)
+
+**Revisiones de muchos estudios:**
+
+- Drouin-Chartier JP et al. (2016). Systematic Review of the Association between Dairy Product Consumption and Risk of Cardiovascular-Related Clinical Outcomes. *Adv Nutr* 7:1026. [Drouin-Chartier 2016](https://doi.org/10.3945/an.115.011403)
+- García-Coronado JM et al. (2019). Effect of collagen supplementation on osteoarthritis symptoms: a meta-analysis of randomized placebo-controlled trials. *Int Orthop* 43:531. [García-Coronado 2019](https://doi.org/10.1007/s00264-018-4211-5)
+- Hooper L et al. (2020). Reduction in saturated fat intake for cardiovascular disease. *Cochrane Database Syst Rev* 8:CD011737. [Hooper 2020](https://doi.org/10.1002/14651858.CD011737.pub3)
+- Livingston G et al. (2020). Dementia prevention, intervention, and care: 2020 report of the Lancet Commission. *Lancet* 396:413. [Livingston 2020](https://doi.org/10.1016/S0140-6736%2820%2930367-6)
+- Mensink RP et al. (2003). Effects of dietary fatty acids and carbohydrates on the ratio of serum total to HDL cholesterol and on serum lipids and apolipoproteins: a meta-analysis of 60 controlled trials. *Am J Clin Nutr* 77:1146. [Mensink 2003](https://doi.org/10.1093/ajcn/77.5.1146)
+- Reynolds A et al. (2019). Carbohydrate quality and human health: a series of systematic reviews and meta-analyses. *Lancet* 393:434. [Reynolds 2019](https://doi.org/10.1016/S0140-6736%2818%2931809-9)
+
+**Estudios individuales y contexto:**
+
+- Consumer Reports. Plomo en proteínas en polvo y batidos (en inglés). [Consumer Reports 2025](https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/)
+- Li H et al. (2022). Association of Ultraprocessed Food Consumption With Risk of Dementia: A Prospective Cohort Study. *Neurology* 99:e1056. [Li 2022](https://doi.org/10.1212/WNL.0000000000200871)
+- Livingston G et al. (2024). Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet* 404:572. [Livingston 2024](https://doi.org/10.1016/S0140-6736%2824%2901296-0)
+- Martínez Steele E et al. (2016). Ultra-processed foods and added sugars in the US diet: evidence from a nationally representative cross-sectional study. *BMJ Open* 6:e009892. [Martínez Steele 2016](https://doi.org/10.1136/bmjopen-2015-009892)
+- Wang L et al. (2021). Trends in Consumption of Ultraprocessed Foods Among US Youths Aged 2-19 Years, 1999-2018. *JAMA* 326:519. [Wang 2021](https://doi.org/10.1001/jama.2021.10238)
