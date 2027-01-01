@@ -221,4 +221,4 @@ Ninguno sustituye a los tres anteriores, y la ADA no recomienda suplementos para
 33. Dunstan DW, et al. Breaking up prolonged sitting reduces postprandial glucose and insulin responses. *Diabetes Care* 2012;35:976-83. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/22374636/)
 34. DeFronzo RA, et al. The effect of insulin on renal handling of sodium, potassium, calcium, and phosphate in man. *J Clin Invest* 1975;55:845-55. [PubMed (en inglés)](https://pubmed.ncbi.nlm.nih.gov/1120786/)
 
-**En el libro de Suplementos:** [Cómo los obtenemos y qué los reduce](../supplements/#es/18) · [Metabolismo, corazón y longevidad](../supplements/#es/17)
+**En el libro de Suplementos:** [Cómo los obtenemos y qué los reduce](../supplements/#es/19) · [Metabolismo, corazón y longevidad](../supplements/#es/18)

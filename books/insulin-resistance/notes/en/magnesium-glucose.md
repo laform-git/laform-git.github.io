@@ -116,4 +116,4 @@ C. It isn't absorbed at all
 
 *Date: 2026-11-05 | Expanded with evidence levels, forms, food sources and interactions.*
 
-**In the Supplements booklet:** [Magnesium](../supplements/#en/02)
+**In the Supplements booklet:** [Magnesium](../supplements/#en/03)

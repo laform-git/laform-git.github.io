@@ -120,4 +120,4 @@ C. No se absorbe nada
 
 **La idea para recordar: el magnesio ayuda a que la insulina funcione; cómelo en semillas, nueces y hojas verdes, y pregunta al médico antes de tomar suplementos si tienes problemas de riñón.**
 
-**En el libro de Suplementos:** [Magnesio](../supplements/#es/02)
+**En el libro de Suplementos:** [Magnesio](../supplements/#es/03)
